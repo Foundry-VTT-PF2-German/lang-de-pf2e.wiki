@@ -2,4 +2,4 @@
 - [Objekttemplates](Objekttemplates)
 - [Übersetzung testen](Übersetzung-testen)
 - [Archetypen übersetzen](Archetypen-übersetzen)
-- [Release bauen](Release bauen)
+- [Release bauen](Release-bauen)
