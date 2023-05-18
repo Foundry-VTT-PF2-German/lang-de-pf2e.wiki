@@ -10,7 +10,7 @@
 - Template zur Übersetzung eines [Archetyps](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/blob/main/templates/archetypes)
 - Der Block ab `<h2>` wiederholt sich für alle Talente des Archetyps.
 - Generell werden nur die jeweiligen Talente verlinkt, der Rest des Textes sollte möglichst ohne Inline-Buttons sein. Ausnahmen sind beispielsweise spezielle Zugangsvoraussetzungen wie z.B. die Elementarmagie beim Elementarmagier.
-- Für die Erstellung der Übersetzung eines Archetypen gibt es auch ein unterstützendes Skript, siehe [Archetypen übersetzen](https://gitlab.com/Manfred_7168/foundryvtt-pathfinder2e-lang-de/-/wikis/Archetypen-%C3%BCbersetzen)
+- Für die Erstellung der Übersetzung eines Archetypen gibt es auch ein unterstützendes Skript, siehe [Archetypen übersetzen](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/wiki/Archetypen-%C3%BCbersetzen)
 - Beispiel eines korrekt übersetzten Eintrags  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/ccc40b34-ee36-492f-bac4-d3fc4a3dd63b)
 
