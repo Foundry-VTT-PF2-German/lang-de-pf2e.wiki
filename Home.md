@@ -1,0 +1,55 @@
+Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul anzulegen sind.
+
+**Grundlegende Formatierungsregeln**
+
+- Der Text wird möglichst unverändert aus dem Buch übernommen, mit folgenden Ausnahmen:
+  - Reine Rechtschreibfehler können korrigiert werden
+  - Zum Zwecke der besseren Lesbarkeit kann der Text in mehrere Absätze aufgegliedert werden.
+  - Zum Zwecke der besseren Lesbarkeit können horizontale Linien (`<hr>`) genutzt werden. Aber nicht so wie im System, sondern eher wie im deutschen Buch. Details hierzu siehe Unterseite "Objekttemplates".
+  - Verweise auf Seiten werden nur entfernt, wenn das referenzierte Objekt eindeutig in Foundry enthalten ist. Z.B. wird der Seitenverweis auf einen konkreten NPC durch den Foundry-Link zu dem Akteur ersetzt, allgemeine Regelverweise bleiben aber erhalten.
+  - Distanzangaben werden in Fuß und Meter angegeben - Beispiel: 30 Fuß/9 m, 15 Fuß/4,50 m
+  - Verlinkbare Foundry-Elemente werden ergänzt, z.B. Rettungswürfe, Schadenswürfe oder Links auf andere Kompendiumseinträge. Details hierzu siehe Abschnitt "Inline-Buttons".
+  - Informationen, die vom PF2-System bereits in separaten Datenfeldern zur Verfügung gestellt werden, entfallen im Beschreibungstext des Objekts (z.B. die Voraussetzungen für Talente). Details hierzu siehe Unterseite "Objekttemplates".
+  - Gerade bei längeren, aufzählungsähnlichen Passagen, sollte der Vorteil des unbegrenzten Platzes in Foundry genutzt und Listen verwendet werden.
+    - Bei Gestaltswandelzaubern sind eingebettete Aufzählungen zu verwenden. Der Effekt steht dabei unter den Eigentschaften der spezifischen Gestalt und ist soll nicht, wie an manchen Stellen der englischen Übersetzung, im Titel verlinkt werden  
+![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/23721175-1882-4c25-ade2-4445dd14d828)
+- Während im englischen Qualitätsangaben, z.B. "Bottled Sunlight (Lesser)" in Klammern dahintergestellt werden, werden diese in der Übersetzung nur mit einem Komma getrennt, z.B. "Gefangenes Sonnenlicht, Schwaches".
+- Texte, die im Buch _kursiv_ geschrieben sind, wie beispielsweise Zaubernamen oder Gegenstandsnamen, sollten in Foundry _kursiv_ dargestellt werden
+- **Fett-Formatierungen** enden immer direkt nach dem letzten Wort, ein anschließendes Leerzeichen kommt außerhalb des Tags, also `<strong>Erfolg</strong> Text` und nicht `<strong>Erfolg </strong>Text`
+- Objekte, die durch andere Spielelemente gewährt werden (beispielsweise Aktionen, die man durch Talente erhält), erhalten zu Beginn ihres Eintrags immer einen Verweis auf das gewährende Spielelement:  
+![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/d271b4be-77e1-4f29-bdfd-5414ca1bd2cd)
+
+**Inline-Buttons**
+
+- Innerhalb der Beschreibungstexte sind relevante Spielobjekte mit Links zu versehen bzw. um Würfe und Schablonen anzureichern.
+- Nicht zu verlinken sind die Grundaktionen des Spielsystems: Angriff, Zauber wirken, Zauber aufrechterhalten, Laufen, Schritt, Handhaben, Graben und Fliegen
+- Bei Gegenstandsbeschreibungen werden Basisrunen nicht verlinkt, Eigenschaftsrunen aber schon. Ebenfalls wird die Grundwaffe bzw. -rüstung nicht verlinkt. In Auflistungen, beispielsweise den Klassenausrüstungen, und anderen Fällen, in welchen die Gegenstände herausgezogen werden könnten, sollten dennoch alle Gegenstände verlinkt werden
+- Sind im Englischen `@Localize`-Nutzungen in Richtung Anhaltenden Schaden vorhanden, dann sollte das bei der Übersetzung durch einen regulären Schadenswurf ersetzt werden, da diese Logik früher oder später im PF2-System rückgebaut wird, weil Anhaltender Schaden zwischenzeitlich vollständig systemunterstützt ist. Aus
+
+  `@localize[PF2E.PersistentDamage.Bleed1d8.success]` wird somit `[[/r 1d8[bleed]]]{1W8 Punkte Anhaltender Blutungsschaden}`
+- Kompliziertere Regeln gerne auf dem passenden Schlüsselwort verlinken. Bisher bekannte Beispiele:
+  - Entgegenwirken: `@UUID[Compendium.pf2e.journals.S55aqwWIzpQRFhcq.JournalEntryPage.mmfWcV3Iyql5nzTo]{Entgegenwirken}`
+  - Ertrinken und Ersticken: `@UUID[Compendium.pf2e.journals.S55aqwWIzpQRFhcq.JournalEntryPage.G1Rje9eYCFEByzjg#ertrinken-und-ersticken]{Ertrinken und Ersticken}`
+- Für Links auf andere Objekte ist die mit Foundry V10 eingeführte neue Notation zu nutzen: `@UUID[Compendium.XXXX]`.
+- Bei Inline-Button kann die Möglichkeit genutzt werden, über {} einen individuellen Text für den Button zu setzen (z.B. `Das Ziel führt einen @Check[type:will|dc:10]{einfachen Willenswurf} aus.`). Handelt es sich dabei um einen Wurf mit konstantem SG und ist dieser in der @Check-Notation enthalten, wird er aus dem Fließtext entfernt. Der Button sollte sich hierbei nahtlos in den Beschreibungstext einfügen. Ausnahme: Ergibt sich die Schadensberechnung aus komplexeren Berechnungen oder sind z.B. mehrere Schadensarten möglich, dann bietet es sich an die Buttons am Ende des Texts zu platzieren. In diesem Fall sind Text und Buttons durch eine horizontale Linie (`<hr>`) voneinander zu trennen. Rettungs- und Fertigkeitswürfe werden standardmäßig zwar bereits lokalisiert, sollten aber aufgrund der Einheitlichkeit und aufgrund der Unabhängigkeit zu möglichen Änderungen am System dennoch immer mit einem Klammertext versehen werden.
+- Da wir anders als im Buch keinerlei Platzprobleme in Foundry haben, sollten nach Möglichkeit Rettungswürfe ausgeschrieben werden, also Zähigkeitswurf statt ZÄH
+- Bei Schadenswürfen ist der komplette Ausdruck in die {} aufzunehmen. Beispiel: `[[/r 1d4[cold]]]{1W4 Punkte Kälteschaden}`
+- **Schadenswürfe** sind nach der neuen Notation zu kopieren (Achtung: das System ist hier möglicherweise noch nicht komplett umgestellt)
+  * Normaler Würfelschaden: `[[/r 1d8[typ]]]{1W8 typ Schaden}`
+  * Normaler Schaden inkl. Modifikation: `[[/r (1d8+4)[typ]]]{1W8+4 typ Schaden}` ,`[[/r (2*2d6)[typ]]]{2*2d6 typ Schaden}` , `[[/r (2*(2d6+4))[typ]]]{2*(2d6+4) typ Schaden}`
+  * Anhaltender Schaden: Analog normalem Schaden, allerdings wird vor den Schadenstyp persistent als Schadenskategorie ergänzt - z.B. `[[/r (1d8+4)[persistent,acid]]]{1W8+4 Anhaltender Säureschaden}`
+  * Blutungsschaden: Persistent entfällt, da Blutungsschaden immer anhaltend ist, z.B. `[[/r 2d6[bleed]]]{2W6 Anhaltender Blutungsschaden}`
+  * Flächenschaden hat eine spezielle Notation, hier wird die Kategorie separat beim Schadenswert mitgegeben, z.B. `[[/r (4[splash])[acid]]]{4 Säureflächenschaden}`
+  * Die unterschiedlichen Komponenten sind beliebig miteinander innerhalb eines `{}` und mit `,` als Trenner kombinierbar: `[[/r {(2d6+10)[fire],2d10[bleed],(4[splash])[cold],5d10[poison]}]]{2W6+10 Feuerschaden, 2W10 Anhaltender Blutungsschaden, 4 Kälteflächenschaden und 5W10 Giftschaden}`
+  * Wobei typ englisch notiert bleiben muss: bludgeoning, piercing, slashing, acid, cold, fire, force, poison, sonic
+- Bei der Übersetzung ist bei der Übernahme bestehender Buttons darauf zu achten, dass im englischen teilweise Namen von Einheiten im Button enthalten sind (z.B. `[[/br 1d4 #rounds]]{1d4 rounds}`) und diese im lokalisierten Text ebenfalls übersetzt werden müssen, also im Beispiel `[[/br 1d4 #Runden]]{1W4 Runden}`
+  * Die englische Übersetzung ist nicht konsistent und verwendet manchmal anstatt von Einheiten eine Beschreibung des Effekts, z.B. `[[/br 1d4 #Recharge Breath Weapon]]{1d4 rounds}`. In diesem Fall wird in der Übersetzung dennoch die Einheit eingetragen, also genau wie oben `[[/br 1d4 #Runden]]{1W4 Runden}`
+  * Sind in einem Beschreibungstext Modifikatoren für Entgegenwirken angegeben, so sollten diese mit einem Wurf versehen werden, auch wenn das im englischen Text noch nicht der Fall ist: `[[/r 1d20+12 #Entgegenwirken]]{+12}`
+- Generell sollten gleichartige Verlinkungen zu anderen Objekten, insbesondere zu Zuständen, nur einmal pro Beschreibungstext enthalten sein um den Text möglichst lesbar zu halten. Bei Zuständen, die einen Wert besitzen, z.B. Kränkelnd, gilt das hierbei pro Zustandswert.
+
+**Übersetzung von Fluff-Texten**
+
+* Generell dient der Inhalt im PF2-System als Vorlage bzgl. Einbeziehen von Beschreibungstexten.
+* Es werden keine langen Fließtexte, die keinen mechanischen Effekt haben, gepflegt. Beispiele hierzu sind die umfangreichen Götterbeschreibungen aus "Götter und Magie", detaillierte Beschreibungen der unterschiedlichen Magieformen aus "Geheimnisse der Magie" oder beispielsweise Infoboxen mit Zusatzinformationen zu einem Archetyp.
+* Kurze Beschreibungstexte, wie beispielsweise der Einleitungstext zu einem Ausrüstungsgegenstand, werden übernommen.
+* Beispiele für korrekt gepflegte Einträge sind in den Objekttemplates zu finden.
