@@ -27,7 +27,10 @@
 * Sonderfähigkeiten, die z.B. klassenabhängig sind, werden mittels einer einspaltigen `<table>` separiert
 * Herstellungsvoraussetzungen werden mittels `<hr>` separiert, sofern nicht zuvor bereits eine eindeutige Trennung durch eine Tabelle erfolgt ist
 * Angaben zu Last, Händen etc. ist nicht in den Beschreibungstext einzufügen, da es hierfür separate Felder im Gegenstand gibt
-* Bei Giften und anderen Leiden wird der Aktivieren-Block unter die Beschreibung verschoben, auch wenn dies im Original über der Beschreibung platziert wurde, also: Beschreibungstext, `<hr>`, Aktivieren-Block, weiter Parameter wie Rettungswurf etc.
+* Bei Giften und anderen Leiden wird der Aktivieren-Block unter die Beschreibung verschoben, auch wenn dies im Original über der Beschreibung platziert wurde, also: Beschreibungstext, `<hr>`, Aktivieren-Block, weiter Parameter wie Rettungswurf etc. Weiterhin wird bei Leiden generell eine einheitliche Benennung verwendet, da sich diese in den Büchern teils unterscheidet:
+  * Offset wird zu Verzögerung
+  * Duration wird zu Maximale Wirkungsdauer
+  * Stage wird zu Phase
 * Beispiel eines korrekt übersetzten Ausrüstungsgegenstands  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/3f83dc8a-78d3-402a-96fe-4bac840179a4)
 
