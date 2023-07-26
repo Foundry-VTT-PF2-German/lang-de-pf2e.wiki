@@ -19,6 +19,13 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 - Objekte, die durch andere Spielelemente gewährt werden (beispielsweise Aktionen, die man durch Talente erhält), erhalten zu Beginn ihres Eintrags immer einen Verweis auf das gewährende Spielelement:  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/d271b4be-77e1-4f29-bdfd-5414ca1bd2cd)
 
+**Namen von Einträgen**
+- Die Namen von Einträgen in den Büchern sind in Kapitälchen geschrieben, weshalb "ß" dort als "ss" geschrieben wird. Bei der Übersetzung nutzen wir dann ß, damit der Name korrekt ist.
+- Bei Gegenständen mit mehreren Versionen/Stärkegraden übersetzen wir dies, wie es in den Büchern in Listen gemacht wird: Der Stärkegrad wird mit Komma nach dem Gegenstand angehängt
+Beispiel Heiltrank:
+![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/044d0b5b-3d4e-4f95-9288-bbded6e92cd8)
+
+
 **Inline-Buttons**
 
 - Innerhalb der Beschreibungstexte sind relevante Spielobjekte mit Links zu versehen bzw. um Würfe und Schablonen anzureichern.
