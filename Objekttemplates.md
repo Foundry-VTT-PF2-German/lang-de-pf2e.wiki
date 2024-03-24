@@ -1,7 +1,7 @@
 **Abstammungsfähigkeiten, Klassenmerkmale und Talente**
 
 * Voraussetzungen sind in einem separaten Datenfeld gepflegt, deshalb sind diese nicht in die Beschreibung zu übernehmen.
-* Zugänge sind im Beschreibungstext zu pflegen und werden von der restlichen Beschreibung mittels `<hr>` separiert
+* Zugänge sind im Beschreibungstext zu pflegen und werden von der restlichen Beschreibung mittels `<hr />` separiert
 * Beispiel für einen korrekt formatierten Eintrag  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/6bdddc18-2fa6-42d8-8998-bf38714e91f3)
 
