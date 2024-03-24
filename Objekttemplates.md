@@ -32,15 +32,16 @@
 
 **Gottheiten**
 
-- Wir fügen die kurzen Beschreibungen der Götter aus dem Grundregelwerk sowie aus Götter & Magie ein. Die umfangreichen Texte der Hauptgottheiten aus Götter & Magie übernehmen wir nicht, hier ist der Kurztext aus dem Grundregelwerk führend.
-- Das PF2-System nutzt für die Beschreibungen der Götter hier teilweise Fluff-Text aus den Pathfinder 1-Büchern.
-- Für eine bessere Übersicht der mechanischen Effekte der Gottheit fügen wir abweichend zum PF2-System einige weitere Informationen in den Beschreibungstext ein, die im Details-Reiter ebenfalls aufgeführt sind.
-- Template zur Übersetzung einer [Gottheit](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/blob/main/templates/deities)
-- Nicht vorhandene Informationen sind wegzulassen
-- Die Domänen sind aus dem Kompendium PF2 Notizbücher --> Domänen zu verlinken
-- Beim Göttlichen Quell ist nicht Zutreffendes zu entfernen
-- Die Zauber sind zu verlinken unter Angabe des Grads, z.B. `<p><strong>Klerikerzauber</strong> 1. @UUID\[Compendium.pf2e.spells-srd.0uRpypf1Hi7ahvTl\]{Berstender Edelstein}, 2. @UUID\[Compendium.pf2e.spells-srd.aXoh6OQAL57lgh0a\]{Rasches graben}, 4. @UUID\[Compendium.pf2e.spells-srd.2BV2yYPfVJ5zirZt\]{Steinhaut}</p>`
-- Beispiel für einen korrekt übersetzten Eintrag  
+Der Eintrag zu einem Gott folgt immer dem folgenden Muster
+1. Titel (sofern vorhanden) in `<h3>`
+2. Einflussbereiche
+3. Gebote
+4. Anathema
+5. Ein kurzer Beschreibungstext zur Gottheit. Sofern eine Gottheit mehrfach abgedruckt ist (z.B. im Grundregelwerk, in Götter & Magie, in Zorn der Elemente, ...), dann wird immer der aktuellste Texteintrag verwendet, sofern dieser hinreichend kurz ist. Umfassende Beschreibungstexte wie z.B. die der Hauptgottheiten aus Götter & Magie werden ignoriert. Das PF2-System nutzt für die Beschreibungen der Götter hier teilweise Fluff-Text aus den Pathfinder 1-Büchern. Sofern im PF2-System kein passender Text vorliegt ist das auch für die deutsche Übersetzung erlaubt.
+6. Der Text `<Anhängervorteile>`. Dieser wird zur Laufzeit des Build Scripts durch eine Auflistung der Anhängervorteile (z.B. Gewährte Zauber, Bevorzugte Waffe, ...) ersetzt
+7. Die Beschreibung des Avatars, sofern vorhanden, mit Avatar in `<h2>` als Überschrift
+
+Beispiel für einen korrekt übersetzten Eintrag  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/b6603b61-d6db-49b6-934b-e2224833d891)
 
 
