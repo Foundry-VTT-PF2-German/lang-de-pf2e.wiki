@@ -38,7 +38,7 @@ Der Eintrag zu einem Gott folgt immer dem folgenden Muster
 3. Gebote
 4. Anathema
 5. Ein kurzer Beschreibungstext zur Gottheit. Sofern eine Gottheit mehrfach abgedruckt ist (z.B. im Grundregelwerk, in Götter & Magie, in Zorn der Elemente, ...), dann wird immer der aktuellste Texteintrag verwendet, sofern dieser hinreichend kurz ist. Umfassende Beschreibungstexte wie z.B. die der Hauptgottheiten aus Götter & Magie werden ignoriert. Das PF2-System nutzt für die Beschreibungen der Götter hier teilweise Fluff-Text aus den Pathfinder 1-Büchern. Sofern im PF2-System kein passender Text vorliegt ist das auch für die deutsche Übersetzung erlaubt.
-6. Der Text `<Anhängervorteile>`. Dieser wird zur Laufzeit des Build Scripts durch eine Auflistung der Anhängervorteile (z.B. Gewährte Zauber, Bevorzugte Waffe, ...) ersetzt
+6. Der Text `<Benefits>`. Dieser wird zur Laufzeit des Build Scripts durch eine Auflistung der Anhängervorteile (z.B. Gewährte Zauber, Bevorzugte Waffe, ...) ersetzt
 7. Die Beschreibung des Avatars, sofern vorhanden, mit Avatar in `<h2>` als Überschrift
 
 Beispiel für einen korrekt übersetzten Eintrag  
