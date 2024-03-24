@@ -7,27 +7,23 @@
 
 **Archetypen**
 
-- Template zur Übersetzung eines [Archetyps](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/blob/main/templates/archetypes)
-- Der Block ab `<h2>` wiederholt sich für alle Talente des Archetyps.
-- Generell werden nur die jeweiligen Talente verlinkt, der Rest des Textes sollte möglichst ohne Inline-Buttons sein. Ausnahmen sind beispielsweise spezielle Zugangsvoraussetzungen wie z.B. die Elementarmagie beim Elementarmagier.
-- Für die Erstellung der Übersetzung eines Archetypen gibt es auch ein unterstützendes Skript, siehe [Archetypen übersetzen](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/wiki/Archetypen-%C3%BCbersetzen)
-- Beispiel eines korrekt übersetzten Eintrags  
-![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/ccc40b34-ee36-492f-bac4-d3fc4a3dd63b)
-
+- Für die Erstellung der Archetyp-Seiten Notizbüchern gibt es ein Coding, das bei Erstellung des Moduls die relevanten Talente zusammensucht und ergänzt. Aus diesem Grund sind bei der Übersetzung einer solchen Seite nur die allgemeine Beschreibung sowie die zusätzlichen Talente einzutragen.
+- Den Abschluss eines Archetyp-Eintrags bildet der Name des Zugangs auf Englisch in <> (z.B. `<Acrobat Dedication>`). Dieser Ausdruck wird zur Laufzeit des Build-Scripts durch die Auflistung der Talente ersetzt.
+- Der Ausdruck erlaubt es auch Talente auszuschließen (z.B. `<Kineticist Dedication;block:Extended Kinesis>`), wenn z.B. aufgrund Namensgleichheit ansonsten falsche Talente eingefügt werden.
 
 **Ausrüstung**
 
 * In der Gegenstandsbeschreibung enthaltener Fluff-Text wird mit übernommen
 * Verwendung von horizontalen Linien bei Aktivierungsfähigkeiten
-  * Ein `<hr>` wird gesetzt zwischen dem allgemeinen Text des Ausrüstungsgegenstands und den Aktivierungsfähigkeiten
+  * Ein `<hr />` wird gesetzt zwischen dem allgemeinen Text des Ausrüstungsgegenstands und den Aktivierungsfähigkeiten
   * Zwischen der Zeile mit der Angabe der Aktion zum Aktivieren eines Gegenstands und dem Aktivierungseffekt wird keine Linie eingefügt
   * Mehrere Aktivierungsfähigkeiten werden ebenfalls voneinander getrennt
   * Innerhalb einer Aktivierungsfähigkeit erfolgt keine weitere Trennung mittels horizontaler Linien
 * Die Aktivierung mit Angabe der Aktionen und Kategorien ist immer in einem eigenen `<p>`-Block
 * Sonderfähigkeiten, die z.B. klassenabhängig sind, werden mittels einer einspaltigen `<table>` separiert
-* Herstellungsvoraussetzungen werden mittels `<hr>` separiert, sofern nicht zuvor bereits eine eindeutige Trennung durch eine Tabelle erfolgt ist
+* Herstellungsvoraussetzungen werden mittels `<hr />` separiert, sofern nicht zuvor bereits eine eindeutige Trennung durch eine Tabelle erfolgt ist
 * Angaben zu Last, Händen etc. ist nicht in den Beschreibungstext einzufügen, da es hierfür separate Felder im Gegenstand gibt
-* Bei Giften und anderen Leiden wird der Aktivieren-Block unter die Beschreibung verschoben, auch wenn dies im Original über der Beschreibung platziert wurde, also: Beschreibungstext, `<hr>`, Aktivieren-Block, weiter Parameter wie Rettungswurf etc. Weiterhin wird bei Leiden generell eine einheitliche Benennung verwendet, da sich diese in den Büchern teils unterscheidet:
+* Bei Giften und anderen Leiden wird der Aktivieren-Block unter die Beschreibung verschoben, auch wenn dies im Original über der Beschreibung platziert wurde, also: Beschreibungstext, `<hr />`, Aktivieren-Block, weiter Parameter wie Rettungswurf etc. Weiterhin wird bei Leiden generell eine einheitliche Benennung verwendet, da sich diese in den Büchern teils unterscheidet:
   * Offset wird zu Verzögerung
   * Duration wird zu Maximale Wirkungsdauer
   * Stage wird zu Phase
@@ -51,7 +47,7 @@
 **Hintergründe**
 
 - In der Hintergrundbeschreibung enthaltener Fluff-Text wird mit übernommen
-- Zugangsvoraussetzungen werden im Beschreibungstext eingefügt und vom Rest der Beschreibung mittels `<hr>` separiert
+- Zugangsvoraussetzungen werden im Beschreibungstext eingefügt und vom Rest der Beschreibung mittels `<hr />` separiert
 - Gewährte Fertigkeitstalente werden verlinkt
 - Das Feld trainedLore enthält die gewährte Kenntnis. Hier ist direkt der Name der Kenntnis einzutragen, also z.B. `Zirkus` statt `Kenntnis (Zirkus)`
 - Beispiel für einen korrekt übersetzten Eintrag  
