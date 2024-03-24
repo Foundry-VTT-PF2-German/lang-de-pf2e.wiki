@@ -5,7 +5,7 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 - Der Text wird möglichst unverändert aus dem Buch übernommen, mit folgenden Ausnahmen:
   - Reine Rechtschreibfehler können korrigiert werden
   - Zum Zwecke der besseren Lesbarkeit kann der Text in mehrere Absätze aufgegliedert werden.
-  - Zum Zwecke der besseren Lesbarkeit können horizontale Linien (`<hr>`) genutzt werden. Aber nicht so wie im System, sondern eher wie im deutschen Buch. Details hierzu siehe Unterseite "Objekttemplates".
+  - Zum Zwecke der besseren Lesbarkeit können horizontale Linien (`<hr />`) genutzt werden. Aber nicht so wie im System, sondern eher wie im deutschen Buch. Details hierzu siehe Unterseite "Objekttemplates".
   - Verweise auf Seiten werden entfernt, sofern die entsprechenden Regelelemente in Foundry enthalten sind (z.B. ein NSC) kann ein Link eingefügt werden.
   - Distanzangaben werden in Fuß und Meter angegeben - Beispiel: 30 Fuß/9 m, 15 Fuß/4,50 m
   - Verlinkbare Foundry-Elemente werden ergänzt, z.B. Rettungswürfe, Schadenswürfe oder Links auf andere Kompendiumseinträge. Details hierzu siehe Abschnitt "Inline-Buttons".
