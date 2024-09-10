@@ -42,6 +42,7 @@ Der Eintrag zu einem Gott folgt immer dem folgenden Muster
 
 Beispiel für einen korrekt übersetzten Eintrag  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/b6603b61-d6db-49b6-934b-e2224833d891)
+Die im Screenshot zu sehenden Anhängervorteile sind nicht manuell einzupflegen, dies wird zur Laufzeit über ein einsprechendes Coding automatisiert generiert.
 
 
 **Hintergründe**
