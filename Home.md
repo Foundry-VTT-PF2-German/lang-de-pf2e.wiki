@@ -21,8 +21,7 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 
 **Namen von Einträgen**
 - Die Namen von Einträgen in den Büchern sind in Kapitälchen geschrieben, weshalb "ß" dort als "ss" geschrieben wird. Bei der Übersetzung nutzen wir dann ß, damit der Name korrekt ist.
-- Bei Gegenständen mit mehreren Versionen/Stärkegraden übersetzen wir dies, wie es in den Büchern in Listen gemacht wird: Der Stärkegrad wird mit Komma und in der korrekten Form nach dem Gegenstand angehängt.
-
+- Bei Gegenständen mit mehreren Versionen/Stärkegraden übersetzen wir dies, wie es in den Büchern in Listen gemacht wird: Der Stärkegrad wird mit Komma und in der korrekten Form nach dem Gegenstand angehängt.  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/044d0b5b-3d4e-4f95-9288-bbded6e92cd8)
 
 
