@@ -60,3 +60,16 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 * Es werden keine langen Fließtexte, die keinen mechanischen Effekt haben, gepflegt. Beispiele hierzu sind die umfangreichen Götterbeschreibungen aus "Götter und Magie", detaillierte Beschreibungen der unterschiedlichen Magieformen aus "Geheimnisse der Magie" oder beispielsweise Infoboxen mit Zusatzinformationen zu einem Archetyp.
 * Kurze Beschreibungstexte, wie beispielsweise der Einleitungstext zu einem Ausrüstungsgegenstand, werden übernommen.
 * Beispiele für korrekt gepflegte Einträge sind in den Objekttemplates zu finden.
+
+
+**Die Nutzung von <Compendium>**
+
+* Bei den Items eines Akteurs (Fähigkeiten, Zauber, Gegenstände) prüft das Coding bei der Extraktion, ob es sich um Items handelt, die in einem anderen Kompendium existieren. In diesem Fall werden die Datenfelder nur dann zur Übersetzung extrahiert, wenn die Texte vom Kompendium-Eintrag abweichen. Dies kann passieren, wenn das Item im Kompendium im PF2-System aktualisiert wird (z.B. durch Ergänzen eines Effektes) - da die Items in den Akteuren vollständige Kopien des ursprünglichen Eintrags sind, bleiben diese hierbei unverändert bestehen.
+* Im obigen Fall sieht der zu übersetzende Eintrag z.B. so aus:  
+![image](https://github.com/user-attachments/assets/fddca8ba-9fc0-4e5a-9e26-55e6a47af48d)
+* Bei derartigen Einträgen ist zu überlegen, wie die Übersetzung gepflegt werden soll. Ein in der Übersetzung eingegebener Tag <Compendium> wird zur Laufzeit mit dem Text aus dem Kompendium ersetzt.
+* Bei der Nutzung ist darauf zu achten, um welche Art von Einträgen es sich handelt. Fähigkeiten aus dem bestiary-family-ability-glossary sind in vielen Fällen zu 100% separat zu übersetzen, weil im Kompendium nur die generelle Beschreibung steht, in der Fähigkeit des Akteurs dann aber die spezifischen Ergänzungen vorhanden sind - beispielsweise bei den Antimagischen Golemeigenschaften.
+* Beispiel für eine Teilnutzung: Der Name des Zaubers kommt aus dem Kompendium, ergänzt um den Zusatztext in Klammer  
+![image](https://github.com/user-attachments/assets/cf467bb5-afd2-47f3-933a-4da48fc48434)
+* Beispiel für eine vollständige Nutzung: Die Beschreibung zum Diebeswerkzeug wird vollständig aus dem Kompendium verwendet.  
+![image](https://github.com/user-attachments/assets/6f56a51e-3a2d-430d-adbe-fa849d7c1f52)
