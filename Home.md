@@ -62,7 +62,7 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 * Beispiele für korrekt gepflegte Einträge sind in den Objekttemplates zu finden.
 
 
-**Die Nutzung von <Compendium>**
+**Die Nutzung von `<Compendium>`**
 
 * Bei den Items eines Akteurs (Fähigkeiten, Zauber, Gegenstände) prüft das Coding bei der Extraktion, ob es sich um Items handelt, die in einem anderen Kompendium existieren. In diesem Fall werden die Datenfelder nur dann zur Übersetzung extrahiert, wenn die Texte vom Kompendium-Eintrag abweichen. Dies kann passieren, wenn das Item im Kompendium im PF2-System aktualisiert wird (z.B. durch Ergänzen eines Effektes) - da die Items in den Akteuren vollständige Kopien des ursprünglichen Eintrags sind, bleiben diese hierbei unverändert bestehen.
 * Im obigen Fall sieht der zu übersetzende Eintrag z.B. so aus:  
