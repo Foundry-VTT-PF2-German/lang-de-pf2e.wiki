@@ -12,7 +12,6 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
   - Informationen, die vom PF2-System bereits in separaten Datenfeldern zur Verfügung gestellt werden, entfallen im Beschreibungstext des Objekts (z.B. die Voraussetzungen für Talente). Details hierzu siehe Unterseite "Objekttemplates".
   - Gerade bei längeren, aufzählungsähnlichen Passagen, sollte der Vorteil des unbegrenzten Platzes in Foundry genutzt und Listen verwendet werden.
     - Bei Gestaltwandelzaubern sind eingebettete Aufzählungen zu verwenden. Der Effekt steht dabei unter den Eigenschaften der spezifischen Gestalt und soll nicht, wie an manchen Stellen der englischen Übersetzung, im Titel verlinkt werden.
-
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/23721175-1882-4c25-ade2-4445dd14d828)
 - Während im englischen Qualitätsangaben, z.B. "Bottled Sunlight (Lesser)", in Klammern dahinter gestellt werden, werden diese in der Übersetzung nur mit einem Komma getrennt, z.B. "Gefangenes Sonnenlicht, Schwaches".
 - Texte, die im Buch _kursiv_ geschrieben sind, wie beispielsweise Gegenstandsnamen, sollten in Foundry _kursiv_ dargestellt werden. Bei Kompendium-Links zu Zaubern ist dies nicht mehr notwendig, da diese vom PF2-System automatisch kursiv geschrieben werden.
