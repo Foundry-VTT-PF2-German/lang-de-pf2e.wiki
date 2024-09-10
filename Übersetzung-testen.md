@@ -6,3 +6,5 @@ Zum Test kann eine Übersetzung von Crowdin heruntergeladen und ins bereits inst
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/9ebe2b7d-5d5d-4105-b1a2-8172cb328433)
 3. Datei in das Modulverzeichnis unter "lang-de-pf2e/translation/de/compendium" einfügen und existierende Datei überschreiben
 4. Foundry im Browser öffnen, ggfs. neu laden, und die übersetzten Daten sollten bereitstehen
+
+Wichtig: Übersetzungsteile, die mittels Coding generiert werden - also die Talentübersichten bei den Archetyp-Journaleinträgen und die Anhängervorteile bei den Gottheiten, sind auf diese Weise nicht ersichtlich.
