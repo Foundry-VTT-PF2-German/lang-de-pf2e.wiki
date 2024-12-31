@@ -18,6 +18,7 @@ Die nachfolgenden Seite legen die Struktur fest, mit der Übersetzungen im Modul
 - **Fett-Formatierungen** enden immer direkt nach dem letzten Wort, ein anschließendes Leerzeichen kommt außerhalb des Tags, also `<strong>Erfolg</strong> Text` und nicht `<strong>Erfolg </strong>Text`
 - Objekte, die durch andere Spielelemente gewährt werden (beispielsweise Aktionen, die man durch Talente erhält), erhalten zu Beginn ihres Eintrags immer einen Verweis auf das gewährende Spielelement:  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/d271b4be-77e1-4f29-bdfd-5414ca1bd2cd)
+- Wird im PF2-System von einem Ephemeral Effect gesprochen (z.B. wenn ein Effekt nur einmalig auf etwas wirkt), dann übersetzen wir das mit "Flüchtiger Effekt"
 
 **Namen von Einträgen**
 - Die Namen von Einträgen in den Büchern sind in Kapitälchen geschrieben, weshalb "ß" dort als "ss" geschrieben wird. Bei der Übersetzung nutzen wir dann ß, damit der Name korrekt ist.
