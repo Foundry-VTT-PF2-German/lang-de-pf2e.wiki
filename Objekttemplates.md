@@ -44,7 +44,6 @@ Der Eintrag zu einem Gott folgt immer dem folgenden Muster
 
 Die im Screenshot zu sehenden Anhängervorteile sind nicht manuell einzupflegen, dies wird zur Laufzeit über ein einsprechendes Coding automatisiert generiert.
 
-
 **Hintergründe**
 
 - In der Hintergrundbeschreibung enthaltener Fluff-Text wird mit übernommen
@@ -53,3 +52,8 @@ Die im Screenshot zu sehenden Anhängervorteile sind nicht manuell einzupflegen,
 - Das Feld trainedLore enthält die gewährte Kenntnis. Hier ist direkt der Name der Kenntnis einzutragen, also z.B. `Zirkus` statt `Kenntnis (Zirkus)`
 - Beispiel für einen korrekt übersetzten Eintrag  
 ![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/b4b9e472-96f1-496c-8554-5f984c680efd)
+
+**Domänen**
+
+Bei den Domänen wird die Beschreibung der Domäne eingefügt, zusammen mit dem Domänenzauber und dem Vertieften Domänenzauber.
+Die Übersichten der Gottheiten etc. die diese Domäne gewähren, sind nicht manuell einzufügen, stattdessen ist am Ende der Übersetzung <xyz domain> anzufügen, wobei xyz für die jeweilige Domäne steht (z.B. <air domain> für die Luft-Domäne). Ggf. weitere im Englischen vorhandenen Informationen, wie z.B. ein Orakel-Mysterium, sind manuell anzufügen.
