@@ -33,15 +33,15 @@
 **Gottheiten**
 
 Der Eintrag zu einem Gott folgt immer dem folgenden Muster
-1. Titel (sofern vorhanden) in `<h3>`
-2. Einflussbereiche
-3. Gebote
-4. Anathema
-5. Ein kurzer Beschreibungstext zur Gottheit. Sofern eine Gottheit mehrfach abgedruckt ist (z.B. im Grundregelwerk, in Götter & Magie, in Zorn der Elemente, ...), dann wird immer der aktuellste Texteintrag verwendet, sofern dieser hinreichend kurz ist. Umfassende Beschreibungstexte wie z.B. die der Hauptgottheiten aus Götter & Magie werden ignoriert. Das PF2-System nutzt für die Beschreibungen der Götter hier teilweise Fluff-Text aus den Pathfinder 1-Büchern. Sofern im PF2-System kein passender Text vorliegt ist das auch für die deutsche Übersetzung erlaubt.
-6. Die Beschreibung des Avatars, sofern vorhanden, mit Avatar in `<h2>` als Überschrift
+1. Beschreibungstext der Gottheit
+2. Titel
+3. Zuständigkeitsbereiche
+4. Gebote
+5. Anathema
+6. Heiliges Symbol
+7. Heiliges Tier
+8. Heilige Farben
 
-Beispiel für einen korrekt übersetzten Eintrag  
-![image](https://github.com/Foundry-VTT-PF2-German/lang-de-pf2e/assets/66370966/b6603b61-d6db-49b6-934b-e2224833d891)
 Die im Screenshot zu sehenden Anhängervorteile sind nicht manuell einzupflegen, dies wird zur Laufzeit über ein einsprechendes Coding automatisiert generiert.
 
 
