@@ -57,3 +57,5 @@ Die im Screenshot zu sehenden Anhängervorteile sind nicht manuell einzupflegen,
 
 Bei den Domänen wird die Beschreibung der Domäne eingefügt, zusammen mit dem Domänenzauber und dem Vertieften Domänenzauber.
 Die Übersichten der Gottheiten etc. die diese Domäne gewähren, sind nicht manuell einzufügen, stattdessen ist am Ende der Übersetzung <xyz domain> anzufügen, wobei xyz für die jeweilige Domäne steht (z.B. <air domain> für die Luft-Domäne). Ggf. weitere im Englischen vorhandenen Informationen, wie z.B. ein Orakel-Mysterium, sind manuell anzufügen.
+Hier ein Beispiel für einen Übersetzungseintrag:
+![image](https://github.com/user-attachments/assets/7fe6bf42-3678-4e5c-92e6-f49dc5359562)
