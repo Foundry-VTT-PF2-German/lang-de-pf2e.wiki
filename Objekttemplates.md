@@ -23,6 +23,7 @@
 * Sonderfähigkeiten, die z.B. klassenabhängig sind, werden mittels einer einspaltigen `<table>` separiert
 * Herstellungsvoraussetzungen werden mittels `<hr />` separiert, sofern nicht zuvor bereits eine eindeutige Trennung durch eine Tabelle erfolgt ist
 * Angaben zu Last, Händen etc. ist nicht in den Beschreibungstext einzufügen, da es hierfür separate Felder im Gegenstand gibt
+* Bei Gegenständen mit hinterlegten Zaubern (Zauberstäbe, Schriftrollen) wird vom PF2-System eine Kopie des Zauber-Beschreibungstextes hinterlegt. Bei uns wird das ins Feld consumableSpellDescription extrahiert. Hier ist dann nicht die Zauberbeschreibung zu hinterlegen, sondern mit @Embed zu arbeiten (z.B. @Embed[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM inline]). Dadurch wird der aktuelle Text zur Laufzeit aus dem Kompendium gezogen.
 * Bei Giften und anderen Leiden wird der Aktivieren-Block unter die Beschreibung verschoben, auch wenn dies im Original über der Beschreibung platziert wurde, also: Beschreibungstext, `<hr />`, Aktivieren-Block, weiter Parameter wie Rettungswurf etc. Weiterhin wird bei Leiden generell eine einheitliche Benennung verwendet, da sich diese in den Büchern teils unterscheidet:
   * Offset wird zu Verzögerung
   * Duration wird zu Maximale Wirkungsdauer
