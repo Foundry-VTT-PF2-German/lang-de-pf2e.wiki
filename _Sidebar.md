@@ -1,4 +1,4 @@
-- [Style Guide](home)
+- [Willkommen im Wiki](home)
   - [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
     - [Übersetzung testen](Übersetzung-testen)
