@@ -334,6 +334,8 @@
     Ersetze außerdem im Eintrag Waffe "das Getarnt ist" durch "das Verborgen ist" und "wenn es Verborgen oder Unentdeckt ist" durch "wenn es Versteckt oder Unentdeckt ist"
 *   **Seite 141: Wyrmklaue**  
     Entferne in der Starken Variante den gesamte Aktivierungsfähigkeit zum "Blutsaugenden Nebel"
+*   **Seite 145: Zauberstab der Wogenden Flammen**  
+    Ersetze "Der Boden im Feld der Kugel und alle angrenzenden Felder werden bis zum Ende deiner nächsten Runde von Flammen bedeckt." durch "Erschaffst du die Kugel am Boden, dann wird der Boden im Feld der Kugel und alle angrenzenden Felder bis zum Ende deiner nächsten Runde von Flammen bedeckt." und "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen)." durch "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen), sofern sie sich am Boden befindet."
 *   **Seite 146: Zauberstab des Erstickenden Nebels**  
     Ersetze "Grundregelwerk, S.478)" durch "Kernregeln Spieler, S. 437".  
     Ersetze außerdem in der Stufe 6 Variante sowie in den Herstellungsvoraussetzungen "Verhüllender Nebel" durch "Nebel" und in der Stufe 10 Variante sowie in den Herstellungsvoraussetzungen "Fester Nebel" durch "Funkenschwarm".
