@@ -1,5 +1,6 @@
 - [Willkommen im Wiki](home)
   - [Errata](Errata)
+    - [Der Schatzhort](Schatzhort)
     - [Kernregeln Spieler](Kernregeln-Spieler)
   - [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
