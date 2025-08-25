@@ -71,6 +71,8 @@
     Ersetze außerdem in den Herstellungsvoraussetzungen "wodurch es in einem kränklichen roten Licht leuchtet, Unheiligen Schaden anstelle des Heiligen Schadens verursacht und den Geist des Einhorns während des Sturmangriffs schmerzerfüllt wiehern lässt" durch "wodurch es in einem kränklichen roten Licht leuchtet; entferne die Kategorie Heilig, ergänze die Kategorie Unheilig statt Heilig auf Angriffe; der Geist des Einhorns wiehert während des Sturmangriffs schmerzerfüllt."
 *   **Seite 42: Heilende Munition**  
     Ersetze den Munitionstyp "Runde" durch "Kugel"
+*   **Seite 42: Reizmunition**  
+    Ersetze "Interagieren" durch "(Handhaben)".
 *   **Seite 43: Schlickmunition**  
     Ersetze bei der Stufe 2 Variante "Gering" durch "Schwach"
 *   **Seite 43: Rostmunition**  
@@ -109,6 +111,10 @@
     Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 *   **Seite 57: Wurmphiole**  
     Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)" und "Purpurwurm" durch "Höhlenwurm".
+*   **Seite 59: Blutstärker**  
+    Ersetze "Interagieren" durch "(Handhaben)".
+*   **Seite 59: Chromatisches Quallenöl**  
+    Ersetze "Interagieren" durch "(Handhaben)".
 *   **Seite 60: Schmerzlosigkeitstonikum**  
     Ersetze "Du erhältst die aufgeführten Trefferpunkte" durch "Du erhältst die aufgeführten Temporären Trefferpunkte"
 *   **Seite 61: Würgerarm-Mutagen**  
@@ -123,6 +129,8 @@
     Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 *   **Seite 66: Achaekeks Kuss**  
     Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
+*   **Seite 68: Gifthahnenfuß**  
+    Ersetze "Interagieren" durch "(Handhaben)".
 *   **Seite 69: Knüppelkopfgift**  
     Ersetze bei Phase 3 "kann keine Reaktionen ausführen und Betäubt 2" durch "kann keine Reaktionen ausführen und Betäubt 1"
 *   **Seite 69: Kurare**  
@@ -255,6 +263,8 @@
     Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 *   **Seite 121: Skizzenbuch des Architekten**  
     Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
+*   **Seite 123: Bluthundgeruchsstimulatoren**  
+    Ersetze "Vorstellung" durch "(Konzentration)".
 *   **Seite 123: Echolotstock**  
     Ersetze "+1 Donnernder Blindenstock des Schlagens" durch "+1 Donnernder Blindenstock des Schadens".  
     Ersetze außerdem in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
