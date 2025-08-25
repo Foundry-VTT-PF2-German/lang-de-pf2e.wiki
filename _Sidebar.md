@@ -1,4 +1,5 @@
 - [Willkommen im Wiki](home)
+  - [Errata](Errata)
   - [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
     - [Übersetzung testen](Übersetzung-testen)
