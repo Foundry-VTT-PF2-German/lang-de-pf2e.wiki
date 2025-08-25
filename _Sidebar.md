@@ -1,4 +1,4 @@
 - [Style Guide](home)
-- [Objekttemplates](Objekttemplates)
-- [Übersetzung testen](Übersetzung-testen)
-- [Release bauen](Release-bauen)
+  - [Objekttemplates](Objekttemplates)
+  - [Übersetzung testen](Übersetzung-testen)
+  - [Release bauen](Release-bauen)
