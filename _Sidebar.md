@@ -1,5 +1,6 @@
 - [Willkommen im Wiki](home)
   - [Errata](Errata)
+    - [Kernregeln Spieler](Kernregeln-Spieler)
   - [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
     - [Übersetzung testen](Übersetzung-testen)
