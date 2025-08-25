@@ -45,8 +45,26 @@
     Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 *   **Seite 34: Windenbola**  
     Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
-    Ersetze "ein Entferntes Zu Fall bringen" durch "einen Zu Fall bringenden Fernkampfangriff" und "Athletik‑  
-    wurf für" durch "Wurf für Athletik gegen".
+    Ersetze "ein Entferntes Zu Fall bringen" durch "einen Zu Fall bringenden Fernkampfangriff" und "Athletikwurf für" durch "Wurf für Athletik gegen".
+*   **Seite 35: Geweihter Bekehrer**  
+    Ersetze den gesamten Gegenstand durch:
+
+    **Geweihter Bekehrer     Gegenstand 14**  
+    _Ungewöhnlich, Göttlich, Heilig_  
+    Das Himmlische Wort für "Buße" wurde in goldenen Buchstaben auf den Griff dieses +2 Gnädigen Morgensilberkriegshammers des Starken Schadens graviert. Bist du Unheilig, dann bist du Kraftlos 2, solange du die Waffe trägst oder führst.  
+    **Aktivierung** [2 Aktionen] (Handhaben, Konzentration)  
+    **Häufigkeit** Einmal pro Stunde  
+    **Effekt** Du hältst die Waffe hoch und rufst die Rechtschaffenheit an, dir beizustehen. Du wirkst Schutzzeichen mit dir als Ziel.  
+    
+    **Läutererträger** Wenn du ein Streiter mit der Berufung Läuterung bist, erhältst du die folgenden zwei Vorteile:
+    *   Wenn du einen Kritischen Treffer gegen eine Unheilige Kreatur mit dem Geweihten Bekehrer erzielst, erleidet die Kreatur bis zum Beginn ihres nächsten Zuges einen Malus von -3 m auf ihre Bewegungsrate und kann keinen Schritt machen.
+    *   Du kannst die Waffe auf die folgende Weise aktivieren.  
+        **Aktivierung** [1 Aktion] (Handhaben, Konzentration)  
+        **Häufigkeit** Einmal am Tag  
+        **Voraussetzungen** Du triffst als deine letzte Aktion eine Kreatur mit dem Geweihten Bekehrer  
+        **Effekt** Du wirkst Besänftigen auf demselben Grad wie deine Streiterfokuszauber. Er muss die Kreatur, die du getroffen hast, als Ziel haben und die Kreatur erleidet einen Zustandsmalus auf den Rettungswurf gegen den Zauber in Höhe der Anzahl von Waffenschadenswürfeln des Geweihten Bekehrers.
+
+    **Herstellungsvoraussetzungen** Du bist ein Streiter mit der Berufung Läuterung. Die ursprünglichen Materialien müssen Morgensilber im Wert von 140 GM beinhalten.
 *   **Seite 36: Alicornlanze**  
     Ersetze "Zusätzlich zum normalen Schaden verursacht die Waffe 1 Punkt Guten Schaden bei erfolgreichen Angriffen." durch "Angriffe mit dieser Lanze erhalten die Kategorie Heilig und verursachen zusätzlich 1 Punkt Seelenschaden."  
     Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien "Interagieren (Magisch, Nekromantie)" durch "(Handhaben, Magisch)"  
