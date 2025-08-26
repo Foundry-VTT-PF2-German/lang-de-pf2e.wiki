@@ -1,7 +1,7 @@
 - [Willkommen im Wiki](home)
   - [Errata](Errata)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
-    - [Der Schatzhort](Schatzhort)
+    - [Der Schatzhort](Der-Schatzhort)
     - [Die Dunklen Archive](Die-Dunklen-Archive)
     - [Geheimnisse der Magie](Geheimnisse-der-Magie)
     - [Kernregeln Monster](Kernregeln-Monster)
