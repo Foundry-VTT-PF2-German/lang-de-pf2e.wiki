@@ -1,2 +1,2 @@
-*   **Seite 197: Paskis**  
-    Ersetze bei "Vorteil verweigern" Verborgen durch Versteckt.
+- **Seite 197: Paskis**  
+  Ersetze bei "Vorteil verweigern" Verborgen durch Versteckt.

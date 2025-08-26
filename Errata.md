@@ -1,5 +1,6 @@
 Willkommen im Errata-Bereich.
 Auf den folgenden Seiten findet ihr unsere inoffiziellen Errata. Diese beinhalten verschiedenste Themen:
+
 - Von euch gemeldete Fehler in Übersetzungen
 - Die durch uns übersetzten offiziellen Errata von Paizo für die englischen Bücher
 - Änderungen, die sich durch den Remaster ergeben haben
