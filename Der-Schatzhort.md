@@ -95,6 +95,8 @@
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 49: Knisterkaugummi**  
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
+- **Seite 50: Stimmungsapfel**
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 51: Verständniskaffee**  
   Ersetze bei der Stufe 6 Variante "Geringer" durch "Schwacher"  
   Ersetze außerdem "Doppelter Kaffee Religion" durch "Doppelter Kaffee Religionskunde", "Haselnuss Natur" durch "Haselnuss Naturkunde" und "Kürbisgewürz Okkulte Kunde" durch "Kürbisgewürz Okkultismus"  
@@ -121,18 +123,36 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 60: Schmerzlosigkeitstonikum**  
   Ersetze "Du erhältst die aufgeführten Trefferpunkte" durch "Du erhältst die aufgeführten Temporären Trefferpunkte"
+- **Seite 61: Spinnenbeingebräu**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 61: Steinkörpermutagen**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 61: Würgerarm-Mutagen**  
   Ersetze "Du erhältst den aufgeführten Gegenstandsbonus und erhöhst deine Reichweite um den aufgeführten Wert" durch "Du erhältst den aufgeführten Gegenstandsbonus auf Akrobatik und erhöhst deinen Angriffsradius um den aufgeführten Wert"
 - **Seite 62: Alchemistischer Flammenwerfer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren (Feuer)" durch "(Feuer, Handhaben)"
 - **Seite 63: Alchemistischer Handschuh**  
   Ersetze "oder ein Donnerstein" durch "oder ein Sprengstein".
+- **Seite 63: Bombenverdichtungsdestillierkolben**  
+  Ersetze "um die Inhaltsstoffe einer Bombe" durch "um die Inhaltsstoffe einer Aufgeladenen Alchemistischen Bombe".
+- **Seite 64: Knochenfestungsplatte**  
+  Ersetze den gesamten Text durch:  
+
+  **Knochenfestungsplatte   Gegenstand 10**  
+  _Alchemistisch_  
+  **Nutzung** Als Rüstung getragen; **Last** 5  
+  Diese aus Knochen hergestellte Festungsplatte ist ein Meisterstück alchemistischer Wissenschaft. Die Rüstung hat einen Empfänger, der eine einzelne Magnetitbombe (S. 44) halten kann, was 3 Interagieren-Aktionen zum Installieren erfordert.  
+  **Aktivierung** [1 Aktion] (Handhaben)  
+  **Anforderungen** Eine Magnetitbombe ist in der Rüstung installiert.  
+  **Effekt** Die Bombe bewegt eine Vielzahl kleiner Platten und Scharniere, um eine weite Vielfalt von Schutz zu bieten. Sie bietet dir Resistenz gegen Elektrizitäts-, Feuer-, Hieb-, Kälte- und Stichschaden in Höhe des Schadens der geladenen Magnetitbombe. Dieser Effekt hält 20 Minuten lang an, aber jedes Mal, wenn du mit einem Angriff getroffen wirst, der einen der Schadenstypen verursacht, verringert sich die verbleibende Wirkungsdauer um 1 Minute. Wenn sie einmal Aktiviert wurde, kann die Rüstung nicht deaktiviert werden. Die Aktivierung verbraucht die Magnetitbombe und die Rüstung kann nicht erneut aktiviert werden, bis eine neue Bombe installiert wurde.
 - **Seite 64: Lebendes Blattgewebe**  
   Ersetze "gegen deine Ergreifen-, Entwaffnen- und Fortstoßen-Versuche" durch "gegen deine Entwaffnen-, Fortstoßen- und Zu-Fall-Bringen-Versuche"
 - **S. 65: Waffenbombenhalterung**  
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
+- **Seite 67: Blaulibellengift**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Gifthahnenfuß**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 69: Knüppelkopfgift**  
@@ -152,6 +172,8 @@
 - **Seite 75: Fulu des Anathemas**  
   Ersetze "Aasimaren" durch "celestisch berührten Nephilim".  
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
+- **Seite 78: Bolamunition**
+  Ersetze "Befehl" durch "(Konzentraion)".
 - **Seite 79: Geisterwaffenmunition**  
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 80: Schwarze Tentakelmunition**  
@@ -178,6 +200,8 @@
   Ersetze bei der Stufe 12 Variante "Gewöhnlicher Knurrender Dachs" durch "Durchschnittlicher Knurrender Dachs"
 - **Seite 90: Ertränkende Elfenbeinschnitzerei**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
+- **Seite 90: Geisterkriegerhorn**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 90: Handelsinstrument**  
   Ersetze in der Aktivierungsfähigkeit die Kategorien "(Vorstellung, Interaktion)" durch "(Handhaben, Konzentration)" und im Beschreibungstext "Wird das Instrument aktiviert, wird der Zauber Bindender Ruf gewirkt" durch "Wird das Instrument aktiviert, wird der Zauber Bindender Kreis gewirkt".
 - **Seite 91: Sturzflutzauberschuss**  
@@ -193,6 +217,9 @@
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 102: Blutlinienrobe**  
+  Ersetze in den Aktivierungsfähigkeiten "Befehl" und "Vorstellung" jeweils durch "(Konzentration)".  
+  Ersetze außerdem "Du hast einen Vorteil durch einen Blutmagieeffekt" durch "Du hast einen Vorteil durch einen Blutmagieeffekt oder hattest ihn früher in diesem Zug".
 - **Seite 103: Klosterrobe**  
   Ersetze bei der Stufe 15 Variante "+2 Entdeckerkleidung des Widerstandes" durch "+2 Entdeckerkleidung des Starken Widerstandes"
 - **Seite 104: Ring des Meistermagus**  
@@ -311,6 +338,9 @@
   Ersetze in der Variante Magnolie "einen Zustandsbonus von +2 auf Würfe für Diplomatie" durch "einen Zustandsbonus von +1 auf Würfe für Diplomatie"
 - **Seite 134: Mit Zähnen und Klauen**  
   Ersetze in der ersten Aktivierungsfähigkeit "Befehl (Formwandel)" durch "(Formwandel, Konzentration)" und in der zweiten Aktivierungsfähigkeit "Befehl, Vorstellung (Gestaltwandel)" durch "(Gestaltwandel, Konzentration)".
+- **Seite 134: Säuferflasche**  
+  Ersetze "Befehl" durch "(Konzentration)".  
+  Ersetze außerdem "Stattdessen erhältst du das Leiden Alkohol (Spielleiterhandbuch, S. 120) im Stadium 2. Der SG dieses magischen Alkohols entspricht dem SG des auslösenden Rettungswurfes auf Gift bzw. SG 20 für dauerhaften Giftschaden." durch "Stattdessen wirst du leicht betrunken. Du erhältst für 10 Minuten den Zustand Auf dem Falschen Fuß und einen Gegenstandsbonus von +1 auf Rettungswürfe gegen Furcht."
 - **Seite 135: Wildwaldtinte**  
   Ergänze die Reaktion um die Kategorie "(Konzentration)" und ersetze "auf dich," durch "um dich in eine Pflanze zu verwandeln,"
 - **Seite 136: Behütende Statuette**  
@@ -365,7 +395,11 @@
   Ersetze "+2 Heiliger Stecken des Starken Schadens" durch "+2 Heiliger Kampfstab des Starken Schadens"
 - **Seite 149: Eisstecken**  
   Ersetze "Borealer Zauberstecken" durch "Eisstecken"  
-  Ersetze außerdem in der Mächtigen Variante die Stufe von 14 auf 17 und "+2 Froststecken des Schadens" durch "+3 Frost-Kampfstab des Starken Schadens"
+  Ersetze außerdem in der Mächtigen Variante die Stufe von 14 auf 17 und "+2 Froststecken des Schadens" durch "+3 Frost-Kampfstab des Starken Schadens".  
+  Ersetze außerdem in der ersten Aktivierungsfähigkeit "Befehl" durch "(Konzentration)"  
+  Ersetze außerdem die Zauber für die Stufe 8 Version durch: **Zaubertrick** Erfrierung, **1.** Eissplitter, Windstoß, **2.** Eissplitter, **3.** Eissplitter, Elementare Absorption (nur Wasser).  
+  Ersetze außerdem die Zauber der Stufe 12 Variante durch: **4.** Eissplitter, Eissturm, **5.** Heulender Schneesturm, Mantel des Frostherzens.  
+  Ersetze außerdem die Zauber der Stufe 17 Variante durch: **6.** Heulender Schneesturm, **7.** Eisiger Hagel, Heulender Schneesturm.
 - **Seite 150: Fanatikerstecken**  
   Entferne die Sätze "Wenn die Effekte des Steckens die Wahl einer Gesinnung verlangen, kannst du nur die der Gottheit wählen. Es gibt keine solchen Stecken für Gottheiten, die wirklich Neutral sind."  
   Ergänze bei der ersten Aktivierung "**Häufigkeit** Einmal alle 10 Minuten", ersetze die Kategorie "Vorstellung" durch "(Geweiht, Konzentration, Seele)" und den Text des Effekts durch "Ein heftiger Stoß göttlicher Kraft explodiert, wenn du triffst. Du fügst dem Ziel deines Angriffs zusätzlich 1W4 Seelenschaden pro Schadenswürfel des Stecken zu."  
