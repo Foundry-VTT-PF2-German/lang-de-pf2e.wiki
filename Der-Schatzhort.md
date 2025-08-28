@@ -109,6 +109,9 @@
   Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark"
 - **Seite 54: Tierschutz**  
   Ersetze bei der Aktivierung von "1 Minute (Interagieren)" durch "\[1 Aktion\] (Handhaben)"
+- **Seite 56: Abgefüllter Roch**  
+  Ersetze Interagieren durch "(Handhaben)".  
+  Ersetze außerdem "Der Roch Ergreift bis zu zwei Kreaturen, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Kreaturen müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht gegriffen werden will, muss der Roch einen Wurf zum Greifen ablegen" durch "Der Roch packt bis zu zwei Kreaturen, die dadurch Gegriffen werden, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Ziele müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht Gegriffen werden will, muss der Roch einen Wurf zum Ergreifen ablegen"
 - **Seite 57: Oktopusflasche**  
   Ersetze "Kreaturen innerhalb der Wolke sind Unbemerkt" durch" Kreaturen innerhalb der Wolke sind Unentdeckt"
 - **Seite 57: Pferdegreif im Glas**  
@@ -161,6 +164,8 @@
   Ersetze "endet das Gift und das Opfer ist 2W6 Minuten lang Paralysiert" durch "endet das Gift und das Opfer ist 2W6 Minuten lang Gelähmt"
 - **Seite 69: Lungengift**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
+- **Seite 70: Sorglose Freude**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 71: Tanzender Jammer**  
   Ersetze "1 Schritt gezwungene Bewegung" durch "1 Schritt erzwungene Bewegung" und "2 Schritte gezwungene Bewegung" durch "2 Schritte erzwungene Bewegung"
 - **Seite 71: Wechselschadenöl**  
@@ -190,8 +195,12 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 83: Sonderbares Waffenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 85: Fesselnde Partitur**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 86: Blendende Brosche**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)" und im Auslöser "Du legst mit Heimlichkeit eine Initiative ab" durch "Du würfelst Heimlichkeit als Initiative".
+- **Seite 86: Betörendes Ornament**  
+  Ersetze "Vorstellung, Interagieren" durch "(Handhaben, Konzentration)".
 - **Seite 87: Erinnerungsverändernder Glücksbringer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)"
 - **Seite 87: Holzmünze**  
@@ -213,6 +222,9 @@
 - **Seite 92: Windokarina**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "Kreaturen in gasförmiger Gestalt" durch "Kreaturen in Dampfförmiger Gestalt"
+- **Seite 94: Caydens Bockbier**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze zudem "Du kannst Odemwaffe anschließend für 1W4 Runden nicht erneut einsetzen." durch "Du kannst den magischen Rülpser anschließend für 1W4 Runden nicht erneut einsetzen."
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 97: Tentakeltrank**  
@@ -448,7 +460,11 @@
 - **Seite 154: Flöte des Sehers**  
   Ersetze in den Grad 3 Zaubern der Starken Variante "Schnelles Geleit" durch "Schnelle Erinnerung"
 - **Seite 155: Mandoline des Tricksters**  
-  Ersetze die Grad 4 Zauber durch: Unsichtbarkeit, Verkleidende Illusion, Verwirrung
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze bei den Grad 2 Zaubern "Spiegelbilder" durch "Verschwimmen"  
+  Ersetze bei den Grad 3 Zaubern "Geräusche formen" durch "Geteilte Unsichtbarkeit"
+  Ersetze die Grad 4 Zauber durch: Unsichtbarkeit, Verkleidende Illusion, Verwirrung  
+  Ersetze die Grad 5 Zauber durch: "Halluzination erzeugen, Szenisches Trugbild, Verkleidende Illusion"
 - **Seite 159: Schnelles Herstellen**  
   Ersetze den Beschreibungstext durch:  
   "Solltest du die Vorbereitungszeit für einen Satz Verbrauchsgegenstände, die mindestens 6 Stufen unter deiner eigenen liegen, auf weniger als 1 Tag reduzieren, kannst du sie in nur 2 Stunden herstellen (was dir erlaubt, dies während eines Abenteuertages zu tun, sofern du Zugang zu deinen Werkzeugen und Materialien hast). Wenn du die Herstellung eines permanenten Gegenstands, der mindestens 6 Stufen unter deiner eigenen liegt, beschleunigst und die Vorbereitungszeit auf weniger als 1 Tag reduzierst, kannst du die Herstellung in 4 Stunden durchführen."
@@ -469,6 +485,16 @@
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
+- **Seite 191: Laubenfrucht**  
+  Ersetze "Handhaben" durch "(Handhaben)".  
+  Ersetze zudem den gesamten zweiten Absatz (alles ab "Eine Laubenfrucht verdammt ein von ihr kostendes Nichtfeenwesen dazu,") durch folgenden neuen Text:  
+  Eine Laubenfrucht verdammt ein von ihr kostendes Nichtfeenwesen dazu, niemals wieder durch Speisen des gewöhnlichen Universums gesättigt zu werden. Jede Frucht und jedes Obst kann auf diese Weise verflucht werden, wobei Steinobst wie z.B. Pfirsiche, Pflaumen, Mangos und Lychees am verbreitetsten ist. Die Frucht wird durch den Verzehr aktiviert, wodurch der Verzehrende vom Fluch der Dekadenz befallen wird. Von Phase 1 des Fluchs kann sich der Befallene nicht auf natürliche Weise erholen, selbst wenn ihm der Rettungswurf dazu gelingt.  
+  Fluch der Dekadenz (Fluch)  
+  Rettungswurf ZÄH SG 30  
+  Phase 1 Du bist sofort so hungrig, als hättest du seit Tagen nichts gegessen. Du erhältst den Zustand Erschöpft und erleidest an jedem Tag 1W4 Punkte Schaden, der nicht geheilt werden kann, bis der Hunger gestillt ist. Während der Wirkungsdauer des Fluchs kann keine noch so große Menge an Nahrung deinen Hunger stillen – mit einer Ausnahme: Nahrung aus der Ersten Welt stillt deinen Hunger und unterdrückt die Effekte, erhöht jedoch dauerhaft den SG für Rettungswürfe um 1 (bis zu einem Maximum von SG 35). Sollte dein Hunger nach Ablauf einer Woche noch immer nicht gestillt sein, erleidest du Schaden durch Verhungern (1 Woche).  
+  Phase 2 Wie Phase 1, aber du bist zusätzlich Kränkelnd 1  
+  Phase 3 Wie Phase 1, aber du bist zusätzlich Ausgelaugt 1 und Kränkelnd 1  
+  Phase 4 Wie Phase 1, aber du bist zusätzlich Ausgelaugt 2, Kränkelnd 2 und Benommen 2.
 - **Seite 191: Petzende Kristallkugel**  
   Ersetze den Namen der Variante "Klarer Quarz" durch "Reiner Quarz"
 - **Seite 193: Verschmähte Laute**  
