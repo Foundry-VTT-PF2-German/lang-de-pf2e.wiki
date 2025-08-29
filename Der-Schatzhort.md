@@ -225,10 +225,22 @@
 - **Seite 94: Caydens Bockbier**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze zudem "Du kannst Odemwaffe anschließend für 1W4 Runden nicht erneut einsetzen." durch "Du kannst den magischen Rülpser anschließend für 1W4 Runden nicht erneut einsetzen."
+- **Seite 95: Eidetischer Trank**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 102: Armschienen der Andacht**  
+  Ersetze den Beschreibungstext durch:  
+  Streiter schmücken diese Armschienen mit dem Symbol ihrer Gottheit oder dem Text oder den Geboten, denen sie folgen. Wenn sie an deinen Unterarmen befestigt sind, fließen beruhigender Fokus und Frömmigkeit durch sie in dich. Jedes Mal, wenn du einen Fokuspunkt verbrauchst, um ein Stoßgebet zu wirken, erlangt dein Segnung des Gläubigen bis zum Ende deiner nächsten Runde einen Vorteil, der von seiner Variante abhängt.  
+  **Gesegnete Bewaffnung** Die Armschienen halten deine Waffe an ihrem Platz. Du erlangst einen Gegenstandsbonus von +2 gegen Versuche anderer, dich zu Entwaffnen, sofern dies deiner Gesegneten Bewaffnung gilt.  
+  **Gesegneter Schild** Solange er erhoben ist, gewährt dir der Schild Resistenz 10 gegen Unheilig, sofern du Heilig bist, Resistenz 10 gegen Heilig, sofern du Unheilig bist, oder Resistenz 5 gegen Heilig und Unheilig, sofern du keins von beidem bist.  
+  **Gesegnete Schnelligkeit** Der Bonus auf die Bewegungsrate beträgt 3 m.  
+  **Aktivieren** [Freie Aktion] (Konzentration)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du erlangst 1 Fokuspunkt, den du nur benutzen kannst, um einen Zauber der Stoßgebete zu wirken. Wenn du ihn bis zum Ende deiner Runde nicht benutzt hast, ist der Fokuspunkt verloren.  
+  **Herstellungsvoraussetzung** Du bist ein Streiter.
 - **Seite 102: Blutlinienrobe**  
   Ersetze in den Aktivierungsfähigkeiten "Befehl" und "Vorstellung" jeweils durch "(Konzentration)".  
   Ersetze außerdem "Du hast einen Vorteil durch einen Blutmagieeffekt" durch "Du hast einen Vorteil durch einen Blutmagieeffekt oder hattest ihn früher in diesem Zug".
@@ -304,6 +316,10 @@
   **Häufigkeit** Einmal am Tag  
   **Auslöser** Bei deiner letzten Aktion hast du einen vorbereiteten göttlichen Zauber gewirkt, den dir deine Gottheit gewährt hat  
   **Effekt** Du und alle Verbündeten im Umkreis von 9 m erlangen 1 Minute Resistenz 10 gegen Seelenschaden. Du kannst statt Resistenz gegen Seelenschaden auch Resistenz gegen Heilig wählen, wenn der von dir gewirkte Zauber die Kategorie Heilig hatte, oder Resistenz gegen Unheilig, wenn der Zauber die Kategorie Unheilig hatte.
+- **Seite 118: Buchdeckel der Vertrautenbindung**  
+  Erstze "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"  
+  Ersetze außerdem den Effekt der Aktivierungsfähigkeit durch:  
+  Wenn du als nächste Aktion einen Zauber wirkst, den dein Vertrauter von einer Lektion gelernt hat (unabhängig ob Zaubertrick oder von einem Zauberplatz), bemerkt dein Schutzherr, dass du seine Macht sinnvoll einsetzt und verstärkt deinen Vertrauten mit einem Schub an Magie. Dein Vertrauter erhält einen deiner Zauber aufrecht.
 - **Seite 119: Buch der Stärkenden Reinigung**  
   Ersetze "Vorstellung (Heilung Nekromantie, positiv)" durch "(Heilung, Konzentration, Leben)"
 - **Seite 119: Illustrierter Foliant**  
