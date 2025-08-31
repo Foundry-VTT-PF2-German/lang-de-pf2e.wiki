@@ -1,1 +1,39 @@
-T
+- **Seite 10: Abweichende Kräfte**  
+  Ergänze die folgende neue Abweichende Klassifizierung:
+
+  **Flackern**  
+  Ob durch einen künstlich beschleunigten Stoffwechsel oder den nachklingenden Effekten zeitlicher Phänomene, das Endergebnis der Abweichenden Kategorie Flackern bleibt dasselbe – Fähigkeiten, die zu überdurchschnittlicher Geschwindigkeit, Beweglichkeit und Reflexen führen.
+
+  **Sinne übertakten [Freie Aktion] Talent 2**  
+  _Selten, Abweichend, Magisch_  
+  Deine Sinne nehmen eine Geschwindigkeit an, dass die Zeit stehen zu bleiben scheint, was dir erlaubt, Details eingehender Angriffe wahrzunehmen. Du Suchst. Nachdem du Gesucht hast, erhältst du bis zum Beginn deines nächsten Zuges einen Situationsbonus von +2 auf deine RK gegen Fernkampfangriffe und deine Reflexwürfe.  
+  **Erwacht** Wenn du Sinne übertakten einsetzt, kannst du dich noch intensiver auf den gegenwärtigen Moment konzentrieren, was dir scheinbar mehr Zeit verschafft, um zu beobachten und zu planen – allerdings auf Kosten deiner Verteidigung. Wenn du Sinne Übertakten nutzt, tust du dies mit den Vorteilen von Dunkelsicht oder, wenn du mindestens Stufe 14 bist, mit den Vorteilen von Wahre Sicht. Du kannst Wissen abrufen als Freie Aktion nach dem Suchen durchführen. Tust du das, verbrauchst du deine Sinne und erhältst nicht die Boni auf deine RK und Reflexwürfe.  
+  **Erwacht** Du schärfst deine Sinne noch weiter, sodass du auf Angriffe nahezu reagieren kannst, noch bevor sie geschehen. Während du die Boni von Sinne übertakten hast und von einem Fernkampangriff getroffen wirst, kannst du eine Reaktion verwenden, um den Angreifer den Angriffswurf erneut würfeln zu lassen (die ist ein Unglückseffekt) und wenn dir ein Reflexwurf misslingt, kannst du eine Reaktion verwenden, um den Rettungswurf erneut zu würfeln (dies ist ein Glückseffekt). Du musst das Ergebnis des zweiten Wurfes akzeptieren, auch wenn dieses schlechter sein sollte.
+
+  **Schallsprint [1 Aktion] Talent 2**  
+  _Selten, Abweichend, Magisch_  
+  Du federst einmal auf und ab, dann sprintest du vorwärts. Du führst die Aktion Laufen zweimal in einer geraden Linie aus. Du kannst Schallsprint anstelle deiner normalen Bewegung nutzen, um zu Fliegen, zu Graben, zu Klettern oder zu Schwimmen, sofern du die entsprechende Bewegungsrate besitzt.  
+  **Erwacht** Dein Schallsprint erzeugt auf dem Feld, auf dem du deine Bewegung beendest, eine Schallexplosion in einer 1,50 m Ausstrahlung, die bei allen Kreaturen außer dir 1W4 Punkte Schallschaden (einfacher Zähigkeitswurf) pro zwei Stufen, die du hast, verursacht. Kreaturen, die den Zähigkeitswurf nicht schaffen, erhalten 1 Runde den Zustand Taub (bzw. 1 Minute bei einem Kritischen Fehlschlag).  
+  **Erwacht** Deine Geschwindigkeit erzeugt einen Luftstrom, der es dir erlaubt, deine Verbündeten neu zu positionieren. Du kannst während deines Schallsprints durch das Feld eines bereitwilligen Verbündeten sprinten, um diesen mit dem erzeugten Luftstrom mitzuziehen. Du versetzt ihn auf ein angrenzendes unbesetztes Feld zu dir, nachdem du deinen Schallsprint beendet hast.
+
+  **Instabiler Gangwechsel [Freie Aktion] Talent 6**  
+  _Selten, Abweichend, Magisch_  
+  Du versetzt deinen Körper in einen höheren Gang, was deine Geschwindigkeit immer mehr erhöht. Du erhältst einen Zustandsbonus von 3 m auf alle deine Bewegungsraten, welcher bis zum Ende deines nächsten Zuges anhält. Zu jedem Zeitpunkt in deinem nächsten Zug kannst du Instabiler Gangwechsel erneut verwenden, um den Zustandsbonus um weitere 1,50 m zu erhöhen und die Dauer um eine weitere Runde zu verlängern. Du kannst Instabiler Gangwechsel weiterverwenden, bis du deine Abweichenden Fähigkeiten nicht mehr einsetzen kannst.  
+  **Erwacht** Während du dich mit hoher Geschwindigkeit bewegst, beginnt deine Form zu verschwimmen. Solange du unter dem Effekt von Instabiler Gangwechsel stehst, erhältst du während jeder Aktion Laufen den Zustand Verborgen.  
+  **Erwacht** Deine Hochgeschwindigkeitsform ist zum Teil nicht mehr in der Realität verankert. Solange du unter dem Effekt von Instabiler Gangwechsel stehst, bist du nicht von physischem Schwierigem Gelände (wie Gesteinsbrocken) betroffen, löst keine Fallen aus, die Gewicht oder Druckplatten als Auslöser besitzen und kannst dich durch von Gegnern besetzte Felder hindurchbewegen, ohne einen Wurf zum Hindurchturnen zu machen, da du durch diese einfach hindurchflackerst.
+
+  **Lichtgeschwindigkeitsangriff [1 Aktion] Talent 10**  
+  _Selten, Abweichend, Magisch_  
+  Im Bruchteil einer Sekunde rast du von Gegner zu Gegner, während du sie fast zeitgleich triffst. Laufe zu einem Gegner und führe einen Angriff gegen diesen aus. Sollte der Angriff treffen, kannst du eine weitere Aktion zum Lichtgeschwindigkeitsangriff hinzufügen. Bewege dich erneut und führe einen weiteren Angriff aus. Sollte dieser zweite Angriff erfolgreich sein, kannst du eine weitere Aktion verwenden, um dich erneut zu bewegen und einen Angriff auszuführen. Du kannst beim Lichtgeschwindigkeitsangriff statt zu Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du die entsprechende Bewegungsrate besitzt. Du führst deinen Wurf für den Rückschlagseffekt nur einmal aus, unabhängig wie viele Aktionen du am Ende für deinen Lichtgeschwindigkeitsangriff nutzt.  
+  **Erwacht** Deine Geschwindigkeit erlaubt dir die Grenzen des Raumes aufzuheben. Statt zu Laufen, teleportierst du dich auf deine gewünschte Zielposition. Lichtgeschwindigkeitsangriff erhält die Kategorie Teleportation.  
+  **Erwacht** Du bewegst dich so schnell, als ob du gleichzeitig an verschiedenen Orten wärst. Wenn du Lichtgeschwindigkeitsangriff nutzt, kannst du im Vorfeld entscheiden, ob du eine, zwei oder drei Aktionen verwenden möchtest und deine Ziele im Voraus wählen. Du kannst für diese Angriffe mit dir selbst Flankieren. Solltest du einem Ziel mehr als einmal Schaden zufügen, dann kannst du den Schaden addieren, um so Resistenzen zu überwinden, sofern es für dich vorteilhafter ist.
+
+  **Rückschlag: Desynchronisierte Bewegungen**  
+  Je schneller sich dein Körper bewegt, desto mehr riskierst du, aus dem Takt mit der Realität zu geraten – die Welt um dich herum verlangsamt sich so stark, dass deine Interaktionen mit ihr seltsam und unvorhersehbar werden.  
+  **Leichter Rückschlag** Die Reibung deiner Bewegungen durch eine langsamere Welt setzt dich in Flammen. Du erhältst 2W4 Punkte Anhaltenden Feuerschaden. Auf der 5. Stufe und alle weiteren fünf Stufen erhöht sich dieser Schaden um 1W4. Du erhältst den Anhaltenden Feuerschaden auch, wenn du dich in flüssiger Umgebung wie Unterwasser aufhalten solltest, da deine Bewegung dich einfach mit kochendem Wasser umgibt.  
+  **Durchschnittlicher Rückschlag** Du verschmilzt mit nahegelegener Materie und wirst dadurch aufgehalten. Du erhältst die Effekte des Leichten Rückschlags, indem du in Flammen aufgehst, während deine Beine mit dem Boden verschmelzen und dich Bewegungsunfähig machen. Du kannst einen Wurf zum Entkommen gegen deinen Abweichend-SG durchführen oder dich ohne Wurf über die Dauer von einer Minute selber befreien.  
+  **Schwerer Rückschlag** Dein Körper bewegt sich so schnell, dass deine Sinne und Nerven nicht mithalten können. Du bist gefühlt für Ewigkeiten in deinem eigenen Geist gefangen und erhältst 1W4 Punkte nichttödlichen Mentalen Schaden für jede Stufe die du hast. Wenn du zurückkehrst, erhältst du für 10 Minuten lang den Zustand Benommen 3 und danach den Zustand Benommen 1 bis zu deinen nächsten täglichen Vorbereitungen. Dein Körper altert während dieser Zeit um ein Jahr.
+
+  - **Seite 12: Eigenarten**  
+    Ersetze "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können." durch "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können. Gelegentlich können sie in einem sehr begrenzten Rahmen einen Zustandsbonus von +1 oder einen Zustandsmalus von -1 gewähren."  
+    Ergänze zudem ganz am Ende des zweiten Absatzes folgenden Satz: "Beispiele für alternative Abweichende Eigenarten finden sich auf Seite 103 von Pathfinder: Die Dunklen Archive."
