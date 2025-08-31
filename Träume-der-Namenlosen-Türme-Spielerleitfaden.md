@@ -34,6 +34,6 @@
   **Durchschnittlicher Rückschlag** Du verschmilzt mit nahegelegener Materie und wirst dadurch aufgehalten. Du erhältst die Effekte des Leichten Rückschlags, indem du in Flammen aufgehst, während deine Beine mit dem Boden verschmelzen und dich Bewegungsunfähig machen. Du kannst einen Wurf zum Entkommen gegen deinen Abweichend-SG durchführen oder dich ohne Wurf über die Dauer von einer Minute selber befreien.  
   **Schwerer Rückschlag** Dein Körper bewegt sich so schnell, dass deine Sinne und Nerven nicht mithalten können. Du bist gefühlt für Ewigkeiten in deinem eigenen Geist gefangen und erhältst 1W4 Punkte nichttödlichen Mentalen Schaden für jede Stufe die du hast. Wenn du zurückkehrst, erhältst du für 10 Minuten lang den Zustand Benommen 3 und danach den Zustand Benommen 1 bis zu deinen nächsten täglichen Vorbereitungen. Dein Körper altert während dieser Zeit um ein Jahr.
 
-  - **Seite 12: Eigenarten**  
-    Ersetze "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können." durch "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können. Gelegentlich können sie in einem sehr begrenzten Rahmen einen Zustandsbonus von +1 oder einen Zustandsmalus von -1 gewähren."  
-    Ergänze zudem ganz am Ende des zweiten Absatzes folgenden Satz: "Beispiele für alternative Abweichende Eigenarten finden sich auf Seite 103 von Pathfinder: Die Dunklen Archive."
+- **Seite 12: Eigenarten**  
+   Ersetze "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können." durch "auch wenn sie bei Gelegenheit erzählerische Auswirkungen haben können. Gelegentlich können sie in einem sehr begrenzten Rahmen einen Zustandsbonus von +1 oder einen Zustandsmalus von -1 gewähren."  
+   Ergänze zudem ganz am Ende des zweiten Absatzes folgenden Satz: "Beispiele für alternative Abweichende Eigenarten finden sich auf Seite 103 von Pathfinder: Die Dunklen Archive."
