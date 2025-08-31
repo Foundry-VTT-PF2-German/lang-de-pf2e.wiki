@@ -1,6 +1,51 @@
 - **Seite 10: Abweichende Kräfte**  
   Ergänze die folgende neue Abweichende Klassifizierung:
 
+  **Entzug**  
+  Während Abweichungen oft als erhaltene Fähigkeiten betrachtet werden (erhöhte Muskelmasse, neue Sinne, eine Quelle instabiler Macht), ist es genauso üblich, dass die eine Abweichung hervorrufenden Ereignisse zu einem Verlust führen. Zurück bleibt das Fehlen eines fundamentalen Teils des eigenen Selbst. Wenngleich meist tödlich, können diese Ereignisse in seltenen Fällen zu einer Abweichung der Klassifizierung Entzug führen. In dem vergeblichen Versuch, die entstandene Leere zu füllen sind diese Abweichungen durch Fähigkeiten charakterisiert, die Energie und Materie anziehen.
+
+  **Geborgte Fertigkeit [1 Aktion] Talent 2**  
+  _Selten, Abweichend, Magisch, Mental_  
+  Deine Berührung öffnet eine Verbindung in den Geist deines Ziels und die Leere in dir zieht Fertigkeiten und Erinnerungen zu sich. Du berührst eine angrenzende Kreatur und wählst eine Fertigkeit, von der du glaubst, dass dein Ziel in dieser Geübt oder besser ist. Wählst du eine solche, borgst du die Kenntnisse der Kreatur und wirst für eine Minute Geübt in dieser Fertigkeit. Wenn die Kreatur in der von dir gewählten Fertigkeit nicht Geübt ist, wählt der SL die nächstpassendste Fertigkeit (z.B. Akrobatik statt Athletik). Auf Stufe 12 wirst du Experte in der Fertigkeit, sofern das Ziel ebenfalls Experte ist.  
+  Wenn das Ziel nicht bereitwillig ist, hängt der Effekt vom Ergebnis eines Willenswurfes des Ziels ab.  
+  **Kritischer Erfolg** Das Ziel widersteht deiner Berührung komplett.  
+  **Erfolg** Dein „Borgen“ ist instabil. Zu Beginn jeder deiner Züge musst du entweder deine geborgte Fertigkeit aufgeben (als Freie Aktion) oder einen weiteren Rückschlagswurf für deine Abweichung durchführen. Wenn dieser fehlschlägt, endet Geborgte Fertigkeit.  
+  **Fehlschlag** Geborgte Fertigkeit wirkt für seine gesamte Wirkungsdauer.  
+  **Erwacht** Du erhältst ein paar der defensiven Fähigkeiten des Ziels. Wenn du Geborgte Fertigkeit benutzt, erhältst du für die Wirkungsdauer einen Situationsbonus von +1 auf einen deiner Rettungswürfe, der dem höchsten Rettungswurf des Ziels entspricht. Du kann wählen dem Ziel einen Situationsmalus von -1 auf dessen Rettungswurf zu geben.  
+  **Erwacht** Deine Berührung erzeugt eine flüchtige Verbindung, durch die du spüren kannst, was das Ziel tut. Wenn du Geborgte Fertigkeit nutzt, erhältst du jeden speziellen Sinn, den das Ziel besitzt, wie z.B. Dunkelsicht, Geruchs- oder Erschütterungssinn. Wenn das Ziel einen Sinn, den du normalerweise besitzt, nicht hat (z.B. ein Schleim, der nicht sehen kann), verlierst du diesen Sinn ebenfalls. Deine Sinne bleiben für die Dauer von Geborgte Fertigkeit verändert.
+
+  **Entziehende Berührung [1 Aktion] Talent 2**  
+  _Selten, Abweichend, Kälte, Magisch, Offensiv_  
+  Hungrig nach einer Energiequelle streckst deinen Arm aus. Führe einen Nahkampfangriff durch. Trifft dieser, verursachst du 1W8 Punkte Kälteschaden für je zwei Stufen, die du besitzt. Bei einem Kritischen Erfolg verdoppelst du den Schaden.  
+  **Erwacht** Du entziehst einer Kreatur so viel Energie, dass flüchtige Nachhalleffekte entstehen. Deine Entziehende Berührung verursacht bei der Kreatur den Zustand Unbeholfen 1 (oder Unbeholfen 2 bei einem Kritischen Erfolg).  
+  **Erwacht** Du kannst nicht nur Physische Energie entziehen, sondern auch die Seele einer Kreatur. Deine Entziehende Berührung kann nach deiner Wahl Kälte-, Seelen- oder Leerenschaden verursachen, was die Kategorie Kälte des Angriffs in die entsprechende Kategorie umwandelt.
+
+  **Kinetische Dämpfung [1 Aktion] Talent 6**  
+  _Selten, Abweichend, Magisch_  
+  Du nährst dich von den Energien in deiner unmittelbaren Umgebung, was dir erlaubt die Kraft eingehender Schläge zu dämpfen. Bis zum Beginn deines nächsten Zuges erhältst du Resistenz 5 gegen Physischen Schaden. Auf der 10. Stufe und alle weiten vier Stufen erhöht sich diese Resistenz um 5. Jeder Angriff, der dich während dieser Zeit trifft, erzeugt keinen Laut, da deren Energie entzogen wird.  
+  **Erwacht** Du kannst dein Dämpfungsfeld erweitern, um einen Zufluchtsort für deine Verbündeten zu erzeugen. Wenn du eine weitere Aktion für Kinetische Dämpfung ausgibst, erweitert sich das Feld auf eine Ausstrahlung von 4,50 m um dich. Du wählst, welche Kreaturen in diesem Feld von deinem Effekt betroffen ist.  
+  **Erwacht** Du dämpfst eine größere Varianz an Wellenlängen. Wenn du diese Fähigkeit benutzt, erhältst du nach deiner Wahl zusätzlich Resistenz gegen Feuer-, Elektrizitäts- oder Schallschaden.
+
+  **Die Leere füttern [2 Aktionen] Talent 10**  
+  _Selten, Abweichend, Extradimensional, Magisch, Mental, Seele_  
+  Die Leere in dir kann sich temporär als geöffnetes schwarzes Loch über deinem Herzen manifestieren und droht alles in sich zu ziehen. Ein 18 m Kegel wird mit schreienden Winden, die auf dich zufliegen gefüllt. Jede Kreatur innerhalb des Kegels muss einen Zähigkeitswurf durchführen.  
+  **Kritischer Erfolg** Die Kreatur wird nicht beeinflusst.  
+  **Erfolg** Die Kreatur wird 3 m zu dir gezogen.  
+  **Fehlschlag** Die Kreatur wird 6 m zu dir gezogen.  
+  **Kritischer Fehlschlag** Die Kreatur wird 9 m zu dir gezogen.  
+  Kreaturen, die in dein Feld gezogen würden, berühren die Leere, welche 5W6 Punkte Seelenschaden ohne Rettungswurf verursacht und werden danach auf ein dir angrenzendes Feld deiner Wahl wieder ausgespuckt. Auf der 12. Stufe und alle zwei weiteren Stufen erhöht sich dieser Schaden um 1W6.  
+  **Erwacht** Die Leere ernährt sich von der Seele der Kreatur und überträgt einen Teil ihrer Lebenskraft auf dich. Wenn eine oder mehrere Kreaturen in die Leere gezogen werden, erhältst du Temporäre Trefferpunkte in Höhe der höchsten Stufe der in die Leere gezogenen Kreaturen. Die Temporären Trefferpunkte halten 10 Minuten.  
+  **Erwacht** Der Sog der Leere zieht auch Hitze und Licht an. Die ersten 9 m des Kegels werden mit Eis gefüllt, während die Temperatur fällt, was das Gelände zu Schwierigem Gelände macht. Zusätzlich wird die gleiche Fläche in Dunkelheit gehüllt mit dem Effekt von Dunkelheit (erhöht auf deine halbe Stufe). Beide Effekte halten bis zum Beginn deines nächsten Zuges.
+
+  **Rückschlag: Alles Verschlingender Hunger**  
+  Die Leere in dir füllt deinen Geist mit einem unstillbaren Hunger, der dich verleitet, dich auf potenzielle Energiequellen in deiner Umgebung zu konzentrieren.  
+  **Leichter Rückschlag** Du erhascht einen Hauch von Energie – die Hitze eines Körpers, das Flimmern von Synapsen, das Licht einer Seele – in einem wunderschönen, einnehmenden Tanz. Du erhältst den Zustand Fasziniert bei einer Kreatur, die du mit deiner Abweichenden Fähigkeit beeinflusst hast. Sollten mehrere Kreaturen in Frage kommen, wählt der SL eine von ihnen. Diese Faszination währt für eine Minute oder bis das Ziel eine feindliche Aktion gegen dich oder deine Verbündeten ausführt.  
+  **Durchschnittlicher Rückschlag** Deine Faszination mit dem Ziel lässt dich deine Verbündeten vergessen. Wie der Leichte Rückschlag, aber du behandelst niemanden mehr als deinen Verbündeten (diese können dich aber als Verbündeten betrachten), was bedeutet, dass deine Faszination erst endet, wenn das Ziel eine feindliche Aktion gegen dich verwendet.  
+  **Schwerer Rückschlag** Dein Geist ist einzig mit dem Verlangen gefüllt, dich an deinem Ziel zu laben. Du erhältst den Zustand Verwirrt, mit der Ausnahme, dass dein Ziel immer das Ziel deiner Abweichenden Fähigkeiten ist, solange du es wahrnehmen kannst.
+
+- **Seite 10: Abweichende Kräfte**  
+  Ergänze die folgende neue Abweichende Klassifizierung:
+
   **Flackern**  
   Ob durch einen künstlich beschleunigten Stoffwechsel oder den nachklingenden Effekten zeitlicher Phänomene, das Endergebnis der Abweichenden Kategorie Flackern bleibt dasselbe – Fähigkeiten, die zu überdurchschnittlicher Geschwindigkeit, Beweglichkeit und Reflexen führen.
 
