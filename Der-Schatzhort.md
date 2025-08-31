@@ -255,7 +255,28 @@
 - **Seite 105: Glockenblumen-Werkzeuggürtel**  
   Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)" .
 - **Seite 105: Wehrgehenk der Tapferkeit**  
-  Ersetze "erlangt das Wehrgehenk eine Aufladung 1" durch "erlangt das Wehrgehenk eine Aufladung"
+  Ersetze "erlangt das Wehrgehenk eine Aufladung 1" durch "erlangt das Wehrgehenk eine Aufladung"  
+  Ersetze die Aktivierung durch durch:  
+
+  **Aktivieren** [2 Aktionen] (Konzentration)  
+  **Häufigkeit** Einmal pro Stunde  
+  **Kosten** Eine Aufladung des Wehrgehenks  
+  **Effekt** Du elangst - der Variante des Wehrgehenk entsprechend - einen Vorteil.  
+
+  Ersetze zudem die verschiedenen Varianten vollständig durch die folgende Auflistung:  
+
+  **Variante** Flinkes; **Stufe** 5; **Preis** 150 GM  
+  Das Wehrgehenk ist grasgrün, wenn es aufgeladen ist, und wirkt Schnelle Schritte auf dich.  
+  **Variante** Heilsames; **Stufe** 7; **Preis** 350 GM  
+  Das Wehrgehenk ist golden, wenn es aufgeladen ist, und wirkt Gesunder Leib des 2. Grades auf dich.  
+  **Variante** Hastiges; **Stufe** 9; **Preis** 700 GM  
+  Das Wehrgehenk ist silbern, wenn es aufgeladen ist, und wirkt Hast auf dich.  
+  **Variante** Fliegendes; **Stufe** 11; **Preis** 1.250 GM  
+  Das Wehrgehenk ist hellblau, wenn es aufgeladen ist, und wirkt Fliegen auf dich.  
+  **Variante** Stark Heilsames; **Stufe** 11; **Preis** 1.300 GM  
+  Wie beim Heilsamen Wehrgehenk, aber es wirkt Gesunder Leib des 4. Grades auf dich.  
+  **Variante** Steinernes; **Stufe** 11; **Preis** 1.400 GM  
+  Das Wehrgehenk ist grau, wenn es aufgeladen ist, und wirkt Widerstandskraft des Berges auf dich.  
 - **Seite 109: Huschende Maske**  
   Ersetze "nicht auf Gegner mit dem Zustand Verborgen" durch "nicht auf Gegner mit dem Zustand Versteckt"
 - **Seite 109: Maske des Verfluchten Auges**  
@@ -289,6 +310,9 @@
   Ersetze außerdem in der dritten Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Glück, Konzentration, Mental)" und "Dieser Kreatur ein Willenswurf" durch "Dieser Kreatur muss ein Willenswurf"
 - **Seite 114: Brille des Zauberschmieds**  
   Ersetze "Wenn du Resonanz zur Brille aufbaust, verbesserst du entweder deinen Intelligenzwert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zur Brille aufbaust, verbesserst du entweder deinen Intelligenzmodifikator um 1 oder auf +4 (höherer Wert)." und bei der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
+- **Seite 115: Brustplatte des Berges**  
+  Ersetze "Wenn du Resonanz zur Brustplatte aufbaust, verbesserst du entweder deinen Konstitutionswert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zur Brustplatte aufbaust, verbesserst du entweder deinen Konstitutionsmodifikator um 1 oder auf +4 (höherer Wert)."  
+  Ersetze bei den ersten beiden Aktivierungen "Interagieren" durch "(Handhaben)" und bei der dritten "Vorstellung" durch "(Konzentration)".
 - **Seite 115: Flüsterstab**  
   Ersetze "Mächtiger Zauberstecken der Erkenntnismagie" durch "Mächtiger Zauberstecken des Wachsamen Auges".  
   Ersetze "deinen Intelligenzwert um 2 oder auf 18" durch "deinen Intelligenzmodifikator um 1 oder auf +4".  
