@@ -111,7 +111,7 @@
   **Durchschnittlicher Rückschlag** Deine Faszination mit dem Ziel lässt dich deine Verbündeten vergessen. Wie der Leichte Rückschlag, aber du behandelst niemanden mehr als deinen Verbündeten (diese können dich aber als Verbündeten betrachten), was bedeutet, dass deine Faszination erst endet, wenn das Ziel eine feindliche Aktion gegen dich verwendet.  
   **Schwerer Rückschlag** Dein Geist ist einzig mit dem Verlangen gefüllt, dich an deinem Ziel zu laben. Du erhältst den Zustand Verwirrt, mit der Ausnahme, dass dein Ziel immer das Ziel deiner Abweichenden Fähigkeiten ist, solange du es wahrnehmen kannst.
 
-- **Seite 10: Todesalb-Klassifizierung**
+- **Seite 10: Todesalb-Klassifizierung**  
   Ergänze am Ende der allgemeinen Beschreibung den folgenden Satz: "Diejenigen mit Todesalb-Abweichungen fühlen sich bisweilen dazu gedrängt, das Universum gänzlich hinter sich zu lassen und ihre ihnen zunehmend fremd wirkenden physischen Formen zurückzulassen."
 
 - **Seite 10: Abweichende Kräfte**  
