@@ -1,4 +1,69 @@
-- **Seite 10: Abweichende Kräfte**  
+- **Seite 4: Vorschläge zur Charaktererstellung**  
+  Ersetze bei den sehr empfohlenen Abstammungen "Halbelf" durch "Aiuvarin".  
+  Ersetze bei den empfohlenen Abstammungen beim Gnom "Bleichling, Feenkind, Funkengnom" durch "Feengnom, Funkengnom, Schattengnom".  
+  Ersetze bei den Geeigneten Abstammungen "Tiefling\*\*" durch "Naphil".  
+  Entferne bei den Abstammungen die "\*\*" hinter Wechselbalg und Dhampir und füge hinter Dhampir ein "\*" hinzu.  
+  Entferne bei den Klassen den "\*" hinter Hexe und füge ihn bei Mystiker, Alchemist und Streiter hinzu.  
+  Ersetze bei den empfohlenen Sprachen "Sylvanisch" durch "Feeisch".  
+  Ersetze bei den Empfohlenen Fertigkeiten "Überlebenskunst" durch "Überlebenskunde".  
+  Ersetze bei den Quellenverweisen "\* Siehe Zusatzregeln" durch "\* Siehe Kernregeln Spieler 2".
+- **Seite 5: Gesinnungen**  
+  Entferne den Abschnitt über Gesinnungen komplett.
+- **Seite 5: Abstammungen**  
+  Ersetze "Elfen und Halbelfen ist es seit langem verboten, Siebentor zu betreten" durch "Elfen und Aiuvarini ist es seit langem verboten, Siebentor zu betreten" und "darunter Dhampire, Halbbestien, Tieflinge und Wechselbälger" durch "darunter Dhampire, Halbbestien, Nephilim und Wechselbälger".
+- **Seite 5: Sprachen**  
+  Ersetze "Sprachen wie Sylvanisch und Aklo zu beherrschen" durch "Sprachen wie Aklo und Feeisch zu beherrschen".
+- **Seite 5: Hintergründe**  
+  Ersetze "Zusätzlich zu einem Talent und dem Kompetenzgrad Geübt für eine oder mehrere Fertigkeiten verleiht jeder dieser Hintergründe deinem Charakter eine andere Art von Abweichender Fähigkeit" durch "Zusätzlich zu einem Talent und dem Kompetenzgrad Geübt für eine oder mehrere Fertigkeiten verleiht jeder dieser Hintergründe deinem Charakter die Wahl einer Abweichenden Fähigkeit".
+- **Seite 6: Absolute Macht**
+  Ersetze den Beschreibungstext durch:
+
+  Ganz gleich, ob du dich nach einem Leben voller Ungewissheit, einfach nur nach Sicherheit sehnst oder ob du einfach nur ein Kontrollfreak bist - Macht über dein eigenes Schicksal ist das, was du schon immer wolltest. In der Nacht des Fehlenden Augenblicks erblicktest du diese Macht im Licht eines leuchtenden Torbogens und gingst hindurch, begierig darauf, die Kontrolle über dein Schicksal zu übernehmen. Was dann geschah, weißt du nicht mehr - du kamst an der gleichen Stelle wieder zu dir, an der du begonnen hattest, obwohl offensichtlich viel Zeit vergangen war. Seit dieser Nacht hast du entdeckt, dass du deinen Körper mit reiner Willenskraft dazu bringen kannst, eine unheimliche, zerstörerische Fähigkeit zu manifestieren. Obwohl du den Titel Portalreisender nicht für dich selbst gewählt hast, bist du sicher, dass du deine seltsame neue Kraft nutzen kannst, um Kontrolle über dein Leben auszuüben.  
+  Deine Abweichenden Fähigkeiten gehören entweder zur Klassifizierung Drache oder Troll. Wählst du Drache, dann erhältst du die Abweichende Fähigkeit Zerstörende Strahlen mit der Kategorie Elektrizität. Wählst du Troll, dann erhältst du die Abweichende Fähigkeit Knochensporne. Als Eigenart deiner Abweichenden Fähigkeiten spannen sich bei jeder Anwendung die Fasern deiner Muskeln an und dehnen sich zu unmöglichen Proportionen aus, als würde dein sterblicher Körper kaum in der Lage sein, die unfassbare Macht in seinem Inneren zu bändigen. Deine tatsächliche Stärke bleibt während dieser Zeit gleich, aber nur wenige können deine furchterregende Erscheinung leugnen.  
+  Wähle zwei Attributsverbesserungen, eine muss für Stärke oder Weisheit genutzt werden, die andere ist eine freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Einschüchtern und in Kenntnis (Gesetze). Du erhältst das Fertigkeitstalent Einschüchternder Blick.
+
+- **Seite 6: Gefühl der Zugehörigkeit**  
+  Ersetze den Beschreibungstext durch:
+
+  Ein Zuhause ist alles, was du dir jemals gewünscht hast. Aber das Zuhause, was auch immer das für dich bedeutet, war immer ein Stück außerhalb deiner Reichweite. In der Nacht des Fehlenden Augenblicks sahst du liebevolle Gestalten mit ausgestreckten Armen, die dich zu einer warmen Feuerstelle in einem leuchtenden Torbogen winkten. Auf der anderen Seite der Pforte fandest du jedoch nur Fehlende Erinnerungen und verlorene Zeit, und deine Füße standen wieder genau dort, wo du begonnen hattest. Vielleicht wurde dir in dieser Nacht das Herz gebrochen, vielleicht hast du aber auch deine Aufgabe, eine geeignete Gemeinschaft zu finden, mit neuem Eifer erfüllt. Auf jeden Fall hast du dich seit deiner Erfahrung als Portalreisender nicht mehr so richtig „vollständig“ gefühlt. Deine neue Fähigkeit, vorübergehend in eine andere Existenzebene zu verschwinden, verstärkt dieses Gefühl der Leere noch.  
+  Deine Abweichenden Fähigkeiten gehören zur Klassifizierung Flackern oder Todesalb. Wählst du Flackern, dann erhältst du die Abweichende Fähigkeit Schallsprint. Wählst du Todesalb, dann erhältst du die Abweichende Fähigkeit Unheimliches Flackern. Als Eigenart deiner Abweichenden Fähigkeiten blühen die Pflanzen um dich herum spontan auf und verwelken dann, als würden sie schnell altern, wenn du sie einsetzt.  
+  Wähle zwei Attributsverbesserungen. Eine muss für Konstitution oder Intelligenz genutzt werden, die andere ist eine freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Überlebenskunde und in Kenntnis (Spähen). Du erhältst das Fertigkeitstalent Überlebensspezialist.
+
+- **Seite 7: Träume von Vergeltung**  
+  Ersetze den Beschreibungstext durch:
+
+  Du hast dein ganzes Leben lang Kämpfe erlebt, sei es auf dem Schlachtfeld, in der Arena oder einfach im täglichen Leben. Wenn du nicht gerade über deine nächste Schlägerei nachdenkst, wälzt du Erinnerungen an verräterische Rivalen und lästige Verräter, die dir in der Vergangenheit Unrecht getan haben. Der Anblick deiner Feinde, gebrochen und verstümmelt, gefiel dir also sehr, als du während des Fehlenden Augenblicks durch einen geheimnisvoll leuchtenden Torbogen blicktest. Doch als du durch das Tor tratst, fandest du dich dort wieder, wo du angefangen hattest, ohne dass irgendwo ein Hinweis auf deine Rache in Sicht war. Du wurdest beinahe von frustrierter Wut verzehrt und erst im Nachhinein wurde dir das Ausmaß der neuen Macht bewusst, die du nun besitzt. Feurige Energiestrahlen, die du aus deinen Augen schießen konntest, oder die Fähigkeit, deine Feinde mit einer Handbewegung fortzuschleudern - das würde sich zweifelsohne als nützlich erweisen.  
+  Deine Abweichenden Fähigkeiten gehören entweder zur Klassifizierung Drache oder Troll. Wählst du Drache, dann erhältst du die Abweichende Fähigkeit Zerstörende Strahlen mit der Kategorie Feuer. Wählst du Troll, dann erhältst du die Abweichende Fähigkeit Titanenschwung. Als Eigenart deiner Abweichenden Fähigkeiten haben deine Pupillen die Form eines geschwungenen Torbogens. Wenn du eine Abweichende Fähigkeit einsetzt, leuchten die Zentren deiner Pupillen wie die glühenden Tore des Fehlenden Augenblicks.  
+  Wähle zwei Attributsverbesserungen. Eine muss für Konstitution oder Stärke genutzt werden, die andere ist eine freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Athletik und in Kenntnis (Gladiatoren). Du erhältst das Fertigkeitstalent Riesenringer.
+
+- **Seite 7: Verlorener Liebster**  
+  Ersetze den Beschreibungstext durch:
+
+  Für dich ist dein Leben ganz natürlich in zwei Kapitel unterteilt: Das eine ist die von Liebe geprägte, heitere Zeit der Vergangenheit, das andere der Tag, an dem du die Person verloren hast, die dir am wichtigsten war, und jeder schmerzhafte Moment danach. Als du in der Nacht des Fehlenden Augenblicks eine Vision deines geliebten Menschen in einem leuchtenden Portal sahst, wusstest du, dass es zu schön war, um wahr zu sein. Aber du konntest auch nicht anders, und so bist du durch das Tor getreten, eine Hand in Erwartung ausgestreckt. Du weißt zwar nicht, was auf der anderen Seite des Bogens geschehen ist, aber deine Hand scheint es zu Ergreifen.  
+  Deine Abweichenden Fähigkeiten gehören entweder zur Klassifizierung Entzug oder Todesalb. Wählst du Entzug, dann erhältst du die Abweichende Fähigkeit Entziehende Berührung. Wählst du Todesalb, dann erhältst du die Abweichende Fähigkeit Geisterhaftes Ergreifen. Als Eigenart manifestiert sich bei Nutzung einer Abweichenden Fähigkeit in deinem Fall ein leises, rasselndes Stöhnen aus einem ungesehenen Schlund in deiner Nähe.  
+  Wähle zwei Attributsverbesserungen. Eine muss für Weisheit oder Charisma genutzt werden, die andere Ist Eine Freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Gesellschaftskunde und in Kenntnis (Stammbäume). Du erhältst das Fertigkeitstalent Vielsprachig.
+
+- **Seite 8: Wanderlust**  
+  Ersetze den Beschreibungstext durch:
+
+  Du bist jahrelang durch die Welt gereist auf der Suche nach Aufregung und Abenteuer. In der Nacht des Fehlenden Augenblicks verblassten all die vielen aufregenden Ereignisse, die du erlebt hast, im Vergleich mit der Vision von fantastischen Ländern und unglaublichen Menschen, die du auf der anderen Seite des leuchtenden Tores sahst. Du gingst hindurch in der Hoffnung, endlich die aufregenden Höhepunkte zu erreichen, nach denen du so verzweifelt suchst. Aber kaum warst du hindurchgetreten, standest du wieder vor einem lichtlosen Tor mit einer monatelangen Lücke in deinen Erinnerungen. Seitdem hat dein Körper ungewöhnliche Fähigkeiten entwickelt, die du bis heute nur schwer unter Kontrolle bekommst. Diese seltsamen neuen Kräfte waren zwar nicht das, was du dir gewünscht hast - aber sie könnten dir helfen, das aufregende Leben zu führen, nach dem du dich sehnst.  
+  Deine Abweichenden Fähigkeiten gehören entweder zur Klassifizierung Flackern oder Troll. Wählst du Flackern, dann erhältst du die Abweichende Fähigkeit Sinne übertakten. Wählst du Troll, dann erhältst du die Abweichende Fähigkeit Titanenschwung. Als Eigenart verwandelt sich jedes Mal, wenn du eine abweichende Fähigkeit einsetzt, der betroffene Körperteil und nimmt eine animalischere Form an. Deine Augen könnten beispielsweise ihre Farbe und Form verändern, oder deine Füße verlängern sich und deine Beinknochen knacken, während sich deine unteren Gliedmaßen in die eines Hasen, Wolfs oder eines anderen flinken, langbeinigen Tieres verwandeln.  
+  Wähle zwei Attributsverbesserungen. Eine muss für Geschicklichkeit oder Intelligenz genutzt werden, die andere ist eine freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Naturkunde und in Kenntnis (Stallungen). Du erhältst das Fertigkeitstalent Schneller Reiter.
+
+- **Seite 8: Wunsch nach Reichtum**  
+  Ersetze den Beschreibungstext durch:
+
+  In der Nacht des Fehlenden Augenblicks sahst du Visionen von sagenhaften Reichtümern in dem Portal vor dir. Ehrlich gesagt, ist es dir völlig unverständlich, wie jemand etwas anderes als Haufen von Juwelen und Gold sehen kann. Solange du dich erinnern kannst, hast du dich nach materiellem Reichtum gesehnt und bist praktisch in das Tor gesprungen, in der Hoffnung, dein Glück zu finden. Im nächsten Moment standest du jedoch wieder genau dort, wo du gerade gewesen warst, und eine unbestimmte Zeitspanne war vergangen. Leider bist du nicht reicher als vor dem Durchschreiten des Tores, aber vielleicht kannst du diese neue Kraft, die sich seit deiner Rückkehr in dir manifestiert hat, irgendwie nutzen, um deinem Traum von Reichtum erneut nachzugehen.  
+  Deine Abweichenden Fähigkeiten gehören entweder zur Klassifizierung Drache oder Entzug. Wählst du Drache, dann erhältst du die Abweichende Fähigkeit Energie konsumieren für die Kategorie Kälte. Wählst du Entzug, dann erhältst du die Abweichende Fähigkeit Geborgte Fertigkeit. Als Eigenart deiner Abweichenden Fähigkeiten manifestieren sich diese mit einem silbernen Farbton, und wenn du eine Abweichende Fähigkeit einsetzt, absorbierst du die Farbe Silber aus deiner Umgebung. Die absorbierte Farbe kehrt innerhalb einer Stunde in deine Umgebung zurück.  
+  Wähle zwei Attributsverbesserungen. Eine muss für Charisma oder Geschicklichkeit genutzt werden, die andere ist eine freie Attributsverbesserung.  
+  Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Diebeskunst und Kenntnis (Glücksspiel). Du erhältst das Fertigkeitstalent Geschickter Dieb.
+
+- **Seite 8: Abweichende Kräfte**  
   Ergänze die folgende neue Abweichende Klassifizierung:
 
   **Entzug**  
