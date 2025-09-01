@@ -63,7 +63,10 @@
   Wähle zwei Attributsverbesserungen. Eine muss für Charisma oder Geschicklichkeit genutzt werden, die andere ist eine freie Attributsverbesserung.  
   Du erhältst den Kompetenzgrad Geübt in der Fertigkeit Diebeskunst und Kenntnis (Glücksspiel). Du erhältst das Fertigkeitstalent Geschickter Dieb.
 
-- **Seite 8: Abweichende Kräfte**  
+- **Seite 9: Rückschlag**  
+  Ersetze "Zustände und Schäden, die von einem Rückschlag erlitten werden, können nicht durch Resistenzen reduziert oder verhindert werden" durch "Zustände und Schäden, die von einem Rückschlag erlitten werden, können nicht durch Resistenzen oder Immunitäten reduziert oder verhindert werden".
+
+- **Seite 9: Abweichende Kräfte**  
   Ergänze die folgende neue Abweichende Klassifizierung:
 
   **Entzug**  
@@ -107,6 +110,9 @@
   **Leichter Rückschlag** Du erhascht einen Hauch von Energie – die Hitze eines Körpers, das Flimmern von Synapsen, das Licht einer Seele – in einem wunderschönen, einnehmenden Tanz. Du erhältst den Zustand Fasziniert bei einer Kreatur, die du mit deiner Abweichenden Fähigkeit beeinflusst hast. Sollten mehrere Kreaturen in Frage kommen, wählt der SL eine von ihnen. Diese Faszination währt für eine Minute oder bis das Ziel eine feindliche Aktion gegen dich oder deine Verbündeten ausführt.  
   **Durchschnittlicher Rückschlag** Deine Faszination mit dem Ziel lässt dich deine Verbündeten vergessen. Wie der Leichte Rückschlag, aber du behandelst niemanden mehr als deinen Verbündeten (diese können dich aber als Verbündeten betrachten), was bedeutet, dass deine Faszination erst endet, wenn das Ziel eine feindliche Aktion gegen dich verwendet.  
   **Schwerer Rückschlag** Dein Geist ist einzig mit dem Verlangen gefüllt, dich an deinem Ziel zu laben. Du erhältst den Zustand Verwirrt, mit der Ausnahme, dass dein Ziel immer das Ziel deiner Abweichenden Fähigkeiten ist, solange du es wahrnehmen kannst.
+
+- **Seite 10: Todesalb-Klassifizierung**
+  Ergänze am Ende der allgemeinen Beschreibung den folgenden Satz: "Diejenigen mit Todesalb-Abweichungen fühlen sich bisweilen dazu gedrängt, das Universum gänzlich hinter sich zu lassen und ihre ihnen zunehmend fremd wirkenden physischen Formen zurückzulassen."
 
 - **Seite 10: Abweichende Kräfte**  
   Ergänze die folgende neue Abweichende Klassifizierung:
