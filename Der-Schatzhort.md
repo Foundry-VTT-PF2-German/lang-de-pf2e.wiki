@@ -54,7 +54,7 @@
   **Geweihter Bekehrer Gegenstand 14**  
   _Ungewöhnlich, Göttlich, Heilig_  
   Das Himmlische Wort für "Buße" wurde in goldenen Buchstaben auf den Griff dieses +2 Gnädigen Morgensilberkriegshammers des Starken Schadens graviert. Bist du Unheilig, dann bist du Kraftlos 2, solange du die Waffe trägst oder führst.  
-  **Aktivierung** [2 Aktionen] (Handhaben, Konzentration)  
+  **Aktivierung** \[2 Aktionen\] (Handhaben, Konzentration)  
   **Häufigkeit** Einmal pro Stunde  
   **Effekt** Du hältst die Waffe hoch und rufst die Rechtschaffenheit an, dir beizustehen. Du wirkst Schutzzeichen mit dir als Ziel.
 
@@ -62,7 +62,7 @@
 
   - Wenn du einen Kritischen Treffer gegen eine Unheilige Kreatur mit dem Geweihten Bekehrer erzielst, erleidet die Kreatur bis zum Beginn ihres nächsten Zuges einen Malus von -3 m auf ihre Bewegungsrate und kann keinen Schritt machen.
   - Du kannst die Waffe auf die folgende Weise aktivieren.  
-    **Aktivierung** [1 Aktion] (Handhaben, Konzentration)  
+    **Aktivierung** \[1 Aktion\] (Handhaben, Konzentration)  
     **Häufigkeit** Einmal am Tag  
     **Voraussetzungen** Du triffst als deine letzte Aktion eine Kreatur mit dem Geweihten Bekehrer  
     **Effekt** Du wirkst Besänftigen auf demselben Grad wie deine Streiterfokuszauber. Er muss die Kreatur, die du getroffen hast, als Ziel haben und die Kreatur erleidet einen Zustandsmalus auf den Rettungswurf gegen den Zauber in Höhe der Anzahl von Waffenschadenswürfeln des Geweihten Bekehrers.
@@ -145,7 +145,7 @@
   _Alchemistisch_  
   **Nutzung** Als Rüstung getragen; **Last** 5  
   Diese aus Knochen hergestellte Festungsplatte ist ein Meisterstück alchemistischer Wissenschaft. Die Rüstung hat einen Empfänger, der eine einzelne Magnetitbombe (S. 44) halten kann, was 3 Interagieren-Aktionen zum Installieren erfordert.  
-  **Aktivierung** [1 Aktion] (Handhaben)  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
   **Anforderungen** Eine Magnetitbombe ist in der Rüstung installiert.  
   **Effekt** Die Bombe bewegt eine Vielzahl kleiner Platten und Scharniere, um eine weite Vielfalt von Schutz zu bieten. Sie bietet dir Resistenz gegen Elektrizitäts-, Feuer-, Hieb-, Kälte- und Stichschaden in Höhe des Schadens der geladenen Magnetitbombe. Dieser Effekt hält 20 Minuten lang an, aber jedes Mal, wenn du mit einem Angriff getroffen wirst, der einen der Schadenstypen verursacht, verringert sich die verbleibende Wirkungsdauer um 1 Minute. Wenn sie einmal Aktiviert wurde, kann die Rüstung nicht deaktiviert werden. Die Aktivierung verbraucht die Magnetitbombe und die Rüstung kann nicht erneut aktiviert werden, bis eine neue Bombe installiert wurde.
 - **Seite 64: Lebendes Blattgewebe**  
@@ -237,7 +237,7 @@
   **Gesegnete Bewaffnung** Die Armschienen halten deine Waffe an ihrem Platz. Du erlangst einen Gegenstandsbonus von +2 gegen Versuche anderer, dich zu Entwaffnen, sofern dies deiner Gesegneten Bewaffnung gilt.  
   **Gesegneter Schild** Solange er erhoben ist, gewährt dir der Schild Resistenz 10 gegen Unheilig, sofern du Heilig bist, Resistenz 10 gegen Heilig, sofern du Unheilig bist, oder Resistenz 5 gegen Heilig und Unheilig, sofern du keins von beidem bist.  
   **Gesegnete Schnelligkeit** Der Bonus auf die Bewegungsrate beträgt 3 m.  
-  **Aktivieren** [Freie Aktion] (Konzentration)  
+  **Aktivieren** \[Freie Aktion\] (Konzentration)  
   **Häufigkeit** Einmal am Tag  
   **Effekt** Du erlangst 1 Fokuspunkt, den du nur benutzen kannst, um einen Zauber der Stoßgebete zu wirken. Wenn du ihn bis zum Ende deiner Runde nicht benutzt hast, ist der Fokuspunkt verloren.  
   **Herstellungsvoraussetzung** Du bist ein Streiter.
@@ -258,7 +258,7 @@
   Ersetze "erlangt das Wehrgehenk eine Aufladung 1" durch "erlangt das Wehrgehenk eine Aufladung"  
   Ersetze die Aktivierung durch durch:  
 
-  **Aktivieren** [2 Aktionen] (Konzentration)  
+  **Aktivieren** \[2 Aktionen\] (Konzentration)  
   **Häufigkeit** Einmal pro Stunde  
   **Kosten** Eine Aufladung des Wehrgehenks  
   **Effekt** Du elangst - der Variante des Wehrgehenk entsprechend - einen Vorteil.  

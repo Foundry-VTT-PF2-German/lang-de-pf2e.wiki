@@ -72,7 +72,7 @@
   **Entzug**  
   Während Abweichungen oft als erhaltene Fähigkeiten betrachtet werden (erhöhte Muskelmasse, neue Sinne, eine Quelle instabiler Macht), ist es genauso üblich, dass die eine Abweichung hervorrufenden Ereignisse zu einem Verlust führen. Zurück bleibt das Fehlen eines fundamentalen Teils des eigenen Selbst. Wenngleich meist tödlich, können diese Ereignisse in seltenen Fällen zu einer Abweichung der Klassifizierung Entzug führen. In dem vergeblichen Versuch, die entstandene Leere zu füllen sind diese Abweichungen durch Fähigkeiten charakterisiert, die Energie und Materie anziehen.
 
-  **Geborgte Fertigkeit [1 Aktion] Talent 2**  
+  **Geborgte Fertigkeit \[1 Aktion\] Talent 2**  
   _Selten, Abweichend, Magisch, Mental_  
   Deine Berührung öffnet eine Verbindung in den Geist deines Ziels und die Leere in dir zieht Fertigkeiten und Erinnerungen zu sich. Du berührst eine angrenzende Kreatur und wählst eine Fertigkeit, von der du glaubst, dass dein Ziel in dieser Geübt oder besser ist. Wählst du eine solche, borgst du die Kenntnisse der Kreatur und wirst für eine Minute Geübt in dieser Fertigkeit. Wenn die Kreatur in der von dir gewählten Fertigkeit nicht Geübt ist, wählt der SL die nächstpassendste Fertigkeit (z.B. Akrobatik statt Athletik). Auf Stufe 12 wirst du Experte in der Fertigkeit, sofern das Ziel ebenfalls Experte ist.  
   Wenn das Ziel nicht bereitwillig ist, hängt der Effekt vom Ergebnis eines Willenswurfes des Ziels ab.  
@@ -82,19 +82,19 @@
   **Erwacht** Du erhältst ein paar der defensiven Fähigkeiten des Ziels. Wenn du Geborgte Fertigkeit benutzt, erhältst du für die Wirkungsdauer einen Situationsbonus von +1 auf einen deiner Rettungswürfe, der dem höchsten Rettungswurf des Ziels entspricht. Du kann wählen dem Ziel einen Situationsmalus von -1 auf dessen Rettungswurf zu geben.  
   **Erwacht** Deine Berührung erzeugt eine flüchtige Verbindung, durch die du spüren kannst, was das Ziel tut. Wenn du Geborgte Fertigkeit nutzt, erhältst du jeden speziellen Sinn, den das Ziel besitzt, wie z.B. Dunkelsicht, Geruchs- oder Erschütterungssinn. Wenn das Ziel einen Sinn, den du normalerweise besitzt, nicht hat (z.B. ein Schleim, der nicht sehen kann), verlierst du diesen Sinn ebenfalls. Deine Sinne bleiben für die Dauer von Geborgte Fertigkeit verändert.
 
-  **Entziehende Berührung [1 Aktion] Talent 2**  
+  **Entziehende Berührung \[1 Aktion\] Talent 2**  
   _Selten, Abweichend, Kälte, Magisch, Offensiv_  
   Hungrig nach einer Energiequelle streckst deinen Arm aus. Führe einen Nahkampfangriff durch. Trifft dieser, verursachst du 1W8 Punkte Kälteschaden für je zwei Stufen, die du besitzt. Bei einem Kritischen Erfolg verdoppelst du den Schaden.  
   **Erwacht** Du entziehst einer Kreatur so viel Energie, dass flüchtige Nachhalleffekte entstehen. Deine Entziehende Berührung verursacht bei der Kreatur den Zustand Unbeholfen 1 (oder Unbeholfen 2 bei einem Kritischen Erfolg).  
   **Erwacht** Du kannst nicht nur Physische Energie entziehen, sondern auch die Seele einer Kreatur. Deine Entziehende Berührung kann nach deiner Wahl Kälte-, Seelen- oder Leerenschaden verursachen, was die Kategorie Kälte des Angriffs in die entsprechende Kategorie umwandelt.
 
-  **Kinetische Dämpfung [1 Aktion] Talent 6**  
+  **Kinetische Dämpfung \[1 Aktion\] Talent 6**  
   _Selten, Abweichend, Magisch_  
   Du nährst dich von den Energien in deiner unmittelbaren Umgebung, was dir erlaubt die Kraft eingehender Schläge zu dämpfen. Bis zum Beginn deines nächsten Zuges erhältst du Resistenz 5 gegen Physischen Schaden. Auf der 10. Stufe und alle weiten vier Stufen erhöht sich diese Resistenz um 5. Jeder Angriff, der dich während dieser Zeit trifft, erzeugt keinen Laut, da deren Energie entzogen wird.  
   **Erwacht** Du kannst dein Dämpfungsfeld erweitern, um einen Zufluchtsort für deine Verbündeten zu erzeugen. Wenn du eine weitere Aktion für Kinetische Dämpfung ausgibst, erweitert sich das Feld auf eine Ausstrahlung von 4,50 m um dich. Du wählst, welche Kreaturen in diesem Feld von deinem Effekt betroffen ist.  
   **Erwacht** Du dämpfst eine größere Varianz an Wellenlängen. Wenn du diese Fähigkeit benutzt, erhältst du nach deiner Wahl zusätzlich Resistenz gegen Feuer-, Elektrizitäts- oder Schallschaden.
 
-  **Die Leere füttern [2 Aktionen] Talent 10**  
+  **Die Leere füttern \[2 Aktionen\] Talent 10**  
   _Selten, Abweichend, Extradimensional, Magisch, Mental, Seele_  
   Die Leere in dir kann sich temporär als geöffnetes schwarzes Loch über deinem Herzen manifestieren und droht alles in sich zu ziehen. Ein 18 m Kegel wird mit schreienden Winden, die auf dich zufliegen gefüllt. Jede Kreatur innerhalb des Kegels muss einen Zähigkeitswurf durchführen.  
   **Kritischer Erfolg** Die Kreatur wird nicht beeinflusst.  
@@ -126,19 +126,19 @@
   **Erwacht** Wenn du Sinne übertakten einsetzt, kannst du dich noch intensiver auf den gegenwärtigen Moment konzentrieren, was dir scheinbar mehr Zeit verschafft, um zu beobachten und zu planen – allerdings auf Kosten deiner Verteidigung. Wenn du Sinne Übertakten nutzt, tust du dies mit den Vorteilen von Dunkelsicht oder, wenn du mindestens Stufe 14 bist, mit den Vorteilen von Wahre Sicht. Du kannst Wissen abrufen als Freie Aktion nach dem Suchen durchführen. Tust du das, verbrauchst du deine Sinne und erhältst nicht die Boni auf deine RK und Reflexwürfe.  
   **Erwacht** Du schärfst deine Sinne noch weiter, sodass du auf Angriffe nahezu reagieren kannst, noch bevor sie geschehen. Während du die Boni von Sinne übertakten hast und von einem Fernkampangriff getroffen wirst, kannst du eine Reaktion verwenden, um den Angreifer den Angriffswurf erneut würfeln zu lassen (die ist ein Unglückseffekt) und wenn dir ein Reflexwurf misslingt, kannst du eine Reaktion verwenden, um den Rettungswurf erneut zu würfeln (dies ist ein Glückseffekt). Du musst das Ergebnis des zweiten Wurfes akzeptieren, auch wenn dieses schlechter sein sollte.
 
-  **Schallsprint [1 Aktion] Talent 2**  
+  **Schallsprint \[1 Aktion\] Talent 2**  
   _Selten, Abweichend, Magisch_  
   Du federst einmal auf und ab, dann sprintest du vorwärts. Du führst die Aktion Laufen zweimal in einer geraden Linie aus. Du kannst Schallsprint anstelle deiner normalen Bewegung nutzen, um zu Fliegen, zu Graben, zu Klettern oder zu Schwimmen, sofern du die entsprechende Bewegungsrate besitzt.  
   **Erwacht** Dein Schallsprint erzeugt auf dem Feld, auf dem du deine Bewegung beendest, eine Schallexplosion in einer 1,50 m Ausstrahlung, die bei allen Kreaturen außer dir 1W4 Punkte Schallschaden (einfacher Zähigkeitswurf) pro zwei Stufen, die du hast, verursacht. Kreaturen, die den Zähigkeitswurf nicht schaffen, erhalten 1 Runde den Zustand Taub (bzw. 1 Minute bei einem Kritischen Fehlschlag).  
   **Erwacht** Deine Geschwindigkeit erzeugt einen Luftstrom, der es dir erlaubt, deine Verbündeten neu zu positionieren. Du kannst während deines Schallsprints durch das Feld eines bereitwilligen Verbündeten sprinten, um diesen mit dem erzeugten Luftstrom mitzuziehen. Du versetzt ihn auf ein angrenzendes unbesetztes Feld zu dir, nachdem du deinen Schallsprint beendet hast.
 
-  **Instabiler Gangwechsel [Freie Aktion] Talent 6**  
+  **Instabiler Gangwechsel \[Freie Aktion\] Talent 6**  
   _Selten, Abweichend, Magisch_  
   Du versetzt deinen Körper in einen höheren Gang, was deine Geschwindigkeit immer mehr erhöht. Du erhältst einen Zustandsbonus von 3 m auf alle deine Bewegungsraten, welcher bis zum Ende deines nächsten Zuges anhält. Zu jedem Zeitpunkt in deinem nächsten Zug kannst du Instabiler Gangwechsel erneut verwenden, um den Zustandsbonus um weitere 1,50 m zu erhöhen und die Dauer um eine weitere Runde zu verlängern. Du kannst Instabiler Gangwechsel weiterverwenden, bis du deine Abweichenden Fähigkeiten nicht mehr einsetzen kannst.  
   **Erwacht** Während du dich mit hoher Geschwindigkeit bewegst, beginnt deine Form zu verschwimmen. Solange du unter dem Effekt von Instabiler Gangwechsel stehst, erhältst du während jeder Aktion Laufen den Zustand Verborgen.  
   **Erwacht** Deine Hochgeschwindigkeitsform ist zum Teil nicht mehr in der Realität verankert. Solange du unter dem Effekt von Instabiler Gangwechsel stehst, bist du nicht von physischem Schwierigem Gelände (wie Gesteinsbrocken) betroffen, löst keine Fallen aus, die Gewicht oder Druckplatten als Auslöser besitzen und kannst dich durch von Gegnern besetzte Felder hindurchbewegen, ohne einen Wurf zum Hindurchturnen zu machen, da du durch diese einfach hindurchflackerst.
 
-  **Lichtgeschwindigkeitsangriff [1 Aktion] Talent 10**  
+  **Lichtgeschwindigkeitsangriff \[1 Aktion\] Talent 10**  
   _Selten, Abweichend, Magisch_  
   Im Bruchteil einer Sekunde rast du von Gegner zu Gegner, während du sie fast zeitgleich triffst. Laufe zu einem Gegner und führe einen Angriff gegen diesen aus. Sollte der Angriff treffen, kannst du eine weitere Aktion zum Lichtgeschwindigkeitsangriff hinzufügen. Bewege dich erneut und führe einen weiteren Angriff aus. Sollte dieser zweite Angriff erfolgreich sein, kannst du eine weitere Aktion verwenden, um dich erneut zu bewegen und einen Angriff auszuführen. Du kannst beim Lichtgeschwindigkeitsangriff statt zu Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du die entsprechende Bewegungsrate besitzt. Du führst deinen Wurf für den Rückschlagseffekt nur einmal aus, unabhängig wie viele Aktionen du am Ende für deinen Lichtgeschwindigkeitsangriff nutzt.  
   **Erwacht** Deine Geschwindigkeit erlaubt dir die Grenzen des Raumes aufzuheben. Statt zu Laufen, teleportierst du dich auf deine gewünschte Zielposition. Lichtgeschwindigkeitsangriff erhält die Kategorie Teleportation.  
