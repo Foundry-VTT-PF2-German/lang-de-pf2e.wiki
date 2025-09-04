@@ -120,7 +120,7 @@
   **Flackern**  
   Ob durch einen künstlich beschleunigten Stoffwechsel oder den nachklingenden Effekten zeitlicher Phänomene, das Endergebnis der Abweichenden Kategorie Flackern bleibt dasselbe – Fähigkeiten, die zu überdurchschnittlicher Geschwindigkeit, Beweglichkeit und Reflexen führen.
 
-  **Sinne übertakten [Freie Aktion] Talent 2**  
+  **Sinne übertakten \[Freie Aktion\] Talent 2**  
   _Selten, Abweichend, Magisch_  
   Deine Sinne nehmen eine Geschwindigkeit an, dass die Zeit stehen zu bleiben scheint, was dir erlaubt, Details eingehender Angriffe wahrzunehmen. Du Suchst. Nachdem du Gesucht hast, erhältst du bis zum Beginn deines nächsten Zuges einen Situationsbonus von +2 auf deine RK gegen Fernkampfangriffe und deine Reflexwürfe.  
   **Erwacht** Wenn du Sinne übertakten einsetzt, kannst du dich noch intensiver auf den gegenwärtigen Moment konzentrieren, was dir scheinbar mehr Zeit verschafft, um zu beobachten und zu planen – allerdings auf Kosten deiner Verteidigung. Wenn du Sinne Übertakten nutzt, tust du dies mit den Vorteilen von Dunkelsicht oder, wenn du mindestens Stufe 14 bist, mit den Vorteilen von Wahre Sicht. Du kannst Wissen abrufen als Freie Aktion nach dem Suchen durchführen. Tust du das, verbrauchst du deine Sinne und erhältst nicht die Boni auf deine RK und Reflexwürfe.  
