@@ -22,6 +22,8 @@
   Ersetze den Namen des Talents durch "Schneller Waffenwechsel".
 - **Seite 46: Siegerkranz**  
   Ersetze im Transzendenz-Eintrag "der ihn gegenwärtig betrifft, selbst wenn dieser Effekt normalerweise keinen neuen Rettungswurf erlauben würde." durch "der ihn gegenwärtig betrifft und der einen Rettungswurf benötigt. Verwende das Ergebnis des neuen Rettungswurfs, um die Auswirkungen des Effekts zu bestimmen, es sei denn, der neue Wurf hätte ein schlechteres Ergebnis als der ursprüngliche – in diesem Fall passiert nichts. Jeder Verbündete kann diesen Vorteil gegen einen bestimmten Effekt nur einmal erhalten."
+- **Seite 56: Animisten-Meisterzauberei**  
+  Ersetze bei den Voraussetzungen Animisten-Grundlagenzauberei durch Animisten-Expertenzauberei
 - **Seite 61: Gegnerische Magie stören**  
   Entferne dieses Talent und ergänze stattdessen die aktualisierte Version von "Bring die Ungläubigen zum Schweigen" (siehe weiter unten in dieser Errata), mit "Glaubenshüter-Zugang" als Voraussetzung.
 - **Seite 65: Bring die Ungläubigen zum Schweigen**  
