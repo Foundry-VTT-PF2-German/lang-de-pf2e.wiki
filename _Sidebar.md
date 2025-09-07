@@ -11,7 +11,7 @@
     - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     
-   ### [ZdvO](ZdvO)
+   ### [Zeitalter der verlorenen Omen](Zeitalter-der-verlorenen-Omen)
     
     - [Kernregeln Monster](Kernregeln-Monster)
     - [Kernregeln Spieler](Kernregeln-Spieler)
