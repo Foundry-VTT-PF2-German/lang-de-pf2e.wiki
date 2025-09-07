@@ -1,5 +1,5 @@
 - [Willkommen im Wiki](home)
-  - [Errata](Errata)
+  # - [Errata](Errata)
    - [Regelbücher](Regelbücher)
    - [Zeitalter der verlorenen Omen](Zeitalter der verlorenen Omen)
    - [Abenteuerpfade](Abenteuerpfade)
