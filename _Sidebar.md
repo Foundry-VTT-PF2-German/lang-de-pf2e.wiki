@@ -31,6 +31,6 @@
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     
 # [Style Guide](Style-Guide)
-    - [Objekttemplates](Objekttemplates)
-    - [Übersetzung testen](Übersetzung-testen)
-    - [Release bauen](Release-bauen)
+  - [Objekttemplates](Objekttemplates)
+  - [Übersetzung testen](Übersetzung-testen)
+  - [Release bauen](Release-bauen)
