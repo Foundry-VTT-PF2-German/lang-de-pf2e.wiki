@@ -7,7 +7,7 @@
    - [Kernregeln Spielleitung](Kernregeln-Spielleitung)
    - [Kernregeln Monster](Kernregeln-Monster)
 
- ### [Regelbücher](Regelbücher)
+ ### Regelbücher
   - [Geheimnisse der Magie](Geheimnisse-der-Magie)
   - [Zahnräder und Zunderbüchsen](Zahnräder-und-Zunderbüchsen)
   - [Die Dunklen Archive](Die-Dunklen-Archive)
@@ -16,7 +16,7 @@
   - [Ruf der Wildnis](Ruf-der-Wildnis)
   - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
 
- ### [Zeitalter der verlorenen Omen](Zeitalter-der-verlorenen-Omen)
+ ### Zeitalter der verlorenen Omen
   - [ZdvO - Legenden](ZdvO-‐-Legenden)
   - [ZdvO ‐ Abstammungen & Herkünfte](ZdvO-‐-Abstammungen-&-Herkünfte)
   - [ZdvO - Das Mwangibecken](ZdvO-‐-Das-Mwangibecken)
@@ -25,7 +25,7 @@
   - [ZdvO - Völker von Tian Xia](ZdvO-‐-Völker-von-Tian-Xia)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
 
- ### [Abenteuerpfade](Abenteuerpfade)
+ ### Abenteuerpfade
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
