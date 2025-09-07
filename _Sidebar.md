@@ -1,21 +1,25 @@
 - [Willkommen im Wiki](home)
   # [Errata](Errata)
    ### [Regelbücher](Regelbücher)
+    - [Geheimnisse der Magie](Geheimnisse-der-Magie)
+    - [Die Dunklen Archive](Die-Dunklen-Archive)
     - [Der Schatzhort](Der-Schatzhort)
+    - [Zorn der Elemente](Zorn-der-Elemente)
 
    ### [Abenteuerpfade](Abenteuerpfade)
+    - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
+    - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     
-    - [Die Dunklen Archive](Die-Dunklen-Archive)
-    - [Geheimnisse der Magie](Geheimnisse-der-Magie)
+   ### [ZdvO](ZdvO)
+    
     - [Kernregeln Monster](Kernregeln-Monster)
     - [Kernregeln Spieler](Kernregeln-Spieler)
     - [Kernregeln Spieler 2](Kernregeln-Spieler-2)
     - [Kernregeln Spielleitung](Kernregeln-Spielleitung)
     - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
     - [Ruf der Wildnis](Ruf-der-Wildnis)
-    - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
-    - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
+    
     - [Zahnräder und Zunderbüchsen](Zahnräder-und-Zunderbüchsen)
     - [ZdvO - Abstammungen & Herkünfte](ZdvO-‐-Abstammungen-&-Herkünfte)
     - [ZdvO - Das Mwangibecken](ZdvO---Das-Mwangibecken)
@@ -23,7 +27,7 @@
     - [ZdvO - Heißsporne](ZdvO---Heißsporne)
     - [ZdvO - Legenden](ZdvO---Legenden)
     - [ZdvO - Völker von Tian Xia](ZdvO---Völker-von-Tian-Xia)
-    - [Zorn der Elemente](Zorn-der-Elemente)
+    
   - [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
     - [Übersetzung testen](Übersetzung-testen)
