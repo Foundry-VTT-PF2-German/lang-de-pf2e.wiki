@@ -1,7 +1,7 @@
 - [Willkommen im Wiki](home)
   # [Errata](Errata)
    ### [Regelbücher](Regelbücher)
-- [Der Schatzhort](Der-Schatzhort)
+    - [Der Schatzhort](Der-Schatzhort)
 
    ### [Abenteuerpfade](Abenteuerpfade)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
