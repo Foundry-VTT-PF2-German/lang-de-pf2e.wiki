@@ -1,5 +1,5 @@
 - [Willkommen im Wiki](home)
-  - [Errata]
+  - [Errata] (Errata)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     - [Der Schatzhort](Der-Schatzhort)
     - [Die Dunklen Archive](Die-Dunklen-Archive)
