@@ -1,7 +1,7 @@
 - [Willkommen im Wiki](home)
   # [Errata](Errata)
    ### [Regelbücher](Regelbücher)
-   - [Zeitalter der verlorenen Omen](Zeitalter der verlorenen Omen)
+   ### [Zeitalter der verlorenen Omen](Zeitalter der verlorenen Omen)
    - [Abenteuerpfade](Abenteuerpfade)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     - [Der Schatzhort](Der-Schatzhort)
