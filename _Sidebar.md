@@ -1,7 +1,7 @@
 - [Willkommen im Wiki](home)
 # [Errata](Errata)
 
- ### [Kern-Regelbücher](Kern-Regelbücher)
+ ### Kern-Regelbücher
    - [Kernregeln Spieler](Kernregeln-Spieler)
    - [Kernregeln Spieler 2](Kernregeln-Spieler-2)
    - [Kernregeln Spielleitung](Kernregeln-Spielleitung)
