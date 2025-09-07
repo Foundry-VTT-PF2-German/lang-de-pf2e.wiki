@@ -1,4 +1,4 @@
-#[Willkommen im Wiki](home)
+# [Willkommen im Wiki](home)
 # [Errata](Errata)
 
  ### Kern-Regelbücher
