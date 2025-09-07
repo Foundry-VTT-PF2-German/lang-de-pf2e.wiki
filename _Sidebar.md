@@ -30,7 +30,6 @@
     - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
     - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
     
-
   # [Style Guide](Style-Guide)
     - [Objekttemplates](Objekttemplates)
     - [Übersetzung testen](Übersetzung-testen)
