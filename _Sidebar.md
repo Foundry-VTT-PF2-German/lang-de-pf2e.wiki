@@ -17,7 +17,7 @@
   - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
 
  ### [Zeitalter der verlorenen Omen](Zeitalter-der-verlorenen-Omen)
-  - Legenden](Legenden)
+  - [Legenden](Legenden)
   - [Abstammungen & Herkünfte](Abstammungen-&-Herkünfte)
   - [Das Mwangibecken](Das-Mwangibecken)
   - [Die Unfassbaren Lande](-Die-Unfassbaren-Lande)
