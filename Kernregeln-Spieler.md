@@ -169,8 +169,8 @@
   Ersetze in den Voraussetzungen "Waffengesinnung" durch "Waffe weihen".
 - **Seite 164: Verwobener Quell**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
-- \***\*Seite 165: Wiederhallendes Fokussieren**  
-  \*\*Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 165: Wiederhallendes Fokussieren**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 168: Progressionstabelle des Magiers**  
   Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 169: Magierzauber am Tag**  
