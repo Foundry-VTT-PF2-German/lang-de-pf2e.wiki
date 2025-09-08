@@ -32,6 +32,8 @@
 - **Seite 19: Wolfsbissrüstung**  
   Ersetze bei der 1. Aktivierung "Interagieren (Kälte)" durch "(Handhaben, Kälte)" und bei der 2. Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "Winterwolf" durch "Hexenwarg" und "die gefrierende Kälte der Odemwaffe" durch "die gefrierende Kälte des Winterodems".
+- **Seite 22: Mechanischer Schild**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 23: Türschild**  
   Ersetze "Interagieren" durch "(Handhaben)" und "(Befehlswort)" durch "(Konzentration)".  
   Ersetze außerdem bei der Stufe 20 Variante "Mächtiger" durch "Starker".
@@ -106,7 +108,8 @@
 - **Seite 51: Zimtseher**  
   Ersetze "Gegenstandsbonus von +1 auf Würfe für Abrufen von Wissen" durch "Gegenstandsbonus von +1 auf Würfe für Wissen Abrufen"
 - **Seite 54: Tarnfarbe**  
-  Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark"
+  Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark".  
+  Ersetze außerdem "Interagieren" durch "(Handhaben)".
 - **Seite 54: Tierschutz**  
   Ersetze bei der Aktivierung von "1 Minute (Interagieren)" durch "\[1 Aktion\] (Handhaben)"
 - **Seite 56: Abgefüllter Roch**  
@@ -154,6 +157,8 @@
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
+- **Seite 67: Atemraubender Nebel**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Gifthahnenfuß**  
@@ -166,6 +171,8 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 70: Sorglose Freude**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 70: Tagschatten**  
+  Ersetze "Interagieren" durch "(Handhaben)" und ersetze "positiver Energieschaden" durch "Lebensschaden".
 - **Seite 71: Tanzender Jammer**  
   Ersetze "1 Schritt gezwungene Bewegung" durch "1 Schritt erzwungene Bewegung" und "2 Schritte gezwungene Bewegung" durch "2 Schritte erzwungene Bewegung"
 - **Seite 71: Wechselschadenöl**  
@@ -245,7 +252,8 @@
   Ersetze in den Aktivierungsfähigkeiten "Befehl" und "Vorstellung" jeweils durch "(Konzentration)".  
   Ersetze außerdem "Du hast einen Vorteil durch einen Blutmagieeffekt" durch "Du hast einen Vorteil durch einen Blutmagieeffekt oder hattest ihn früher in diesem Zug".
 - **Seite 103: Klosterrobe**  
-  Ersetze bei der Stufe 15 Variante "+2 Entdeckerkleidung des Widerstandes" durch "+2 Entdeckerkleidung des Starken Widerstandes"
+  Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
+  Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
 - **Seite 104: Ring des Meistermagus**  
   Ersetze "Gegenstandsbonus von +2 auf Würfe für Arkana" durch "Gegenstandsbonus von +2 auf Würfe für Arkane Künste"
 - **Seite 104: Siegel des Wildhüters**  
@@ -277,6 +285,11 @@
   Wie beim Heilsamen Wehrgehenk, aber es wirkt Gesunder Leib des 4. Grades auf dich.  
   **Variante** Steinernes; **Stufe** 11; **Preis** 1.400 GM  
   Das Wehrgehenk ist grau, wenn es aufgeladen ist, und wirkt Widerstandskraft des Berges auf dich.  
+- **Seite 106: Helm des Cassisios**  
+  Ersetze "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Böse Kreaturen und Effekte." durch "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Unheilige Kreaturen und Effekte."  
+  Ersetze außerdem in der Aktivierung "Befehl, Interagieren" durch "(Handhaben, Heilig, Konzentration)".
+- **Seite 108: Kerzenkappe**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 109: Huschende Maske**  
   Ersetze "nicht auf Gegner mit dem Zustand Verborgen" durch "nicht auf Gegner mit dem Zustand Versteckt"
 - **Seite 109: Maske des Verfluchten Auges**  
@@ -374,6 +387,9 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 126: Geisterlaterne**  
   Ersetze "die Effekte der Eigenschaftsrune _Geisterhafte Berührung_" durch "die Effekte der Eigenschaftsrune "_Geister berührend_"
+- **Seite 126: Fernrohr der Teleportation**  
+  Ersetze "Dieses gute, faltbare Fernglas" durch "Dieses faltbare, Edle Fernglas".  
+  Ersetze außerdem "(Interagieren, Vorstellung)" durch "".
 - **Seite 127: Glücksmünze**  
   Ersetze in der Aktivierungsfähigkeit "Interagieren" durch "(Handhaben)".
 - **Seite 127: Krug der Schönen Erinnerungen**  
@@ -409,6 +425,9 @@
 - **Seite 137: Jyotifeder**  
   Ersetze "da die zurückgezogen lebenden Externaren Besucher der Materiellen Ebene meiden, aber ihre Verbindung zu positiver Energie verlieh den Zauberherzen ihren Namen" durch "da die zurückgezogen lebenden Externaren Besucher des Universums meiden, aber ihre Verbindung zu Lebensenergie verlieh den Zauberherzen ihren Namen"  
   Ersetze außerdem "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und negative Energie." durch "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und Leereneffekte."
+- **Seite 138: Leuchtblumenstrauß**  
+  Ersetze bei der Normalen und der Starken Variante "Du wirkst Lindernde Blumen" durch "Du wirkst Lindernde Blüten".  
+  Ersetze außerdem bei der Mächtigen Variante "Du wirkst Brennende Blumen" durch "Du wirkst Brennende Blüten".
 - **Seite 138: Lichtgewebeschal**  
   Ersetze bei der Stufe 15 Variante "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +3" durch "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +2"
 - **Seite 138: Magisches Siegel des Tiermeisters**  
@@ -508,6 +527,10 @@
 - **Seite 159: Schnelles Herstellen**  
   Ersetze den Beschreibungstext durch:  
   "Solltest du die Vorbereitungszeit für einen Satz Verbrauchsgegenstände, die mindestens 6 Stufen unter deiner eigenen liegen, auf weniger als 1 Tag reduzieren, kannst du sie in nur 2 Stunden herstellen (was dir erlaubt, dies während eines Abenteuertages zu tun, sofern du Zugang zu deinen Werkzeugen und Materialien hast). Wenn du die Herstellung eines permanenten Gegenstands, der mindestens 6 Stufen unter deiner eigenen liegt, beschleunigst und die Vorbereitungszeit auf weniger als 1 Tag reduzierst, kannst du die Herstellung in 4 Stunden durchführen."
+- **Seite 178: Caydens Humpen**  
+  Ersetze "+4 Hoffnungsvoller Zurückkehrender Leichter Hammer des Mächtigen Schadens" durch "+4 Einschlagender Zurückkehrender Leichter Hammer des Mächtigen Schadens".  
+  Ersetze in der ersten Aktivierung "Handhaben" durch "(Handhaben)" und in der zweiten Aktivierung "Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".  
+  Ersetze außerdem im Eintrag zur Zerstörung "Sollte eine Rechtschaffen Böse Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen." durch "Sollte eine Unheilige Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen."
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
