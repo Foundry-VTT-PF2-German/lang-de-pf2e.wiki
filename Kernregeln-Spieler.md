@@ -142,6 +142,7 @@
 - **Seite 150: Verbesserte Zwillingsriposte**  
   Ergänze nach dem ersten Satz folgenden Text: "Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst."
 - **Seite 154: Progressionstabelle des Klerikers**  
+  Ergänze bei Stufe 1 "Attributsverbesserungen".  
   Ersetze bei Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 156: Klosterbruder**  
   Ersetze bei der dritten, fünften und abschließenden Doktrin "für göttliche Zauberangriffswürfe" durch "für Zauberangriffswürfe".  
