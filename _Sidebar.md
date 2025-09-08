@@ -8,13 +8,14 @@
    - [Kernregeln Monster](Kernregeln-Monster)
 
  ### Regelbücher
-  - [Geheimnisse der Magie](Geheimnisse-der-Magie)
-  - [Zahnräder und Zunderbüchsen](Zahnräder-und-Zunderbüchsen)
-  - [Die Dunklen Archive](Die-Dunklen-Archive)
   - [Der Schatzhort](Der-Schatzhort)
-  - [Zorn der Elemente](Zorn-der-Elemente)
-  - [Ruf der Wildnis](Ruf-der-Wildnis)
+  - [Die Dunklen Archive](Die-Dunklen-Archive)
+  - [Geheimnisse der Magie](Geheimnisse-der-Magie)
   - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
+  - [Ruf der Wildnis](Ruf-der-Wildnis)
+  - [Zahnräder und Zunderbüchsen](Zahnräder-und-Zunderbüchsen)
+  - [Zorn der Elemente](Zorn-der-Elemente)
+  - [Zusatzregeln](Zusatzregeln)
 
  ### Zeitalter der verlorenen Omen
   - [ZdvO - Legenden](ZdvO-‐-Legenden)
