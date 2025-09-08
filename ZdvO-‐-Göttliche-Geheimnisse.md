@@ -6,3 +6,5 @@
   Ersetze bei den Voraussetzungen Kriegsboten-Zugang durch Waffe des Vorboten
 - **Seite 298: Eid des Jägers**  
   Ersetze "Wenn eine Kreatur mit der gewählten Kategorie die Reaktion deines Streiters auslöst" durch "Wenn eine Kreatur mit der gewählten Kategorie deine Streiterreaktion auslöst"
+- **Seite 299: Vergeltungsfokus**  
+  Ersetze "Wenn ein Feind die Reaktion deines Streiter auslöst" durch "Wenn ein Feind deine Streiterreaktion auslöst"
