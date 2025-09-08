@@ -294,7 +294,7 @@
 - **Seite 260: Monster verarbeiten**  
   Ersetze "hierbei würfelst du für Überlebenskunde statt Handwerk" durch "hierbei würfelst du für Überlebenskunde statt Handwerkskunst"
 - **Seite 260: Okkulte Kenntnisse**  
-  Ersetze "(Kategorien Ausspähung, Erkenntnis oder Vorhersage)" durch "(Kategorien Ausspähung, Erkenntnis, Offenbarung oder Vorhersage)"
+  Ersetze "(Kategorien Ausspähung, Erkenntnis oder Vorhersage)" durch "(Kategorien Ausspähung, Entdeckung, Offenbarung oder Vorhersage)"
 - **Seite 262: Stille Verbündete**  
   Ersetze "und deine Verbündeten nutzen Folge dem Experten" durch "und deine Verbündeten nutzen Am Experten orientieren".
 - **Seite 264: Wolkensprung**  
