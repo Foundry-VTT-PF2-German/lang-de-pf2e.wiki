@@ -4,3 +4,5 @@
   Ersetze außerdem in der Erhöhung "Kreaturen mit Blindheit durch Licht können weiterhin durch das Feld Geblendet werden" durch "Kreaturen mit Blindheit durch Licht können weiterhin durch das Feld Blind werden".
 - **Seite 283: Starke Bewaffnung**  
   Ersetze bei den Voraussetzungen Kriegsboten-Zugang durch Waffe des Vorboten
+- **Seite 298: Eid des Jägers**  
+  Ersetze "Wenn eine Kreatur mit der gewählten Kategorie die Reaktion deines Streiters auslöst" durch "Wenn eine Kreatur mit der gewählten Kategorie deine Streiterreaktion auslöst"
