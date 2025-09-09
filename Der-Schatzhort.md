@@ -96,7 +96,11 @@
 - **Seite 48: Hexenfinger**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 49: Knisterkaugummi**  
+  Ergänze zu Beginn des Beschreibungstexts folgende Aktivierung:  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
+- **Seite 49: Kooperationswaffeln**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 50: Stimmungsapfel**
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 51: Verständniskaffee**  
@@ -106,7 +110,12 @@
 - **Seite 51: Wutcocktail**  
   Ersetze bei der Stufe 4 Variante "Geringer" durch "Schwacher"
 - **Seite 51: Zimtseher**  
-  Ersetze "Gegenstandsbonus von +1 auf Würfe für Abrufen von Wissen" durch "Gegenstandsbonus von +1 auf Würfe für Wissen Abrufen"
+  Ergänze zu Beginn des Beschreibungstextes folgende Aktivierung:  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Ersetze außerdem "Gegenstandsbonus von +1 auf Würfe für Abrufen von Wissen" durch "Gegenstandsbonus von +1 auf Würfe für Wissen Abrufen"
+- **Seite 52: Farbenreiche Lackierung**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze außerdem in der Roten Variante "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel bei Schwerkraft umkehren." durch "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel in Gebieten mit umgekehrter Schwerkraft."
 - **Seite 54: Tarnfarbe**  
   Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark".  
   Ersetze außerdem "Interagieren" durch "(Handhaben)".
@@ -126,6 +135,10 @@
 - **Seite 59: Blutstärker**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 59: Chromatisches Quallenöl**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 60: Infektionsmetabolisierer**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 60: Massemutagen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 60: Schmerzlosigkeitstonikum**  
   Ersetze "Du erhältst die aufgeführten Trefferpunkte" durch "Du erhältst die aufgeführten Temporären Trefferpunkte"
@@ -157,6 +170,8 @@
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
+- **Seite 67: Ansteckendes Gift**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Atemraubender Nebel**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
@@ -169,6 +184,8 @@
   Ersetze "endet das Gift und das Opfer ist 2W6 Minuten lang Paralysiert" durch "endet das Gift und das Opfer ist 2W6 Minuten lang Gelähmt"
 - **Seite 69: Lungengift**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
+- **Seite 70: Narrenkönig**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Sorglose Freude**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Tagschatten**  
@@ -190,7 +207,8 @@
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 80: Schwarze Tentakelmunition**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehl" durch "(Konzentration)".
-- **Seite 81: Zauberausdehnungsmunition**  
+- **Seite 80: Zauberausdehnungsmunition**  
+  Ersetze "Befehl" durch "(Konzentraion)".  
   Entferne den Satz "Beide SG betragen 25." in der Schwachen Variante
 - **Seite 82: Korrosionsschutzöl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und ersetze außerdem im Beschreibungstext "der Kontakt mit den Antennen eines Rostmonsters" durch "der Kontakt mit der Spucke einer Erzlaus"
@@ -214,6 +232,10 @@
   Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)".
 - **Seite 88: Knurrender Dachs**  
   Ersetze bei der Stufe 12 Variante "Gewöhnlicher Knurrender Dachs" durch "Durchschnittlicher Knurrender Dachs"
+- **Seite 88: Kupferheller**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 89: Sternenkette**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 90: Ertränkende Elfenbeinschnitzerei**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 90: Geisterkriegerhorn**  
@@ -233,6 +255,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze zudem "Du kannst Odemwaffe anschließend für 1W4 Runden nicht erneut einsetzen." durch "Du kannst den magischen Rülpser anschließend für 1W4 Runden nicht erneut einsetzen."
 - **Seite 95: Eidetischer Trank**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 95: Klontrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
@@ -262,6 +286,8 @@
   Ersetze in den Aktivierungsfähigkeiten "Vorstellung" durch "(Konzentration)" und "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 105: Glockenblumen-Werkzeuggürtel**  
   Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)" .
+- **Seite 105: Mechanischer Umhang**  
+  Ersetze bei beiden Aktivierungen jeweils "Interagieren" durch "(Handhaben)".
 - **Seite 105: Wehrgehenk der Tapferkeit**  
   Ersetze "erlangt das Wehrgehenk eine Aufladung 1" durch "erlangt das Wehrgehenk eine Aufladung"  
   Ersetze die Aktivierung durch durch:  
@@ -290,12 +316,15 @@
   Ersetze außerdem in der Aktivierung "Befehl, Interagieren" durch "(Handhaben, Heilig, Konzentration)".
 - **Seite 108: Kerzenkappe**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 108: Krone des Gefährten**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 109: Huschende Maske**  
   Ersetze "nicht auf Gegner mit dem Zustand Verborgen" durch "nicht auf Gegner mit dem Zustand Versteckt"
 - **Seite 109: Maske des Verfluchten Auges**  
   Ersetze "Kränkelnd 2 und 10 Minute lang" durch "Kränkelnd 2 und 10 Minuten lang"
 - **Seite 110: Brille der Klarheit**  
-  Ersetze bei der Stufe 19 Variante "Mächtige" durch "Starke"
+  Ersetze bei der Stufe 19 Variante "Mächtige" durch "Starke"  
+  Ersetze außerdem "Befehl, Vorstellung" durch "(Konzentration)".
 - **Seite 110: Spiegelbrille**  
   Ersetze in der Aktivierungsfähigkeit "Vorstellung" durch "Interagieren"  
   Ersetze außerdem "da sie durch die Reflektion den Zustand Desorientierung erhält" durch "da sie durch die Reflektion desorientiert wird"
@@ -306,6 +335,8 @@
   **Häufigkeit** Einmal pro Tag  
   **Voraussetzungen** Du kannst Vielseitige Phiolen herstellen  
   **Effekt** Du ziehst eine Vielseitige Phiole aus dem zweiten Fach des Ranzens. Sie hat die gleichen Fähigkeiten wie die Phiolen, die du während deiner täglichen Vorbereitungen erschaffst und ist nicht begrenzt wie beispielsweise die durch Schnelle Alchemie erschaffenen.
+- **Seite 112: Totenschutzanhänger**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 112: Waffenreif**  
   Ersetze "Der Armreif besitzt je einen Zauber für die Gruppen Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Seltene Fassungen des Waffenreifs enthalten Zauber für Feuerwaffen." durch "Der Armreif besitzt je einen Zauber für die Gruppen Armbrust, Axt, Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Ungewöhnliche und Seltene Fassungen des Waffenreifs können Zauber für Feuerwaffen enthalten oder erzeugen Ungewöhnliche Waffen."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien ""Befehl, Interagieren" durch "(Handhaben, Konzentration)" und "Diese verwandelt sich in eine Waffe deiner Wahl" durch "Diese verwandelt sich in eine Gewöhnliche Waffe deiner Wahl"  
@@ -363,6 +394,11 @@
   Entferne in der Aktivierungsfähigkeit "Häufigkeit Einmal am Tag"
 - **Seite 119: Fantastisches Zauberbuch der Illusionen**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
+- **Seite 120: Kopfkissenbuch des Höflings**  
+  Ersetze "Vorstellung" durch "(Konzentration)".  
+  Ersetze außerdem "Wenn du als nächste Aktion einen Verzauberungszauber" durch "Wenn du als nächste Aktion einen Mentalen Zauber"
+- **Seite 120: Korrodierende Gravuren**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 121: Skizzenbuch des Architekten**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 123: Bluthundgeruchsstimulatoren**  
@@ -383,6 +419,9 @@
   **Effekt** Der Gegenstand erhält 1 Minute lang den Zustand Körperlos. Deine Äthergliedmaße kann den Gegenstand normal benutzen.
 - **Seite 125: Grauenvolle Statuette**  
   Ersetze "sie erleidet den Zustand Verängstigt" durch "sie erleidet den Zustand Verängstigt 3"
+- **Seite 125: Stuhl der Erfindungen**  
+  Ersetze "Während du in einem Stuhl der Erfindungen sitzt, hast du eine Am Leib getragene, Hervorragende Reparaturausrüstung (Grundregelwerk, S. 291) zur Verfügung, die nicht zu deiner Maximalen Traglast oder dem Maximum Am Leib getragener Gegenstände zählt." durch "Während du in einem Stuhl der Erfindungen sitzt, kannst du eine Hervorragende Reparaturausrüstung (Kernregeln Spieler, S. 290) nutzen, als würdest du sie tragen; sie zählt nicht zu deiner Maximalen Traglast oder dem Maximum Am Leib getragener Gegenstände."  
+  Ersetze außerdem "Befehl, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 126: Anker der Aquatischen Erforschung**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 126: Geisterlaterne**  
@@ -463,7 +502,18 @@
 - **Seite 149: Chronomantiestecken**  
   Ersetze "+2 Schneller Stecken des Schadens" durch "+2 Schneller Kampfstab des Starken Schadens"
 - **Seite 149: Celestischer Zauberstecken**  
-  Ersetze "+2 Heiliger Stecken des Starken Schadens" durch "+2 Heiliger Kampfstab des Starken Schadens"
+  Ersetze "+2 Heiliger Stecken des Starken Schadens" durch "+2 Heiliger Kampfstab des Starken Schadens".  
+  Ersetze "Wenn du einen Celestischen Zauberstecken führst, erlangst du einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte, die die Kategorie Böse haben, und gegen Effekte, die von Bösen Kreaturen erschaffen wurden. Wenn du den Zauberstecken vorbereitest, erhältst du, bis du das nächst Mal deine täglichen Vorbereitungen triffst, den Zustand Ausgelaugt 1, wenn du Böse bist." durch "Wenn du einen Celestischen Zauberstecken führst, erlangst du einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte, die die Kategorie Unheilig haben, und gegen Effekte, die von Unheiligen Kreaturen erschaffen wurden. Wenn du den Zauberstecken vorbereitest, erhältst du, bis du das nächst Mal deine täglichen Vorbereitungen triffst, den Zustand Ausgelaugt 1, wenn du Unheilig bist."  
+  Ersetze die Zauberliste durch:  
+  **Zaubertrick** Göttliche Energielanze  
+  **1.** Schutzzeichen, Segnen  
+  **2.** Dauerhaftes Licht, Energieflut  
+  **3.** Gesalbter Boden, Schutzzeichen  
+  **4.** Energieflut, Heilige Wassergranate  
+  **5.** Beschwörung eines Celestischen, Verbündeter im Glauben  
+  **6.** Beschwörung eines Celestischen, Heilige Wassergranate  
+  **7.** Eisiger Hagel, Heulender Schneesturm  
+  Ersetze in den Herstellungsvoraussetzungen "Du besitzt eine Gute Gesinnung" durch "Du bist Heilig".
 - **Seite 149: Eisstecken**  
   Ersetze "Borealer Zauberstecken" durch "Eisstecken"  
   Ersetze außerdem in der Mächtigen Variante die Stufe von 14 auf 17 und "+2 Froststecken des Schadens" durch "+3 Frost-Kampfstab des Starken Schadens".  
