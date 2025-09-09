@@ -31,6 +31,9 @@
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
+
+  ### Mini-Pdfs
+  - [Mehr Monster aus Tian Xia](Mehr-Monster-aus-Tian-Xia)
     
 # [Style Guide](Style-Guide)
   - [Objekttemplates](Objekttemplates)
