@@ -82,6 +82,8 @@
 - **Seite 36: Dezullonfontäne**  
   Ersetze "Befehlswort" durch "(Konzentration)".  
   Ersetze in den Herstellungsvoraussetzungen "(MHB, S. 51)" durch "(Kernregeln: Monster S. 66)"
+- **Seite 42: Elementare Munition**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Heilende Munition**  
   Ersetze den Munitionstyp "Runde" durch "Kugel"
 - **Seite 42: Reizmunition**  
@@ -125,6 +127,8 @@
   Ergänze zu Beginn des Beschreibungstextes folgende Aktivierung:  
   **Aktivierung** \[1 Aktion\] (Handhaben)  
   Ersetze außerdem "Gegenstandsbonus von +1 auf Würfe für Abrufen von Wissen" durch "Gegenstandsbonus von +1 auf Würfe für Wissen Abrufen"
+- **Seite 52: Brechreizpaste**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 52: Farbenreiche Lackierung**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem in der Roten Variante "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel bei Schwerkraft umkehren." durch "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel in Gebieten mit umgekehrter Schwerkraft."
@@ -145,6 +149,8 @@
 - **Seite 57: Wurmphiole**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)" und "Purpurwurm" durch "Höhlenwurm".
 - **Seite 59: Blutstärker**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 59: Energiemutagen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 59: Chromatisches Quallenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
