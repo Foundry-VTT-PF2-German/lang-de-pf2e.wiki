@@ -23,6 +23,8 @@
   Ersetze in den Aktivierungsfähigkeiten die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 18: Spinnenharnisch**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)" und außerdem in den Herstellungsvoraussetzungen der Normalen Variante "einer Ogerspinne" durch "einer Riesentarantel".
+- **Seite 18: Teufelspaktrüstung**  
+  Ersetze "Vorstellung (Glück)" durch "(Glück, Konzentration)"
 - **Seite 19: Umarmung des Herbstes**  
   Ersetze "Kreaturen innerhalb des Bereichs erhalten Tarnung" durch "Kreaturen innerhalb des Bereichs erhalten den Zustand Verborgen"  
   Ersetze außerdem "Wenn die Eigenschaftsrune: Unscheinbar" durch "Wenn die Eigenschaftsrune: Unsichtbar"  
@@ -45,6 +47,8 @@
   Ersetze "von einem Halb-Ork-Erfinder" durch "von einem Dromaari-Erfinder"
 - **Seite 31: Bogenstab**  
   Ersetze "Der Bogenstab ist ein Kolderstab" durch "Der Bogenstab ist ein Peitschenstab"
+- **Seite 32: Auftragend**  
+  Ersetze "Befehlswort" durch "(Konzentration)".
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 - **Seite 34: Windenbola**  
@@ -75,6 +79,9 @@
   Ersetze "Zusätzlich zum normalen Schaden verursacht die Waffe 1 Punkt Guten Schaden bei erfolgreichen Angriffen." durch "Angriffe mit dieser Lanze erhalten die Kategorie Heilig und verursachen zusätzlich 1 Punkt Seelenschaden."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien "Interagieren (Magisch, Nekromantie)" durch "(Handhaben, Magisch)"  
   Ersetze außerdem in den Herstellungsvoraussetzungen "wodurch es in einem kränklichen roten Licht leuchtet, Unheiligen Schaden anstelle des Heiligen Schadens verursacht und den Geist des Einhorns während des Sturmangriffs schmerzerfüllt wiehern lässt" durch "wodurch es in einem kränklichen roten Licht leuchtet; entferne die Kategorie Heilig, ergänze die Kategorie Unheilig statt Heilig auf Angriffe; der Geist des Einhorns wiehert während des Sturmangriffs schmerzerfüllt."
+- **Seite 36: Dezullonfontäne**  
+  Ersetze "Befehlswort" durch "(Konzentration)".  
+  Ersetze in den Herstellungsvoraussetzungen "(MHB, S. 51)" durch "(Kernregeln: Monster S. 66)"
 - **Seite 42: Heilende Munition**  
   Ersetze den Munitionstyp "Runde" durch "Kugel"
 - **Seite 42: Reizmunition**  
@@ -91,10 +98,15 @@
   Ersetze bei der Stufe 1 Variante "Gering" durch "Schwach"
 - **Seite 45: Wahre-Gestalt-Bombe**  
   Ersetze in der Starken Variante "3 Punkte Giftflächenschaden" durch "4 Punkte Giftflächenschaden"
+- **Seite 47: Charcuterie des Diplomaten**  
+  Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 48: Goldnudeln**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 48: Hexenfinger**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
+- **Seite 48: Höhlenschuppen**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze außerdem "Wenn man die dicken Schuppen eines Landhais frittiert" durch "Wenn man die dicken Schuppen eines Tiefseewurms frittiert"
 - **Seite 49: Knisterkaugummi**  
   Ergänze zu Beginn des Beschreibungstexts folgende Aktivierung:  
   **Aktivierung** \[1 Aktion\] (Handhaben)  
@@ -154,10 +166,16 @@
   Ersetze "oder ein Donnerstein" durch "oder ein Sprengstein".
 - **Seite 63: Bombenverdichtungsdestillierkolben**  
   Ersetze "um die Inhaltsstoffe einer Bombe" durch "um die Inhaltsstoffe einer Aufgeladenen Alchemistischen Bombe".
+- **Seite 63: Halsband der Veränderlichen Spinne**  
+  Ersetze den gesamten Beschreibungstext inkl. der Zeile zur Aktivierung durch:  
+  Dieses einschüchternde Halsband beinhaltet zwei zentrale Röhren und endet in zwei gleichen Metallspitzen, die wie Spinnenzähne geformt sind. Das Halsband kann mit einem alchemistischen Mutagen geladen werden, was eine Aktion der Kategorie Handhaben erfordert.  
+  **Aktivierung** \[Freie Aktion\] (Handhaben)  
+  **Auslöser** Du würfelst Initiative  
+  **Anforderungen** Das Halsband ist mit einem Mutagen geladen  
+  **Effekt** Die Metallspitzen bohren sich in deinen Hals, verursachen 1 Punkt Stichschaden und spritzen das Mutagen direkt in deinen Blutkreislauf. Dies hat denselben Effekt wie das Trinken eines Mutagens, außer dass die Wirkungsdauer des Mutagens halbiert ist, aufgrund der direkteren Verabreichung.
 - **Seite 64: Knochenfestungsplatte**  
   Ersetze den gesamten Text durch:  
-
-  **Knochenfestungsplatte   Gegenstand 10**  
+  **Knochenfestungsplatte Gegenstand 10**  
   _Alchemistisch_  
   **Nutzung** Als Rüstung getragen; **Last** 5  
   Diese aus Knochen hergestellte Festungsplatte ist ein Meisterstück alchemistischer Wissenschaft. Die Rüstung hat einen Empfänger, der eine einzelne Magnetitbombe (S. 44) halten kann, was 3 Interagieren-Aktionen zum Installieren erfordert.  
@@ -179,6 +197,7 @@
 - **Seite 68: Gifthahnenfuß**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 69: Knüppelkopfgift**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze bei Phase 3 "kann keine Reaktionen ausführen und Betäubt 2" durch "kann keine Reaktionen ausführen und Betäubt 1"
 - **Seite 69: Kurare**  
   Ersetze "endet das Gift und das Opfer ist 2W6 Minuten lang Paralysiert" durch "endet das Gift und das Opfer ist 2W6 Minuten lang Gelähmt"
@@ -191,6 +210,7 @@
 - **Seite 70: Tagschatten**  
   Ersetze "Interagieren" durch "(Handhaben)" und ersetze "positiver Energieschaden" durch "Lebensschaden".
 - **Seite 71: Tanzender Jammer**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze "1 Schritt gezwungene Bewegung" durch "1 Schritt erzwungene Bewegung" und "2 Schritte gezwungene Bewegung" durch "2 Schritte erzwungene Bewegung"
 - **Seite 71: Wechselschadenöl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
@@ -203,6 +223,8 @@
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
 - **Seite 78: Bolamunition**
   Ersetze "Befehl" durch "(Konzentraion)".
+- **Seite 78: Dimensionsmunition**  
+  Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 79: Geisterwaffenmunition**  
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 80: Schwarze Tentakelmunition**  
@@ -357,6 +379,9 @@
 - **Seite 115: Brustplatte des Berges**  
   Ersetze "Wenn du Resonanz zur Brustplatte aufbaust, verbesserst du entweder deinen Konstitutionswert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zur Brustplatte aufbaust, verbesserst du entweder deinen Konstitutionsmodifikator um 1 oder auf +4 (höherer Wert)."  
   Ersetze bei den ersten beiden Aktivierungen "Interagieren" durch "(Handhaben)" und bei der dritten "Vorstellung" durch "(Konzentration)".
+- **Seite 115: Drachenschlaghandwickel**  
+  Ersetze "verbesserst du entweder deinen Stärkewert um 2 oder auf 18 (höherer Wert)" durch "verbesserst du entweder deinen Stärkemodifikator um 1 oder auf +4 (höherer Wert)"  
+  Ersetze bei der ersten Aktivierung "Interagieren" durch "(Handhaben)" und bei der zweiten Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 115: Flüsterstab**  
   Ersetze "Mächtiger Zauberstecken der Erkenntnismagie" durch "Mächtiger Zauberstecken des Wachsamen Auges".  
   Ersetze "deinen Intelligenzwert um 2 oder auf 18" durch "deinen Intelligenzmodifikator um 1 oder auf +4".  
@@ -394,6 +419,10 @@
   Entferne in der Aktivierungsfähigkeit "Häufigkeit Einmal am Tag"
 - **Seite 119: Fantastisches Zauberbuch der Illusionen**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
+- **Seite 120: Kodex der Zerstörung und Erneuerung**  
+  Ersetze bei beiden Aktivierungen jeweils "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)".  
+  Ersetze in der ersten Aktivierung "Wenn du als nächste Aktion einen Schaden austeilenden Hervorrufungszauber" durch "Wenn du als nächste Aktion einen Schaden austeilenden Zauber"  
+  Ersetze in er zweiten Aktivierung "Wenn du als nächste Aktion einen Nekromantiezauber" durch "Wenn du als nächste Aktion einen Heilzauber".
 - **Seite 120: Kopfkissenbuch des Höflings**  
   Ersetze "Vorstellung" durch "(Konzentration)".  
   Ersetze außerdem "Wenn du als nächste Aktion einen Verzauberungszauber" durch "Wenn du als nächste Aktion einen Mentalen Zauber"
@@ -437,6 +466,9 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 128: Violine der Wellen**  
   Ergänze am Ende der allgemeinen Beschreibung den Satz "Die Violine wurde so geschaffen, dass sie jedem, selbst wenn man nur ein wenig herumklimpert, eine spezifische Melodie ins Gedächtnis ruft. Diese klingt nach ruhigen Wassern und Geborgenheit, aber auch nach wilden Gelagen und Streichen die man Schiffskameraden spielt."
+- **Seite 129: Würfel des Rückrufs**  
+  Ersetze in der ersten Aktivierung "(Befehl, Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Befehl, Interagieren (Teleportation), Vorstellung" durch "(Handhaben, Konzentration, Teleportation)"
 - **Seite 129: Zepter des Feldsanitäters**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehl, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 131: Ahnengeometrie**  
@@ -464,6 +496,11 @@
 - **Seite 137: Jyotifeder**  
   Ersetze "da die zurückgezogen lebenden Externaren Besucher der Materiellen Ebene meiden, aber ihre Verbindung zu positiver Energie verlieh den Zauberherzen ihren Namen" durch "da die zurückgezogen lebenden Externaren Besucher des Universums meiden, aber ihre Verbindung zu Lebensenergie verlieh den Zauberherzen ihren Namen"  
   Ersetze außerdem "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und negative Energie." durch "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und Leereneffekte."
+- **Seite 138: Kamee der Trostlosigkeit**  
+  Ersetze beim Eintrag für die Waffe "Nachdem du die Kamee aktiviert und daraus eine Verzauberung gewirkt hast" durch "Nachdem du die Kamee aktiviert und daraus einen Zauber gewirkt hast, bei dem es sich nicht um einen Zaubertrick handelt,"  
+  Ersetze bei der Normalen Variante "Du wirkst Quälende Verzweiflung" durch "Du wirkst Furcht"  
+  Ersetze bei der Starken Variante "Du wirkst Quälende Verzweiflung" durch "Du wirkst Furcht" und "Du wirkst Tiefe Verzweiflung" durch "Du wirkst Welle der Verzweiflung"  
+  Ersetze bei der Mächtigen Variante "Du wirkst Tiefe Verzweiflung" durch "Du wirkst Welle der Verzweiflung"
 - **Seite 138: Leuchtblumenstrauß**  
   Ersetze bei der Normalen und der Starken Variante "Du wirkst Lindernde Blumen" durch "Du wirkst Lindernde Blüten".  
   Ersetze außerdem bei der Mächtigen Variante "Du wirkst Brennende Blumen" durch "Du wirkst Brennende Blüten".
@@ -533,6 +570,9 @@
   Ersetze in den Zaubern der Starken und Mächtigen Variante jeweils "Fluch brechen" durch "Leiden kurieren".
 - **Seite 150: Höllenstecken**  
   Ersetze "+3 Unheiliger Stecken des Grundsatzes und Starken Schadens" durch "+3 Unheiliger Axiomatischer Kampfstab des Starken Schadens"
+- **Seite 151: Komponistenstecken**  
+  Ersetze in der Starken Variante für Grad 3 den Zauber "Geräusche formen" durch "Faszinierende Vorstellung"  
+  Ersetze in der Mächtigen Variante für Grad 5 den Zauber "Geräusche formen" durch "Wahre Sprache"  
 - **Seite 152: Piratenstecken**  
   Ersetze "+2 Furchtbarer Stecken des Schadens" durch "+2 Furchteinflößender Kampfstab des Schadens"
 - **Seite 152: Wächterstecken**  
@@ -568,6 +608,10 @@
   Ergänze bei der Mächtigen Version "Der Gegenstandsbonus auf Würfe für Darbietung beträgt +2"
 - **Seite 154: Flöte des Sehers**  
   Ersetze in den Grad 3 Zaubern der Starken Variante "Schnelles Geleit" durch "Schnelle Erinnerung"
+- **Seite 155: Kriegstrommeln**  
+  Ersetze in der Normalen Variante die Grad 1 Zauber durch "Kraftgeschoss, Mystische Rüstung, Zielsicherer Angriff".  
+  Ersetze in der Starken Variante die Grad 2 Zauber durch "Falsche Lebenskraft, Geräuschexplosion, Bewaffnung des Glaubens".  
+  Ersetze in der Mächtigen Variante die Grad 4 Zauber durch "Bannsphäre, Die Schildkröte und der Hase" und die Grad 5 Zauber durch "Bannsphäre, Synaptischer Puls, Zeit beschleunigen"
 - **Seite 155: Mandoline des Tricksters**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze bei den Grad 2 Zaubern "Spiegelbilder" durch "Verschwimmen"  
@@ -581,6 +625,8 @@
   Ersetze "+4 Hoffnungsvoller Zurückkehrender Leichter Hammer des Mächtigen Schadens" durch "+4 Einschlagender Zurückkehrender Leichter Hammer des Mächtigen Schadens".  
   Ersetze in der ersten Aktivierung "Handhaben" durch "(Handhaben)" und in der zweiten Aktivierung "Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".  
   Ersetze außerdem im Eintrag zur Zerstörung "Sollte eine Rechtschaffen Böse Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen." durch "Sollte eine Unheilige Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen."
+- **Seite 178: Frostflammenpistolen**  
+  Ersetze bei beiden Aktivierungen jeweils "Handhaben" durch "(Handhaben)".
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
@@ -598,6 +644,8 @@
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
+- **Seite 190: Erdrückende Windungen**  
+  Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
 - **Seite 191: Laubenfrucht**  
   Ersetze "Handhaben" durch "(Handhaben)".  
   Ersetze zudem den gesamten zweiten Absatz (alles ab "Eine Laubenfrucht verdammt ein von ihr kostendes Nichtfeenwesen dazu,") durch folgenden neuen Text:  
