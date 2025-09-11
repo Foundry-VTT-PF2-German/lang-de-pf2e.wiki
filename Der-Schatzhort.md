@@ -6,6 +6,9 @@
   Ersetze in der ersten Aktivierungsfähigkeit "Vorstellung (Angriff)" durch "(Konzentration, Offensiv)" und in der zweiten Aktivierungsfähigkeit "Vorstellung (Offensiv)" durch "(Konzentration, Offensiv)".
 - **Seite 13: Vorrückend**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)".
+- **Seite 14: Drachenschildkrötenplattenpanzer**  
+  Ersetze "Aus organischem Material gefertigt ist sie eine der wenigen schweren Rüstungen, die von Druiden getragen werden können." durch "Für jene, die mit ihnen zu arbeiten verstehen, sind die dichten organischen Platten am Körper der Drachenschildkröte ebenso wertvoll wie ihr Hort aus Gold."  
+  Ersetze außerdem "Interagieren" durch "(Handhaben)".
 - **Seite 14: Energetisches Geflecht**  
   Ersetze "+2 Geflechtrüstung des Starken Widerstandes" durch "+2 Verstärkte Geflechtrüstung des Starken Widerstandes"
 - **Seite 14: Festung der Erbin**  
@@ -36,6 +39,8 @@
   Ersetze "Winterwolf" durch "Hexenwarg" und "die gefrierende Kälte der Odemwaffe" durch "die gefrierende Kälte des Winterodems".
 - **Seite 22: Mechanischer Schild**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Sternenfallschild**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 23: Türschild**  
   Ersetze "Interagieren" durch "(Handhaben)" und "(Befehlswort)" durch "(Konzentration)".  
   Ersetze außerdem bei der Stufe 20 Variante "Mächtiger" durch "Starker".
@@ -227,6 +232,8 @@
 - **Seite 75: Fulu des Anathemas**  
   Ersetze "Aasimaren" durch "celestisch berührten Nephilim".  
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
+- **Seite 77: Libellenfulu**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 78: Bolamunition**
   Ersetze "Befehl" durch "(Konzentraion)".
 - **Seite 78: Dimensionsmunition**  
@@ -244,12 +251,19 @@
   Ersetze bei der Aktivierung Interagieren durch (Handhaben).
 - **Seite 83: Untote zerstörendes Öl**  
   Ersetze in der Starken Variante "Dieses Öl wirkt wie ein Untote zerstörendes Öl" durch "Dieses Öl wirkt wie eine Stark Untote zerstörende Rune"
-- **Seite 43: Verderbenbringendes Öl**  
+- **Seite 83: Verderbenbringendes Öl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 83: Sonderbares Waffenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 85: Fesselnde Partitur**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 85: Lampenfiebersendschreiben**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Drachenklauenwappenschild**  
+  Ersetze Aktivierung, Auslöser und Anforderung durch:  
+  **Aktivierung** \[Freie Aktion\] (Konzentration)  
+  **Anforderung** Du hast das mit dem Talisman angebrachte Schild erhoben.  
+  **Auslöser** Du würdest Schaden von der Art nehmen, die der Drachenart des Talismans entspricht
 - **Seite 86: Blendende Brosche**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)" und im Auslöser "Du legst mit Heimlichkeit eine Initiative ab" durch "Du würfelst Heimlichkeit als Initiative".
 - **Seite 86: Betörendes Ornament**  
@@ -303,6 +317,8 @@
 - **Seite 102: Blutlinienrobe**  
   Ersetze in den Aktivierungsfähigkeiten "Befehl" und "Vorstellung" jeweils durch "(Konzentration)".  
   Ersetze außerdem "Du hast einen Vorteil durch einen Blutmagieeffekt" durch "Du hast einen Vorteil durch einen Blutmagieeffekt oder hattest ihn früher in diesem Zug".
+- **Seite 102: Drachenrunenarmreif**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
   Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
@@ -470,6 +486,8 @@
   Ersetze "erlangst du einen Situationsbonus von +2" durch "erlangst du einen Situationsbonus von +1"
 - **Seite 127: Rückenwind**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Standarte des urzeitlichen Heulens**  
+  Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 128: Violine der Wellen**  
   Ergänze am Ende der allgemeinen Beschreibung den Satz "Die Violine wurde so geschaffen, dass sie jedem, selbst wenn man nur ein wenig herumklimpert, eine spezifische Melodie ins Gedächtnis ruft. Diese klingt nach ruhigen Wassern und Geborgenheit, aber auch nach wilden Gelagen und Streichen die man Schiffskameraden spielt."
 - **Seite 129: Würfel des Rückrufs**  
@@ -499,6 +517,9 @@
   Entferne in der Starken Variante die Aktivierungsfähigkeit zum Illusionären Schatz
 - **Seite 137: Blutzahn**  
   Ersetze bei der Stufe 13 Variante in der zweiten Aktivierungsfähigkeit "Vampirischer Blutdurst" durch "Vampirische Blutlust"
+- **Seite 137: Enigmaspiegel**  
+  Ersetze "Dieser Verbündete erlangt durch Spiegelbilder ein einzelnes Illusionsbild. Das Bild besteht bis zum Ende deiner nächsten Runde, wenn es nicht vorher zerstört wird." durch "Dieser Verbündete ist bis zum Ende deines nächsten Zuges Verborgen, als würde man ihn in einem nebligen Spiegel sehen."  
+  Ersetze außerdem in der Aktivierung der Normalen Variante "Spiegelbilder" durch "Verschwimmen".
 - **Seite 137: Jyotifeder**  
   Ersetze "da die zurückgezogen lebenden Externaren Besucher der Materiellen Ebene meiden, aber ihre Verbindung zu positiver Energie verlieh den Zauberherzen ihren Namen" durch "da die zurückgezogen lebenden Externaren Besucher des Universums meiden, aber ihre Verbindung zu Lebensenergie verlieh den Zauberherzen ihren Namen"  
   Ersetze außerdem "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und negative Energie." durch "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und Leereneffekte."
@@ -636,6 +657,10 @@
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 181: Umhang der Himmelsreisenden**  
+  Ersetze bei der ersten Aktivierung "Vorstellung" durch "(Konzentration, Glück)"  
+  Ersetze bei der zweiten Aktivierung "Befehl, Handhaben" durch "(Handhaben, Konzentration)"  
+  Ersetze bei der dritten Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 183: Erster Frost**  
   Ersetze den Beschreibungstext durch:  
   "Die Eiskalte Scherbe in deinem Herzen mag deine Fähigkeit auslaugen, zu fühlen und Emotionen zu verspüren, lässt dich aber auch Kälte erzeugen und manipulieren. Du erlernst, arkane spontane Zauber zu wirken und erlangst ein Zauberrepertoire mit den Zaubertricks Erfrierung und Frosthauch. Du erhältst den Kompetenzgrad Geübt in Zauberangriffswürfen und Zauber-SGs. Dein magisches Schlüsselattribut ist Charisma."
@@ -646,6 +671,14 @@
   Ersetze im Beschreibungstext "Starker Grüner Zauberstecken" durch "Starker Zauberstecken der Natur".
 - **Seite 186: Bleichenschützer**  
   Ersetze in beiden Aktivierungsfähigkeiten die Kategorien "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
+- **Seite 186: Dämmerblumenperlen**  
+  Ersetze bei der Sprache "Celestisch" durch "(Empyrisch)"  
+  Ersetze den Beschreibungstext zwischen den Werten und der Aktivierungsfähigkeit durch:  
+  Sind Gebetsperlen längere Zeit den spirituellen Energien heiliger Stätten der Sarenrae ausgesetzt, könnten sie Intelligenz erlangen und zu Dämmerblumenperlen werden. Andere solche Gegenstände enthalten die Seelen von Sarenraepriestern, welche ihr Werk sogar über den Tod hinaus verrichten. Dämmerblumenperlen funktionieren als Starkes Strahlendes Symbol. Sie stellen sich auf keine anderen Gottheiten ein, lassen sich aber von allen göttlichen Zauberwirkern benutzen, die nicht Unheilig sind - sie bemühen sich allerdings, ihren Nutzern moralisch fragwürdige Taten auszureden. Dämmerblumenperlen besitzen die folgenden zusätzlichen Aktivierungen:  
+  Ergänze zudem folgende zusätzliche Aktivierung:  
+  **Aktivierung** Wirke einen Zauber  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Die Gebetsperlen wirken Leuchtende Lebenskraft auf Grad 5.
 - **Seite 187: Halsreif des Haushofmeisters**  
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
 - **Seite 188: Ringerarmbänder**  
@@ -664,6 +697,14 @@
   Phase 4 Wie Phase 1, aber du bist zusätzlich Ausgelaugt 2, Kränkelnd 2 und Benommen 2.
 - **Seite 191: Petzende Kristallkugel**  
   Ersetze den Namen der Variante "Klarer Quarz" durch "Reiner Quarz"
+- **Seite 192: Soutane der Verderbnis**  
+  Entferne bei der Wahrnehmung ", ständiges Gesinnung entdecken"  
+  Ersetze bei den Sprachen "Celestisch" durch "Empyrisch"  
+  Ersetze den Beschreibungstext zwischen den Werten und der Aktivierungsfähigkeit durch:  
+  Angehörige wohlwollender Religionen fürchten und verabscheuen Soutanen der Verderbnis, von denen jede einer Unheiligen Gottheit geweiht ist. Wählt das Kleidungsstück ein Ziel, z.B. weil es einen Anhänger nicht Unheiligen Gottheit spürt, verändert es sein Aussehen, um die Ikonographie der fraglichen Gottheit darzustellen und als entsprechendes Gewand der Frömmigkeit zu erscheinen. Einmal angelegt versucht die Soutane sodann, ihren Träger subtil zur Verehrung ihrer Gottheit zu verleiten. Sollte der Träger dem nachgeben, nimmt die Soutane nach und nach wieder ihr wahres Aussehen an und ersetzt die falsche Ikonographie, während der Träger konvertiert.  
+  Eine Soutane der Verderbnis funktioniert für den von ihr gewählten Träger als ein Gewand der Frömmigkeit. Sowie du Resonanz zu der Soutane aufbaust, verschmilzt sie mit dir. Solange du einer anderen Gottheit die Treue hältst, glaubst du, sie verleihe dir einen Gegenstandsbonus von +2 auf Würfe für Religionskunde und von +1 auf Würfe für die Göttliche Fertigkeit der Gottheit, von der du glaubst, dass die Soutane ihr geweiht sei. Dies stimmt aber nicht. Der SL passt deine fraglichen Würfe insgeheim an, so dass du bei religiösen Aufgaben öfter versagst. Falls du über andere Gegenstandsboni für die betroffenen Fertigkeiten verfügst, welche die genannten Boni nicht übersteigen, hat die Soutane stets Vorrang und hebt diese Boni auf. Solltest du zu einem Anhänger der Unheiligen Gottheit konvertieren, der die Soutane tatsächlich geweiht ist, funktionieren auch ihre Boni für dich normal.  
+Solltest du einen Zauber mit der Kategorie Heilig wirken, kann die Soutane dich zu einem Willenswurf gegen SG 28 zwingen. Bei einem Fehlschlag kannst du den Zauber nicht wirken und erhältst 1 Minute lang den Zustand Benommen 1 (bzw. Benommen 2 im Fall eines Kritischen Fehlschlages). Die Soutane nutzt diese Fähigkeit, um dich davon zu überzeugen, dass deine Gottheit dich verlassen hat.  
+  Ersetze in der Aktivierungsfähigkeit "Vorstellung" durch "(Konzentration)"
 - **Seite 193: Verschmähte Laute**  
   Ersetze "erhältst du den Zustand Benommen" durch "erhältst du den Zustand Benommen 1"
 - **Seite 206: Alchemistische Permanentgegenstände der 1. Stufe**  
