@@ -249,6 +249,8 @@
 - **Seite 75: Fulu des Anathemas**  
   Ersetze "Aasimaren" durch "celestisch berührten Nephilim".  
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
+- **Seite 75: Fulu des Entkommens**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 77: Libellenfulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 78: Bolamunition**
@@ -272,6 +274,8 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 83: Sonderbares Waffenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 85: Explosives Sendschreiben**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 85: Fesselnde Partitur**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 85: Lampenfiebersendschreiben**  
@@ -290,6 +294,8 @@
   Ersetze außerdem "montierten Drachenschuppe eines chromatischen oder metallischen Drachens" durch "montierten Drachenschuppe eines Drachens".
 - **Seite 86: Drachenzahntrophäe**  
   Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 87: Einfangende Scheibe**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 87: Erinnerungsverändernder Glücksbringer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)"
 - **Seite 87: Holzmünze**  
@@ -300,6 +306,8 @@
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 88: Notfallauge**  
   Ersetze "Befehl" durch "(Konzentration)".
+- **Seite 88: Scheintodphiole**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 89: Sternenkette**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 90: Ertränkende Elfenbeinschnitzerei**  
@@ -339,6 +347,8 @@
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 98: Euphoriering**  
+  Ersetze "erzeugt die Verzauberung eine glückselige Erfahrung" durch "erzeugt der Zauber eine glückselige Erfahrung"
 - **Seite 102: Armschienen der Andacht**  
   Ersetze den Beschreibungstext durch:  
   Streiter schmücken diese Armschienen mit dem Symbol ihrer Gottheit oder dem Text oder den Geboten, denen sie folgen. Wenn sie an deinen Unterarmen befestigt sind, fließen beruhigender Fokus und Frömmigkeit durch sie in dich. Jedes Mal, wenn du einen Fokuspunkt verbrauchst, um ein Stoßgebet zu wirken, erlangt dein Segnung des Gläubigen bis zum Ende deiner nächsten Runde einen Vorteil, der von seiner Variante abhängt.  
@@ -416,6 +426,10 @@
   **Häufigkeit** Einmal pro Tag  
   **Voraussetzungen** Du kannst Vielseitige Phiolen herstellen  
   **Effekt** Du ziehst eine Vielseitige Phiole aus dem zweiten Fach des Ranzens. Sie hat die gleichen Fähigkeiten wie die Phiolen, die du während deiner täglichen Vorbereitungen erschaffst und ist nicht begrenzt wie beispielsweise die durch Schnelle Alchemie erschaffenen.
+- **Seite 111: Tasche der Alltäglichen Bedürfnisse**  
+  Ersetze "(Interagieren)" durch "(Handhaben)"
+- **Seite 112: Ring der Äthersicht**  
+  Ersetze "der Materiellen Ebene" durch "dem Universum"
 - **Seite 112: Totenschutzanhänger**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 112: Waffenreif**  
@@ -687,6 +701,11 @@
   Ersetze in der Normalen Variante die Grad 1 Zauber durch "Kraftgeschoss, Mystische Rüstung, Zielsicherer Angriff".  
   Ersetze in der Starken Variante die Grad 2 Zauber durch "Falsche Lebenskraft, Geräuschexplosion, Bewaffnung des Glaubens".  
   Ersetze in der Mächtigen Variante die Grad 4 Zauber durch "Bannsphäre, Die Schildkröte und der Hase" und die Grad 5 Zauber durch "Bannsphäre, Synaptischer Puls, Zeit beschleunigen"
+- **Seite 155: Laute des Musikanten**  
+  Ersetze den Beschreibungstext zwischen den anfänglichen Werten und der Aktivierung durch:  
+  Diese schimmernde Laute besitzt einen polierten Korpus, und ihre Bünde sind mit Perlmutt eingelegt. Die Verzierungen auf der Laute verändern sich, um genau jene Ornamente oder Schnitzereien zu zeigen, die dir am besten gefallen, und passen sich weiter an, um die Geschichte des Liedes zu untermalen, das du gerade spielst. Mit ihrer Mischung aus fesselnden Illusionen und mentalen Kniffen ist sie bei vielen fahrenden Spielleuten beliebt. Während du die Laute spielst, erhältst du einen Gegenstandsbonus von +1 auf Würfe für Diplomatie und Darbietung.  
+  Ersetze außerdem die Grad 2 Zauber durch "Besänftigen, Illusionärer Schatz"  
+  Ersetze außerdem die Grad 4 Zauber durch "Ohrwurm, Süße Worte"
 - **Seite 155: Mandoline des Tricksters**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze bei den Grad 2 Zaubern "Spiegelbilder" durch "Verschwimmen"  
