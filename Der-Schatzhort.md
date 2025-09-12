@@ -1,5 +1,7 @@
 - **Seite 11: Zerschlagender Plan**  
   Der Gegenstand heißt korrekt "Zerschlagener Plan"
+- **Seite 12: Energieanpassend**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 12: Löschend**  
   Ersetze bei der Stufe 18 Variante "Wahrhaft" durch "Wahr"
 - **Seite 13: Stacheln ausbildend**  
@@ -10,7 +12,8 @@
   Ersetze "Aus organischem Material gefertigt ist sie eine der wenigen schweren Rüstungen, die von Druiden getragen werden können." durch "Für jene, die mit ihnen zu arbeiten verstehen, sind die dichten organischen Platten am Körper der Drachenschildkröte ebenso wertvoll wie ihr Hort aus Gold."  
   Ersetze außerdem "Interagieren" durch "(Handhaben)".
 - **Seite 14: Energetisches Geflecht**  
-  Ersetze "+2 Geflechtrüstung des Starken Widerstandes" durch "+2 Verstärkte Geflechtrüstung des Starken Widerstandes"
+  Ersetze "+2 Geflechtrüstung des Starken Widerstandes" durch "+2 Verstärkte Geflechtrüstung des Starken Widerstandes"  
+  Ersetze außerdem "Vorstellung (Kraft)" durch "(Konzentration, Kraft)"
 - **Seite 14: Festung der Erbin**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)".
 - **Seite 14: Klingenbrünne**  
@@ -54,6 +57,8 @@
   Ersetze "Der Bogenstab ist ein Kolderstab" durch "Der Bogenstab ist ein Peitschenstab"
 - **Seite 32: Auftragend**  
   Ersetze "Befehlswort" durch "(Konzentration)".
+- **Seite 33: Erdbindend**  
+  Ersetze "Befehlswort" durch "(Konzentration)"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 - **Seite 34: Windenbola**  
@@ -87,6 +92,8 @@
 - **Seite 36: Dezullonfontäne**  
   Ersetze "Befehlswort" durch "(Konzentration)".  
   Ersetze in den Herstellungsvoraussetzungen "(MHB, S. 51)" durch "(Kernregeln: Monster S. 66)"
+- **Seite 36: Drachenschuppenstecken**  
+  Ersetze den Namen des Gesgenstands durch Drachenschuppenstab (im Namen und im Beschreibungstext)
 - **Seite 42: Elementare Munition**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Heilende Munition**  
@@ -107,6 +114,8 @@
   Ersetze in der Starken Variante "3 Punkte Giftflächenschaden" durch "4 Punkte Giftflächenschaden"
 - **Seite 47: Charcuterie des Diplomaten**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
+- **Seite 47: Eischaumbrause**
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Goldnudeln**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 48: Hexenfinger**  
@@ -179,7 +188,7 @@
   Ersetze "um die Inhaltsstoffe einer Bombe" durch "um die Inhaltsstoffe einer Aufgeladenen Alchemistischen Bombe".
 - **Seite 63: Halsband der Veränderlichen Spinne**  
   Ersetze den gesamten Beschreibungstext inkl. der Zeile zur Aktivierung durch:  
-  Dieses einschüchternde Halsband beinhaltet zwei zentrale Röhren und endet in zwei gleichen Metallspitzen, die wie Spinnenzähne geformt sind. Das Halsband kann mit einem alchemistischen Mutagen geladen werden, was eine Aktion der Kategorie Handhaben erfordert.  
+  Dieses einschüchternde Halsband beinhaltet zwei zentrale Röhren und endet in zwei gleichen Metallspitzen, die wie Spinnenzähne geformt sind. Das Halsband kann mit einem alchemistischen Mutagen geladen werden, was eine Interagieren-Aktion erfordert.  
   **Aktivierung** \[Freie Aktion\] (Handhaben)  
   **Auslöser** Du würfelst Initiative  
   **Anforderungen** Das Halsband ist mit einem Mutagen geladen  
@@ -195,7 +204,13 @@
   **Effekt** Die Bombe bewegt eine Vielzahl kleiner Platten und Scharniere, um eine weite Vielfalt von Schutz zu bieten. Sie bietet dir Resistenz gegen Elektrizitäts-, Feuer-, Hieb-, Kälte- und Stichschaden in Höhe des Schadens der geladenen Magnetitbombe. Dieser Effekt hält 20 Minuten lang an, aber jedes Mal, wenn du mit einem Angriff getroffen wirst, der einen der Schadenstypen verursacht, verringert sich die verbleibende Wirkungsdauer um 1 Minute. Wenn sie einmal Aktiviert wurde, kann die Rüstung nicht deaktiviert werden. Die Aktivierung verbraucht die Magnetitbombe und die Rüstung kann nicht erneut aktiviert werden, bis eine neue Bombe installiert wurde.
 - **Seite 64: Lebendes Blattgewebe**  
   Ersetze "gegen deine Ergreifen-, Entwaffnen- und Fortstoßen-Versuche" durch "gegen deine Entwaffnen-, Fortstoßen- und Zu-Fall-Bringen-Versuche"
-- **S. 65: Waffenbombenhalterung**  
+- **Seite 64: Schreckenshelm**  
+  Ersetze den kompletten Text ab inklusive der Zeile mit der Aktivierung durch:  
+  Die Gesichtsplatte eines Schreckenshelms zeigt eine wilde Grimasse, die Furchteffekte verstärkt. Im Inneren ist ein Speicher versteckt, der eine einzige Angstgasampulle halten kann, die 3 Interagieren‑Aktionen erfordert, um installiert zu werden.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Eine Angstampulle ist im Helm installiert.  
+  **Effekt** Die Angstgasampulle wird atomisiert, was einen Furcht verursachenden Nebel erschafft, der 3 Runden lang um dein Gesicht herum hängt. Der Nebel verleiht einen Gegenstandsbonus auf Fertigkeitswürfe zum Einschüchtern in Höhe des Gegenstandsbonus der Angstgasampulle. Der Nebel verursacht außerdem Mentalen Schaden in Höhe des Flächenschadens der Angstgasampulle an allen Kreaturen innerhalb einer 1,50 m‑Ausstrahlung, dich ausgeschlossen. Der Effekt verbraucht die Angstgasampulle und der Helm kann nicht mehr aktiviert werden, bis eine neue installiert wurde.
+- **Seite 65: Waffenbombenhalterung**  
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
@@ -214,6 +229,8 @@
   Ersetze "endet das Gift und das Opfer ist 2W6 Minuten lang Paralysiert" durch "endet das Gift und das Opfer ist 2W6 Minuten lang Gelähmt"
 - **Seite 69: Lungengift**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
+- **Seite 49: Mystisches Aufflammen**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Narrenkönig**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Sorglose Freude**  
@@ -268,6 +285,11 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)" und im Auslöser "Du legst mit Heimlichkeit eine Initiative ab" durch "Du würfelst Heimlichkeit als Initiative".
 - **Seite 86: Betörendes Ornament**  
   Ersetze "Vorstellung, Interagieren" durch "(Handhaben, Konzentration)".
+- **Seite 86: Drachenschuppenkamee**  
+  Ersetze "Vorstellung" durch "(Konzentration)".  
+  Ersetze außerdem "montierten Drachenschuppe eines chromatischen oder metallischen Drachens" durch "montierten Drachenschuppe eines Drachens".
+- **Seite 86: Drachenzahntrophäe**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 87: Erinnerungsverändernder Glücksbringer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)"
 - **Seite 87: Holzmünze**  
@@ -276,6 +298,8 @@
   Ersetze bei der Stufe 12 Variante "Gewöhnlicher Knurrender Dachs" durch "Durchschnittlicher Knurrender Dachs"
 - **Seite 88: Kupferheller**  
   Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 88: Notfallauge**  
+  Ersetze "Befehl" durch "(Konzentration)".
 - **Seite 89: Sternenkette**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 90: Ertränkende Elfenbeinschnitzerei**  
@@ -284,6 +308,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 90: Handelsinstrument**  
   Ersetze in der Aktivierungsfähigkeit die Kategorien "(Vorstellung, Interaktion)" durch "(Handhaben, Konzentration)" und im Beschreibungstext "Wird das Instrument aktiviert, wird der Zauber Bindender Ruf gewirkt" durch "Wird das Instrument aktiviert, wird der Zauber Bindender Kreis gewirkt".
+- **Seite 90: Kraftleckerli**  
+  Ersetze "Interaktion" durch "(Handhaben)"
 - **Seite 91: Sturzflutzauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff".
 - **Seite 92: Verwirrender Zauberschuss**  
@@ -298,8 +324,17 @@
   Ersetze zudem "Du kannst Odemwaffe anschließend für 1W4 Runden nicht erneut einsetzen." durch "Du kannst den magischen Rülpser anschließend für 1W4 Runden nicht erneut einsetzen."
 - **Seite 95: Eidetischer Trank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 95: Elysischer Tau**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze außerdem "Bist du böse und trinkst diesen Trank" durch "Bist du Unheilig und trinkst diesen Trank"
+- **Seite 95: Empathischer Sirup**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze außerdem "Eine Kreatur, die ihren Rettungswurf gegen Gefühle besänftigen nicht geschafft hat" durch "Eine Kreatur, die ihren Rettungswurf gegen Besänftigen nicht geschafft hat"
 - **Seite 95: Klontrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 95: Mystischer Erkenntnistrank**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze außerdem "die Effekte des Zaubers Wahrer Blick, aber du verwendest deinen Wahrnehmungsmodifikator und deine Stufe für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und der Stufe des Zaubers" durch "die Effekte des Zaubers Wahre Sicht, aber du verwendest deinen Wahrnehmungsmodifikator und deine halbe Stufe (aufgerundet) für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und des Grads des Zaubers"
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 97: Tentakeltrank**  
@@ -318,6 +353,8 @@
   Ersetze in den Aktivierungsfähigkeiten "Befehl" und "Vorstellung" jeweils durch "(Konzentration)".  
   Ersetze außerdem "Du hast einen Vorteil durch einen Blutmagieeffekt" durch "Du hast einen Vorteil durch einen Blutmagieeffekt oder hattest ihn früher in diesem Zug".
 - **Seite 102: Drachenrunenarmreif**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 102: Eidolonumhang**
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
@@ -450,6 +487,9 @@
   Ersetze außerdem "Wenn du als nächste Aktion einen Verzauberungszauber" durch "Wenn du als nächste Aktion einen Mentalen Zauber"
 - **Seite 120: Korrodierende Gravuren**  
   Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 120: Rezeptbuch des Draxies**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze außerdem überall im Beschreibungstext "Glitzerstaub" durch "Enthüllendes Licht".
 - **Seite 121: Skizzenbuch des Architekten**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 123: Bluthundgeruchsstimulatoren**  
@@ -459,6 +499,8 @@
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 123: Einfacher Gefährtenrollstuhl**  
   Ersetze "Ein leichter Tierharnisch um den Oberkörper ist über Streben mit einer Reihe Räder verbunden, die die Bewegung eines Tiergefährten unterstützen." durch "Dieses Geschirr wird um den Rumpf eines Tiergefährten gelegt und ist über Streben mit mehreren Rädern verbunden, um die Bewegung des Gefährten zu unterstützen.".
+- **Seite 123: Empathieanhänger**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 124: Äthergliedmaße**  
   Ersetze den kompletten Text durch:  
   Diese Armprothese ist das Produkt außerweltlicher Magie. Eine Äthergliedmaße ist Körperlos, solange man keinen Gegenstand in der Hand hält oder am Arm trägt.  
@@ -563,6 +605,12 @@
 - **Seite 148: Bestienstecken**  
   Ersetze "+1 Stecken des Schadens" durch "+1 Kampfstab des Schadens".  
   Ersetze außerdem in den Grad 1 Zaubern "Magische Fänge" durch "Runenleib" und in den Grad 6 Zaubern "Böswillige Verwandlung" durch "Verfluchte Verwandlung".
+- **Seite 149: Drachenschuppenstecken**  
+  Entferne bei den Zaubertricks "Instrument herbeizaubern"  
+  Ersetze bei den Grad 1 Zaubern "Brennende Hände" durch "Feueratem"  
+  Ersetze bei den Grad 2 Zaubern "Säurepfeil" durch "Säuregriff"  
+  Ersetze bei den Grad 5 Zaubern "Kältekegel" durch "Heulender Schneesturm"  
+  Ersetze bei den Grad 7 Zaubern "Beschwörung eines Drachen" durch "Drachengestalt"
 - **Seite 149: Chronomantiestecken**  
   Ersetze "+2 Schneller Stecken des Schadens" durch "+2 Schneller Kampfstab des Starken Schadens"
 - **Seite 149: Celestischer Zauberstecken**  
@@ -685,6 +733,8 @@
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
 - **Seite 190: Erdrückende Windungen**  
   Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
+- **Seite 190: Kodex des Kopflosen**  
+  Ersetze fast am Ende des Beschreibungstextes "Dies ist eine böse Handlung." durch "Dies ist eine Unheilige Handlung und Anathema für viele Gottheiten."
 - **Seite 191: Laubenfrucht**  
   Ersetze "Handhaben" durch "(Handhaben)".  
   Ersetze zudem den gesamten zweiten Absatz (alles ab "Eine Laubenfrucht verdammt ein von ihr kostendes Nichtfeenwesen dazu,") durch folgenden neuen Text:  
@@ -707,5 +757,7 @@ Solltest du einen Zauber mit der Kategorie Heilig wirken, kann die Soutane dich 
   Ersetze in der Aktivierungsfähigkeit "Vorstellung" durch "(Konzentration)"
 - **Seite 193: Verschmähte Laute**  
   Ersetze "erhältst du den Zustand Benommen" durch "erhältst du den Zustand Benommen 1"
+- **Seite 205: Saat des Ältesten**  
+  Ersetze "Handhaben" durch "(Handhaben)"
 - **Seite 206: Alchemistische Permanentgegenstände der 1. Stufe**  
   Ersetze "Waffenbombenhaltung" durch "Waffenbombenhalterung"
