@@ -94,6 +94,8 @@
   Ersetze in den Herstellungsvoraussetzungen "(MHB, S. 51)" durch "(Kernregeln: Monster S. 66)"
 - **Seite 36: Drachenschuppenstecken**  
   Ersetze den Namen des Gesgenstands durch Drachenschuppenstab (im Namen und im Beschreibungstext)
+- **Seite 38: Donnersprenger**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Elementare Munition**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Heilende Munition**  
@@ -116,6 +118,10 @@
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 47: Eischaumbrause**
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 47: Feuerfußpopcorn**  
+  Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 48: Galvanisches Kaubonbon**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 48: Goldnudeln**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 48: Hexenfinger**  
@@ -129,6 +135,8 @@
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
 - **Seite 49: Kooperationswaffeln**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 50 Spurenlesereintopf**  
+  Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 50: Stimmungsapfel**
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 51: Verständniskaffee**  
@@ -136,7 +144,9 @@
   Ersetze außerdem "Doppelter Kaffee Religion" durch "Doppelter Kaffee Religionskunde", "Haselnuss Natur" durch "Haselnuss Naturkunde" und "Kürbisgewürz Okkulte Kunde" durch "Kürbisgewürz Okkultismus"  
   Ersetze außerdem "Du erhältst außerdem einen Bonus auf" durch "Du erhältst außerdem einen Gegenstandsbonus auf"
 - **Seite 51: Wutcocktail**  
-  Ersetze bei der Stufe 4 Variante "Geringer" durch "Schwacher"
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"  
+  Ersetze bei der Stufe 4 Variante "Geringer" durch "Schwacher"  
+  Ersetze unter Trauernd "Du erhältst Resistenz 1 gegen Negativen Schaden, oder Resistenz 1 gegen Positiven Schaden, wenn du Heilung durch Negative Energie erhältst." durch "Du erhältst Resistenz 1 gegen Leerenschaden, oder Resistenz 1 gegen Lebensschaden, wenn du die Fähigkeit Leerenheilung besitzt."
 - **Seite 51: Zimtseher**  
   Ergänze zu Beginn des Beschreibungstextes folgende Aktivierung:  
   **Aktivierung** \[1 Aktion\] (Handhaben)  
@@ -146,18 +156,26 @@
 - **Seite 52: Farbenreiche Lackierung**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem in der Roten Variante "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel bei Schwerkraft umkehren." durch "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel in Gebieten mit umgekehrter Schwerkraft."
+- **Seite 54: Linderndes Pulver**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 54: Tarnfarbe**  
   Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark".  
   Ersetze außerdem "Interagieren" durch "(Handhaben)".
 - **Seite 54: Tierschutz**  
   Ersetze bei der Aktivierung von "1 Minute (Interagieren)" durch "\[1 Aktion\] (Handhaben)"
+- **Seite 55: Zahnradbindeöl**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 56: Abgefüllter Roch**  
   Ersetze Interagieren durch "(Handhaben)".  
   Ersetze außerdem "Der Roch Ergreift bis zu zwei Kreaturen, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Kreaturen müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht gegriffen werden will, muss der Roch einen Wurf zum Greifen ablegen" durch "Der Roch packt bis zu zwei Kreaturen, die dadurch Gegriffen werden, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Ziele müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht Gegriffen werden will, muss der Roch einen Wurf zum Ergreifen ablegen"
+- **Seite 56: Geistampulle**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 57: Oktopusflasche**  
   Ersetze "Kreaturen innerhalb der Wolke sind Unbemerkt" durch" Kreaturen innerhalb der Wolke sind Unentdeckt"
 - **Seite 57: Pferdegreif im Glas**  
   Ersetze "MHB, S. 196" durch "MHB2, S. 195"
+- **Seite 57: Tyrannusampulle**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 57: Wirbelwindphiole**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 57: Wurmphiole**  
@@ -169,6 +187,8 @@
 - **Seite 59: Chromatisches Quallenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 60: Infektionsmetabolisierer**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 60: Kräftigendes Tonikum**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 60: Massemutagen**  
   Ersetze "Interagieren" durch "(Handhaben)".
@@ -220,6 +240,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 68: Falsche Hoffnung**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Gifthahnenfuß**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 69: Knüppelkopfgift**  
@@ -245,6 +267,7 @@
 - **Seite 71: Verzerrungsgift**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 74: Fulu der Tausend Schmerzen**  
+  Ersetze in allen Varianten "Ki" durch "Qi".
   Ersetze "bei einem Fehlschlag oder Kritischen Fehlschlag des Rettungswurfs zudem 1W6 anhaltenden Kälteschaden" durch "bei einem Fehlschlag oder Kritischen Fehlschlag des Rettungswurfs zudem 2W6 Anhaltenden Kälteschaden"
 - **Seite 75: Fulu des Anathemas**  
   Ersetze "Aasimaren" durch "celestisch berührten Nephilim".  
@@ -257,8 +280,12 @@
   Ersetze "Befehl" durch "(Konzentraion)".
 - **Seite 78: Dimensionsmunition**  
   Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
+- **Seite 79: Garrottenmunition**  
+  Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 79: Geisterwaffenmunition**  
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 80: Schicksalsmunition**  
+  Ersetze "Befehl" durch "(Konzentraion)"
 - **Seite 80: Schwarze Tentakelmunition**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehl" durch "(Konzentration)".
 - **Seite 80: Zauberausdehnungsmunition**  
@@ -320,6 +347,8 @@
   Ersetze "Interaktion" durch "(Handhaben)"
 - **Seite 91: Sturzflutzauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff".
+- **Seite 92: Vertrautenhäppchen**  
+  Ersetze "Interaktion" durch "(Handhaben)"
 - **Seite 92: Verwirrender Zauberschuss**  
   Ersetze in der Aktivierungsfähigkeit "Angriff, Interaktion" durch "Angriff" .
 - **Seite 92: Wachsames Porträt**  
@@ -375,6 +404,8 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 104: Umhang der Begleitung**  
   Ersetze in den Aktivierungsfähigkeiten "Vorstellung" durch "(Konzentration)" und "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 105: Furchtlose Schärpe**  
+  Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 105: Glockenblumen-Werkzeuggürtel**  
   Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)" .
 - **Seite 105: Mechanischer Umhang**  
@@ -402,6 +433,8 @@
   Wie beim Heilsamen Wehrgehenk, aber es wirkt Gesunder Leib des 4. Grades auf dich.  
   **Variante** Steinernes; **Stufe** 11; **Preis** 1.400 GM  
   Das Wehrgehenk ist grau, wenn es aufgeladen ist, und wirkt Widerstandskraft des Berges auf dich.  
+- **Seite 105: Wurfwaffenbandelier**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 106: Helm des Cassisios**  
   Ersetze "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Böse Kreaturen und Effekte." durch "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Unheilige Kreaturen und Effekte."  
   Ersetze außerdem in der Aktivierung "Befehl, Interagieren" durch "(Handhaben, Heilig, Konzentration)".
@@ -419,6 +452,8 @@
 - **Seite 110: Spiegelbrille**  
   Ersetze in der Aktivierungsfähigkeit "Vorstellung" durch "Interagieren"  
   Ersetze außerdem "da sie durch die Reflektion den Zustand Desorientierung erhält" durch "da sie durch die Reflektion desorientiert wird"
+- **Seite 110: Tlil-Maske**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 111: Alchemistenrucksack**  
   Ersetze im Beschreibungstext "Nimmervollen Beutel (Variante II)" durch "Geräumigen Beutel (Variante II)"  
   Ersetze außerdem die Aktivierungsfähigkeit durch:  
@@ -436,9 +471,12 @@
   Ersetze "Der Armreif besitzt je einen Zauber für die Gruppen Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Seltene Fassungen des Waffenreifs enthalten Zauber für Feuerwaffen." durch "Der Armreif besitzt je einen Zauber für die Gruppen Armbrust, Axt, Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Ungewöhnliche und Seltene Fassungen des Waffenreifs können Zauber für Feuerwaffen enthalten oder erzeugen Ungewöhnliche Waffen."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien ""Befehl, Interagieren" durch "(Handhaben, Konzentration)" und "Diese verwandelt sich in eine Waffe deiner Wahl" durch "Diese verwandelt sich in eine Gewöhnliche Waffe deiner Wahl"  
   Ersetze in der Schwachen Variante "in eine +1 Waffe des Schadens" durch "in eine +1 Waffe"
+- **Seite 113: Donnerschlagschuhe**  
+  Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 113: Spurlos**  
   Ersetze bei der Stufe 10 Variante "Mächtig Spurlos" durch "Stark Spurlos"  
-  Ersetze außerdem bei der Aktivierungsfähigkeit "Befehl; Interagieren" durch "Befehl, Vorstellung"
+  Ersetze außerdem bei der Aktivierungsfähigkeit "Befehl; Interagieren" durch "(Konzentration)"  
+  Ersetze außerdem "Dieser Bonus lässt sich jedoch nicht mit dem Situationsbonus von Spurloses Gehen addieren." durch "Dieser Bonus lässt sich jedoch nicht mit dem Situationsbonus von Verwischte Spuren addieren."
 - **Seite 114: Amulett des Dritten Auges**  
   Ersetze "Wenn du Resonanz zu dem Amulett aufbaust, verbesserst du entweder deinen Weisheitswert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zu dem Amulett aufbaust, verbesserst du entweder deinen Weisheitsmodifikator um 1 oder auf +4 (höherer Wert)."  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)" sowie im Beschreibungstext "Wahrer Blick" durch "Wahre Sicht".
@@ -488,6 +526,8 @@
   Wenn du als nächste Aktion einen Zauber wirkst, den dein Vertrauter von einer Lektion gelernt hat (unabhängig ob Zaubertrick oder von einem Zauberplatz), bemerkt dein Schutzherr, dass du seine Macht sinnvoll einsetzt und verstärkt deinen Vertrauten mit einem Schub an Magie. Dein Vertrauter erhält einen deiner Zauber aufrecht.
 - **Seite 119: Buch der Stärkenden Reinigung**  
   Ersetze "Vorstellung (Heilung Nekromantie, positiv)" durch "(Heilung, Konzentration, Leben)"
+- **Seite 119: Buch des Funkelnden Eisregens**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 119: Illustrierter Foliant**  
   Entferne in der Aktivierungsfähigkeit "Häufigkeit Einmal am Tag"
 - **Seite 119: Fantastisches Zauberbuch der Illusionen**  
@@ -506,6 +546,8 @@
   Ersetze außerdem überall im Beschreibungstext "Glitzerstaub" durch "Enthüllendes Licht".
 - **Seite 121: Skizzenbuch des Architekten**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
+- **Seite 122: Falkenauge**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 123: Bluthundgeruchsstimulatoren**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 123: Echolotstock**  
@@ -524,6 +566,8 @@
   **Häufigkeit** Einmal am Tag  
   **Anforderungen** Du hältst einen nichtmagischen Gegenstand von leichter oder unerheblicher Last  
   **Effekt** Der Gegenstand erhält 1 Minute lang den Zustand Körperlos. Deine Äthergliedmaße kann den Gegenstand normal benutzen.
+- **Seite 125: Erschütterungssensoren**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 125: Grauenvolle Statuette**  
   Ersetze "sie erleidet den Zustand Verängstigt" durch "sie erleidet den Zustand Verängstigt 3"
 - **Seite 125: Stuhl der Erfindungen**  
@@ -555,11 +599,21 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Glück, Konzentration)"
 - **Seite 131: Bezaubernde Blüte**  
   Ersetze in der Variante Magnolie "einen Zustandsbonus von +2 auf Würfe für Diplomatie" durch "einen Zustandsbonus von +1 auf Würfe für Diplomatie"
+- **Seite 133: Glaubenstätowierung**  
+  Ersetze in den Voraussetzungen "Verehrer einer Gottheit, Gesinnung entspricht der Gesinnung der Gläubigen dieser Gottheit" durch "Verehrer einer Gottheit"  
+  Ersetze außerdem "Vorausgesetzt du bedeckst die Tätowierung nicht, musst du sie nicht einsetzen, um diesen Vorteil zu erlangen." durch "Vorausgesetzt du bedeckst die Tätowierung nicht, musst du sie nicht einsetzen, um diesen Vorteil zu erlangen. Wenn du die Tätowierung erhältst und keine Weihe besitzt kannst du dich dazu entscheiden, dich auf deine Gottheit zu Weihen."  
+  Entferne außerdem in der Aktivierung den Satz "Zudem hat die Tätowierung die Schule des Zaubers, den sie wirken kann, als Kategorie."
+- **Seite 133: Haifischzähne**  
+  Ersetze "Befehl" durch "(Konzentration)"
+- **Seite 133: Handwerkertätowierung**  
+  Ersetze "(Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"
 - **Seite 134: Mit Zähnen und Klauen**  
   Ersetze in der ersten Aktivierungsfähigkeit "Befehl (Formwandel)" durch "(Formwandel, Konzentration)" und in der zweiten Aktivierungsfähigkeit "Befehl, Vorstellung (Gestaltwandel)" durch "(Gestaltwandel, Konzentration)".
 - **Seite 134: Säuferflasche**  
   Ersetze "Befehl" durch "(Konzentration)".  
   Ersetze außerdem "Stattdessen erhältst du das Leiden Alkohol (Spielleiterhandbuch, S. 120) im Stadium 2. Der SG dieses magischen Alkohols entspricht dem SG des auslösenden Rettungswurfes auf Gift bzw. SG 20 für dauerhaften Giftschaden." durch "Stattdessen wirst du leicht betrunken. Du erhältst für 10 Minuten den Zustand Auf dem Falschen Fuß und einen Gegenstandsbonus von +1 auf Rettungswürfe gegen Furcht."
+- **Seite 135: Unbrechbares Herz**  
+  Ersetze "Eine Tätowierung Unbrechbares Herz kann man nur am Ende eines erfolgreichen Rituals Herzensbund (Zusatzregeln, S. 242)" durch "Eine Tätowierung Unbrechbares Herz kann man nur am Ende eines erfolgreichen Rituals Herzensbund (Kernregeln Spieler 2, S. 267)"
 - **Seite 135: Wildwaldtinte**  
   Ergänze die Reaktion um die Kategorie "(Konzentration)" und ersetze "auf dich," durch "um dich in eine Pflanze zu verwandeln,"
 - **Seite 136: Behütende Statuette**  
@@ -695,6 +749,12 @@
   Ersetze außerdem in den Grad 3 Zaubern der Starken Variante "Quälende Verzweiflung" durch "Schuld zuweisen".  
   Entferne außerdem in den Grad 4 Zaubern der Mächtigen Variante den Zauber "Macht des Wassers"  
   Ergänze bei der Mächtigen Version "Der Gegenstandsbonus auf Würfe für Darbietung beträgt +2"
+- **Seite 154: Fiedel des Maestros**  
+  Ersetze in den Zaubertricks "Geisterhaftes Geräusch" durch "Hirngespinst"  
+  Ersetze die Grad 2 Zauber durch "Besänftigen, Enthüllendes Licht"  
+  Ersetze die Grad 4 Zauber durch "Süße Worte"  
+  Ersetze in den Grad 6 Zaubern "Gefühle besänftigen" duch "Besänftigen"  
+  Ersetze in den Grad 7 Zaubern "Regenbogenspiel" durch "Schreckensmaske"
 - **Seite 154: Flöte des Sehers**  
   Ersetze in den Grad 3 Zaubern der Starken Variante "Schnelles Geleit" durch "Schnelle Erinnerung"
 - **Seite 155: Kriegstrommeln**  
@@ -750,6 +810,12 @@
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
+- **Seite 188: Toshigamiblüte**  
+  Ersetze in der ersten Aktivierung "Befehl, Handhaben" durch "(Handhaben, Konzentration)" und "Baumpfad" durch "Naturpfad"  
+  Ersetze in der zweiten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)"
+  Ersetze in der dritten Aktivierung "Befehl" durch "(Konzentration)" und "und zusätzliche 1W6 Punkte Negativen Energieschaden bei lebenden, bzw. 1W6 Punkte Positiven Energieschaden bei untoten Kreaturen" durch "und zusätzliche 1W6 Punkte Leerenschaden bei lebenden, bzw. 1W6 Punkte Lebensschaden bei untoten Kreaturen"
+- **Seite 189: Brille der Taktlosigkeit**  
+  Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 190: Erdrückende Windungen**  
   Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
 - **Seite 190: Kodex des Kopflosen**  
