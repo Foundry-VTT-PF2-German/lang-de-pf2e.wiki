@@ -59,6 +59,9 @@
   Ersetze "Befehlswort" durch "(Konzentration)".
 - **Seite 33: Erdbindend**  
   Ersetze "Befehlswort" durch "(Konzentration)"
+- **Seite 33: Nachschlagend**  
+  Ersetze "Befehlswort, Vorstellung (Hervorrufung, Kraft)" durch "(Konzentration, Kraft)"  
+  Ersetze außerdem "Die Waffe wirkt Waffe des Glaubens" durch "Die Waffe wirkt Bewaffnung des Glaubens" und "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Waffe des Glaubens" durch "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Bewaffnung des Glaubens"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 - **Seite 34: Windenbola**  
@@ -327,6 +330,9 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)"
 - **Seite 87: Holzmünze**  
   Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)".
+- **Seite 87: Hungriges Maul**  
+  Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"  
+  Ersetze außerdem "vom Zauber Seelenfalle" durch "vom Zauber Seele einfangen"
 - **Seite 88: Knurrender Dachs**  
   Ersetze bei der Stufe 12 Variante "Gewöhnlicher Knurrender Dachs" durch "Durchschnittlicher Knurrender Dachs"
 - **Seite 88: Kupferheller**  
@@ -374,6 +380,8 @@
   Ersetze außerdem "die Effekte des Zaubers Wahrer Blick, aber du verwendest deinen Wahrnehmungsmodifikator und deine Stufe für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und der Stufe des Zaubers" durch "die Effekte des Zaubers Wahre Sicht, aber du verwendest deinen Wahrnehmungsmodifikator und deine halbe Stufe (aufgerundet) für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und des Grads des Zaubers"
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
+- **Seite 96: Schwebetrank**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 98: Euphoriering**  
@@ -577,6 +585,8 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 126: Geisterlaterne**  
   Ersetze "die Effekte der Eigenschaftsrune _Geisterhafte Berührung_" durch "die Effekte der Eigenschaftsrune "_Geister berührend_"
+- **Seite 126: Grauenvolle Statuette**  
+  Ersetze in den Aktivierungen "Befehl, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 126: Fernrohr der Teleportation**  
   Ersetze "Dieses gute, faltbare Fernglas" durch "Dieses faltbare, Edle Fernglas".  
   Ersetze außerdem "(Interagieren, Vorstellung)" durch "".
@@ -784,6 +794,8 @@
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 180: Siegelring des Entschwindens**  
+  Ersetze "Trägst du den Ring, unterliegst du Gedankenleere" durch "Trägst du den Ring, unterliegst du Verborgener Verstand"
 - **Seite 181: Umhang der Himmelsreisenden**  
   Ersetze bei der ersten Aktivierung "Vorstellung" durch "(Konzentration, Glück)"  
   Ersetze bei der zweiten Aktivierung "Befehl, Handhaben" durch "(Handhaben, Konzentration)"  
@@ -810,6 +822,9 @@
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
+- **Seite 188: Rüstung der Feenkönigin**  
+  Ersetze bei den Sprachen "Celestisch" durch "Empyrisch"  
+  Ersetze außerdem in der Aktivierung "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 188: Toshigamiblüte**  
   Ersetze in der ersten Aktivierung "Befehl, Handhaben" durch "(Handhaben, Konzentration)" und "Baumpfad" durch "Naturpfad"  
   Ersetze in der zweiten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)"
