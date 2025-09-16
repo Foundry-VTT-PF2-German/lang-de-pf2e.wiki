@@ -2,6 +2,8 @@
   Der Gegenstand heißt korrekt "Zerschlagener Plan"
 - **Seite 12: Energieanpassend**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 12: Gleitend**  
+  Ersetze "Befehlswort" durch "(Konzentration)"
 - **Seite 12: Löschend**  
   Ersetze bei der Stufe 18 Variante "Wahrhaft" durch "Wahr"
 - **Seite 13: Stacheln ausbildend**  
@@ -44,6 +46,9 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Sternenfallschild**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 23: Steuermanns Rettung**  
+  Ersetze "Befehlswort" durch "(Konzentration)"  
+  Ersetze außerdem in der Mächtigen Variante "Der Schild hat Härte 11, TP 80 und BW 40; der Gegenstandsbonus ist +2, und wenn du die Aktivierung nutzt, kannst du 10 Minuten lang unter Wasser atmen." durch "Der Schild hat Härte 11, TP 80 und BW 40; der Gegenstandsbonus ist +2, und wenn du die Aktivierung nutzt, wirkt der Schild Wasserwandeln auf dich und du kannst du 10 Minuten lang unter Wasser atmen."
 - **Seite 23: Türschild**  
   Ersetze "Interagieren" durch "(Handhaben)" und "(Befehlswort)" durch "(Konzentration)".  
   Ersetze außerdem bei der Stufe 20 Variante "Mächtiger" durch "Starker".
@@ -101,8 +106,11 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Elementare Munition**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 42: Gefriermunition**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Heilende Munition**  
   Ersetze den Munitionstyp "Runde" durch "Kugel"
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 42: Reizmunition**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 43: Schlickmunition**  
@@ -143,6 +151,7 @@
 - **Seite 50: Stimmungsapfel**
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 51: Verständniskaffee**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
   Ersetze bei der Stufe 6 Variante "Geringer" durch "Schwacher"  
   Ersetze außerdem "Doppelter Kaffee Religion" durch "Doppelter Kaffee Religionskunde", "Haselnuss Natur" durch "Haselnuss Naturkunde" und "Kürbisgewürz Okkulte Kunde" durch "Kürbisgewürz Okkultismus"  
   Ersetze außerdem "Du erhältst außerdem einen Bonus auf" durch "Du erhältst außerdem einen Gegenstandsbonus auf"
@@ -159,7 +168,11 @@
 - **Seite 52: Farbenreiche Lackierung**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem in der Roten Variante "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel bei Schwerkraft umkehren." durch "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel in Gebieten mit umgekehrter Schwerkraft."
+- **Seite 53: Heilnebel**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 54: Linderndes Pulver**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 54: Schrumpfpulver**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 54: Tarnfarbe**  
   Ersetze bei der Stufe 7 Variante "Mächtig" durch "Stark".  
@@ -247,6 +260,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Gifthahnenfuß**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 68: Gorgonenatem**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 69: Knüppelkopfgift**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze bei Phase 3 "kann keine Reaktionen ausführen und Betäubt 2" durch "kann keine Reaktionen ausführen und Betäubt 1"
@@ -257,6 +272,8 @@
 - **Seite 49: Mystisches Aufflammen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Narrenkönig**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 70: Schlafgift**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Sorglose Freude**  
   Ersetze "Interagieren" durch "(Handhaben)".
@@ -277,6 +294,12 @@
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
 - **Seite 75: Fulu des Entkommens**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 76: Fulu des Geisterkuriers**  
+  Ersetze "Befehl, Interagieren" durch "(Handhaben, Konzentration)"  
+  Ersetze außerdem "aber ohne Magie zurück in die Materielle Ebene gelangt" durch "aber ohne Magie zurück ins Universum gelangt"
+- **Seite 76: Fulu des Goldenen Hauchs**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze außerdem "der das Ki und den Körper kräftigt" durch "der das Qi und den Körper kräftigt"
 - **Seite 77: Libellenfulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 78: Bolamunition**
@@ -294,6 +317,9 @@
 - **Seite 80: Zauberausdehnungsmunition**  
   Ersetze "Befehl" durch "(Konzentraion)".  
   Entferne den Satz "Beide SG betragen 25." in der Schwachen Variante
+- **Seite 82: Fundamentalöl**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
+  Ersetze außerdem "wo solche Ebenen in die Materielle Ebene" durch "wo solche Ebenen ins Universum"
 - **Seite 82: Korrosionsschutzöl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und ersetze außerdem im Beschreibungstext "der Kontakt mit den Antennen eines Rostmonsters" durch "der Kontakt mit der Spucke einer Erzlaus"
 - **Seite 83: Öl der Verwundung**  
@@ -304,10 +330,14 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 83: Sonderbares Waffenöl**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 84: Ermutigendes Sendschreiben**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 85: Explosives Sendschreiben**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 85: Fesselnde Partitur**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 85: Flimmerndes Sendschreiben**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 85: Lampenfiebersendschreiben**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Drachenklauenwappenschild**  
@@ -386,6 +416,12 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 98: Euphoriering**  
   Ersetze "erzeugt die Verzauberung eine glückselige Erfahrung" durch "erzeugt der Zauber eine glückselige Erfahrung"
+- **Seite 87: Grabesnebelkerze**  
+  Ersetze "den Zauber Verhüllender Nebel" durch "den Zauber Nebel"
+- **Seite 87: Grinsender Pugwampi**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 88: Nachtragender Stein**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 102: Armschienen der Andacht**  
   Ersetze den Beschreibungstext durch:  
   Streiter schmücken diese Armschienen mit dem Symbol ihrer Gottheit oder dem Text oder den Geboten, denen sie folgen. Wenn sie an deinen Unterarmen befestigt sind, fließen beruhigender Fokus und Frömmigkeit durch sie in dich. Jedes Mal, wenn du einen Fokuspunkt verbrauchst, um ein Stoßgebet zu wirken, erlangt dein Segnung des Gläubigen bis zum Ende deiner nächsten Runde einen Vorteil, der von seiner Variante abhängt.  
@@ -446,6 +482,8 @@
 - **Seite 106: Helm des Cassisios**  
   Ersetze "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Böse Kreaturen und Effekte." durch "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Unheilige Kreaturen und Effekte."  
   Ersetze außerdem in der Aktivierung "Befehl, Interagieren" durch "(Handhaben, Heilig, Konzentration)".
+- **Seite 108: Goz-Maske**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 108: Kerzenkappe**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 108: Krone des Gefährten**  
@@ -556,6 +594,8 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 122: Falkenauge**  
   Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 122: Tratschauge**  
+  Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 123: Bluthundgeruchsstimulatoren**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 123: Echolotstock**  
@@ -584,6 +624,8 @@
 - **Seite 126: Anker der Aquatischen Erforschung**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 126: Geisterlaterne**  
+  Ersetze "Ihr Licht leuchtet auf der Ätherebene genauso wie auf der Materiellen Ebene" durch "Ihr Licht leuchtet auf der Ätherebene genauso wie im Universum"  
+  Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)" und "Du konzentrierst dich auf das Licht der Laterne, um die Grenze zwischen der Materiellen und der Ätherebene aufzuweichen" durch "Du konzentrierst dich auf das Licht der Laterne, um die Grenze zwischen dem Universum und der Ätherebene aufzuweichen"
   Ersetze "die Effekte der Eigenschaftsrune _Geisterhafte Berührung_" durch "die Effekte der Eigenschaftsrune "_Geister berührend_"
 - **Seite 126: Grauenvolle Statuette**  
   Ersetze in den Aktivierungen "Befehl, Interagieren" durch "(Handhaben, Konzentration)"
@@ -619,9 +661,15 @@
   Ersetze "(Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"
 - **Seite 134: Mit Zähnen und Klauen**  
   Ersetze in der ersten Aktivierungsfähigkeit "Befehl (Formwandel)" durch "(Formwandel, Konzentration)" und in der zweiten Aktivierungsfähigkeit "Befehl, Vorstellung (Gestaltwandel)" durch "(Gestaltwandel, Konzentration)".
+- **Seite 134: Muster des Frostläufers**  
+  Ersetze "Völker des Nordens entwerfen Magische Tätowierungen zum Schutz vor winterlichem Wetter" durch "Völker des Nordens entwerfen diese Tätowierungen zum Schutz vor kaltem Wetter"  
+  Ersetze außerdem "Vorstellung" durch "(Konzentration)"
 - **Seite 134: Säuferflasche**  
   Ersetze "Befehl" durch "(Konzentration)".  
   Ersetze außerdem "Stattdessen erhältst du das Leiden Alkohol (Spielleiterhandbuch, S. 120) im Stadium 2. Der SG dieses magischen Alkohols entspricht dem SG des auslösenden Rettungswurfes auf Gift bzw. SG 20 für dauerhaften Giftschaden." durch "Stattdessen wirst du leicht betrunken. Du erhältst für 10 Minuten den Zustand Auf dem Falschen Fuß und einen Gegenstandsbonus von +1 auf Rettungswürfe gegen Furcht."
+- **Seite 135: Sonnenblick**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze außerdem "Die Tätowierung wirkt Sengenden Strahl" durch "Die Tätowierung wirkt Feuerbolzen"
 - **Seite 135: Unbrechbares Herz**  
   Ersetze "Eine Tätowierung Unbrechbares Herz kann man nur am Ende eines erfolgreichen Rituals Herzensbund (Zusatzregeln, S. 242)" durch "Eine Tätowierung Unbrechbares Herz kann man nur am Ende eines erfolgreichen Rituals Herzensbund (Kernregeln Spieler 2, S. 267)"
 - **Seite 135: Wildwaldtinte**  
@@ -791,6 +839,8 @@
   Ersetze außerdem im Eintrag zur Zerstörung "Sollte eine Rechtschaffen Böse Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen." durch "Sollte eine Unheilige Kreatur diesen Gegenstand in die Kathedrale des Sternensteins bringen, daraus trinken und sie mit ihm wieder verlassen, zerbirst der Humpen."
 - **Seite 178: Frostflammenpistolen**  
   Ersetze bei beiden Aktivierungen jeweils "Handhaben" durch "(Handhaben)".
+- **Seite 179: Geisterhands Komet**  
+  Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
