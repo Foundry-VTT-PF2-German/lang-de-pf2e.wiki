@@ -328,7 +328,7 @@
 - **Seite 321: Dornenwand**  
   Ersetze "Du lässt im Verlauf einer Minute eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen." durch "Du lässt eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen."
 - **Seite 322: Drachengestalt**  
-  Ersetze bei der Traditionsresistenz Arkan "Resistenz 5 gegen Magie" durch "Resistenz 5 gegen Schaden von Zaubern"
+  Ersetze bei der Traditionsresistenz Arkan "Resistenz 5 gegen Magie" durch "Resistenz 5 gegen Schaden von Zaubern". Ersetze in der Erhöhung "6 m auf deine Bewegungsrate" durch "6 m auf deine Bewegungsrate für Fliegen".
 - **Seite 323: Drachen aus Kernregeln Monster**  
   Ergänze in der Tabelle eine Spalte, die den jeweiligen Rettungswurf angibt:  
   Adamantdrache: Reflex, Himmelsdrache: Reflex, Höllendrache: Reflex, Horndrache: Zähigkeit, Illusionsdrache: Willen, Intrigendrache: Zähigkeit, Omendrache: Willen, Schatzdrache: Reflex
