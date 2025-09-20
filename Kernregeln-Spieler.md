@@ -365,7 +365,7 @@
 - **Seite 342: Macht der Leere**  
   Ersetze in der Verteidigung "ZÄH" durch "Einfacher ZÄH"
 - **Seite 343: Magie verbergen**  
-  Ergänze im Beschreibungstext folgenden Text als zweiten Absatz: "Wirkt ein Zauberkundiger Magie entdecken oder Magische Aura lesen auf einem höheren Grad als Magie verbergen, dann kann er versuchen die Illusion Anzuzweifeln. Er nutzt hierfür die zur magischen Tradition des Zaubers passende Fertigkeit (Arkane Künste für Arkan, Naturkunde für Natur, Okkultismus für Okkult oder Religionskunde für Göttlich). Weitere Versuche desselben Zauberkundigen führen zum gleichen Ergebnis wie der erste Wurf zum Anzweifeln."
+  Ergänze im Beschreibungstext folgenden Text als zweiten Absatz: "Wirkt ein Zauberkundiger _Magie entdecken_ oder _Magische Aura lesen_ auf einem höheren Grad als _Magie verbergen_, dann kann er versuchen die Illusion Anzuzweifeln. Er nutzt hierfür die zur magischen Tradition des Zaubers passende Fertigkeit (Arkane Künste für Arkan, Naturkunde für Natur, Okkultismus für Okkult oder Religionskunde für Göttlich). Weitere Versuche desselben Zauberkundigen führen zum gleichen Ergebnis wie der erste Wurf zum Anzweifeln."
 - **Seite 344: Migration**  
   Ersetze "Jedes Ziel erhält eine Bewegungsrate von 12 m beim Landen, Wühlen, Klettern, Fliegen und Schwimmen" durch "Jedes Ziel erhält eine Bewegungsrate von 12 m sowohl am Boden, als auch beim Graben, Klettern, Fliegen und Schwimmen".  
   Entferne außerdem das 2-Aktionen Symbol, da der Zauber einen Aufwand von 10 Minuten hat.
@@ -387,7 +387,7 @@
 - **Seite 354: Seele einfangen**  
   Ersetze "nicht einmal durch solch mächtige Magie wie Wunsch" durch "nicht einmal durch solch mächtige Magie wie das Ritual Wunsch".
 - **Seite 357: Szenisches Trugbild**  
-  Ersetze "Die Szene verändert die Umgebung um sie herum nicht, aber du kannst sie innerhalb der illusionären Umwelt von Scheingelände stattfinden lassen" durch "Die Szene verändert die Umgebung um sie herum nicht, aber du kannst sie innerhalb der illusionären Umwelt von Fata Morgana stattfinden lassen".
+  Ersetze "Die Szene verändert die Umgebung um sie herum nicht, aber du kannst sie innerhalb der illusionären Umwelt von _Scheingelände_ stattfinden lassen" durch "Die Szene verändert die Umgebung um sie herum nicht, aber du kannst sie innerhalb der illusionären Umwelt von Fata Morgana stattfinden lassen".
 - **Seite 357: Telekinetische Hand**  
   Ersetze in der Erhöhung auf Grad 5 "Die Reichweite erhöht sich auf 12 m" durch "Die Reichweite erhöht sich auf 18 m".
 - **Seite 358: Temperaturen trotzen**  
@@ -408,9 +408,9 @@
 - **Seite 368: Wundersames Reittier**  
   Ersetze bei Erhöhung (5.) "Es hat außerdem eine Bewegungsrate von 18 m" durch "Es hat außerdem eine Bewegungsrate für Fliegen von 18 m".
 - **Seite 368: Zeit anhalten**  
-  Ersetze im Beschreibungstext das Wort "Zeitstopp" durch "Zeit anhalten".
+  Ersetze im Beschreibungstext das Wort "_Zeitstopp_" durch "_Zeit anhalten_".
 - **Seite 368: Zielsicherer Angriff**  
-  Ersetze den Beschreibungstext durch "Das nächste Mal, wenn du vor dem Ende deines Zuges einen Angriffswurf ausführst, würfle zweimal und verwende das bessere Resultat. Der Angriff ignoriert Situationsmalus auf den Angriffswurf sowie jeden Einfachen Wurf, der nötig wird, weil das Ziel Verborgen oder Versteckt ist. Du bist danach vorübergehen immun gegen Zielsicherer Angriff für 10 Minuten."
+  Ersetze den Beschreibungstext durch "Das nächste Mal, wenn du vor dem Ende deines Zuges einen Angriffswurf ausführst, würfle zweimal und verwende das bessere Resultat. Der Angriff ignoriert Situationsmalus auf den Angriffswurf sowie jeden Einfachen Wurf, der nötig wird, weil das Ziel Verborgen oder Versteckt ist. Du bist danach vorübergehen immun gegen _Zielsicherer Angriff_ für 10 Minuten."
 - **Seite 370: Etüde des Lehrmeisters**  
   Der Zauber heißt korrekt "Etüde des Wissenshüters".  
   Außerdem sind die benötigten Aktionen falsch angegeben, der Zauber kann als Freie Aktion gewirkt werden.
