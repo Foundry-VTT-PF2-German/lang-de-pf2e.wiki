@@ -342,6 +342,8 @@
   Ersetze im Eintrag für Luft "Bewegungsrate für Fliegen 80 m" durch "Bewegungsrate für Fliegen 24 m".
 - **Seite 325: Erdbeben**  
   Ersetze im Eintrag für Einstürze den gesamten Text ab "Ein Einsturz verursacht 11W6 Punkte Wuchtschaden" (inkl. der Erfolgsgrade auf Seite 326) durch: "Ein Einsturz verursacht 11W6 Punkte Wuchtschaden und alle von ihm erfassten Kreaturen müssen einen einfachen Reflexwurf ausführen. Eine Kreatur erleidet den Zustand Liegend, sofern sie keinen Kritischen Erfolg erzielt, bei einem Kritischen Fehlschlag stürzt sie in eine Spalte."
+- **Seite 327: Explosive Finsternis**
+  Ersetze "**Kritischer Erfolg** Kreatur ist betroffen." durch "**Kritischer Erfolg** Kreatur ist nicht betroffen."
 - **Seite 329: Feurige Gestalt**  
   Ersetze "Du kannst Flammen erzeugen als Immanenten Zauber wirken" durch "Du kannst Entzünden als Immanenten Zauber wirken"
 - **Seite 333: Geistverbindung**  
