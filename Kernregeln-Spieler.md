@@ -273,6 +273,15 @@
 - **Seite 232: Für Wissen abrufen genutzte Fertigkeiten**  
   Hier fehlt nach der Aufzählung der verschiedenen Fertigkeiten und bevor es in den Absatz "Mögliche Fragen für Wissen abrufen" geht ein Textblock. Ergänze:  
   Wenn du eine passende Kenntnis für einen Wurf zum Wissen abrufen zu einem Thema nutzt - z.B. Kenntnis (Baukunst) anstelle von Handwerk, um strukturelle Schwächen bei einer Brücke zu entdecken, ist der SG meistens niedriger. Deine besonderen Interessen können sich auszahlen! In manchen Fällen kann der SL die Nutzung einer anderen, aber verwandten Fertigkeit gestatten, wobei der SG dann wahrscheinlich höher als normal ausfällt. Der SL kann auch Würfe für andere Fertigkeiten zum Wissen abrufen erlauben, z.B. könntest du die Fähigkeiten eines Akrobaten mittels Akrobatik einschätzen. Solltest du (wie im Beispiel) eine körperliche Fertigkeit nutzen, wird der SL wahrscheinlich anstelle des körperlichen Attributsmodifikators einen mentalen Attributsmodifikator verlangen - in der Regel den Intelligenzmodifikator.
+- **Seite 233: Im Flug manövrieren**  
+  Entferne bei den Beispielen unter Experte ", in der Luft schweben"
+- **Seite 237: Schloss knacken**  
+  Ersetze den Beschreibungstext durch:  
+  **Voraussetzungen** Du trägst oder hältst Diebeswerkzeuge.  
+  Ein Schloss zu knacken ähnelt dem Ausschalten eines Mechanismus, allerdings bestimmt sich der SG des Fertigkeitswurfes für Heimlichkeit nach Komplexität und Bauart des zu knackenden Schlosses. Schlösser höherer Qualität könnten zum Knacken mehrere Erfolge erfordern. Sollten dir die richtigen Werkzeuge fehlen, könnte der SL dir möglicherweise abhängig von der Art des Schlosses gestatten, improvisierte Dietriche zu verwenden; diese Werkzeuge hätten dann die Qualität Minderwertig.  
+  **Kritischer Erfolg** Du öffnest das Schloss oder erzielst zwei Erfolge beim Öffnen eines Schlosses, das mehr als einen Erfolg benötigt. Du hinterlässt keine Spuren.  
+  **Erfolg** Du öffnest das Schloss oder erzielst einen Erfolg beim Öffnen eines Schlosses, das mehr als einen Erfolg benötigt. Du hinterlässt Spuren, die bei genauer Betrachtung darauf hindeuten, dass das Schloss geknackt wurde.  
+  **Kritischer Fehlschlag** Deine Werkzeuge brechen ab und du hinterlässt offensichtliche Beschädigungen. Du benötigst Ersatzdietriche (diese kosten 3 SM oder 3 GM bei Infiltratoren-Diebeswerkzeug) oder musst die gebrochenen mit einem Fertigkeitswurf für Handwerkskunst zum Reparieren wieder funktionsfähig machen.
 - **Seite 237: Stehlen**  
   Ersetze den zweiten Satz durch "Normalerweise kannst du nur einen Gegenstand mit vernachlässigbarer Last stehlen und scheiterst automatisch, sollte die Kreatur sich im Kampf befinden oder auf der Hut sein." durch "Normalerweise kannst du nur einen Gegenstand mit vernachlässigbarer Last stehlen, du musst eine Hand frei haben und du scheiterst automatisch, sollte die Kreatur sich im Kampf befinden oder auf der Hut sein."
 - **Seite 240: Beispiel für Handwerkskunst**  
