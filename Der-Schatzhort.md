@@ -47,6 +47,8 @@
 - **Seite 19: Wolfsbissrüstung**  
   Ersetze bei der 1. Aktivierung "Interagieren (Kälte)" durch "(Handhaben, Kälte)" und bei der 2. Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "Winterwolf" durch "Hexenwarg" und "die gefrierende Kälte der Odemwaffe" durch "die gefrierende Kälte des Winterodems".
+- **Seite 22: Blutklar**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 22: Mechanischer Schild**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 22: Rückschussschild**  
@@ -76,6 +78,8 @@
 - **Seite 33: Nachschlagend**  
   Ersetze "Befehlswort, Vorstellung (Hervorrufung, Kraft)" durch "(Konzentration, Kraft)"  
   Ersetze außerdem "Die Waffe wirkt Waffe des Glaubens" durch "Die Waffe wirkt Bewaffnung des Glaubens" und "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Waffe des Glaubens" durch "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Bewaffnung des Glaubens"
+- **Seite 33: Schwärmend**  
+  Ersetze "Befehlswort, Vorstellung" durch "(Konzentration)"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 - **Seite 34: Windenbola**  
@@ -127,6 +131,7 @@
 - **Seite 42: Reizmunition**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 43: Schlickmunition**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
   Ersetze bei der Stufe 2 Variante "Gering" durch "Schwach"
 - **Seite 43: Rostmunition**  
   Ersetze bei der Stufe 18 Variante "Mächtig" durch "Stark"
@@ -544,6 +549,9 @@
 - **Seite 106: Helm des Cassisios**  
   Ersetze "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Böse Kreaturen und Effekte." durch "Zustandsbonus von +1 auf die RK und Rettungswürfe gegen Unheilige Kreaturen und Effekte."  
   Ersetze außerdem in der Aktivierung "Befehl, Interagieren" durch "(Handhaben, Heilig, Konzentration)".
+- **Seite 106: Helm des Taktikers**  
+  Ersetze "Befehl" durch "(Konzentration)"  
+  Ersetze unter Neu Bewaffnen "Jede dieser Aktionen muss dazu dienen, etwas aus Ausrüstung verändern zu tun" durch "Jede dieser Aktionen muss für eine der unter Interagieren aufgeführten Optionen genutzt werden"
 - **Seite 108: Goz-Maske**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 108: Häutermaske**  
@@ -788,7 +796,10 @@
 - **Seite 138: Magisches Siegel des Tiermeisters**  
   Ersetze in der normalen Variante "einen Höhlenskorpion" durch "eine Jagdspinne" und bei der Starken Variante "Vielfraß (Nahkampfwaffe)" durch "Wildschwein (Nahkampfwaffe)".
 - **Seite 139: Planchette des Geisterrufers**  
-  Ersetze im Eintrag zur Rüstung "Resistenz gegen jeden körperlichen Schaden" durch "Resistenz 5 gegen jeden körperlichen Schaden"
+  Ersetze in den Einträgen zur Rüstung und zur Waffe jeweils "Nachdem du die Planchette aktiviert und daraus einen Nekromantiezauber" durch "Nachdem du die Planchette aktiviert und daraus einen Zauber"  
+  Ersetze im Eintrag zur Rüstung "Resistenz gegen jeden körperlichen Schaden" durch "Resistenz 5 gegen jeden körperlichen Schaden"  
+  Ersetze in der ersten Aktivierung "Du wirkst Kalte Hand" durch "Du wirkst Macht der Leere"  
+  Ersetze bei der Starken Variante "wenn man einen Nekromantiezauber nach der Aktivierung aus der Planchette gewirkt hat" durch "wenn man einen Zauber nach der Aktivierung aus der Planchette gewirkt hat"
 - **Seite 139: Rauchfass des Richtspruchs**  
   Ersetze "eine der Runen Anarchie, Grundsatz, Heilig oder Unheilig" durch "eine der Runen Anarchisch, Axiomatisch, Heilig oder Unheilig"  
   Ersetze in den Aktivierungsfähigkeiten der Mächtigen Variante "Du wirkst Göttlicher Zorn des 7. Grades" durch "Du wirkst Göttliches Machtwort des 7. Grades" und "Beschwören eines Göttlichen Herolds" durch "Beschwörung eines Göttlichen Herolds"
