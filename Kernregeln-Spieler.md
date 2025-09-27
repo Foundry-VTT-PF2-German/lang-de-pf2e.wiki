@@ -372,6 +372,8 @@
 - **Seite 338: Insektengestalt**  
   Streiche bei den Erhöhungen jeweils den Satz "Du musst genügend Platz haben, um zu wachsen, sonst geht der Zauber verloren."  
   Ersetze außerdem den Fernkampf-Angriff Netz der Spinne durch: "Netz (Entfernungseinheit 6 m), **Schaden** Das Ziel ist für 1 Runde oder bis es Entkommt Bewegungsunfähig"
+- **Seite 339: Kleintiergestalt**
+  Ersetze "Bewegungsrate von 3 m" durch "Bewegungsrate von 6 m"
 - **Seite 341: Lebensenergie verleihen**  
   Ersetze "Du verstärkst deine Angriffe mit Lebensenergie. Die Anzahl der Ziele entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast." durch "Du verstärkst Angriffe mit Lebensenergie. Die Anzahl der Ziele, deren Angriffe verstärkt sind, entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast."
 - **Seite 342: Macht der Leere**  
