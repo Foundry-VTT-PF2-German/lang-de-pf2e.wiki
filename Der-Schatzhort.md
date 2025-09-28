@@ -345,6 +345,8 @@
   Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 77: Libellenfulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 78: Blitzableitermunition**  
+  Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 78: Bolamunition**
   Ersetze "Befehl" durch "(Konzentraion)".
 - **Seite 78: Dimensionsmunition**  
@@ -371,6 +373,8 @@
   Ersetze außerdem "wo solche Ebenen in die Materielle Ebene" durch "wo solche Ebenen ins Universum"
 - **Seite 82: Korrosionsschutzöl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und ersetze außerdem im Beschreibungstext "der Kontakt mit den Antennen eines Rostmonsters" durch "der Kontakt mit der Spucke einer Erzlaus"
+- **Seite 82: Lebenverstärkendes Öl**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 82: Öl der Schlange**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 83: Öl der Verwundung**  
@@ -792,7 +796,10 @@
   Ersetze bei der Normalen und der Starken Variante "Du wirkst Lindernde Blumen" durch "Du wirkst Lindernde Blüten".  
   Ersetze außerdem bei der Mächtigen Variante "Du wirkst Brennende Blumen" durch "Du wirkst Brennende Blüten".
 - **Seite 138: Lichtgewebeschal**  
-  Ersetze bei der Stufe 15 Variante "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +3" durch "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +2"
+  Ersetze in der ersten Aktivierung "Du wirkst Tanzende Lichter" durch "Du wirkst Licht"  
+  Ersetze in der regulären Variante "Du wirkst Hypnotisches Muster" durch "Du wirkst Hypnotisieren"  
+  Ersetze bei der Starken Variante "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +3" durch "Der Gegenstandsbonus, wenn er an der Rüstung angebracht ist, beträgt +2" und "Du wirkst Hypnotisches Muster des 6. Grades" durch "Du wirkst Hypnotisieren des 6. Grades"  
+  Ersetze bei der Mächtigen Variante "Du wirkst Schillerndes Muster" durch "Du wirkst Verwirrende Farben"
 - **Seite 138: Magisches Siegel des Tiermeisters**  
   Ersetze in der normalen Variante "einen Höhlenskorpion" durch "eine Jagdspinne" und bei der Starken Variante "Vielfraß (Nahkampfwaffe)" durch "Wildschwein (Nahkampfwaffe)".
 - **Seite 139: Planchette des Geisterrufers**  
