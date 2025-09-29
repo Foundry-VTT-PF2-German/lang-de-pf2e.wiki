@@ -400,6 +400,8 @@
   Ersetze den zweiten Satz im Beschreibungstext durch "Du kannst den Zauber Aufrechterhalten, um das Ziel 3 m nach oben oder unten zu bewegen."
 - **Seite 354: Seele einfangen**  
   Ersetze "nicht einmal durch solch mächtige Magie wie Wunsch" durch "nicht einmal durch solch mächtige Magie wie das Ritual Wunsch".
+- **Seite 356: Steinwand**
+  Ersetze "bis zu 18 m lange Steinwand" durch "bis zu 36 m lange Steinwand"
 - **Seite 356: Synaptischer Impuls**
   Ersetze "Alle Kreaturen im Wirkungsbereich müssen" durch "Jeder Gegner im Wirkungsbereich muss"
 - **Seite 357: Szenisches Trugbild**  
