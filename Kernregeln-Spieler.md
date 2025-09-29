@@ -335,7 +335,7 @@
   **Erhöhung (4.)** Du kannst der Botschaft eine einfache Sinneskomponente zur Untermalung hinzufügen, z.B. einen Geruch, einen visuellen Effekt oder einen körperlichen Eindruck. Dieser Zusatz ist klar eine Illusion und Teil der Nachricht, so dass nur so lange währt, wie man die Botschaft liest.  
   **Erhöhung (6.)** Wie auf dem 4. Grad, aber du kannst wählen, wie oft der Zauber die Nachricht wiederholt; es gibt dabei keine Obergrenze.
 - **Seite 321: Dornenwand**  
-  Ersetze "Du lässt im Verlauf einer Minute eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen." durch "Du lässt eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen."
+  Ersetze "Du lässt im Verlauf einer Minute eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen." durch "Du lässt eine dicke Wand aus dornenbewehrtem Dickicht aus dem Boden wachsen.". Ersetze "Sie ist immun gegen Kritische Treffer sowie Kälte- und Präzisionsschaden." durch "Sie ist immun gegen Kritische Treffer und Präzisionsschaden."
 - **Seite 322: Drachengestalt**  
   Ersetze bei der Traditionsresistenz Arkan "Resistenz 5 gegen Magie" durch "Resistenz 5 gegen Schaden von Zaubern".
   Ersetze in der Erhöhung "Bonus von 6 m auf deine Bewegungsrate" durch "Bonus von 6 m auf deine Bewegungsrate für Fliegen" und "Reichweite" durch "Angriffsradius".
