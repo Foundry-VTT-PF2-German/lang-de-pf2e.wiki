@@ -423,6 +423,8 @@
   Ersetze die Kategorien des Zaubers durch "Handhaben, Konzentration, Mental".
 - **Seite 365: Wahre Treffsicherheit**  
   Ersetze die Kategorien des Zaubers durch "Glück, Konzentration, Vorhersage".
+- **Seite 367: Windwand**  
+  Ersetze "Die Wand ist 1,50 m dick, 3 m hoch und 18 m lang." durch "Die Wand ist 1,50 m dick, 9 m hoch und 18 m lang.
 - **Seite 368: Wundersames Reittier**  
   Ersetze bei Erhöhung (5.) "Es hat außerdem eine Bewegungsrate von 18 m" durch "Es hat außerdem eine Bewegungsrate für Fliegen von 18 m".
 - **Seite 368: Zeit anhalten**  
