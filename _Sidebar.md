@@ -30,6 +30,7 @@
  ### Abenteuerpfade
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
+  - [Der Pakt des Wildwaldes](Der-Pakt-des-Wildwaldes)
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
 
   ### Mini-Pdfs
