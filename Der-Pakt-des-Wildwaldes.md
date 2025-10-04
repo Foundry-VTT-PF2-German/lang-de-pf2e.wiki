@@ -1,2 +1,2 @@
 - **Seite 226: Mächtiger Nektar**  
-  Ersetze die Voraussetzungen "Beißender Nektar" durch "Ätzender Nektar
+  Ersetze die Voraussetzung "Beißender Nektar" durch "Ätzender Nektar
