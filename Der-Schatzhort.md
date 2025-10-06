@@ -25,6 +25,8 @@
 - **Seite 14: Schriftrollenrobe**  
   Ersetze bei der Mächtigen Variante "+3 Schriftrollenrobe des Widerstandes" durch "+3 Schriftrollenrobe des Starken Widerstandes"  
   Ersetze bei der Stufe 19 Variante "Wahrhafte" durch "Wahre"
+- **Seite 15: Riffherz**  
+  Ersetze in der Aktivierung "Befehlswort, Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 15: Lindwurm-Sankeit**  
   Ersetze "+3 Antimagische Sankeit des Widerstandes" durch "+3 Antimagische Sankeit des Starken Widerstandes"  
   Ersetze außerdem in beiden Aktivierungen "Interagieren" durch "(Handhaben)"
@@ -357,6 +359,8 @@
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 79: Magnetmunition**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 79: Peilmunition**  
+  Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 80: Schicksalsmunition**  
   Ersetze "Befehl" durch "(Konzentraion)"
 - **Seite 80: Schwarze Tentakelmunition**  
@@ -387,6 +391,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 84: Botensendschreiben**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Seite 84: Einfärbendes Sendeschreiben**  
+  Ersetze in der Aktivierung "Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 84: Ermutigendes Sendschreiben**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 85: Explosives Sendschreiben**  
@@ -448,6 +454,8 @@
   Ersetze "Jägern von Werkreaturen, Vampiren und Teufeln getragen wird" durch "Jägern von Werkreaturen und Vampiren getragen wird"
 - **Seite 91: Sturzflutzauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff".
+- **Seite 92: Trankpflaster**  
+  Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 92: Vertrautenhäppchen**  
   Ersetze "Interaktion" durch "(Handhaben)"
 - **Seite 92: Verwirrender Zauberschuss**  
@@ -475,6 +483,8 @@
 - **Seite 95: Mystischer Erkenntnistrank**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem "die Effekte des Zaubers Wahrer Blick, aber du verwendest deinen Wahrnehmungsmodifikator und deine Stufe für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und der Stufe des Zaubers" durch "die Effekte des Zaubers Wahre Sicht, aber du verwendest deinen Wahrnehmungsmodifikator und deine halbe Stufe (aufgerundet) für den geheimen Entgegenwirken-Wurf statt des üblichen Entgegenwirken-Modifikators und des Grads des Zaubers"
+- **Seite 96: Löschtrank**  
+  Ersetze in der AKtivierung "Interagieren" durch "(Handhaben)" und "Negativen oder Säureschaden" durch "Leeren- oder Säureschaden"
 - **Seite 96: Rovagugs Schlamm**  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 96: Schwebetrank**  
@@ -564,6 +574,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 108: Krone des Gefährten**  
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Seite 108: Stirnbänder der Translokation**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 109: Huschende Maske**  
   Ersetze "nicht auf Gegner mit dem Zustand Verborgen" durch "nicht auf Gegner mit dem Zustand Versteckt"
 - **Seite 109: Maske der Gnade**  
@@ -680,6 +692,9 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 121: Wörterbuch des Linguisten**  
   Ersetze "Vorstellung" durch "(Konzentration)" und "wie mittels Zungen oder Sprache verstehen" durch "wie mittels Wahre Sprache oder Übersetzen"
+- **Seite 121: Zauberturmkarten**  
+  Ersetze "Vorstellung (Metamagisch)" durch "Glück, Konzentration"  
+  Ersetze beim Auslöser "Bei deiner letzten Aktion hast du einen aus dem Grimoire vorbereiteten Erkenntniszauber gewirkt" durch "Bei deiner letzten Aktion hast du einen aus dem Grimoire vorbereiteten Zauber mit der Kategorie Ausspähung, Erkenntnis, Offenbarung oder Vorhersage gewirkt"
 - **Seite 122: Falkenauge**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 122: Magische Augenprothese**  
@@ -751,6 +766,8 @@
   Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 133: Handwerkertätowierung**  
   Ersetze "(Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"
+- **Seite 134: Lesezeichen**  
+  Ersetze in der AKtivierung "Befehl" durch "(Konzentration)"
 - **Seite 134: Mit Zähnen und Klauen**  
   Ersetze in der ersten Aktivierungsfähigkeit "Befehl (Formwandel)" durch "(Formwandel, Konzentration)" und in der zweiten Aktivierungsfähigkeit "Befehl, Vorstellung (Gestaltwandel)" durch "(Gestaltwandel, Konzentration)".
 - **Seite 134: Muster des Frostläufers**  
@@ -872,16 +889,27 @@
 - **Seite 150: Fluchstecken**  
   Ersetze in den Zaubern der Starken und Mächtigen Variante jeweils "Fluch brechen" durch "Leiden kurieren".
 - **Seite 150: Höllenstecken**  
-  Ersetze "+3 Unheiliger Stecken des Grundsatzes und Starken Schadens" durch "+3 Unheiliger Axiomatischer Kampfstab des Starken Schadens"
+  Ersetze "rotgefärbtem Stahl geschmiedeter Stecken mit Infernalischen Inschriften" durch "rotgefärbtem Stahl geschmiedeter Stecken mit Diabolischen Inschriften"
+  Ersetze "+3 Unheiliger Stecken des Grundsatzes und Starken Schadens. Wenn du den Stecken vorbereitest und Chaotisch oder Gut bist" durch "+3 Flammender Unheiliger Kampfstab des Starken Schadens. Wenn du den Stecken vorbereitest und Heilig bist"  
+  Entferne beim Zaubertrick "(nur Böse oder Rechtschaffen)"  
+  Ersetze die Grad 1 Zauber durch "Beschwörung eines Niederen Dieners, Schutzzeichen"  
+  Ersetze die Grad 2 Zauber durch "Beschwörung eines Niederen Dieners, Dunkelsicht"  
+  Ersetze die Grad 3 Zauber durch "Beschwörung eines Niederen Dieners, Dunkelsicht, Eiskalte Dunkelheit"  
+  Ersetze die Grad 4 Zauber durch "Beschwörung eines Niederen Dieners, Göttlicher Zorn"  
+  Ersetze die Grad 5 Zauber durch "Beschwörung eines Scheusals, Dunkelsicht, Göttliche Flammen"  
+  Ersetze die Grad 7 Zauber durch "Beschwörung eines Scheusales, Göttliches Machtwort"  
+  Ersetze in den Herstellungsvoraussetzungen "Deine Gesinnung ist Rechtschaffen Böse" durch "Du bist Unheilig"
 - **Seite 151: Komponistenstecken**  
   Ersetze in der Starken Variante für Grad 3 den Zauber "Geräusche formen" durch "Faszinierende Vorstellung"  
   Ersetze in der Mächtigen Variante für Grad 5 den Zauber "Geräusche formen" durch "Wahre Sprache"  
 - **Seite 152: Piratenstecken**  
   Ersetze "+2 Furchtbarer Stecken des Schadens" durch "+2 Furchteinflößender Kampfstab des Schadens"
 - **Seite 152: Wächterstecken**  
-  Ersetze bei der Aktivierungsfähigkeit "Befehl" durch "Vorstellung"  
-  Ersetze außerdem bei den Grad 5 Zaubern "Todesresistenz" durch "Todesschutz"  
-  Ersetze außerdem bei den Grad 6 Zaubern "Schillernder Schatz" durch "Schillernder Schutz"
+  Ersetze bei der Aktivierungsfähigkeit "Befehl" durch "(Konzentration)"  
+  Ersetze bei den Grad 2 Zaubern "Anderen schützen" durch "Leben teilen"  
+  Ersetze bei den Grad 4 Zaubern "Bewegungsfreiheit" durch "Uneingeschränkte Bewegung"  
+  Ersetze bei den Grad 5 Zaubern "Todesresistenz" durch "Todesschutz"  
+  Ersetze bei den Grad 6 Zaubern "Schillernder Schatz" durch "Schillernder Schutz" und "Bewegungsfreiheit" durch "Uneingeschränkte Bewegung"
 - **Seite 152: Zauberschlagstecken**  
   Ersetze "+1 Variabler Stecken des Schadens" durch "+1 Variabler Kampfstab des Schadens"  
   Ersetze "Vorstellung" durch "(Konzentration)"
@@ -1021,6 +1049,10 @@ Solltest du einen Zauber mit der Kategorie Heilig wirken, kann die Soutane dich 
   Ersetze in der Aktivierungsfähigkeit "Vorstellung" durch "(Konzentration)"
 - **Seite 193: Verschmähte Laute**  
   Ersetze "erhältst du den Zustand Benommen" durch "erhältst du den Zustand Benommen 1"
+- **Seite 203: Herzblutring**  
+  Ersetze "Handhaben" durch "(Handhaben)"  
+  Ersetze in Phase 1 "Resistenz gegen Negativen Schaden und Giftschaden" durch "Resistenz gegen Leerenschaden und Giftschaden"  
+  Ersetze in Phase 2 "erhebst du dich aus dem Boden als Vampir mit einer Gesinnung passend zu der des Erschaffers des Herzbluts" durch "erhebst du dich aus dem Boden als Vampir. Dadurch wirst du üblicherweise Unheilig."
 - **Seite 205: Saat des Ältesten**  
   Ersetze "Handhaben" durch "(Handhaben)"
 - **Seite 206: Alchemistische Permanentgegenstände der 1. Stufe**  
