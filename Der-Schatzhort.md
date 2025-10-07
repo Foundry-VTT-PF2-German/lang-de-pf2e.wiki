@@ -10,6 +10,9 @@
   Ersetze "Befehlswort" durch "(Konzentration)"
 - **Seite 13: Stacheln ausbildend**  
   Ersetze in der ersten Aktivierungsfähigkeit "Vorstellung (Angriff)" durch "(Konzentration, Offensiv)" und in der zweiten Aktivierungsfähigkeit "Vorstellung (Offensiv)" durch "(Konzentration, Offensiv)".
+- **Seite 13: Unbeweglich**  
+  Ersetze "Diese Rune nutzt dieselben magischen Prinzipien, die in einem Unbeweglichen Zepter genutzt werden (Grundregelwerk, S. 574)." durch "Diese Rune nutzt magische Prinzipien zur Schwerkraftmanipulation, um dich in ein unbewegliches Objekt zu verwandeln."
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 13: Vorrückend**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)".
 - **Seite 14: Drachenschildkrötenplattenpanzer**  
@@ -44,6 +47,8 @@
   Ersetze "Kreaturen innerhalb des Bereichs erhalten Tarnung" durch "Kreaturen innerhalb des Bereichs erhalten den Zustand Verborgen"  
   Ersetze außerdem "Wenn die Eigenschaftsrune: Unscheinbar" durch "Wenn die Eigenschaftsrune: Unsichtbar"  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien "Befehlswort, Vorstellung (Aura)" durch "(Aura, Konzentration)".
+- **Seite 19: Unsterbliche Bastion**  
+  Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
 - **Seite 19: Wespenrüstung**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 19: Wolfsbissrüstung**  
@@ -82,6 +87,8 @@
   Ersetze außerdem "Die Waffe wirkt Waffe des Glaubens" durch "Die Waffe wirkt Bewaffnung des Glaubens" und "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Waffe des Glaubens" durch "Du kannst dich dafür entscheiden, einen Schlaghagel mit der Bewaffnung des Glaubens"
 - **Seite 33: Schwärmend**  
   Ersetze "Befehlswort, Vorstellung" durch "(Konzentration)"
+- **Seite 33: Unmöglich**  
+  Ersetze "Befehlswort, Vorstellung (Teleportation)" durch "(Konzentration, Teleportation)"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
 - **Seite 34: Windenbola**  
@@ -168,6 +175,9 @@
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
 - **Seite 49: Kooperationswaffeln**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 50: Silbermond**  
+  Ergänze zu Beginn des Beschreibungstexts folgende Aktivierung:  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
 - **Seite 50 Spurenlesereintopf**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 50: Stimmungsapfel**
@@ -177,6 +187,8 @@
   Ersetze bei der Stufe 6 Variante "Geringer" durch "Schwacher"  
   Ersetze außerdem "Doppelter Kaffee Religion" durch "Doppelter Kaffee Religionskunde", "Haselnuss Natur" durch "Haselnuss Naturkunde" und "Kürbisgewürz Okkulte Kunde" durch "Kürbisgewürz Okkultismus"  
   Ersetze außerdem "Du erhältst außerdem einen Bonus auf" durch "Du erhältst außerdem einen Gegenstandsbonus auf"
+- **Seite 51: Wegbrot**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 51: Wutcocktail**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"  
   Ersetze bei der Stufe 4 Variante "Geringer" durch "Schwacher"  
@@ -216,7 +228,8 @@
 - **Seite 57: Oktopusflasche**  
   Ersetze "Kreaturen innerhalb der Wolke sind Unbemerkt" durch" Kreaturen innerhalb der Wolke sind Unentdeckt"
 - **Seite 57: Pferdegreif im Glas**  
-  Ersetze "MHB, S. 196" durch "MHB2, S. 195"
+  Ersetze "Interagieren" durch "(Handhaben)"  
+  Ersetze "MHB, S. 196" durch "Kernregeln Monster, S. 232"
 - **Seite 57: Tyrannusampulle**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 57: Wirbelwindphiole**  
@@ -337,6 +350,8 @@
   Ersetze außerdem "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, da eine Komponente genutzt wurde, die für die Kreatur ein Anathema darstellt. Das Fulu stellt diese Komponente dar und du brauchst sie nicht hinzuzufügen." durch "Wirkst du unabhängig vom Ergebnis des Rettungswurfs im Anschluss Verbannung auf eine solche Kreatur im Wirkungsbereich, erleidet die Kreatur einen Malus von -2, wie im Zauber beschrieben, als hättest du die besonderen Kosten durch einen Gegenstand gezahlt, der für diese Kreatur Anathema ist. Das Fulu stellt diesen Gegenstand dar und du brauchst ihn nicht hinzuzufügen."
 - **Seite 75: Fulu des Entkommens**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 76: Fulu des Erfinders**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 76: Fulu des Geisterkuriers**  
   Ersetze "Befehl, Interagieren" durch "(Handhaben, Konzentration)"  
   Ersetze außerdem "aber ohne Magie zurück in die Materielle Ebene gelangt" durch "aber ohne Magie zurück ins Universum gelangt"
@@ -357,6 +372,8 @@
   Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 79: Geisterwaffenmunition**  
   Ersetze in der 1. Aktivierung "Vorstellung" durch "(Konzentration)" und in der 2. Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
+- **Seite 79: Impmunition**  
+  Ersetze "Befehl" durch "(Konzentraion)"
 - **Seite 79: Magnetmunition**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 79: Peilmunition**  
@@ -491,6 +508,8 @@
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 97: Unbeweglichkeitstrank**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 98: Euphoriering**  
   Ersetze "erzeugt die Verzauberung eine glückselige Erfahrung" durch "erzeugt der Zauber eine glückselige Erfahrung"
 - **Seite 87: Grabesnebelkerze**  
@@ -503,6 +522,8 @@
   Ersetze "Wirke einen Zauber (füge 1 Aktion hinzu)" durch "Wirke einen Zauber"  
   Ersetze "verlängert sich die Wirkungsdauer des Zauberspruchs um 1 Minute, die gewonnene Kälteresistenz hält 1 Stunde lang an und du bist vor den Effekten von Strenger Kälte für 8 Stunden geschützt" durch "verlängert sich die Wirkungsdauer des Zauberspruchs auf 5 Minuten, die gewonnene Kälteresistenz hält 1 Stunde lang an und du bist für 8 Stunden immun gegen Milde und Ernsthafte Kälte"  
   Ersetze bei der Verdichteten und der Veredelten Variante jeweils "der Schutz vor Effekten Strenger Kälte hält für 24 Stunden an" durch "die Imunität gegen Milde und Ernsthafte Kälte hält für 24 Stunden an"
+- **Seite 99: Siebtes Prisma**  
+  Ersetze "Wirkens von Sprühenden Farben" durch "Wirkens von Wirbelnde Farben"
 - **Seite 102: Armschienen der Andacht**  
   Ersetze den Beschreibungstext durch:  
   Streiter schmücken diese Armschienen mit dem Symbol ihrer Gottheit oder dem Text oder den Geboten, denen sie folgen. Wenn sie an deinen Unterarmen befestigt sind, fließen beruhigender Fokus und Frömmigkeit durch sie in dich. Jedes Mal, wenn du einen Fokuspunkt verbrauchst, um ein Stoßgebet zu wirken, erlangt dein Segnung des Gläubigen bis zum Ende deiner nächsten Runde einen Vorteil, der von seiner Variante abhängt.  
@@ -520,6 +541,8 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 102: Eidolonumhang**
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 103: Hexenglas**  
+  Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
   Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
@@ -576,6 +599,9 @@
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 108: Stirnbänder der Translokation**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 109: Herdenmaske**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze in den Herstellungsvoraussetzungen "Du stellst beim Wirken Dimensionstür zur Verfügung." durch "Du stellst beim Wirken Translokation zur Verfügung."
 - **Seite 109: Huschende Maske**  
   Ersetze "nicht auf Gegner mit dem Zustand Verborgen" durch "nicht auf Gegner mit dem Zustand Versteckt"
 - **Seite 109: Maske der Gnade**  
@@ -597,6 +623,8 @@
   **Häufigkeit** Einmal pro Tag  
   **Voraussetzungen** Du kannst Vielseitige Phiolen herstellen  
   **Effekt** Du ziehst eine Vielseitige Phiole aus dem zweiten Fach des Ranzens. Sie hat die gleichen Fähigkeiten wie die Phiolen, die du während deiner täglichen Vorbereitungen erschaffst und ist nicht begrenzt wie beispielsweise die durch Schnelle Alchemie erschaffenen.
+- **Seite 111: Pfeilspitze des Jägers**  
+  Ersetze "Befehl" durch "(Konzentration)"  
 - **Seite 111: Tasche der Alltäglichen Bedürfnisse**  
   Ersetze "(Interagieren)" durch "(Handhaben)"
 - **Seite 112: Ring der Äthersicht**  
@@ -673,7 +701,9 @@
 - **Seite 119: Buch des Funkelnden Eisregens**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 119: Illustrierter Foliant**  
-  Entferne in der Aktivierungsfähigkeit "Häufigkeit Einmal am Tag"
+  Ersetze in der Aktivierung "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"  
+  Entferne in der Aktivierungsfähigkeit "Häufigkeit Einmal am Tag"  
+  Ersetze "Wenn du als nächste Aktion einen aus diesem Grimoire bereiteten Beschwörungszauber wirken willst, der eine oder mehrere Kreaturen herbeizaubert" durch "Wenn du als nächste Aktion einen aus diesem Grimoire bereiteten Beschwörungszauber wirken willst"
 - **Seite 119: Fantastisches Zauberbuch der Illusionen**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 120: Kodex der Zerstörung und Erneuerung**  
@@ -778,6 +808,9 @@
 - **Seite 134: Säuferflasche**  
   Ersetze "Befehl" durch "(Konzentration)".  
   Ersetze außerdem "Stattdessen erhältst du das Leiden Alkohol (Spielleiterhandbuch, S. 120) im Stadium 2. Der SG dieses magischen Alkohols entspricht dem SG des auslösenden Rettungswurfes auf Gift bzw. SG 20 für dauerhaften Giftschaden." durch "Stattdessen wirst du leicht betrunken. Du erhältst für 10 Minuten den Zustand Auf dem Falschen Fuß und einen Gegenstandsbonus von +1 auf Rettungswürfe gegen Furcht."
+- **Seite 134: Schwalbe des Heimwegs**  
+  Ersetze "Wenn du mittels Teleportation wie Teleportieren oder Ebenenwechsel" durch "Wenn du mittels Teleportation wie Teleportieren oder Interplanares Teleportieren"  
+  Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 135: Sonnenblick**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze außerdem "Die Tätowierung wirkt Sengenden Strahl" durch "Die Tätowierung wirkt Feuerbolzen"
