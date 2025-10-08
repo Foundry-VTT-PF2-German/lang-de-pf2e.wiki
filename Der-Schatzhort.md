@@ -223,6 +223,9 @@
   Ersetze außerdem "Der Roch Ergreift bis zu zwei Kreaturen, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Kreaturen müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht gegriffen werden will, muss der Roch einen Wurf zum Greifen ablegen" durch "Der Roch packt bis zu zwei Kreaturen, die dadurch Gegriffen werden, Fliegt dann bis zu 27 m in die Höhe und lässt die Kreaturen los. Die Ziele müssen innerhalb von 4,50 m des Roch sein, damit er sie ergreifen kann. Wenn eine von ihnen nicht Gegriffen werden will, muss der Roch einen Wurf zum Ergreifen ablegen"
 - **Seite 56: Geistampulle**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
+- **Seite 56: Krakenflasche**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"  
+  Ersetze "Krakentinte ausgesetzt (MHB, S. 189)" durch "Krakentinte ausgesetzt (Kernregeln Monster, S. 179)"
 - **Seite 56: Mukradiglas**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 57: Oktopusflasche**  
@@ -773,8 +776,10 @@
   Ersetze "erlangst du einen Situationsbonus von +2" durch "erlangst du einen Situationsbonus von +1"
 - **Seite 127: Rückenwind**  
   Ersetze "Interagieren" durch "(Handhaben)"
-- **Standarte des urzeitlichen Heulens**  
+- **Seite 127: Standarte des urzeitlichen Heulens**  
   Ersetze "Befehl" durch "(Konzentration)"
+- **Seite 128: Taschenspielertuch**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 128: Violine der Wellen**  
   Ergänze am Ende der allgemeinen Beschreibung den Satz "Die Violine wurde so geschaffen, dass sie jedem, selbst wenn man nur ein wenig herumklimpert, eine spezifische Melodie ins Gedächtnis ruft. Diese klingt nach ruhigen Wassern und Geborgenheit, aber auch nach wilden Gelagen und Streichen die man Schiffskameraden spielt."
 - **Seite 129: Würfel des Rückrufs**  
@@ -935,6 +940,10 @@
 - **Seite 151: Komponistenstecken**  
   Ersetze in der Starken Variante für Grad 3 den Zauber "Geräusche formen" durch "Faszinierende Vorstellung"  
   Ersetze in der Mächtigen Variante für Grad 5 den Zauber "Geräusche formen" durch "Wahre Sprache"  
+- **Seite 151: Lyrakienstecken**  
+  Ersetze bei den Grad 2 Zaubern "Lähmung aufheben" durch "Sicherer Schritt"  
+  Ersetze die Grad 4 Zauber durch "Einträchtiger Chor, Sicherer Schritt, Traumnachricht, Uneingeschränkte Bewegung"  
+  Ersetze bei den Grad 7 Zaubern "Lähmung aufheben" durch "Sicherer Schritt"
 - **Seite 152: Piratenstecken**  
   Ersetze "+2 Furchtbarer Stecken des Schadens" durch "+2 Furchteinflößender Kampfstab des Schadens"
 - **Seite 152: Wächterstecken**  
