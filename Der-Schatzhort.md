@@ -128,6 +128,11 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 39: Funkentänzer**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 39: Kaldemaschs Klage**  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Während Kaldemaschs Klage sich eigenständig bewegt, kannst du ihr befehlen, einen Angriff gegen eine Kreatur zu führen. Dies benötigt eine Aktion und hat die Kategorie Konzentration" durch "Während Kaldemaschs Klage sich eigenständig bewegt, kannst du die Aktivierung Aufrechterhalten, um sie einen Angriff gegen eine Kreatur ausführen zu lassen."  
+  Ersetze in der dritten Aktivierung "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 39: Sonnenmuschelblume**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Elementare Munition**  
@@ -549,6 +554,11 @@
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
   Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
+- **Seite 104: Maske des Unheimlichen Atems**  
+  Ersetze "Dein Atem fließt vollkommen, um dein Ki zu nähren" durch "Dein Atem fließt vollkommen, um dein Qi zu nähren"  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)" und "Ki-Mönchszauber" durch "Qi-Mönchszauber"  
+  Ersetze in der zweiten Aktivierung "Befehl" durch "(Konzentration)" und im Auslöser "Dein Unbewaffneter Angriff trifft eine Kreatur, die atmet" durch "Dein Unbewaffneter Angriff fügt einer Kreatur, die atmet, Schaden zu"  
+  Ersetze in dem Herstellungsvoraussetzungen "Ki-Zaubern" durch "Qi-Zaubern"
 - **Seite 104: Ring des Meistermagus**  
   Ersetze "Gegenstandsbonus von +2 auf Würfe für Arkana" durch "Gegenstandsbonus von +2 auf Würfe für Arkane Künste"
 - **Seite 104: Siegel des Wildhüters**  
@@ -558,7 +568,7 @@
 - **Seite 105: Furchtlose Schärpe**  
   Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 105: Glockenblumen-Werkzeuggürtel**  
-  Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)" .
+  Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 105: Mechanischer Umhang**  
   Ersetze bei beiden Aktivierungen jeweils "Interagieren" durch "(Handhaben)".
 - **Seite 105: Wehrgehenk der Tapferkeit**  
@@ -679,10 +689,15 @@
   Ersetze bei der ersten Aktivierung "Interagieren" durch "(Handhaben)"  
   Ersetze bei der ersten Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"  
 - **Seite 116: Natternrapier**  
-  Ersetze "verbesserst du entweder deinen Geschicklichkeitswert um 2 oder auf 18 (höherer Wert)" durch "verbesserst du entweder deinen Geschicklichkeitsmodifikator um 1 oder auf ++4 (höherer Wert)".  
+  Ersetze "verbesserst du entweder deinen Geschicklichkeitswert um 2 oder auf 18 (höherer Wert)" durch "verbesserst du entweder deinen Geschicklichkeitsmodifikator um 1 oder auf +4 (höherer Wert)".  
   Ersetze in den Aktivierungsfähigkeiten die Kategorien "Vorstellung" durch "(Konzentration)" und "Interagieren" durch "(Handhaben)"  
   Ersetze außerdem in der ersten Aktivierungsfähigkeit "wie wenn es erfolgreich mit Purpurwurmgift vergiftet worden wäre (SG 43)" durch "wie wenn es erfolgreich mit Höhlenwurmgift vergiftet worden wäre (SG 43)"  
   Ersetze außerdem in der dritten Aktivierungsfähigkeit "Während du verborgen bist, erlangst du außerdem einen Situationsbonus von +1 auf auf Reflexwürfe" durch "Während du verborgen bist, erlangst du außerdem einen Situationsbonus von +2 auf auf Reflexwürfe"
+- **Seite 116: Lorbeerkranz des Empathen**  
+  Ersetze "verbesserst du entweder deinen Weisheitswert um 2 oder auf 18 (höherer Wert)" durch "verbesserst du entweder deinen Weisheitsmodifikator um 1 oder auf +4 (höherer Wert)".  
+  Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)"  
+  Ersetze in der dritten Aktivierung "(10 Minuten) Vorstellung (Glück, mental)" durch "10 Minuten (Glück, Konzentration, Mental)"  
+  Ersetze in der dritten Aktivierung "seine Gesinnung, Hoffnungen, Träume und Ängste" durch "seine Hoffnungen, Träume und Ängste"
 - **Seite 117: Schattenhauchumhang**  
   Ersetze "Ende deiner nächsten Runde gegenüber der Kreatur Verborgen" durch "Ende deiner nächsten Runde gegenüber der Kreatur Versteckt"
 - **Seite 117: Troubadourkappe**  
@@ -773,6 +788,7 @@
 - **Seite 127: Glücksmünze**  
   Ersetze in der Aktivierungsfähigkeit "Interagieren" durch "(Handhaben)".
 - **Seite 127: Krug der Schönen Erinnerungen**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
   Ersetze "erlangst du einen Situationsbonus von +2" durch "erlangst du einen Situationsbonus von +1"
 - **Seite 127: Rückenwind**  
   Ersetze "Interagieren" durch "(Handhaben)"
@@ -863,7 +879,11 @@
   Ersetze in der ersten Aktivierung "Du wirkst Kalte Hand" durch "Du wirkst Macht der Leere"  
   Ersetze bei der Starken Variante "wenn man einen Nekromantiezauber nach der Aktivierung aus der Planchette gewirkt hat" durch "wenn man einen Zauber nach der Aktivierung aus der Planchette gewirkt hat"
 - **Seite 139: Rauchfass des Richtspruchs**  
-  Ersetze "eine der Runen Anarchie, Grundsatz, Heilig oder Unheilig" durch "eine der Runen Anarchisch, Axiomatisch, Heilig oder Unheilig"  
+  Ersetze den gesamten Beschreibungstext bis vor die erste Aktivierungsfähigkeit durch:  
+  Das goldene religiöse Symbol oben auf diesem sphärischen Weihrauchgefäß ändert seine Gestalt, um sich dem Glauben des Trägers anzupassen. Du erlangst keinen Vorteil vom Rauchfass des Richtspruches, wenn du keine Gottheit verehrst. Der SG eines jeden Zaubers, den du durch Aktivierung dieses Gegenstandes wirkst, beträgt 27.  
+ **Rüstung** Nachdem du das Rauchfass aktiviert und daraus einen Zauber daraus gewirkt hast, wirkt es mit der Zeitdauer von 1 Runde Schutzzeichen auf dich.  
+  **Waffe** Nachdem du das Rauchfass aktiviert und daraus einen Zauber gewirkt hast, erlangt die Waffe bis zum Ende deines nächsten Zuges eine Rune. Sie erhält Heilig, wenn deine Gottheit eine Heilige Weihe erlaubt oder Unheilig, wenn deine Gottheit eine Unheilige Weihe erlaubt. Erlaubt deine Gottheit beide Weihen, dann kannst du wählen, welche Rune die Waffe erhalten soll. Erlaubt deine Gottheit keine Weihe, dann erhält deine Waffe keine Rune.  
+
   Ersetze in den Aktivierungsfähigkeiten der Mächtigen Variante "Du wirkst Göttlicher Zorn des 7. Grades" durch "Du wirkst Göttliches Machtwort des 7. Grades" und "Beschwören eines Göttlichen Herolds" durch "Beschwörung eines Göttlichen Herolds"
 - **Seite 140: Resonanzgabel**  
   Ergänze bei der Stufe 5 Variante "Aktivieren Wirke einen Zauber; Häufigkeit Einmal am Tag; Effekt Du wirkst Harsche Worte."  
@@ -888,6 +908,12 @@
 - **Seite 148: Bestienstecken**  
   Ersetze "+1 Stecken des Schadens" durch "+1 Kampfstab des Schadens".  
   Ersetze außerdem in den Grad 1 Zaubern "Magische Fänge" durch "Runenleib" und in den Grad 6 Zaubern "Böswillige Verwandlung" durch "Verfluchte Verwandlung".
+- **Seite 148: Bibliothekarstecken**  
+  Ersetze in der ersten Aktivierung "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"  
+  Ersetze die Zaubertricks durch "Magische Aura lesen, Schätzen"  
+  Ersetze die Grad 2 Zauber durch "Auskunft zur rechten Zeit, Übersetzen"  
+  Ersetze die Grad 3 Zauber durch "Taschenbibliothek, Schnelles Sortieren, Übersetzen, Wissen teilen"  
+  Ersetze die Grad 4 Zauber durch "Übersetzen"  
 - **Seite 149: Drachenschuppenstecken**  
   Entferne bei den Zaubertricks "Instrument herbeizaubern"  
   Ersetze bei den Grad 1 Zaubern "Brennende Hände" durch "Feueratem"  
