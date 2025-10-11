@@ -1,2 +1,2 @@
-**S.219 Veteran der Nimmermüden Sonnen:**
+**S.219 Veteran der Nimmermüden Sonnen:**   
     Ersetze im Eintrag für Wahrnehmung Argwöhnisch durch Wachsam
