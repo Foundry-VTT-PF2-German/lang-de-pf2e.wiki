@@ -28,6 +28,7 @@
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
 
  ### Abenteuerpfade
+  - [Die Klippenwacht](Die-Klippenwacht)
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
   - [Der Pakt des Wildwaldes](Der-Pakt-des-Wildwaldes)
