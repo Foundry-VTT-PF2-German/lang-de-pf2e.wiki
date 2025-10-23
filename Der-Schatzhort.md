@@ -550,7 +550,7 @@
 - **Seite 102: Eidolonumhang**
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 102: Krone des Mystikers**  
-  Ersetzen in den Herstellungsvorraussetzungen "Orakel" durch "Mystiker"
+  Ersetze in den Herstellungsvorraussetzungen "Orakel" durch "Mystiker"
 - **Seite 103: Hexenglas**  
   Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
 - **Seite 103: Klosterrobe**  
