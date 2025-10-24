@@ -4,6 +4,8 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 12: Gleitend**  
   Ersetze "Befehlswort" durch "(Konzentration)"
+- **Seite 12: Irreführend**  
+  Ersetze "Befehlswort, Vorstellung" durch "(Konzentration)"
 - **Seite 12: Löschend**  
   Ersetze bei der Stufe 18 Variante "Wahrhaft" durch "Wahr"
 - **Seite 12: Magnetisierend**  
@@ -159,6 +161,8 @@
   Ersetze in der Starken Variante "3 Punkte Giftflächenschaden" durch "4 Punkte Giftflächenschaden"
 - **Seite 47: Beruhigungstee**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
+- **Seite 47: Botschaftsminzbonbon**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 47: Charcuterie des Diplomaten**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 47: Eischaumbrause**
@@ -180,6 +184,8 @@
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
 - **Seite 49: Kooperationswaffeln**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 50: Reparatursuppe**  
+  Ersetze "(Interagieren)" durch "(Handhaben)"
 - **Seite 50: Silbermond**  
   Ergänze zu Beginn des Beschreibungstexts folgende Aktivierung:  
   **Aktivierung** \[1 Aktion\] (Handhaben)  
@@ -295,6 +301,12 @@
   **Aktivierung** \[1 Aktion\] (Handhaben)  
   **Anforderungen** Ein Elixier des Lebens ist in der Rüstung installiert  
   Ranken wachsen aus der Rüstung, was dir einen Gegenstandsbonus auf Würfe für Athletik zum Ergreifen, auf deinen Zähigkeits-SG gegen Zu Fall bringen, Entwaffnen oder Fortstoßen und auf deinen Reflex-SG gegen Zu Fall bringen verleiht. Der Bonus entspricht dem Gegenstandsbonus des Elixier des Lebens und hält für 3 Runden. Die Aktivierung verbraucht das Elixier des Lebens und die Rüstung kann erst wieder aktiviert werden, wenn ein neues Elixier installiert wurde.
+- **Seite 64: Magnetischer Schild**  
+  Ersetze den kompletten Beschreibungstext durch:  
+  Kupferringe drehen sich um diesen Stahlschild. An zwei gleichen Sonden nahe des Griffs kann ein Glas Durchschnittlicher (oder höher stufiger) Flaschenblitz angebracht werden, was 3 Interagieren-Aktionen zum Installieren erfordert.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Ein Flaschenblitz ist am Schild angebracht.  
+  **Effekt** Der Schild wird für 3 Runden zu einem Elektromagneten. Wenn er aktiviert wurde und Gehoben ist, erhöht sich der Situationsbonus um 1 gegen Angriffe, die mit Waffen, die hauptsächlich aus Metall gefertigt sind, ausgeführt werden. Wenn du einen Schildblock gegen eine Kreatur benutzt, die dich mit so einer Waffe angreift, erhältst du außerdem einen Gegenstandsbonus von +1 auf Würfe zum Entwaffnen gegen diese Waffe bis zum Ende deines nächsten Zugs. Der Schild bleibt für 3 Runden aufgeladen, verbraucht den Flaschenblitz und das Schild kann nicht erneut aktiviert werden, bis ein neuer angebracht wurde.
 - **Seite 64: Schreckenshelm**  
   Ersetze den kompletten Text ab inklusive der Zeile mit der Aktivierung durch:  
   Die Gesichtsplatte eines Schreckenshelms zeigt eine wilde Grimasse, die Furchteffekte verstärkt. Im Inneren ist ein Speicher versteckt, der eine einzige Angstgasampulle halten kann, die 3 Interagieren‑Aktionen erfordert, um installiert zu werden.  
@@ -305,6 +317,8 @@
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)" und im Beschreibungstext "Sanfte Ruhe" durch "Friedvolle Ruhe".
+- **Seite 67: Albtraumsalz**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Ansteckendes Gift**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Atemraubender Nebel**  
@@ -393,6 +407,8 @@
 - **Seite 80: Zauberausdehnungsmunition**  
   Ersetze "Befehl" durch "(Konzentraion)".  
   Entferne den Satz "Beide SG betragen 25." in der Schwachen Variante
+- **Seite 81: Zwangsmunition**  
+  Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 82: Barmherziger Balsam**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 82: Eigentümeröl**  
@@ -406,8 +422,12 @@
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 82: Öl der Schlange**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 83: Öl der Schnelligkeit**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 83: Öl der Verwundung**  
   Ersetze bei der Aktivierung Interagieren durch (Handhaben).
+- **Seite 83: Schlitteröl**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 83: Untote zerstörendes Öl**  
   Ersetze in der Starken Variante "Dieses Öl wirkt wie ein Untote zerstörendes Öl" durch "Dieses Öl wirkt wie eine Stark Untote zerstörende Rune"
 - **Seite 83: Verderbenbringendes Öl**  
@@ -503,6 +523,8 @@
 - **Seite 95: Empathischer Sirup**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem "Eine Kreatur, die ihren Rettungswurf gegen Gefühle besänftigen nicht geschafft hat" durch "Eine Kreatur, die ihren Rettungswurf gegen Besänftigen nicht geschafft hat"
+- **Seite 95: Geisttauschtrank**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 95: Klontrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 95: Mystischer Erkenntnistrank**  
@@ -562,7 +584,9 @@
   Ersetze in der zweiten Aktivierung "Befehl" durch "(Konzentration)" und im Auslöser "Dein Unbewaffneter Angriff trifft eine Kreatur, die atmet" durch "Dein Unbewaffneter Angriff fügt einer Kreatur, die atmet, Schaden zu"  
   Ersetze in dem Herstellungsvoraussetzungen "Ki-Zaubern" durch "Qi-Zaubern"
 - **Seite 104: Ring des Meistermagus**  
-  Ersetze "Gegenstandsbonus von +2 auf Würfe für Arkana" durch "Gegenstandsbonus von +2 auf Würfe für Arkane Künste"
+  Ersetze "Gegenstandsbonus von +2 auf Würfe für Arkana" durch "Gegenstandsbonus von +2 auf Würfe für Arkane Künste"  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 104: Siegel des Wildhüters**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 104: Umhang der Begleitung**  
@@ -622,6 +646,8 @@
 - **Seite 109: Maske der Gnade**  
   Ersetze "Vorstellung (Glück)" durch "(Glück, Konzentration)"
 - **Seite 109: Maske des Verfluchten Auges**  
+  Ersetze "Das erste Mal an jedem Tag, dass du das Ziel des Erkenntniszaubers einer Kreatur auf deiner Ebene bist, die du nicht wahrnehmen kannst, muss die Kreatur einen Willenswurf gegen SG 24 ablegen."  durch "Das erste Mal an jedem Tag, bei dem du durch eine Kreatur auf deiner Ebene Ziel eines Zaubers der Kategorie Ausspähung, Entdeckung, Offenbarung oder Vorhersage bist, muss diese Kreatur einen Willenswurf gegen SG 24 ablegen."  
+  Ersetze beim Erfolg und Fehlschlag jeweils "Ziel eines Erkenntniszaubers" durch "Ziel eines solchen Zaubers"  
   Ersetze "Kränkelnd 2 und 10 Minute lang" durch "Kränkelnd 2 und 10 Minuten lang"
 - **Seite 110: Brille der Klarheit**  
   Ersetze bei der Stufe 19 Variante "Mächtige" durch "Starke"  
@@ -650,6 +676,8 @@
   Ersetze "Der Armreif besitzt je einen Zauber für die Gruppen Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Seltene Fassungen des Waffenreifs enthalten Zauber für Feuerwaffen." durch "Der Armreif besitzt je einen Zauber für die Gruppen Armbrust, Axt, Bogen, Hammer, Keule, Messer, Pfeil, Pike, Raufwaffen, Schild, Schleuder, Schwert, Speer, Stangenwaffen und Streitflegel. Ungewöhnliche und Seltene Fassungen des Waffenreifs können Zauber für Feuerwaffen enthalten oder erzeugen Ungewöhnliche Waffen."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien ""Befehl, Interagieren" durch "(Handhaben, Konzentration)" und "Diese verwandelt sich in eine Waffe deiner Wahl" durch "Diese verwandelt sich in eine Gewöhnliche Waffe deiner Wahl"  
   Ersetze in der Schwachen Variante "in eine +1 Waffe des Schadens" durch "in eine +1 Waffe"
+- **Seite 113: Bedrohlich**  
+  Ersetze "Befehl, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 113: Donnerschlagschuhe**  
   Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 113: Spurlos**  
@@ -738,6 +766,9 @@
 - **Seite 120: Rezeptbuch des Draxies**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze außerdem überall im Beschreibungstext "Glitzerstaub" durch "Enthüllendes Licht".
+- **Seite 120: Schlund der Hungrigen Schatten**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze "auf die Schattenebene" durch "ins Grau"
 - **Seite 121: Skizzenbuch des Architekten**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 121: Wörterbuch des Linguisten**  
@@ -1077,7 +1108,8 @@
   **Häufigkeit** Einmal am Tag  
   **Effekt** Die Gebetsperlen wirken Leuchtende Lebenskraft auf Grad 5.
 - **Seite 187: Halsreif des Haushofmeisters**  
-  Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"
+  Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"  
+  Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
 - **Seite 188: Rüstung der Feenkönigin**  
@@ -1091,6 +1123,14 @@
   Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 189: Brille der Taktlosigkeit**  
   Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)"
+- **Seite 189: Versengtes Buch**  
+  Ersetze bei den Sprachen "Ignal" durch "Pyral"  
+  Ersetze bei der ersten Aktivierung "Befehl" durch "(Konzentration)"  
+  Ersetze bei der zweiten Aktivierung "Befehl, Handhaben" durch "(Handhaben, Konzentration)"  
+  Ergänze folgende dritte Aktivierung:  
+  **Aktivierung** \[1 Aktion\] (Konzentration, Zaubermodifizierend)  
+  **Häufigkeit**  Einmal am Tag  
+  **Effekt**  Sollte deine nächste Handlung das Wirken eines Zaubers sein, welcher Feuerschaden verursacht und den du aus diesem Grimoire vorbereitet hast, so erzeugst du ein wahres Inferno, welches bei vom Zauber betroffenen Kreaturen bis zu 10 Punkte an Feuerresistenz ignoriert.
 - **Seite 190: Erdrückende Windungen**  
   Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
 - **Seite 190: Kodex des Kopflosen**  
