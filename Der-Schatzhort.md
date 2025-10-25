@@ -36,6 +36,7 @@
   Ersetze "+3 Antimagische Sankeit des Widerstandes" durch "+3 Antimagische Sankeit des Starken Widerstandes"  
   Ersetze außerdem in beiden Aktivierungen "Interagieren" durch "(Handhaben)"
 - **Seite 18: Rostmonsterpanzer**  
+  Ändere den Namen zu "Rostpanzer"  
   Ergänze "Herstellungsvoraussetzungen Die ursprünglichen Rohmaterialien müssen die Haut eines Rostmonsters beinhalten."
 - **Seite 18: Schwarzes-Loch-Rüstung**  
   Ersetze in den Aktivierungsfähigkeiten die Kategorie "Interagieren" durch "(Handhaben)".
@@ -93,6 +94,9 @@
   Ersetze "Befehlswort, Vorstellung (Teleportation)" durch "(Konzentration, Teleportation)"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
+- **Seite 34: Polarisationskolben**  
+  Ersetze "+1 Leichten Schockstreitkolben" durch "+1 Elektrischen Leichten Streitkolbens"  
+  Ersetze "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 34: Windenbola**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "ein Entferntes Zu Fall bringen" durch "einen Zu Fall bringenden Fernkampfangriff" und "Athletikwurf für" durch "Wurf für Athletik gegen".
@@ -171,6 +175,8 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Galvanisches Kaubonbon**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
+- **Seite 48: Giftkandis**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Goldnudeln**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 48: Hexenfinger**  
@@ -279,6 +285,9 @@
   Ersetze "oder ein Donnerstein" durch "oder ein Sprengstein".
 - **Seite 63: Bombenverdichtungsdestillierkolben**  
   Ersetze "um die Inhaltsstoffe einer Bombe" durch "um die Inhaltsstoffe einer Aufgeladenen Alchemistischen Bombe".
+- **Seite 63: Giftkonzentrator**  
+  Ersetze "die die Kategorie Manipulieren" durch "die die Kategorie Handhaben"  
+  Ersetze "wodurch du eine konzentriertere Version des Gifts erhältst und es einen Gegenstandsbonus von +1 auf den SG erhält" durch "wodurch du eine einzelne konzentriertere Version des Gifts erhältst, das einen Gegenstandsbonus von +1 auf den SG und eine um 1 erhöhte Stufe besitzt"
 - **Seite 63: Halsband der Veränderlichen Spinne**  
   Ersetze den gesamten Beschreibungstext inkl. der Zeile zur Aktivierung durch:  
   Dieses einschüchternde Halsband beinhaltet zwei zentrale Röhren und endet in zwei gleichen Metallspitzen, die wie Spinnenzähne geformt sind. Das Halsband kann mit einem alchemistischen Mutagen geladen werden, was eine Interagieren-Aktion erfordert.  
@@ -533,11 +542,14 @@
 - **Seite 96: Löschtrank**  
   Ersetze in der AKtivierung "Interagieren" durch "(Handhaben)" und "Negativen oder Säureschaden" durch "Leeren- oder Säureschaden"
 - **Seite 96: Rovagugs Schlamm**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 96: Schwebetrank**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 97: Trittsicherer Trank**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 97: Unbeweglichkeitstrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 98: Euphoriering**  
@@ -664,6 +676,9 @@
   **Häufigkeit** Einmal pro Tag  
   **Voraussetzungen** Du kannst Vielseitige Phiolen herstellen  
   **Effekt** Du ziehst eine Vielseitige Phiole aus dem zweiten Fach des Ranzens. Sie hat die gleichen Fähigkeiten wie die Phiolen, die du während deiner täglichen Vorbereitungen erschaffst und ist nicht begrenzt wie beispielsweise die durch Schnelle Alchemie erschaffenen.
+- **Seite 111: Brosche des Schwarmessers**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"  
+  Ersetze "Die Wiedererlangung der Trefferpunkte ist ein Effekt positiver Heilung" durch "Die Wiedererlangung der Trefferpunkte ist ein Lebens-Heilungseffekt"
 - **Seite 111: Pfeilspitze des Jägers**  
   Ersetze "Befehl" durch "(Konzentration)"  
 - **Seite 111: Tasche der Alltäglichen Bedürfnisse**  
