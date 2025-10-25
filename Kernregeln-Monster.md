@@ -1,5 +1,7 @@
 - **Seite 10: Akhana**  
   Ersetze in den Anforderungen der Fähigkeit Leben zurückfordern "Zustand Gegriffen oder Gefesselt" durch "Zustand Gebunden oder Gegriffen"
+- **Seite 19: Riesige Belebte Statue**  
+  Ersetze in Lebendig verbrennen "eine gegriffene Kreatur" durch "eine Gegriffene oder Gebundene Kreatur"
 - **Seite 25: Rekhep**  
   Ersetze in der Fähigkeit Heilige Bewaffnung "Kategorie" durch "Rune".
 - **Seite 42: Boggard-Späher**  
