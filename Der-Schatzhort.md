@@ -17,6 +17,9 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 13: Vorrückend**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)".
+- **Seite 13: Zusammenfaltbar**  
+  Ersetze "Die Rune erlaubt es dir, deine Rüstung in eine tragbare, versteckte Form zusammen zu falten" durch "Die Rune erlaubt es der Rüstung, sich in eine tragbare, versteckte Form zusammen zu falten"  
+  Ersetze "Befehlswort, Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 14: Drachenschildkrötenplattenpanzer**  
   Ersetze "Aus organischem Material gefertigt ist sie eine der wenigen schweren Rüstungen, die von Druiden getragen werden können." durch "Für jene, die mit ihnen zu arbeiten verstehen, sind die dichten organischen Platten am Körper der Drachenschildkröte ebenso wertvoll wie ihr Hort aus Gold."  
   Ersetze außerdem "Interagieren" durch "(Handhaben)".
@@ -30,6 +33,9 @@
 - **Seite 14: Schriftrollenrobe**  
   Ersetze bei der Mächtigen Variante "+3 Schriftrollenrobe des Widerstandes" durch "+3 Schriftrollenrobe des Starken Widerstandes"  
   Ersetze bei der Stufe 19 Variante "Wahrhafte" durch "Wahre"
+- **Seite 15: Ouroborosschnallen**  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Handhaben, Konzentration)" und erhöhe die Anzahl der benötigten Aktionen auf 2.  
+  Ersetze in der zweiten Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 15: Riffherz**  
   Ersetze in der Aktivierung "Befehlswort, Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 15: Lindwurm-Sankeit**  
@@ -83,6 +89,8 @@
   Ersetze "Der Bogenstab ist ein Kolderstab" durch "Der Bogenstab ist ein Peitschenstab"
 - **Seite 32: Auftragend**  
   Ersetze "Befehlswort" durch "(Konzentration)".
+- **Seite 33: Befriedend**  
+  Ersetze "Befehlswort (Mental)" durch "(Konzentration, Mental)"
 - **Seite 33: Erdbindend**  
   Ersetze "Befehlswort" durch "(Konzentration)"
 - **Seite 33: Nachschlagend**  
@@ -94,6 +102,8 @@
   Ersetze "Befehlswort, Vorstellung (Teleportation)" durch "(Konzentration, Teleportation)"
 - **Seite 34: Erdungsspeer**  
   Ersetze "+1 Donnernden und Tanzenden Speeres des Schadens" durch "+1 Donnernden Tanzspeeres des Schadens"
+- **Seite 34: Kolbenhandschuh**  
+  Ersetze "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 34: Polarisationskolben**  
   Ersetze "+1 Leichten Schockstreitkolben" durch "+1 Elektrischen Leichten Streitkolbens"  
   Ersetze "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
@@ -150,6 +160,10 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 42: Reizmunition**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 43: Rostmunition**  
+  Ersetze "Interagieren" durch "(Handhaben)".  
+  Ersetze "Rostmunition wird aus der Spucke eines Rostmonsters" durch "Rostmunition wird aus der Spucke einer Erzlaus"  
+  Ersetze in den Herstellungsvoraussetzungen "Die Spucke eines Rostmonsters muss bereitgestellt werden (MHB, S. 265)" durch "Die Spucke einer Erzlaus muss bereitgestellt werden (Zorn der Elemente, S. 212)"
 - **Seite 43: Schlickmunition**  
   Ersetze "Interagieren" durch "(Handhaben)"  
   Ersetze bei der Stufe 2 Variante "Gering" durch "Schwach"
@@ -190,7 +204,11 @@
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
 - **Seite 49: Kooperationswaffeln**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 49: Phantomrolle**  
+  Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 50: Reparatursuppe**  
+  Ersetze "(Interagieren)" durch "(Handhaben)"
+- **Seite 50: Runzelgurke**  
   Ersetze "(Interagieren)" durch "(Handhaben)"
 - **Seite 50: Silbermond**  
   Ergänze zu Beginn des Beschreibungstexts folgende Aktivierung:  
@@ -246,6 +264,7 @@
 - **Seite 56: Mukradiglas**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 57: Oktopusflasche**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"  
   Ersetze "Kreaturen innerhalb der Wolke sind Unbemerkt" durch" Kreaturen innerhalb der Wolke sind Unentdeckt"
 - **Seite 57: Pferdegreif im Glas**  
   Ersetze "Interagieren" durch "(Handhaben)"  
@@ -316,12 +335,40 @@
   **Aktivierung** \[1 Aktion\] (Handhaben)  
   **Anforderungen** Ein Flaschenblitz ist am Schild angebracht.  
   **Effekt** Der Schild wird für 3 Runden zu einem Elektromagneten. Wenn er aktiviert wurde und Gehoben ist, erhöht sich der Situationsbonus um 1 gegen Angriffe, die mit Waffen, die hauptsächlich aus Metall gefertigt sind, ausgeführt werden. Wenn du einen Schildblock gegen eine Kreatur benutzt, die dich mit so einer Waffe angreift, erhältst du außerdem einen Gegenstandsbonus von +1 auf Würfe zum Entwaffnen gegen diese Waffe bis zum Ende deines nächsten Zugs. Der Schild bleibt für 3 Runden aufgeladen, verbraucht den Flaschenblitz und das Schild kann nicht erneut aktiviert werden, bis ein neuer angebracht wurde.
+- **Seite 64: Schlickhaut**  
+  Ersetze den Beschreibungstext durch:  
+  Diese Lederrüstung wurde mit Extrakten aus Schlicken behandelt, die reaktiviert werden können, wenn starke Säure vorhanden ist. Eine Vorrichtung in der Rüstung kann eine Säureflasche halten, welche 3 Interagieren‑Aktionen zum Installieren erfordert.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Eine Säureflasche ist in der Rüstung angebracht  
+  **Effekt** Die Rüstung sondert rutschiges Protoplasma absondert und verleiht dir einen Gegenstandsbonus zum Entkommen und Hindurchzuzwängen in Höhe der Stufe der Säureflasche. Das Protoplasma irritiert die Haut bei längerem Kontakt, wodurch eine Kreatur, die dich Ergreift oder Verschlingt, Säureschaden in Höhe des Flächenschadens der Säureflasche erleidet. Die Schlickhaut bleibt für eine Anzahl an Runden in Höhe der Stufe der angebrachten Säureflasche aktiv. Die Effekte verbrauchen die Säureflasche und die Rüstung kann erst wieder aktiviert werden, wenn eine neue Säureflasche angebracht wurde.
 - **Seite 64: Schreckenshelm**  
   Ersetze den kompletten Text ab inklusive der Zeile mit der Aktivierung durch:  
   Die Gesichtsplatte eines Schreckenshelms zeigt eine wilde Grimasse, die Furchteffekte verstärkt. Im Inneren ist ein Speicher versteckt, der eine einzige Angstgasampulle halten kann, die 3 Interagieren‑Aktionen erfordert, um installiert zu werden.  
   **Aktivierung** \[1 Aktion\] (Handhaben)  
   **Anforderungen** Eine Angstampulle ist im Helm installiert.  
   **Effekt** Die Angstgasampulle wird atomisiert, was einen Furcht verursachenden Nebel erschafft, der 3 Runden lang um dein Gesicht herum hängt. Der Nebel verleiht einen Gegenstandsbonus auf Fertigkeitswürfe zum Einschüchtern in Höhe des Gegenstandsbonus der Angstgasampulle. Der Nebel verursacht außerdem Mentalen Schaden in Höhe des Flächenschadens der Angstgasampulle an allen Kreaturen innerhalb einer 1,50 m‑Ausstrahlung, dich ausgeschlossen. Der Effekt verbraucht die Angstgasampulle und der Helm kann nicht mehr aktiviert werden, bis eine neue installiert wurde.
+- **Seite 65: Sonnenblender**  
+  Ersetze den Beschreibungstext durch:  
+  Diese Metallröhre hat eine komplizierte Abfolge von Linsen und Prismen an einem Ende und einer Klappe an der anderen. Die Klappe kann geöffnet werden, mit einem Leuchtstab geladen und wieder befestigt werden, was 3 Interagieren-Aktionen erfordert.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Ein Leuchtstab ist am Sonnenblender angebracht  
+  **Effekt** Der Leuchtstab verbrennt in einem einzelnen fokussierten Strahl, was einen 9 m Kegel aus blendendem Licht erschafft. Alle Kreaturen im Kegel müssen einen Zähigkeitswurf ggen SG 24 ablegen und erleiden die folgenden Effekte.  
+  **Kritischer Erfolg** Die Kreatur ist nicht betroffen.  
+  **Erfolg** Die Kreatur erhält für 1 Runde den Zustand Geblendet.  
+  **Fehlschlag** Die Kreatur erhält für 1 Runde den Zustand Blind; sie kann den Zustand vorzeitig beenden, indem sie eine Interagieren-Aktion nutzt, um sich die Augen zu reiben.
+  **Kritischer Fehlschlag** Die Kreatur erhält für 1 Runde den Zustand Blind.
+- **Seite 65: Stasiaritterrüstung**  
+  Ersetze den Beschreibungstext durch:  
+  Stasia-Stellglieder helfen den Teilen dieser Ritterrüstung, sich von selbst zu bewegen, solange sie mit Energie versorgt werden. Eine Kammer in der Brustplatte kann einen einzigen Flaschenblitz halten, was 3 Interagieren-Aktionen zum Installieren erfordert.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** In die Rüstung ist ein Flaschenblitz installiert  
+  **Effekt** Die Rüstung lädt sich 10 Minuten lang auf. Während sie aufgeladen ist, kannst du den Gegenstandsbonus des Flaschenblitzes zu deinen Athletikwürfen hinzufügen, um etwas Gewaltsam zu öffnen, auf Hochsprünge und Weitsprünge, sowie zum Fortstoßen. Die Stärkeanforderung der Rüstung wird um 1 reduziert, oder um 2, wenn der Gegenstandsbonus des geladenen Flaschenblitzes auf Angriffswürfe +3 oder höher ist. Die normalen Abzüge der Rüstung gelten weiterhin, basierend auf dieser geänderten Stärke. Die Aktivierung verbraucht den Flaschenblitz, und die Rüstung kann erst wieder aktiviert werden, wenn ein neuer installiert wird.
+- **Seite 65: Trollhaut**  
+  Ersetze den Beschreibungstext durch:  
+  Gewebe eines lebenden Trolls ist in diese Fellrüstung eingearbeitet worden. Diese Rüstung hat zwei organische Empfänger auf ihrem Rücken, die jeweils ein einzelnes Lebenselixier halten können, was je 3 Interagieren-Aktionen zum Installieren erfordert. Damit die Rüstung richtig funktionieren kann, müssen beide Elixiere dieselbe Stufe haben.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Zwei Lebenselixiere sind in der Rüstung installiert  
+  **Effekt** Regenerationsgewebe aus der Rüstung füllt 8 Runden lang deine Wunden. Zu Beginn jeder Runde erhältst du Trefferpunkte in Höhe der Stufe der geladenen Elixiere zurück. Jedes Mal, wenn du mindestens 13 Trefferpunkte von der Rüstung zurückerlangst, regenerierst du ein verletztes oder zerstörtes Organ. Während einer Runde, in der du 9 oder mehr Trefferpunkte durch die Rüstung regeneriert hast, kannst du einen Körperteil wieder anbringen, indem du eine Interagieren-Aktion nutzt, um ihn an die Stelle zu halten, an der das Körperteil abgetrennt wurde. Wenn du Elektrizitäts- oder Feuerschaden nimmst, wird die Rüstung bis zum Ende deines nächsten Zuges deaktiviert. (Ähnliche Rüstungen von anderen Trollarten können durch andere Schadensarten deaktiviert werden.) Wenn die Rüstung selbst beschädigt werden sollte, stellt sie ihre eigenen Trefferpunkte wieder her, bevor sie dich weiter heilt. Die Rüstung verbraucht die Lebenselixiere während der Wirkungsdauer und kann nicht erneut aktiviert werden, bis neue Elixiere angebracht wurden.
 - **Seite 65: Waffenbombenhalterung**  
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
@@ -333,6 +380,8 @@
 - **Seite 67: Atemraubender Nebel**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 68: Fahles Verblassen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Falsche Hoffnung**  
   Ersetze "Interagieren" durch "(Handhaben)".
@@ -354,6 +403,8 @@
 - **Seite 49: Mystisches Aufflammen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Narrenkönig**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 70: Prügelwuchsgift**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Senfpulver**  
   Ersetze "Interagieren" durch "(Handhaben)".
@@ -416,6 +467,8 @@
 - **Seite 80: Zauberausdehnungsmunition**  
   Ersetze "Befehl" durch "(Konzentraion)".  
   Entferne den Satz "Beide SG betragen 25." in der Schwachen Variante
+- **Seite 81: Zauberechomunition**  
+  Ersetze "Befehl" durch "(Konzentraion)".
 - **Seite 81: Zwangsmunition**  
   Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 82: Barmherziger Balsam**  
@@ -493,6 +546,9 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 89: Sternenkette**  
   Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 89: Zurückwerfende Scherbe**  
+  Ersetze "Befehl" durch "(Konzentration)"  
+  Ersetze "auf den Zauberwirker mit Zauber zurückwerfen zu wirken" durch "auf den Zauberwirker mit Zauberriposte zu wirken"
 - **Seite 90: Ertränkende Elfenbeinschnitzerei**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 90: Geisterkriegerhorn**  
@@ -506,6 +562,8 @@
 - **Seite 91: Mondlichtzauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff"  
   Ersetze "Jägern von Werkreaturen, Vampiren und Teufeln getragen wird" durch "Jägern von Werkreaturen und Vampiren getragen wird"
+- **Seite 91: Schnitters Zauberschuss**  
+  Ersetze "Angriff, Interaktion" durch "Angriff" und überall "Negativen Schaden" durch "Leerenschaden"
 - **Seite 91: Sturzflutzauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff".
 - **Seite 92: Trankpflaster**  
@@ -546,6 +604,9 @@
   Ersetze "bleibt für 1W4 verringert" durch "bleibt für 1W4 Runden verringert"
 - **Seite 96: Schwebetrank**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
+- **Seite 96: Sternenlied-Nektar**  
+  Ersetze "Du unterliegst zudem auch nicht dem Zustand Auf dem Falschen Fuß gegen unentdeckte Kreaturen oder beim Flankieren" durch "Du unterliegst zudem auch nicht dem Zustand Auf dem Falschen Fuß gegenüber Kreaturen, die dich Flankieren oder die dir gegenüber Versteckt oder Unentdeckt sind"  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 97: Tentakeltrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 97: Trittsicherer Trank**  
@@ -590,6 +651,13 @@
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
   Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
+- **Seite 103: Krone des Mystikers**  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)"  
+  Ersetze die zweite Aktivierung durch:  
+  **Aktivieren** \[1 Aktion \] (Heilung, Konzentration, Leben)  
+  **Häufigkeit** Einmal am Tag  
+  **Voraussetzung** Dein Wert für Fluchgebunden ist 1 oder höher  
+  **Effekt** Du erhältst 3W8 Trefferpunkte zurück. Diese Menge erhöht sich auf 5W8, wenn der Wert für Fluchgebunden 2 ist, auf 7W8 bei Fluchgebunden 3 oder auf 9W8 bei Fluchgebunden 4. Wenn du Leerenheilung besitzt, hat diese Aktivierung die Kategorie Leere und nicht die Kategorien Heilung und Leben.
 - **Seite 104: Maske des Unheimlichen Atems**  
   Ersetze "Dein Atem fließt vollkommen, um dein Ki zu nähren" durch "Dein Atem fließt vollkommen, um dein Qi zu nähren"  
   Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)" und "Ki-Mönchszauber" durch "Qi-Mönchszauber"  
@@ -601,6 +669,8 @@
   Ersetze in der zweiten Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 104: Siegel des Wildhüters**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 104: Stirnreif des Mentalen Lichts**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 104: Umhang der Begleitung**  
   Ersetze in den Aktivierungsfähigkeiten "Vorstellung" durch "(Konzentration)" und "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)".
 - **Seite 105: Furchtlose Schärpe**  
@@ -609,6 +679,8 @@
   Ersetze in der Aktivierungsfähigkeit "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 105: Mechanischer Umhang**  
   Ersetze bei beiden Aktivierungen jeweils "Interagieren" durch "(Handhaben)".
+- **Seite 105: Trittsichere Steigeisen**  
+  Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 105: Wehrgehenk der Tapferkeit**  
   Ersetze "erlangt das Wehrgehenk eine Aufladung 1" durch "erlangt das Wehrgehenk eine Aufladung"  
   Ersetze die Aktivierung durch durch:  
@@ -695,6 +767,8 @@
   Ersetze "Befehl, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 113: Donnerschlagschuhe**  
   Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Seite 113: Konservierend**  
+  Ersetze bei der Starken Variante "Befehl; Interagieren" durch "(Handhaben, Konzentration)" und "Der Behälter wirkt Nahrung und Wasser reinigen" durch "Der Behälter wirkt Gesunde Küche"
 - **Seite 113: Spurlos**  
   Ersetze bei der Stufe 10 Variante "Mächtig Spurlos" durch "Stark Spurlos"  
   Ersetze außerdem bei der Aktivierungsfähigkeit "Befehl; Interagieren" durch "(Konzentration)"  
@@ -738,6 +812,9 @@
   Ersetze in den Aktivierungsfähigkeiten die Kategorien "Vorstellung" durch "(Konzentration)" und "Interagieren" durch "(Handhaben)"  
   Ersetze außerdem in der ersten Aktivierungsfähigkeit "wie wenn es erfolgreich mit Purpurwurmgift vergiftet worden wäre (SG 43)" durch "wie wenn es erfolgreich mit Höhlenwurmgift vergiftet worden wäre (SG 43)"  
   Ersetze außerdem in der dritten Aktivierungsfähigkeit "Während du verborgen bist, erlangst du außerdem einen Situationsbonus von +1 auf auf Reflexwürfe" durch "Während du verborgen bist, erlangst du außerdem einen Situationsbonus von +2 auf auf Reflexwürfe"
+- **Seite 116: Langfingerhandschuhe**  
+  Ersetze "Wenn du Resonanz zu den Handschuhen aufbaust, verbesserst du entweder deinen Geschicklichkeitswert um 2 oder auf 18 (höherer Wert)" durch "Wenn du Resonanz zu den Handschuhen aufbaust, erhöhst du entweder deinen Geschicklichkeitsmodifikator um 1 oder auf +4 (höherer Wert)"  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 116: Lorbeerkranz des Empathen**  
   Ersetze "verbesserst du entweder deinen Weisheitswert um 2 oder auf 18 (höherer Wert)" durch "verbesserst du entweder deinen Weisheitsmodifikator um 1 oder auf +4 (höherer Wert)".  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)"  
@@ -788,10 +865,14 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung (Metamagisch)" durch "(Konzentration, Zaubermodifizierend)"
 - **Seite 121: Wörterbuch des Linguisten**  
   Ersetze "Vorstellung" durch "(Konzentration)" und "wie mittels Zungen oder Sprache verstehen" durch "wie mittels Wahre Sprache oder Übersetzen"
+- **Seite 121: Zauberfalle**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 121: Zauberturmkarten**  
   Ersetze "Vorstellung (Metamagisch)" durch "Glück, Konzentration"  
   Ersetze beim Auslöser "Bei deiner letzten Aktion hast du einen aus dem Grimoire vorbereiteten Erkenntniszauber gewirkt" durch "Bei deiner letzten Aktion hast du einen aus dem Grimoire vorbereiteten Zauber mit der Kategorie Ausspähung, Erkenntnis, Offenbarung oder Vorhersage gewirkt"
 - **Seite 122: Falkenauge**  
+  Ersetze "Vorstellung" durch "(Konzentration)".
+- **Seite 122: Fernglasauge**  
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 122: Magische Augenprothese**  
   Ersetze "das durch Erkenntnismagie an den Geist des Trägers weitergeleitet wird" durch "das durch Magie an den Geist des Trägers weitergeleitet wird"
@@ -815,6 +896,8 @@
   **Häufigkeit** Einmal am Tag  
   **Anforderungen** Du hältst einen nichtmagischen Gegenstand von leichter oder unerheblicher Last  
   **Effekt** Der Gegenstand erhält 1 Minute lang den Zustand Körperlos. Deine Äthergliedmaße kann den Gegenstand normal benutzen.
+- **Seite 124: Hackensprungfeder**  
+  Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 125: Erschütterungssensoren**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 125: Grauenvolle Statuette**  
@@ -903,6 +986,14 @@
 - **Seite 137: Enigmaspiegel**  
   Ersetze "Dieser Verbündete erlangt durch Spiegelbilder ein einzelnes Illusionsbild. Das Bild besteht bis zum Ende deiner nächsten Runde, wenn es nicht vorher zerstört wird." durch "Dieser Verbündete ist bis zum Ende deines nächsten Zuges Verborgen, als würde man ihn in einem nebligen Spiegel sehen."  
   Ersetze außerdem in der Aktivierung der Normalen Variante "Spiegelbilder" durch "Verschwimmen".
+- **Seite 137: Geisterhafter Türknauf**  
+  Ersetze "Du wirkst Tanzende Lichter" durch "Du wirkst Hirngespinst"  
+  Ersetze bei der regulären Variante "Du wirkst Geisterhaftes Geräusch" durch "Du wirkst Illusionärer Schatz"  
+  Ersetze bei der Starken Variante "Bei einem Kritischen Treffer mit einer Waffe, an der der Türknauf angebracht ist, erhält das Ziel bis zum Ende seiner nächsten Runde den Zustand Blind." durch "Wenn du bei einem Angriff mit der Waffe einen Kritischen Erfolg erzielst, erhält das Ziel bis zum Ende seiner nächsten Runde den Zustand Blind. Die Kreatur ist dann temporär für 24 Stunden dagegen immun durch diesen Effekt Blind zu werden."  
+  Entferne bei der Starken Variante, dass einmal am Tag Illusionärer Schatz gewirkt werden kann.  
+  Ersetze bei der Starken Variante "Du wirkst Tödliches Phantom" durch "Du wirkst Todesvision"  
+  Ersetze bei der Mächtigen Variante "Bei einem Kritischen Treffer mit einer Waffe, an der der Türknauf angebracht ist, erhält das Ziel bis zum Ende seiner nächsten Runde den Zustand Blind." durch "Wenn du bei einem Angriff mit der Waffe einen Kritischen Erfolg erzielst, erhält das Ziel bis zum Ende seiner nächsten Runde den Zustand Blind. Die Kreatur ist dann temporär für 24 Stunden dagegen immun durch diesen Effekt Blind zu werden."  
+  Ersetze bei der Mächtigen Variante "Du wirkst Tödliches Phantom des 6. Grades" durch "Du wirkst Todesvision des 6. Grades"
 - **Seite 137: Jyotifeder**  
   Ersetze "da die zurückgezogen lebenden Externaren Besucher der Materiellen Ebene meiden, aber ihre Verbindung zu positiver Energie verlieh den Zauberherzen ihren Namen" durch "da die zurückgezogen lebenden Externaren Besucher des Universums meiden, aber ihre Verbindung zu Lebensenergie verlieh den Zauberherzen ihren Namen"  
   Ersetze außerdem "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und negative Energie." durch "Du erlangst einen Gegenstandsbonus von +2 auf Rettungswürfe gegen Todeseffekte und Leereneffekte."
@@ -934,10 +1025,19 @@
 
   Ersetze in den Aktivierungsfähigkeiten der Mächtigen Variante "Du wirkst Göttlicher Zorn des 7. Grades" durch "Du wirkst Göttliches Machtwort des 7. Grades" und "Beschwören eines Göttlichen Herolds" durch "Beschwörung eines Göttlichen Herolds"
 - **Seite 140: Resonanzgabel**  
+  Ersetze "Der Zauberangriffswurf mit jedem Zauber" durch "Der Zauberangriffsmodifikator mit jedem Zauber"
   Ergänze bei der Stufe 5 Variante "Aktivieren Wirke einen Zauber; Häufigkeit Einmal am Tag; Effekt Du wirkst Harsche Worte."  
-  Ersetze bei der Stufe 7 Variante "Du wirkst Harsche Worte" durch "Du wirkst Harsche Worte auf Grad 2"
+  Ersetze bei der Stufe 7 Variante "Du wirkst Harsche Worte" durch "Du wirkst Harsche Worte des 2. Grades"
 - **Seite 140: Saurierdorn**  
   Ersetze im Eintrag für die Rüstung "Du erlangst einen Vagen Geruchssinn" durch "Du erlangst einen Ungenauen Geruchssinn"
+- **Seite 141: Strahlendes Prisma**  
+  Ersetze den Beschreibungstext bis zum Beginn der ersten Aktivierung durch:  
+  Dieses Glasprisma ist eine Hommage an das Pantheon, nach dem es benannt ist - das Strahlende Prisma von Sarenrae, Desna und Schelyn. Jede Rüstung und jede Waffe, an der dieses Prisma angebracht ist, glüht leicht mit bunten Lichtern. Der SG eines jeden Zaubers, den du durch Aktivierung dieses Gegenstandes wirkst, beträgt 35.  
+  **Rüstung** (Licht) Nachdem du das Prisma aktiviert und daraus einen Zauber (keinen Zaubertrick) gewirkt hast, glühst du mit schwachem Licht in einer Fülle schimmernder Farbtöne, verbreitest Licht wie eine Fackel und erhältst bis zum Ende deiner nächsten Runde den Zustand Verborgen.  
+  **Waffe** Nachdem du das Prisma aktiviert und daraus einen Zauber (keinen Zaubertrick) gewirkt hast, erhalten deine Angriffe mit der Waffe bis zum Ende deines nächsten Zuges die Effekte der Eigenschaftsrune Strahlend.
+  Ersetze in der Regulären Variante "Du wirkst Regenbogenrüstung" durch "Du wirkst Feurige Gestalt"  
+  Ersetze in der Starken Variante "Der Schaden der Rune Gleißend" durch "Der Schaden der Rune Strahlend", "Du wirkst Regenbogenrüstung" durch "Du wirkst Feurige Gestalt" und "Du wirkst Regenbogenwand" durch "Du wirkst Verwirrende Farben"  
+  Ersetze in der Mächtigen Variante "Die Rune ist nun Stark Gleißend und ihr Schaden erhöht sich für jede Schadensart auf 3W4" durch "Die Rune ist nun Stark Strahlend und ihr Schaden erhöht sich für jede Schadensart auf 3W4", "Du wirkst Regenbogenrüstung" durch "Du wirkst Feurige Gestalt" und "Du wirkst Regenbogensphäre" durch "Du wirkst Sternschnuppen"
 - **Seite 141: Wachsames Auge**  
   Ersetze im Eintrag Rüstung "Kreaturen auf Augenhöhe" durch "Kreaturen auf der gleichen Stufe"  
   Ersetze außerdem im Eintrag Waffe "das Getarnt ist" durch "das Verborgen ist" und "wenn es Verborgen oder Unentdeckt ist" durch "wenn es Versteckt oder Unentdeckt ist"
@@ -1019,7 +1119,18 @@
   Ersetze die Grad 4 Zauber durch "Einträchtiger Chor, Sicherer Schritt, Traumnachricht, Uneingeschränkte Bewegung"  
   Ersetze bei den Grad 7 Zaubern "Lähmung aufheben" durch "Sicherer Schritt"
 - **Seite 152: Piratenstecken**  
-  Ersetze "+2 Furchtbarer Stecken des Schadens" durch "+2 Furchteinflößender Kampfstab des Schadens"
+  Ersetze "Ein Piratenstecken ist aus Treibholz geschnitzt, das vom Meersalz weiße Flecken hat" durch "Ein Piratenstecken ist aus salzverkrustetem Treibholz geschnitzt, das vom Meersalz weiße Flecken hat"  
+  Ersetze "+2 Furchtbarer Stecken des Schadens" durch "+2 Furchteinflößender Kampfstab des Schadens"  
+  Ersetze beiden Zaubertricks "Richtung wissen" durch "Weg wissen"  
+  Ersetze bei den Grad 2 Zaubern "Verhüllender Nebel" durch "Nebel"  
+  Ersetze die Grad 4 Zauer durch "Korallenwachstum, Wasser atmen, Wasserwandeln"  
+  Ersetze bei den Grad 5 Zaubern "Fluch des Seefahrers" durch "Seefahrers Fluch"
+- **Seite 153: Spionagestecken**  
+  Ersetze bei den Grad 2 Zaubern "Irreführung" durch "Magie verbergen"  
+  Ersetze bei den Grad 3 Zaubern "Unauffindbarkeit" durch "Schleier der Vertraulichkeit"  
+  Ersetze bei den Grad 4 Zaubern "Undurchschaubare Zuflucht" durch "Friedvolle Blase"  
+  Ersetze bei den Grad 5 Zaubern "Sonde" durch "Gedankensonde"  
+  Ersetze bei den Grad 6 Zaubern "Ausspähen" durch "Ausspähung"
 - **Seite 152: Wächterstecken**  
   Ersetze bei der Aktivierungsfähigkeit "Befehl" durch "(Konzentration)"  
   Ersetze bei den Grad 2 Zaubern "Anderen schützen" durch "Leben teilen"  
@@ -1040,6 +1151,11 @@
 - **Seite 153: Zauberstecken der Erde**  
   Ersetze in den Grad 3 Zaubern der Starken Variante "Zepter der Erdbindung" durch "Fesseln der Erde"  
   Ersetze in den Grad 4 Zaubern der Mächtigen Variante "Steindornen" durch "Widerstandskraft des Berges"
+- **Seite 153: Zauberstecken der Luft**  
+  Ersetze bei den Grad 2 Zaubern "Verhüllender Nebel" durch "Nebel"  
+  Ersetze bei den Grad 4 Zaubern "Luftwandeln" durch "Fliegen"
+- **Seite 153: Zauberstecken des Wassers**  
+  Ersetze bei den Grad 2 Zaubern "Feuer löschen" durch "Nebel"
 - **Seite 153: Zombiestecken**  
   Ersetze den kompletten Text durch:  
   "In einen Zombiestecken ist das verfaulende Gesicht eines untoten Humanoiden eingeätzt. Eine Grimasse des Schreckens und Entsetzens ist oberen Ende eingeschnitzt worden. Die Zauber Beschwörung eines Untoten des Steckens können nur benutzt werden, um Untote zu beschwören, die noch Fleisch und einen Intelligenzmodifikator von ‑4 oder niedriger besitzen.  
@@ -1095,6 +1211,10 @@
   Ersetze bei beiden Aktivierungen jeweils "Handhaben" durch "(Handhaben)".
 - **Seite 179: Geisterhands Komet**  
   Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
+- **Seite179: Perfekte Robe**  
+  Ersetze "Die Robe segnet sich mit einem ständigen Wahren Blick" durch "Die Robe segnet sich mit einer ständigen Wahren Sicht" und "er erlangt den Wahren Blick" durch "er erlangt die Wahre Sicht"  
+  Ersetze in der ersten Aktivierung "Vorstellung" durch "(Glück, Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 180: Seelenflüsterer**  
   Ersetze in den ersten beiden Aktivierungen "Vorstellung" durch "(Konzentration)".  
   Ersetze in der 3. Aktivierung "Befehl, Handhaben, Vorstellung" durch "(Handhaben, Konzentration)".
@@ -1125,6 +1245,16 @@
 - **Seite 187: Halsreif des Haushofmeisters**  
   Ersetze "Gemeinsprache and 1 verliehene Sprache" durch "Gemeinsprache und 1 verliehene Sprache"  
   Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
+- **Seite 187: Kundschaftermentor**  
+  Ersetze den allgemeinen Beschreibungstext durch:  
+  Ein Kundschaftermentor ist ein Wegweiser, welcher Intelligenz erlangt hat. Es hat zwei Plätze für Aionensteine, und beide Steine geben ihre Resonanzkräfte ab, ohne sich gegenseitig zu stören. Wenn beide Plätze besetzt sind, zählen der Wegweiser und die beiden Aionensteine als zwei Gegenstände für dein Resonanzlimit. Die meisten Kundschaftermentoren wird begierige Entdecker, die ungern länger an einem Ort verbleiben und ihre Träger drängen, uralte Ruinen zu erkunden, Relikte zu studieren und Entdeckungen zu machen. Zu diesen Zwecken fungieren sie als Ortskundige und legen Würfe für Überlebenskunde für dich während eurer Reisen ab. Ein Kundschaftermentor besitzt die folgenden Aktivierungen:  
+
+  Ersetze in der ersten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)" und reduziere die Aktionskosten auf 1  
+  Ersetze in der zweiten Aktivierung "(Befehl, Handhaben, Vorstellung)" durch "(Handhaben, Konzentration)"
+- **Seite 188: Phantompiano**  
+  Ersetze bei Geübt "Lied des Erfolges, Lied des Mutes" durch "Arie des Erfolges, Hymne des Mutes"  
+  Ersetze bei Experte "Lied der Verteidigung" durch "Hymne der Verteidigung"  
+  Ersetze bei beiden Aktivierungen "Befehl" durch "(Konzentration)"
 - **Seite 188: Ringerarmbänder**  
   Ersetze in der Aktivierung die Kategorie "Befehl" durch (Konzentration).
 - **Seite 188: Rüstung der Feenkönigin**  
@@ -1178,6 +1308,12 @@ Solltest du einen Zauber mit der Kategorie Heilig wirken, kann die Soutane dich 
   Ersetze "Handhaben" durch "(Handhaben)"  
   Ersetze in Phase 1 "Resistenz gegen Negativen Schaden und Giftschaden" durch "Resistenz gegen Leerenschaden und Giftschaden"  
   Ersetze in Phase 2 "erhebst du dich aus dem Boden als Vampir mit einer Gesinnung passend zu der des Erschaffers des Herzbluts" durch "erhebst du dich aus dem Boden als Vampir. Dadurch wirst du üblicherweise Unheilig."
+- **Seite 204: Phönixfunken**  
+  Ersetze "Handhaben" durch "(Handhaben)"  
+  Ersetze bei Phase 1 "Du kannst als immanenten Zauber Flammen erzeugen wirken" durch "Du kannst als immanenten Zauber Entzünden wirken" und bei der Aktivierung "Vorstellung (Feuer)" durch "(Feuer, Konzentration)"  
+  Ersetze bei Phase 2 "Ein Phönix erhebt sich aus deinen Überresten; würfle mit W%: Seine Gesinnung ist Wahrhaft neutral (01-33) und mehr daran interessiert, Feuer zu verbreiten und seine egoistischen Ziele zu verfolgen, statt Freundlichkeit zu verbreiten, oder Neutral Böse (34-100) und nach Rache dürstend an den kleinen Wesen wie jenen, die es gewagt haben, seine Macht eine Weile lang zu nutzen" durch "Ein Phönix erhebt sich aus deinen Überresten, der aber nicht die Kategorie Heilig besitzt und mehr daran interessiert ist, Feuer zu verbreiten und seine egoistischen Ziele zu verfolgen, statt Freundlichkeit zu verbreiten. Du musst auch einen Einfachen Wurf gegen SG 8 ablegen; bei einem Fehlschlag, erhält der Phönix die Kategorie Unheilig und ist nach Rache dürstend an den kleinen Wesen wie jenen, die es gewagt haben, seine Macht eine Weile lang zu nutzen."  
+  Ersetze bei Phase 3 "bricht ein Flammenschlag von einem zufällig bestimmte Punkt" durch "brechen Göttliche Flammen von einem zufällig bestimmten Punkt"  
+  Ersetze bei Reinigung "Du kannst sodann Flammenschlag" durch "Du kannst sodann Göttliche Flammen"
 - **Seite 205: Saat des Ältesten**  
   Ersetze "Handhaben" durch "(Handhaben)"
 - **Seite 206: Alchemistische Permanentgegenstände der 1. Stufe**  
