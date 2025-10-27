@@ -43,7 +43,12 @@
   Ersetze außerdem in beiden Aktivierungen "Interagieren" durch "(Handhaben)"
 - **Seite 18: Rostmonsterpanzer**  
   Ändere den Namen zu "Rostpanzer"  
-  Ergänze "Herstellungsvoraussetzungen Die ursprünglichen Rohmaterialien müssen die Haut eines Rostmonsters beinhalten."
+  Ersetze den gesamten Beschreibungstext durch:  
+  Diese +1 Lederlamellarrüstung besteht aus der Haut einer Erzlaus und wurde mit den Sehnen des Monsters zu einer funktionalen Rüstung zusammengeflochten. Während der Rostpanzer getragen wird, erhältst du einen Gegenstandsbonus von +1 auf RK und Rettungswürfe, um zu verhindern, dass du oder deine Gegenstände rosten (wie z.B. durch die Angriffe der Erzlaus oder den Zauber Rostwolke).  
+  **Aktivierung** \[2 Aktionen\] (Handhaben)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Oxidierende Flüssigkeit tropft zwischen den Segmenten der Rüstung hindurch auf eine nahe Metallkreatur, nicht magischen metallischen Gefahr, oder nicht magischen metallischen Gegenstand mit bis zu Last 1. Eine angegriffene Kreatur oder eine Gefahr kann einen einfachen Zähigkeitswurf gegen SG 24 ablegen; ein angegriffener Gegenstand hat automatisch einen Kritischen Fehlschlag, wenn er unbeaufsichtigt ist, aber eine Kreatur, die ihn hält oder trägt, kann einen einfachen Reflexwurf gegen SG 24 ablegen. Der Rost verursacht 8W6 Schaden an einer Kreatur oder Gefahr, plus 2W6 Anhaltenden Schaden bei einem fehlgeschlagenen Rettungswurf. Er verursacht 2W6 Schaden an einem Gegenstand, plus 1W6 Anhaltenden Schaden bei einem fehlgeschlagenen Rettungswurf.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Haut einer Erzlaus beinhalten.
 - **Seite 18: Schwarzes-Loch-Rüstung**  
   Ersetze in den Aktivierungsfähigkeiten die Kategorie "Interagieren" durch "(Handhaben)".
 - **Seite 18: Spinnenharnisch**  
@@ -107,6 +112,8 @@
 - **Seite 34: Polarisationskolben**  
   Ersetze "+1 Leichten Schockstreitkolben" durch "+1 Elektrischen Leichten Streitkolbens"  
   Ersetze "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
+- **Seite 34: Raureifflorett**  
+  Ersetze "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 34: Windenbola**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "ein Entferntes Zu Fall bringen" durch "einen Zu Fall bringenden Fernkampfangriff" und "Athletikwurf für" durch "Wurf für Athletik gegen".
@@ -131,6 +138,8 @@
 
   **Herstellungsvoraussetzungen** Du bist ein Streiter mit der Berufung Läuterung. Die ursprünglichen Materialien müssen Morgensilber im Wert von 140 GM beinhalten.
 
+- **Seite 35: Schnittersichel**  
+  Ersetze "Eigenschaftsrune Furchtbar" durch "Eigenschaftsrune Furchteinflößend"
 - **Seite 36: Alicornlanze**  
   Ersetze "Zusätzlich zum normalen Schaden verursacht die Waffe 1 Punkt Guten Schaden bei erfolgreichen Angriffen." durch "Angriffe mit dieser Lanze erhalten die Kategorie Heilig und verursachen zusätzlich 1 Punkt Seelenschaden."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorien "Interagieren (Magisch, Nekromantie)" durch "(Handhaben, Magisch)"  
@@ -149,6 +158,8 @@
   Ersetze in der zweiten Aktivierung "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"  
   Ersetze in der zweiten Aktivierung "Während Kaldemaschs Klage sich eigenständig bewegt, kannst du ihr befehlen, einen Angriff gegen eine Kreatur zu führen. Dies benötigt eine Aktion und hat die Kategorie Konzentration" durch "Während Kaldemaschs Klage sich eigenständig bewegt, kannst du die Aktivierung Aufrechterhalten, um sie einen Angriff gegen eine Kreatur ausführen zu lassen."  
   Ersetze in der dritten Aktivierung "Befehlswort, Interagieren" durch "(Handhaben, Konzentration)"
+- **Seite 36: Krabbenscizore**  
+  Ersetze in beiden Aktivierungen "Interagieren" durch "(Handhaben)".
 - **Seite 39: Sonnenmuschelblume**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 42: Elementare Munition**  
@@ -173,6 +184,8 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 44: Hartschaumbombe**  
   Ersetze bei der Stufe 18 Variante "Stärkere" durch "Starke"
+- **Seite 44: Steinbrecherbombe**  
+  Entferne ", ähnlich wie ein Donnerstein"
 - **Seite 45: Stinkbombe**  
   Ersetze bei der Stufe 1 Variante "Gering" durch "Schwach"
 - **Seite 45: Wahre-Gestalt-Bombe**  
@@ -187,8 +200,13 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 47: Feuerfußpopcorn**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 48: Freund des Saboteurs**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Galvanisches Kaubonbon**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
+- **Seite 48: Gelehrtenbonbon**  
+  Ergänze zu Beginn des Beschreibungstextes:  
+  **Aktivierung** \[1 Aktion\] (Handhaben)
 - **Seite 48: Giftkandis**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Goldnudeln**  
@@ -234,6 +252,8 @@
   Ersetze außerdem "Gegenstandsbonus von +1 auf Würfe für Abrufen von Wissen" durch "Gegenstandsbonus von +1 auf Würfe für Wissen Abrufen"
 - **Seite 52: Brechreizpaste**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 52: Enthüllender Nebel**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 52: Farbenreiche Lackierung**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem in der Roten Variante "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel bei Schwerkraft umkehren." durch "An einer Decke ist Rote Farbenreiche Lackierung nur in sehr ungewöhnlichen Situationen hilfreich, wie zum Beispiel in Gebieten mit umgekehrter Schwerkraft."
@@ -251,6 +271,9 @@
   Ersetze außerdem "Interagieren" durch "(Handhaben)".
 - **Seite 54: Tierschutz**  
   Ersetze bei der Aktivierung von "1 Minute (Interagieren)" durch "\[1 Aktion\] (Handhaben)"
+- **Seite 55: Wunderkerze**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
+  Ersetze "Du kannst einen brennbaren Gegenstand mit der Wunderkerze als Teil der Interagieren-Aktion, die du zum Entzünden der Wunderkerze nutzt" durch "Du kannst einen brennbaren Gegenstand mit der Wunderkerze als Teil der Aktion, die du zum Entzünden der Wunderkerze nutzt"
 - **Seite 55: Zahnradbindeöl**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 56: Abgefüllter Roch**  
@@ -304,6 +327,11 @@
   Ersetze "oder ein Donnerstein" durch "oder ein Sprengstein".
 - **Seite 63: Bombenverdichtungsdestillierkolben**  
   Ersetze "um die Inhaltsstoffe einer Bombe" durch "um die Inhaltsstoffe einer Aufgeladenen Alchemistischen Bombe".
+- **Seite 63: Fernzünder**  
+  Ersetze den gesamten Text durch:  
+  Diese Reihe von Auslösern nutzt alchemistische Knallkapseln und Kristalle, um Bomben aus der Entfernung durch harmonische Vibrationen auszulösen. Du kannst Interagieren, um einen Schalter des Fernzünders zu betätigen, wodurch er einen Infraschallimpuls abgibt, der ihn nach 10 Minuten auf eine alchemistische Bombe einstimmt. Der Fernauslöser kann auf bis zu drei Bomben gleichzeitig eingestimmt sein.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Der Fernauslöser löst eine beliebige Anzahl eingestimmter Bomben innerhalb 18 m Entfernung. Du kannst auswählen, welche Bomben ausgelöst werden. Bomben, die auf diese Weise explodieren, verursachen ihren Flächenschaden in dem Feld, in dem sie ausgelöst werden.
 - **Seite 63: Giftkonzentrator**  
   Ersetze "die die Kategorie Manipulieren" durch "die die Kategorie Handhaben"  
   Ersetze "wodurch du eine konzentriertere Version des Gifts erhältst und es einen Gegenstandsbonus von +1 auf den SG erhält" durch "wodurch du eine einzelne konzentriertere Version des Gifts erhältst, das einen Gegenstandsbonus von +1 auf den SG und eine um 1 erhöhte Stufe besitzt"
@@ -381,6 +409,8 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 67: Blutnebel**  
+  Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Fahles Verblassen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Falsche Hoffnung**  
@@ -440,10 +470,16 @@
 - **Seite 76: Fulu des Goldenen Hauchs**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze außerdem "der das Ki und den Körper kräftigt" durch "der das Qi und den Körper kräftigt"
+- **Seite 76: Fulu des Zurückwerfenden Mondlichts**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze "Dein Rettungswurf gegen Negative Energie oder einem Todeseffekt schlägt fehl." durch "Dein Rettungswurf gegen Leerenenergie oder einen Todeseffekt schlägt fehl."  
+  Ersetze "jeglicher Negativer Schaden wird zu Positivem umgewandelt." durch "jeglicher Leerenschaden wird zu Lebensschaden umgewandelt."
 - **Seite 77: Hoffnungswindfulu**  
   Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 77: Libellenfulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 77: Wächterfulu**  
+  Ersetze "Befehl, Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 78: Blitzableitermunition**  
   Ersetze in der Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 78: Bolamunition**
@@ -464,6 +500,8 @@
   Ersetze "Befehl" durch "(Konzentraion)"
 - **Seite 80: Schwarze Tentakelmunition**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehl" durch "(Konzentration)".
+- **Seite 80: Spähmunition**  
+  Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 80: Zauberausdehnungsmunition**  
   Ersetze "Befehl" durch "(Konzentraion)".  
   Entferne den Satz "Beide SG betragen 25." in der Schwachen Variante
@@ -542,7 +580,11 @@
   Ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 88: Notfallauge**  
   Ersetze "Befehl" durch "(Konzentration)".
+- **Seite 88: Rubinkondensator**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 88: Scheintodphiole**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 88: Schockwellenstein**  
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 89: Sternenkette**  
   Ersetze "Vorstellung" durch "(Konzentration)".
@@ -582,6 +624,10 @@
 - **Seite 94: Caydens Bockbier**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze zudem "Du kannst Odemwaffe anschließend für 1W4 Runden nicht erneut einsetzen." durch "Du kannst den magischen Rülpser anschließend für 1W4 Runden nicht erneut einsetzen."
+- **Seite 94: Donnernder Trank**  
+  Ersetze in der ersten Aktivierung "Interagieren" durch "(Handhaben)"  
+  Ersetze in der zweiten Aktivierung "Vorstellung" durch "(Konzentration)"  
+  Ersetze in der dritten Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 95: Eidetischer Trank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 95: Elysischer Tau**  
@@ -608,6 +654,8 @@
   Ersetze "Du unterliegst zudem auch nicht dem Zustand Auf dem Falschen Fuß gegen unentdeckte Kreaturen oder beim Flankieren" durch "Du unterliegst zudem auch nicht dem Zustand Auf dem Falschen Fuß gegenüber Kreaturen, die dich Flankieren oder die dir gegenüber Versteckt oder Unentdeckt sind"  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 97: Tentakeltrank**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 97: Trank der Wiedergeburt**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 97: Trittsicherer Trank**  
   Ersetze "Interagieren" durch "(Handhaben)"
@@ -800,6 +848,9 @@
   Ersetze den 5. Grad Zauber "Verständigung" durch "Gedankensonde".
 - **Seite 115: Gorgonenarmbänder**  
   Ersetze "Wenn du Resonanz zu den Armbändern aufbaust, verbesserst du entweder deinen Konstitutionswert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zu den Armbändern aufbaust, verbesserst du entweder deinen Konstitutionsmodifikator um 1 oder auf +4 (höherer Wert)." und außerdem in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)".
+- **Seite 115: Hirschsandalen**  
+  Ersetze "verbesserst du entweder deinen Stärkewert um 2 oder auf 18" durch "verbesserst du entweder deinen Stärkemodifikator um 1 oder auf +4"  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 116: Lawinenstiefel**  
   Ersetze "Wenn du Resonanz zu den Stiefeln aufbaust, verbesserst du entweder deinen Stärkewert um 2 oder auf 18 (höherer Wert)." durch "Wenn du Resonanz zu den Stiefeln aufbaust, verbesserst du entweder deinen Stärkemodifikator um 1 oder auf +4 (höherer Wert)."  
   Ersetze außerdem in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Konzentration)".
@@ -821,7 +872,9 @@
   Ersetze in der dritten Aktivierung "(10 Minuten) Vorstellung (Glück, mental)" durch "10 Minuten (Glück, Konzentration, Mental)"  
   Ersetze in der dritten Aktivierung "seine Gesinnung, Hoffnungen, Träume und Ängste" durch "seine Hoffnungen, Träume und Ängste"
 - **Seite 117: Schattenhauchumhang**  
-  Ersetze "Ende deiner nächsten Runde gegenüber der Kreatur Verborgen" durch "Ende deiner nächsten Runde gegenüber der Kreatur Versteckt"
+  Ersetze "deinen Geschicklichkeitswert um 2 oder auf 18" durch "deinen Geschicklichkeitsmodifikator um 1 oder auf +4"  
+  Ersetze in der ersten Aktivierung "Interagieren" durch "(Handhaben)" und "Ende deiner nächsten Runde gegenüber der Kreatur Verborgen" durch "Ende deiner nächsten Runde gegenüber der Kreatur Versteckt"  
+  Ersetze in der zweiten Aktivierung "Vorstellung" durch "(Handhaben)" und "Du wirkst Gasförmige Gestalt" durch "Du wirkst Dampfförmige Gestalt"
 - **Seite 117: Troubadourkappe**  
   Ersetze den letzten Satz vor den Aktivierungen durch "Wenn du Resonanz zur Kappe aufbaust, verbesserst du entweder deinen Charismamodifikator um 1 oder auf +4 (höherer Wert)."  
   Ersetze in der ersten Aktivierung "Vorstellung" durch "(Konzentration)" und "Hypnotisches Muster" durch "Hypnotisieren"  
@@ -976,6 +1029,13 @@
   Ersetze in der regulären Variante "Zauberangriffswurf" durch "Zauberangriffsmodifikator", "erfolgt mit +13" durch "ist +13" und "Waffe des Glaubens" durch "Bewaffnung des Glaubens".  
   Ersetze außerdem in der Starken Variante "wenn sie an einer Rüstung angebracht ist; der  
   Zauberangriffswurf erfolgt mit +20" durch "wenn sie an einer Rüstung angebracht ist; der Zauberangriffsmodifikator ist +20" und "Waffe des Glaubens" durch "Bewaffnung des Glaubens".
+- **Seite 136: Blutzahn**  
+  Ersetze beim Eintrag für die Waffe "Nachdem du den Zahn aktiviert und daraus einen Nekromantiezauber gewirkt hast" durch "Nachdem du den Zahn aktiviert und daraus einen Zauber gewirkt hast"  
+  Ersetze "Du wirkst Kalte Hand" durch "Du wirkst Macht der Leere"  
+  Ersetze in der Regulären Variante "Du wirkst Vampirgriff" durch "Du wirkst Vampirschmaus"  
+  Ersetze in der Starken Variante "Du wirkst Vampirgriff des 4. Grades" durch "Du wirkst Vampirschmaus des 4. Grades"  
+  Ersetze in der Mächtigen Variante "Du wirkst Vampirgriff des 5. Grades" durch "Du wirkst Vampirschmaus des 5. Grades"  
+  Ersetze in der Mächtigen Variante "Du wirkst Vampirischer Blutdurst" durch "Du wirkst Vampirische Blutlust"
 - **Seite 137: Geisterhafter Türknauf**  
   Ersetze im Eintrag für die Waffe "bis zum Ende deiner nächsten Runde" durch "bis zum Ende seiner nächsten Runde"  
   Ersetze in der ersten Aktivierungsfähigkeit "Du wirkst Tanzende Lichter" durch "Du wirkst Geisterhaftes Geräusch"  
@@ -1024,12 +1084,20 @@
   **Waffe** Nachdem du das Rauchfass aktiviert und daraus einen Zauber gewirkt hast, erlangt die Waffe bis zum Ende deines nächsten Zuges eine Rune. Sie erhält Heilig, wenn deine Gottheit eine Heilige Weihe erlaubt oder Unheilig, wenn deine Gottheit eine Unheilige Weihe erlaubt. Erlaubt deine Gottheit beide Weihen, dann kannst du wählen, welche Rune die Waffe erhalten soll. Erlaubt deine Gottheit keine Weihe, dann erhält deine Waffe keine Rune.  
 
   Ersetze in den Aktivierungsfähigkeiten der Mächtigen Variante "Du wirkst Göttlicher Zorn des 7. Grades" durch "Du wirkst Göttliches Machtwort des 7. Grades" und "Beschwören eines Göttlichen Herolds" durch "Beschwörung eines Göttlichen Herolds"
+- **Seite 140: Reifkristall**  
+  Ersetze "Der Zauberangriffswurf für jeden Zauber" durch "Der Zauberangriffsmodifikator für jeden Zauber"  
+  Ersetze "Du wirkst Kältestrahl" durch "Du wirkst Erfrierung"  
+  Ersetze in der Mächtigen Variante "Du wirkst Kältekegel" durch "Du wirkst Heulender Schneesturm"
 - **Seite 140: Resonanzgabel**  
   Ersetze "Der Zauberangriffswurf mit jedem Zauber" durch "Der Zauberangriffsmodifikator mit jedem Zauber"
   Ergänze bei der Stufe 5 Variante "Aktivieren Wirke einen Zauber; Häufigkeit Einmal am Tag; Effekt Du wirkst Harsche Worte."  
   Ersetze bei der Stufe 7 Variante "Du wirkst Harsche Worte" durch "Du wirkst Harsche Worte des 2. Grades"
 - **Seite 140: Saurierdorn**  
-  Ersetze im Eintrag für die Rüstung "Du erlangst einen Vagen Geruchssinn" durch "Du erlangst einen Ungenauen Geruchssinn"
+  Ergänze am Ende des ersten Absatzes "Der Zauberangriffsmodifikator für jeden Zauber, den du mit diesem Gegenstand wirkst, ist +15"  
+  Ersetze im Eintrag für die Rüstung "Du erlangst einen Vagen Geruchssinn" durch "Du erlangst einen Ungenauen Geruchssinn"  
+  Ersetze in der Starken Variante "der SG des Rettungswurfs beträgt 29" durch "Der Zauberangriffsmodifikator ist +18"  
+  Ersetze in der Mächtigen Variante "Der Geruchssinn ist Genau statt Vage" durch "Der Geruchssinn ist Genau statt Ungenau"  
+  Ersetze in der Mächtigen Variante "der SG des Rettungswurfs ist 34" durch "Der Zauberangriffsmodifikator ist +24"
 - **Seite 141: Strahlendes Prisma**  
   Ersetze den Beschreibungstext bis zum Beginn der ersten Aktivierung durch:  
   Dieses Glasprisma ist eine Hommage an das Pantheon, nach dem es benannt ist - das Strahlende Prisma von Sarenrae, Desna und Schelyn. Jede Rüstung und jede Waffe, an der dieses Prisma angebracht ist, glüht leicht mit bunten Lichtern. Der SG eines jeden Zaubers, den du durch Aktivierung dieses Gegenstandes wirkst, beträgt 35.  
@@ -1184,7 +1252,11 @@
   Ersetze in den Grad 6 Zaubern "Gefühle besänftigen" duch "Besänftigen"  
   Ersetze in den Grad 7 Zaubern "Regenbogenspiel" durch "Schreckensmaske"
 - **Seite 154: Flöte des Sehers**  
-  Ersetze in den Grad 3 Zaubern der Starken Variante "Schnelles Geleit" durch "Schnelle Erinnerung"
+  Ersetze in den Grad 1 Zaubern "Gesinnung entdecken" durch "Gegenstand lesen"  
+  Ersetze die Grad 2 Zauber durch "Gegenstand lesen, Unsichtbares wahrnehmen, Vorahnung"  
+  Ersetze in den Grad 3 Zaubern der Starken Variante "Schnelles Geleit" durch "Schnelle Erinnerung"  
+  Ergänze bei den Grad 4 Zaubern "Gegenstand lesen"  
+  Ersetze die Grad 5 Zauber durch "Ausspähendes Auge, Unvermeidbare Katastrophe, Wahre Sprache"
 - **Seite 155: Kriegstrommeln**  
   Ersetze in der Normalen Variante die Grad 1 Zauber durch "Kraftgeschoss, Mystische Rüstung, Zielsicherer Angriff".  
   Ersetze in der Starken Variante die Grad 2 Zauber durch "Falsche Lebenskraft, Geräuschexplosion, Bewaffnung des Glaubens".  
@@ -1211,6 +1283,9 @@
   Ersetze bei beiden Aktivierungen jeweils "Handhaben" durch "(Handhaben)".
 - **Seite 179: Geisterhands Komet**  
   Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
+- **Seite 179: Igroons Schuppe**  
+  Ersetze bei allen drei Aktivierungen "Handhaben" durch "(Handhaben)"  
+  Ersetze bei der dritten Aktivierung "Magisches Geschoss eingeschlossen" durch "Kraftgeschoss eingeschlossen"
 - **Seite179: Perfekte Robe**  
   Ersetze "Die Robe segnet sich mit einem ständigen Wahren Blick" durch "Die Robe segnet sich mit einer ständigen Wahren Sicht" und "er erlangt den Wahren Blick" durch "er erlangt die Wahre Sicht"  
   Ersetze in der ersten Aktivierung "Vorstellung" durch "(Glück, Konzentration)"  
@@ -1251,6 +1326,9 @@
 
   Ersetze in der ersten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)" und reduziere die Aktionskosten auf 1  
   Ersetze in der zweiten Aktivierung "(Befehl, Handhaben, Vorstellung)" durch "(Handhaben, Konzentration)"
+- **Seite 187: Langfingerumhang**  
+  Ersetze in der ersten Aktivierung "Befehl, Vorstellung" durch "(Konzentration)"  
+  Ersetze in der zweiten Aktivierung "Befehl" durch "(Konzentration)"
 - **Seite 188: Phantompiano**  
   Ersetze bei Geübt "Lied des Erfolges, Lied des Mutes" durch "Arie des Erfolges, Hymne des Mutes"  
   Ersetze bei Experte "Lied der Verteidigung" durch "Hymne der Verteidigung"  
