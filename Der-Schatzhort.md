@@ -117,6 +117,18 @@
 - **Seite 34: Windenbola**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "ein Entferntes Zu Fall bringen" durch "einen Zu Fall bringenden Fernkampfangriff" und "Athletikwurf für" durch "Wurf für Athletik gegen".
+- **Seite 35: Alghollthupeitsche**  
+  Ersetze den Beschreibungstext durch:  
+  Diese fleischige +1 Peitsche des Schadens ist offensichtlich aus einem Tentakel einer furchteinflößenden Bestie, wahrscheinlich von einem Aqudel, hergestellt worden und blinkt ständig mit kleinen Lichtmustern.  
+  **Aktivierung** \[1 Aktion\] (Konzentration, Okkult, Sichtbar)  
+  **Häufigkeit** Einmal am Tag  
+  **Anforderungen** Deine letzte Aktion war ein erfolgreicher Angriff, Ergreifen, oder Zu Fall bringen mit der Alghollthupeitsche  
+  **Effekt** Die Muster auf der Oberfläche der Peitsche blinken in schnellen Impulsen. Das Ziel deines erfolgreichen Angriffs muss einen Willenswurf gegen SG 23 ablegen.  
+  **Kritischer Erfolg** Das Ziel ist nicht betroffen.  
+  **Erfolg** Das Ziel ist bis zum Ende deines nächsten Zuges Geblendet  
+  **Fehlschlag** Das Ziel ist bis zum Ende deines nächsten Zuges Geblendet und Betäubt 1.  
+  **Kritischer Fehlschlag** Das Ziel ist bis zum Ende deines nächsten Zuges Geblendet und Betäubt 2.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen einen Tentakel von einem Aqudel beinhalten.
 - **Seite 35: Geweihter Bekehrer**  
   Ersetze den gesamten Gegenstand durch:
 
@@ -148,7 +160,24 @@
   Ersetze "Befehlswort" durch "(Konzentration)".  
   Ersetze in den Herstellungsvoraussetzungen "(MHB, S. 51)" durch "(Kernregeln: Monster S. 66)"
 - **Seite 36: Drachenschuppenstecken**  
-  Ersetze den Namen des Gesgenstands durch Drachenschuppenstab (im Namen und im Beschreibungstext)
+  Ersetze den Gegenstand durch:  
+  **Drachenschuppenbostab Gegenstand 6**  
+  Magisch  
+  **Preis** 240 GM  
+  **Nutzung** in 2 Händen gehalten; **Last** 2  
+  Dieser +1 Bo-Stab des Schadens ist mit Schuppen, die ein Drache abgeworfen oder die von einem Drachen gesammelt wurden, bedeckt. Wenn du den Situationsbonus auf deine RK durch die Parieren‑Eigenschaft des Bo‑Stabs erhältst, erhältst du außerdem einen Situationsbonus von +1 auf Rettungswürfe gegen magische Effekte der Tradition, die der Tradition des Drachen entspricht, von dem die Schuppen stammen. Zusätzlich erhältst du Resistenz 5 gegen eine Schadensart, die von dieser Tradition bestimmt wird: Kraft für Arkan, Seele für Göttlich, Mental für Okkult oder Feuer für Natur. Beispielsweise verleiht ein Drachenschuppenbostab, der aus den Schuppen eines Omendrachen hergestellt wurde, einen +1 Situationsbonus auf Rettungswürfe gegen Okkulte Effekte und Resistenz 5 gegen Mentalen Schaden.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Schuppen dieser bestimmten Drachenart enthalten.
+- **Seite 36: Drachenzahnkeule**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Drachenzahnkeule Gegenstand 13**  
+  Magisch  
+  **Preis** 3.000 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** 2  
+  Drachenzähne wurden an der Kante dieses +2 Leiomano des Starken Schadens angebracht. Der Leiomano fügt zusätzlich 1W6 Schaden entsprechend der Tradition des Drachens, von dem die Zähne genutzt wurden, zu: Kraft für Arkan, Seele für Göttlich, Mental für Okkult oder Feuer für Natur. Dies verleiht der Waffe außerdem die entsprechende Kategorie (beispielsweise Feuer für eine Keule, die mit den Zähnen eines Adamantdrachen hergestellt wurde).  
+  **Aktivierung** \[2 Aktionen\] (Handhaben, Magisch)  
+  **Häufigkeit** Einmal pro Minute  
+  **Effekt** Du schwingst den Leiomano und lässt so mehrere der Drachenzähne wie Energiestrahlen durch die Luft schleudern. Die Drachenzähne verursachen 3W6 Stichschaden und 3W6 Punkte Schaden des entsprechenden Energietyps der Tradition des Drachens in einem 4,50 m‑Kegel (einfacher REF, SG 29). Die Zähne verfolgen ihr Ziel und können ihre Richtung im Flug ändern, wodurch der Situationsbonus von Deckung um 2 reduziert wird.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Zähne eines Drachen beinhalten.
 - **Seite 38: Donnersprenger**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 39: Funkentänzer**  
@@ -222,6 +251,17 @@
   Ersetze in der Stufe 5 Variante "Geringer" durch "Schwacher"
 - **Seite 49: Kooperationswaffeln**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 49: Mörderrankenwein**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Laubenwein Gegenstand 9+**  
+  Alchemistisch, Elixier, Verbrauchsgegenstand  
+  **Preis** 130 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Wenn man Trauben- oder Beerensträucher während des Wachstums mit bestimmten alchemistischen Flüssigkeiten bewässerst, entsteht ein rubinroter, reichhaltiger und berauschender Trank. Die Reben entwickeln eine Verbindung zu ihrer natürlichen Umgebung und geben diese an den Weintrinker weiter. Nach dem Trinken eines Glases Laubenwein hast du 1 Minute lang einen Erschütterungssinn mit einer Reichweite von 9 m.  
+  **Variante** Laubenwein; **Stufe** 9; **Preis** 130 GM  
+  **Variante** Gereifter Laubenwein; **Stufe** 12; **Preis** 350 GM  
+  Laubenwein der seit einigen Jahren gereift ist, oder künstlich durch Alchemie gereift wurde, hat eine höhere Geschmackskomplexität und eine stärkere Verbindung zur Natur. Wenn du diesen Wein trinkst, beginnt die Vegetation innerhalb einer 6 m‑Ausbreitung um dich herum, sich zu bewegen und wird bis zum Beginn deines nächsten Zugs zu Schwierigem Gelände.
 - **Seite 49: Phantomrolle**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 50: Reparatursuppe**  
@@ -320,6 +360,7 @@
 - **Seite 61: Steinkörpermutagen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 61: Würgerarm-Mutagen**  
+  Ersetze den Namen durch "Würgearm-Mutagen"  
   Ersetze "Du erhältst den aufgeführten Gegenstandsbonus und erhöhst deine Reichweite um den aufgeführten Wert" durch "Du erhältst den aufgeführten Gegenstandsbonus auf Akrobatik und erhöhst deinen Angriffsradius um den aufgeführten Wert"
 - **Seite 62: Alchemistischer Flammenwerfer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren (Feuer)" durch "(Feuer, Handhaben)"
@@ -441,6 +482,8 @@
 - **Seite 70: Schlafgift**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Sorglose Freude**  
+  Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 70: Speerfroschgit**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 70: Tagschatten**  
   Ersetze "Interagieren" durch "(Handhaben)" und ersetze "positiver Energieschaden" durch "Lebensschaden".
@@ -669,6 +712,22 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 88: Nachtragender Stein**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 98: Drachenkehlenschuppen**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Drachenodemschuppe Gegenstand 7**  
+  Magisch, Verbrauchsgegenstand, Verstärker  
+  **Preis** 55 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** Wirke einen Zauber  
+  Wird eine Drachenodemschuppe zum Wirken von Feueratem oder Eissplitter eingesetzt, ändert sich die Schadensart und die dazugehörige Kategorie des Zaubers zu der Schadensart und Kategorie des Drachenodems. Du kannst stattdessen auch die Schadensart und Kategorie wählen, die der Tradition des Drachen entsprechen, wenn diese anders ist.  
+  **Adamant** Wucht- oder Feuerschaden  
+  **Intrigen** Mentaler oder Giftschaden  
+  **Höllen** Feuer- oder Seelenschaden  
+  **Himmel** Seelenschaden  
+  **Schatz** Kraftschaden  
+  **Horn** Feuer- oder Giftschaden  
+  **Illusion** Kraft- oder Mentaler Schaden  
+  **Omen** Mentaler Schaden  
 - **Seite 99: Immerwarm**  
   Ersetze "Wirke einen Zauber (füge 1 Aktion hinzu)" durch "Wirke einen Zauber"  
   Ersetze "verlängert sich die Wirkungsdauer des Zauberspruchs um 1 Minute, die gewonnene Kälteresistenz hält 1 Stunde lang an und du bist vor den Effekten von Strenger Kälte für 8 Stunden geschützt" durch "verlängert sich die Wirkungsdauer des Zauberspruchs auf 5 Minuten, die gewonnene Kälteresistenz hält 1 Stunde lang an und du bist für 8 Stunden immun gegen Milde und Ernsthafte Kälte"  
@@ -784,6 +843,10 @@
 - **Seite 110: Brille der Klarheit**  
   Ersetze bei der Stufe 19 Variante "Mächtige" durch "Starke"  
   Ersetze außerdem "Befehl, Vorstellung" durch "(Konzentration)".
+- **Seite 110: Brille des Durchblicks**  
+  Ersetze "Befehl" durch "(Konzentration)"
+- **Seite 110: Hörbrille**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 110: Spiegelbrille**  
   Ersetze "Vorstellung" durch "(Handhaben)"  
   Ersetze außerdem "da sie durch die Reflektion den Zustand Desorientierung erhält" durch "da sie durch die Reflektion desorientiert wird"
@@ -1193,7 +1256,9 @@
   Ersetze bei den Grad 2 Zaubern "Verhüllender Nebel" durch "Nebel"  
   Ersetze die Grad 4 Zauer durch "Korallenwachstum, Wasser atmen, Wasserwandeln"  
   Ersetze bei den Grad 5 Zaubern "Fluch des Seefahrers" durch "Seefahrers Fluch"
-- **Seite 153: Spionagestecken**  
+- **Seite 152: Salonlöwenstecken**  
+  Entferne bei den Herstellungsvoraussetzungen "Du besitzt die Gesinnung Gut."
+- **Seite 152: Spionagestecken**  
   Ersetze bei den Grad 2 Zaubern "Irreführung" durch "Magie verbergen"  
   Ersetze bei den Grad 3 Zaubern "Unauffindbarkeit" durch "Schleier der Vertraulichkeit"  
   Ersetze bei den Grad 4 Zaubern "Undurchschaubare Zuflucht" durch "Friedvolle Blase"  
@@ -1354,6 +1419,13 @@
   **Aktivierung** \[1 Aktion\] (Konzentration, Zaubermodifizierend)  
   **Häufigkeit**  Einmal am Tag  
   **Effekt**  Sollte deine nächste Handlung das Wirken eines Zaubers sein, welcher Feuerschaden verursacht und den du aus diesem Grimoire vorbereitet hast, so erzeugst du ein wahres Inferno, welches bei vom Zauber betroffenen Kreaturen bis zu 10 Punkte an Feuerresistenz ignoriert.
+- **Seite 190: Drachengiftflasche**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Energiegifttoxin  Gegenstand 7**  
+  Selten Magisch Trank Verbrauchsgegenstand Verflucht  
+  Diese Glasflasche mit Messingverzierungen sieht aus wie ein Schwacher Energieodemtrank einer bestimmten Art, ist aber verschmutzt, so dass die Nutzung für den Nutzer giftig ist.  
+  **Aktivieren** \[1 Aktion\] (Handhaben)  
+  **Effekt** Du trinkst aus der Flasche und musst einen erfolgreichen Zähigkeitswurf gegen SG 25 ablegen, sonst erleidest du den Zustand Kränkelnd 1 (Kränkelnd 2 bei einem Kritischen Fehlschlag) und würgst den Trank direkt auf dich selbst, wodurch du 5W6 Schaden derselben Schadensart erleidest, die der Trank verursacht, was den Gegenstand verbraucht. Wenn du einen erfolgreichen Willenswurf ablegst, erhältst du den Zustand Kränkelnd 1, aber ansonsten kannst du wie gewohnt einen Energiestrahl eines Schwachen Energieodemtranks der entsprechenden Art entfesseln.
 - **Seite 190: Erdrückende Windungen**  
   Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
 - **Seite 190: Kodex des Kopflosen**  
