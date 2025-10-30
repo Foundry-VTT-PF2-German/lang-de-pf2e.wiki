@@ -33,6 +33,8 @@
 - **Seite 81: Plötzlicher Sprung**  
   Ersetze den zweiten Absatz durch:  
   "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate."
+- **Seite 93: Unabhängige Strategie**  
+  Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
 - **Seite 103: Große Zähigkeit**  
