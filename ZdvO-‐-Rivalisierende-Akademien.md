@@ -3,12 +3,13 @@ _Vorbemerkung: Die folgenden offizielen Errata sind der Druckversion und im deut
 - **Seite 115: Lehrplan der Thassilonischen Runenmagie**  
   Ersetze bei den Zaubern des 8. Ranges "Seele einfangen" durch "Verborgener Verstand"
 
-- **Seite 115: Lehrplan der Thassilonischen Runenmagie**  
+- **Seite 116: Runenherrscher-Zugang**
+  Das Wording der Arkanen Verbindung und Persönlichen Rune könnte unklar sein. Einen anderen Stecken mit deinem zu verschmelzen, erweitert die Auswahl der Zauber die dein persönlicher Stecken hat, verändert aber nicht die Anzahl an Aufladungen.
 
 
 
 
-        Page 115: The curriculum spells for the school of Thassilonian rune magic list a spell of an incorrect rank. Under 8th rank, replace “seize soul*” with “hidden mind”.
+
 
         Page 116: The wording of the runelord’s arcane bond and personal rune could be unclear. Merging another staff with your personal one broadens the selection of spells that your personal staff has, but doesn’t affect the number of charges. Update the text.
 
