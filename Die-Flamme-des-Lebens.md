@@ -25,11 +25,14 @@
    _Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg._  
    
    Ergänze:    
-   Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.    
-	     Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird.
-S. 197: Syarstik - Wiederkehr: Er bildet sich nach 2W4 Tagen wieder.
-	Syarstik - Höhlenmalerei beleben: Der Hinweis für die mögliche Religionsprobe (SG 18) fehlt.
-S. 220: Dinosaurierfestung - Seitenlänge beträgt nur 90 m, anstatt der angegebenen 150 m. (Reichweite 150 m ist jedoch korrekt)
+   _Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.    _
+	     _Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird._
+
+- **Seite 197: Syarstik - Höhlenmalerei beleben**
+  Ändere im zweiten Absatz den Satz "Eine an eine belebte Höhlenmalerei angrenzende Kreatur kann 2 Aktionen aufwenden, um ein Wurf für Okkultismus gegen SG 18..." zu "Eine an eine belebte Höhlenmalerei angrenzende Kreatur kann 2 Aktionen aufwenden, um ein Wurf für Okkultismus oder Religionskunde gegen SG 18...
+
+- **Seite 197: 220: Dinosaurierfestung**
+  
 S. 271: Sommerhorakönigin - Bezaubernde Schönheit: Fehlerhafte Übersetzung. Korrekt:
 	Die Horakönigin fokussiert ihre Schönheit auf ein Ziel innerhalb ihrer Aura. Die Kreatur muss einen Willenswurf ablegen. Bei einem Fehlschlag ist sie von den Effekten der Aura Nymphenschönheit betroffen. Sollte sie bereits von diesen betroffen gewesen sein ist sie nun Blind, bis dies mittels Gesunder Leib oder einem ähnlichen Zauber behoben wurde, oder die Horakönigin diesen Effekt freiwillig mittels einer Aktion beendet. Diese Aktion verfügt über die Kategorie Konzentration. Bezaubernde Schönheit kann von der Horakönigin nur einmal pro Runde gegen eine Kreatur eingesetzt werden.
 S. 275: Teerzombiemammut - Beute Schleudern: Anforderung: Das Teerzombiemammut hat eine Kreatur mit dem Rüssel Gegriffen oder Gebunden.
