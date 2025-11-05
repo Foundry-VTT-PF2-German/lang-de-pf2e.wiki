@@ -17,7 +17,7 @@
    Ergänze:   
    _Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu._
 
-- **Seite 152: 170: Calcifda's Kohlefluch** 
+- **Seite 152: 170: Calcifda's Kohlefluch**   
    Ändere den Zähigkeits SG auf 29
 
 - **Seite 187: Lomok**   
@@ -35,7 +35,7 @@
   Ändere die Seitenlänge der Festung auf 90 m
 
 - **Seite 271: Sommerhorakönigin - Bezaubernde Schönheit**  
-  Ersetze den Text von Bezaubernde Schönheit mit: ie Horakönigin fokussiert ihre Schönheit auf ein Ziel innerhalb ihrer Aura. Die Kreatur muss einen Willenswurf ablegen. Bei einem Fehlschlag ist sie von den Effekten der Aura Nymphenschönheit betroffen. Sollte sie bereits von diesen betroffen gewesen sein ist sie nun Blind, bis dies mittels Gesunder Leib oder einem ähnlichen Zauber behoben wurde, oder die Horakönigin diesen Effekt freiwillig mittels einer Aktion beendet. Diese Aktion verfügt über die Kategorie Konzentration. Bezaubernde Schönheit kann von der Horakönigin nur einmal pro Runde gegen eine Kreatur eingesetzt werden.
+  Ersetze den Text von Bezaubernde Schönheit mit: Die Horakönigin fokussiert ihre Schönheit auf ein Ziel innerhalb ihrer Aura. Die Kreatur muss einen Willenswurf ablegen. Bei einem Fehlschlag ist sie von den Effekten der Aura Nymphenschönheit betroffen. Sollte sie bereits von diesen betroffen gewesen sein ist sie nun Blind, bis dies mittels Gesunder Leib oder einem ähnlichen Zauber behoben wurde, oder die Horakönigin diesen Effekt freiwillig mittels einer Aktion beendet. Diese Aktion verfügt über die Kategorie Konzentration. Bezaubernde Schönheit kann von der Horakönigin nur einmal pro Runde gegen eine Kreatur eingesetzt werden.
 
 - **Seite 275: Teerzombiemammut - Beute schleudern**  
   Ersetze den Anforderungstext mit: Das Teerzombiemammut hat eine Kreatur mit dem Rüssel Gegriffen oder Gebunden.
