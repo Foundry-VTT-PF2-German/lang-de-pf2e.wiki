@@ -1,17 +1,27 @@
-- **Seite 115: Lehrplan der Thassilonischen Runenmagie**  
 - **Seite 47: Erdrosstelte Blender**  
-   Die erdrosselten Blender haben, aufgrund des "Schwach"-Templates nur eine Kreaturenstufe von 1.
-S. 103: Bargott - Auslaugender Schlag - Kritischer Fehlschlag: Zustand Ausgelaugt 2 (anstatt 1)
-S. 106: Knochenkrieger haben 4 Wurfspeere und keine Speere im Gepäck. Dementsprechend muss auch die Bezeichnung des Fernkampfangriffs angepasst werden.
-S. 126: Zombiemammut - es fehlt: Langsam: Ein Zombiemammut besitzt permanent den Zustand Verlangsamt 1 und kann keine Reaktionen nutzen.
-S. 152: Graulok-Laurer
-	Es fehlt "Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände."
-	Es fehlt "Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu."
-S. 170: Calcifda's Kohlefluch hat einen Zähigkeits SG von 29
-S. 187: Lomok
-	Es fehlt "Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg.
-	Es fehlt "Schildblock: Auslöser: Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.
-		Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird."
+   Ändere die Kreaturenstufe auf 1 (aufgrund des Schwach Templates)
+
+- **Seite 103: Bargott - Auslaugender Schlag**  
+   Ersetze beim Kritischen Fehlschlag "Ausgelaugt 1" durch "Ausgelaugt 2"
+
+- **Seite 106 Knochenkrieger**  
+   Ersetze bei Gegenstände "Speere (4)" durch "Wurfspeer (4)" und ändere den Fernkampfangriffsnamen zu Wurfspeer
+
+- **Seite 126: Zombiemammut**  
+   Ergänze: Verlangsamt: Ein Zombiemammut besitzt permanent den Zustand Verlangsamt 1 und kann keine Reaktionen nutzen.
+ 
+- **Seite 152: Graulok-Laurer**  
+   Ergänze: Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände.
+   Ergänze: Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
+
+- **Seite 152: 170: Calcifda's Kohlefluch** 
+   Ändere den Zähigkeits SG auf 29
+
+- **Seite 187: Lomok**   
+   Ergänze: Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg.
+   Ergänze:  Schildblock: 
+             **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.
+	     Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird.
 S. 197: Syarstik - Wiederkehr: Er bildet sich nach 2W4 Tagen wieder.
 	Syarstik - Höhlenmalerei beleben: Der Hinweis für die mögliche Religionsprobe (SG 18) fehlt.
 S. 220: Dinosaurierfestung - Seitenlänge beträgt nur 90 m, anstatt der angegebenen 150 m. (Reichweite 150 m ist jedoch korrekt)
