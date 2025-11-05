@@ -12,18 +12,19 @@
  
 - **Seite 152: Graulok-Laurer**  
    Ergänze:   
-   Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände.
+   _Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände._
    
    Ergänze:   
-   Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
+   _Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu._
 
 - **Seite 152: 170: Calcifda's Kohlefluch** 
    Ändere den Zähigkeits SG auf 29
 
 - **Seite 187: Lomok**   
-   Ergänze: Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg.
-   Ergänze:  Schildblock: 
-             **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.
+   Ergänze:  
+   _Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg._
+   Ergänze:    
+   Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.  
 	     Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird.
 S. 197: Syarstik - Wiederkehr: Er bildet sich nach 2W4 Tagen wieder.
 	Syarstik - Höhlenmalerei beleben: Der Hinweis für die mögliche Religionsprobe (SG 18) fehlt.
