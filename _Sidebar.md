@@ -30,6 +30,7 @@
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
+  - [Die Flamme des Lebens](Die-Flamme-des-Lebens)
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
   - [Der Pakt des Wildwaldes](Der-Pakt-des-Wildwaldes)
