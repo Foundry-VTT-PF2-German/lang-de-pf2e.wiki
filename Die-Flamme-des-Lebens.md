@@ -1,4 +1,6 @@
-S. 47: Die erdrosselten Blender haben, aufgrund des "Schwach"-Templates nur eine Kreaturenstufe von 1.
+- **Seite 115: Lehrplan der Thassilonischen Runenmagie**  
+- **Seite 47: Erdrosstelte Blender**  
+   Die erdrosselten Blender haben, aufgrund des "Schwach"-Templates nur eine Kreaturenstufe von 1.
 S. 103: Bargott - Auslaugender Schlag - Kritischer Fehlschlag: Zustand Ausgelaugt 2 (anstatt 1)
 S. 106: Knochenkrieger haben 4 Wurfspeere und keine Speere im Gepäck. Dementsprechend muss auch die Bezeichnung des Fernkampfangriffs angepasst werden.
 S. 126: Zombiemammut - es fehlt: Langsam: Ein Zombiemammut besitzt permanent den Zustand Verlangsamt 1 und kann keine Reaktionen nutzen.
