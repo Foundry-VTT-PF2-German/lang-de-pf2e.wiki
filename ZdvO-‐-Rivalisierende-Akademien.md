@@ -9,8 +9,8 @@ _Vorbemerkung: Die folgenden offizielen Errata sind der Druckversion und im deut
 - **Seite 116: Runenlord-Zugang**  
   Ändere den zweiten Satz zu "Wenn du über deine Sünde meditierst oder dich ihr hingibst, um den Fokus zu erneuern.."
 
-- **Seite 117: Kostbarer Schimmer**
+- **Seite 117: Kostbarer Schimmer**  
  Kostbarer Schimmer benötigt ein Ziel. Ergänze "1 Waffe, die niemand am Leib oder in Händen treägt, bzw. die von einer bereitwilligen kreatur geführt wird
 
-- **Seite 119: Duft der Trägheit**
+- **Seite 119: Duft der Trägheit**  
  Ändere den Wirkungsbereich zu einer 6 m - Explosion
