@@ -12,5 +12,5 @@ _Vorbemerkung: Die folgenden offizielen Errata sind der Druckversion und im deut
 - **Seite 117: Kostbarer Schimmer**
  Kostbarer Schimmer benötigt ein Ziel. Ergänze "1 Waffe, die niemand am Leib oder in Händen treägt, bzw. die von einer bereitwilligen kreatur geführt wird
 
-- **Seite 119: KDuft der Trägheit**
+- **Seite 119: Duft der Trägheit**
  Ändere den Wirkungsbereich zu einer 6 m - Explosion
