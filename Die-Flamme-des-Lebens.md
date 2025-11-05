@@ -11,9 +11,11 @@
    Ergänze: Verlangsamt: Ein Zombiemammut besitzt permanent den Zustand Verlangsamt 1 und kann keine Reaktionen nutzen.
  
 - **Seite 152: Graulok-Laurer**  
-   Ergänze: Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände.
+   Ergänze: 
+   Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände.
    
-   Ergänze: Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
+   Ergänze: 
+   Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
 
 - **Seite 152: 170: Calcifda's Kohlefluch** 
    Ändere den Zähigkeits SG auf 29
