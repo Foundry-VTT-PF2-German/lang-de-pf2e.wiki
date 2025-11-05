@@ -23,8 +23,9 @@
 - **Seite 187: Lomok**   
    Ergänze:  
    _Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg._  
+   
    Ergänze:    
-   Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.  
+   Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.    
 	     Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird.
 S. 197: Syarstik - Wiederkehr: Er bildet sich nach 2W4 Tagen wieder.
 	Syarstik - Höhlenmalerei beleben: Der Hinweis für die mögliche Religionsprobe (SG 18) fehlt.
