@@ -3,7 +3,7 @@ _Vorbemerkung: Die folgenden offizielen Errata sind der Druckversion und im deut
 - **Seite 115: Lehrplan der Thassilonischen Runenmagie**  
   Ersetze bei den Zaubern des 8. Ranges "Seele einfangen" durch "Verborgener Verstand"
 
-- **Seite 116: Runenherrscher-Zugang**
+- **Seite 116: Runenherrscher-Zugang**  
   Das Wording der Arkanen Verbindung und Persönlichen Rune könnte unklar sein. Einen anderen Stecken mit deinem zu verschmelzen, erweitert die Auswahl der Zauber die dein persönlicher Stecken hat, verändert aber nicht die Anzahl an Aufladungen.
 
 
