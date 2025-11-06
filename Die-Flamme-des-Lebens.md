@@ -11,22 +11,22 @@
    Ergänze: Verlangsamt: Ein Zombiemammut besitzt permanent den Zustand Verlangsamt 1 und kann keine Reaktionen nutzen.
  
 - **Seite 152: Graulok-Laurer**  
-   Ergänze:   
-   _Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände._
+   Ergänze:  
+   Leichte Schritte: Wenn der Graulok-Laurer läuft oder einen Schritt macht, ignoriert er schwieriges Gelände.
    
-   Ergänze:   
-   _Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu._
+   Ergänze:  
+   Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
 
-- **Seite 152: 170: Calcifda's Kohlefluch**   
+- **Seite 152: 170: Calcifda's Kohlefluch**  
    Ändere den Zähigkeits SG auf 29
 
-- **Seite 187: Lomok**   
+- **Seite 187: Lomok**  
    Ergänze:  
-   _Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg._  
+   Starker Wille: Wenn Lomok bei einem Willenswurf einen Erfolg erzielt, zählt dies als Kritischer Erfolg.  
    
-   Ergänze:    
-   _Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden._
-	     _Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird._
+   Ergänze:  
+   Schildblock: **Auslöser:** Du hast deinen Schild gehoben und würdest durch einen physischen Angriff Schaden erleiden.
+	     Du nutzt deinen Schild, um einen Schlag abzuwehren. Dein Schild schützt vor Schaden in maximal der Höhe seiner Härte. Verbleibender Schaden wird jeweils von dir und dem Schild erlitten, was dazu führen kann, dass der Schild Beschädigt oder zerstört wird.
 
 - **Seite 197: Syarstik - Höhlenmalerei beleben**  
   Ändere im zweiten Absatz den Satz "Eine an eine belebte Höhlenmalerei angrenzende Kreatur kann 2 Aktionen aufwenden, um ein Wurf für Okkultismus gegen SG 18..." zu "Eine an eine belebte Höhlenmalerei angrenzende Kreatur kann 2 Aktionen aufwenden, um ein Wurf für Okkultismus oder Religionskunde gegen SG 18...
