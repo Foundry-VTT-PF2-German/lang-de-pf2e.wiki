@@ -26,7 +26,6 @@
   - [ZdvO - Der Weltenband](ZdvO-‐-Der-Weltenband)
   - [ZdvO - Völker von Tian Xia](ZdvO-‐-Völker-von-Tian-Xia)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
-  - [ZdvO - Rivalisierende Akademien](ZdvO-‐-Rivalisierende-Akademien)
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
