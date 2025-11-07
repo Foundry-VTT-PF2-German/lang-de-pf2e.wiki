@@ -17,7 +17,7 @@
    Ergänze:  
    Hinterhältiger Angriff: Der Graulok-Laurer fügt Auf dem Falschen Fuß angetroffenen Kreaturen zusätzlich 2W6 Präzisionsschaden zu.
 
-- **Seite 152: 170: Calcifda's Kohlefluch**  
+- **Seite 170: Calcifda's Kohlefluch**  
    Ändere den Zähigkeits SG auf 29
 
 - **Seite 187: Lomok**  
