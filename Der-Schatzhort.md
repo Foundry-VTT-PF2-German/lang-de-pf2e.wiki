@@ -359,9 +359,26 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 61: Steinkörpermutagen**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 61: Suchtunterdrücker**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Leidenunterdrücker Gegenstand 1+**  
+  Alchemistisch, Elixier, Heilung, Verbrauch  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Ein Leidenunterdrücker wurde ursprünglich nach denselben Prinzipien wie Medizin und Gegengifttränke hergestellt und ist ein vielseitig einsetzbares Medikament, das jedoch an Wirksamkeit einbüßt. Es wirkt bei einer Vielzahl von Leiden, hält aber viel kürzer an. Wenn du einen Leidenunterdrücker trinkst, bekommst du 10 Minuten lang einen Bonus von +1 auf alle Rettungswürfe gegen Leiden.  
+  Anders als bei einem Gegengifttrank hält dieser Unterdrücker nicht lange genug, um auf einen täglichen Rettungswurf gegen eine Krankheit, einen Fluchs oder eine anderes lang anhaltenden Leidens eingesetzt zu werden. Er kann dich aber trotzdem davor schützen, dich anzustecken, wenn du zum ersten Mal damit in Kontakt kommst, und auch bei Rettungswürfen helfen, die nach Phasen erfolgen, die 10 Minuten oder weniger andauern.  
+  **Variante** Schwach; **Stufe** 1; **Preis** 3 GM  
+  Du erhältst einen Gegenstandsbonus von +1.  
+  **Variante** Durchschnittlich; **Stufe** 6; **Preis** 35 GM  
+  Du erhältst einen Gegenstandsbonus von +2.  
+  **Variante** Stark; **Stufe** 10; **Preis** 160 GM  
+  Du erhältst einen Gegenstandsbonus von +3.  
+  **Variante** Mächtig; **Stufe** 14; **Preis** 675 GM  
+  Du erhältst einen Gegenstandsbonus von +4. Wenn du den Leidenunterdrücker trinkst, kannst du versuchen, dich gegen ein Leiden der Stufe 14 oder niedriger zu wehren, das dich betrifft. Wenn du Erfolg hast, wird das Leiden für 10 Minuten unterdrückt. Die Dauer des Leidens läuft während dieser Zeit nicht ab, aber seine Symptome werden unterdrückt.
 - **Seite 61: Würgerarm-Mutagen**  
   Ersetze den Namen durch "Würgearm-Mutagen"  
-  Ersetze "Du erhältst den aufgeführten Gegenstandsbonus und erhöhst deine Reichweite um den aufgeführten Wert" durch "Du erhältst den aufgeführten Gegenstandsbonus auf Akrobatik und erhöhst deinen Angriffsradius um den aufgeführten Wert"
+  Ersetze "Du erhältst den aufgeführten Gegenstandsbonus und erhöhst deine Reichweite um den aufgeführten Wert" durch "Du erhältst den aufgeführten Gegenstandsbonus auf Akrobatikwürfe zum Entkommen, Hindurchturnen und Hindurchzwängen und erhöhst deinen Angriffsradius um den aufgeführten Wert"  
+  Ersetze in der Mächtigen Variante "Der Bonus beträgt +3" durch "Dein Bonus beträgt +4"
 - **Seite 62: Alchemistischer Flammenwerfer**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren (Feuer)" durch "(Feuer, Handhaben)"
 - **Seite 63: Alchemistischer Handschuh**  
@@ -572,7 +589,14 @@
 - **Seite 83: Schlitteröl**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 83: Untote zerstörendes Öl**  
-  Ersetze in der Starken Variante "Dieses Öl wirkt wie ein Untote zerstörendes Öl" durch "Dieses Öl wirkt wie eine Stark Untote zerstörende Rune"
+  Ersetze den Gegenstand durch:  
+  **Begräbnisöl Gegenstand 3+**  
+  Ungewöhnlich, Magisch, Öl, Verbrauch  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Als perlmutartige Flüssigkeit gewährt das Begräbnisöl, nachdem es bei einer Waffe angewendet wurde, für 1 Minute die Vorteile der Rune Untote zerstörend  
+  **Variante** Begräbnisöl; **Stufe** 3; **Preis** 10 GM  
+  **Variante** Starkes Begräbnisöl; **Stufe** 11; **Preis** 250 GM  
+  Das Öl wirkt wie eine Stark Untote zerstörende Rune.
 - **Seite 83: Verderbenbringendes Öl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 83: Sonderbares Waffenöl**  
@@ -1054,6 +1078,29 @@
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Vorstellung" durch "(Glück, Konzentration)"
 - **Seite 131: Bezaubernde Blüte**  
   Ersetze in der Variante Magnolie "einen Zustandsbonus von +2 auf Würfe für Diplomatie" durch "einen Zustandsbonus von +1 auf Würfe für Diplomatie"
+- **Emblem der Varisischen Wanderer**  
+  Ersetze den Gegenstand durch:  
+  **Emblem der Einigkeit Gegenstand 3**  
+  Magisch, Resonanz, Tätowierung  
+  **Nutzung** Auf den Leib tätowiert; **Last** -  
+  Diese Tätowierungen wurden zuerst unter Nutzung von Mustern und Techniken der sieben Schoantistämme erschaffen. Jeder Stamm ist für eine bestimmte Tätowierung bekannt. In alten Zeiten haben die Stämme Bündnisse geschlossen, indem sie ihre Embleme auf die Mitglieder anderer Stämme tätowiert haben, um ihre Gaben symbolisch zu teilen. Obwohl diese Tätowierungen respektiert werden, behalten die Stämme ihre prestigeträchtigsten Symbole für echte Mitglieder des Stammes vor. Die Tätowierung ermöglicht es dir, Schoanti zu verstehen und zu sprechen. Wenn du diese Sprache bereits beherrschst, bekommst du stattdessen einen Bonus von +1 auf Würfe für Diplomatie, die du ablegst, wenn du mit jemandem Schoanti sprichst, der diese Sprache versteht.  
+  **Aktivierung** Die für die Aktivierung der Tätowierung notwendigen Aktionen entsprechen denen, die zum Wirken ihres Zaubers notwendig sind.  
+  **Häufigkeit** Einmal pro Tag  
+  **Effekt**  Die Tätowierung wirkt ihren Zauber  
+  **Variante**  Lyrune-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Mondclans zeigt den Umriss eines Mondes ohne jegliche Details. Sie wirkt Verwischte Spuren.  
+  **Variante**  Schadde-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Axtclans zeigt einen rohen in Stücke geschnittenen Fisch. Sie wirkt Gesunde Küche.  
+  **Variante**  Schriikirri-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Falkenclans zeigt eine zerbrochene Halskette. Sie wirkt Befreiender Befehl.  
+  **Variante**  Schundar-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Turmclans zeigt einen gesprungenen Stein mit einer Metallader drin. Sie wirkt Durchdachtes Geschenk.  
+  **Variante**  Sklar-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Sonnenclans zeigt einen Singvogel, aus dessen Schnabel Flammen kommen. Sie wirkt Einträchtiger Chor.  
+  **Variante**  Skoan-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Schädelclans zeigt einen gebrochenen Ober- und Unterkiefer. Sie wirkt Bauchreden.  
+  **Variante**  Tamiir-Quah; **Stufe** 3; **Preis** 60 GM  
+  Die Tätowierung des Windclans zeigt einen Pegasus, der auf einer Windböe reitet. Sie wirkt Rückenwind.
 - **Seite 132: Erhebende Schwingen**  
   Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 133: Glaubenstätowierung**  
@@ -1179,6 +1226,9 @@
 - **Seite 143: Zauberstab der Giftigen Klingen**  
   Ersetze in der Beschreibung sowie in den Herstellungsvoraussetzungen "Klingenbarriere" durch "Gesegnete Grenze".  
   Ersetze außerdem bei der Stufe 15 Variante "Purpurwurmgift" durch "Höhlenwurmgift" und bei der Stufe 17 Variante "Drachenschleim" durch "Knollenblätterpilzpulver"
+- **Seite 145: Zauberstab der Schwirrenden Geister**  
+  Ersetze alle Vorkommen von "Falsches Leben" durch "Falsche Lebenskraft"  
+  Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 145: Zauberstab der Wogenden Flammen**  
   Ersetze "Der Boden im Feld der Kugel und alle angrenzenden Felder werden bis zum Ende deiner nächsten Runde von Flammen bedeckt." durch "Erschaffst du die Kugel am Boden, dann wird der Boden im Feld der Kugel und alle angrenzenden Felder bis zum Ende deiner nächsten Runde von Flammen bedeckt." und "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen)." durch "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen), sofern sie sich am Boden befindet."
 - **Seite 146: Zauberstab des Erstickenden Nebels**  
