@@ -178,6 +178,17 @@
   **Häufigkeit** Einmal pro Minute  
   **Effekt** Du schwingst den Leiomano und lässt so mehrere der Drachenzähne wie Energiestrahlen durch die Luft schleudern. Die Drachenzähne verursachen 3W6 Stichschaden und 3W6 Punkte Schaden des entsprechenden Energietyps der Tradition des Drachens in einem 4,50 m‑Kegel (einfacher REF, SG 29). Die Zähne verfolgen ihr Ziel und können ihre Richtung im Flug ändern, wodurch der Situationsbonus von Deckung um 2 reduziert wird.  
   **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Zähne eines Drachen beinhalten.
+- **Seite 36: Grulstilett**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Ghulstilett Gegenstand 3**  
+  Magisch  
+  **Preis** 60 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  Ein Ghulstilett ist ein +1 Dolch, der in die untote Haut eines Ghuls eingewickelt worden ist. Während du diesen Dolch führst, erhältst du einen Zustandsbonus von +1 auf alle Rettungswürfe gegen Flüche und riechbare Effekte.  
+  **Aktivierung** \[1 Aktion\] (Göttlich, Handhaben, Konzentration, Riechbar)  
+  **Häufigkeit** Einmal pro Stunde  
+  **Effekt** Das Ghulstilett verursacht bei der nächsten getroffenen Kreatur eine schreckliche Wunde, die den faulen Geruch des Grabes absondert. Die Kreatur strahlt für eine Minute eine Gestank-Aura in einer 3 m-Ausstrahlung aus. Während dieser Zeit müssen die Kreatur und alle Kreaturen, die ihren Zug in der Aura beginnen oder beenden, einen erfolgreichen Zähigkeitswurf gegen SG 17 ablegen, oder sie erhalten den Zustand Kränkelnd 1 (plus Verlangsamt 1, solange sie durch einen Kritischen Fehlschlag Kränkelnd geworden sind). Eine Kreatur, die den Rettungswurf gegen diesen Effekt erfolgreich abgelegt hat, ist eine Minute lang temporär gegen alle Gestank-Auren immun.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Haut eines Ghuls beinhalten.
 - **Seite 38: Donnersprenger**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 39: Funkentänzer**  
@@ -469,6 +480,20 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blutnebel**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 67: Des Lügners Tod Gegenstand 14**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Betrügertod Gegenstand 14**  
+  Ungewöhnlich, Alchemistisch, Gift, Kontakt, Mental, Verbrauch  
+  **Preis** 650 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L
+  **Aktivierung** \[3 Aktionen\] (Handhaben)  
+  Hergestellt aus einer seltenen Wurzel, die auf die körperlichen Veränderungen reagiert, die auftreten, wenn jemand lügt, ist Betrügertod ein ziemlich krasses Mittel. Es kann die Wahrheit herauszwingen, hat aber fatale Folgen, wenn die Person nicht aufhören kann, immer wieder zu lügen. Unter dem Einfluss von Betrügertod erleidet das Opfer jedes Mal, wenn es freiwillig und wissentlich eine Lüge erzählt, den angegebenen Gift- und Mentalen Schaden, da das Gift den Blutdruck im Gehirn erhöht. Es erleidet diesen Schaden höchstens einmal pro Runde, auch wenn es mehrmals hintereinander lügt. Das Opfer ist sich dieser Wirkung bewusst und kann sich entscheiden, nicht zu antworten oder nur ausweichende, technisch wahrheitsgemäße Antworten zu geben.  
+  **Rettungswurf** ZÄH, SG 34  
+  **Verzögerung** 1 Minute  
+  **Maximaldauer** 6 Minuten  
+  **Phase 1** Benommen 1, 3W6 Giftschaden und 3W6 Mentaler Schaden fürs Lügen (1 Minute)  
+  **Phase 2** Benommen 2, 4W6 Giftschaden und 4W6 Mentaler Schaden fürs Lügen (1 Minute)  
+  **Phase 3** Benommen 3, 5W6 Giftschaden und 5W6 Mentaler Schaden fürs Lügen und der Schaden wird ein Todeseffekt. Wenn es die Trefferpunkte des Opfers auf 0 reduziert, explodiert der Kopf des Opfers und es stirbt (1 Minute).
 - **Seite 68: Fahles Verblassen**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Falsche Hoffnung**  
@@ -510,6 +535,19 @@
 - **Seite 71: Torheit des Vorkosters**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"  
   Ändere in Phase 1 die Wirkungsdauer von "1 Runde" auf "1 Minute".
+- **Seite 71: Totenglockenpulver**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Exekutionspulver Gegenstand 14**
+  Ungewöhnlich, Alchemistisch, Gift, Verbrauch, Verwundung  
+  **Preis** 625 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[2 Aktionen\] (Handhaben)  
+  Die Sporen bestimmter Pilze können, wenn sie sorgfältig gesammelt und in einer richtig gemischten alchemistischen Flüssigkeit aufgelöst werden, diejenigen töten, die kurz vor dem Tod stehen. Wenn eine Kreatur auf 0 Trefferpunkte reduziert wird, während sie unter dem Effekt des Exekutionspulvers steht, muss sie einen Willenswurf gegen SG 34 ablegen oder sie stirbt (dies ist ein Todeseffekt). Wenn die Kreatur durch Exekutionspulver stirbt, landen die Sporen ihres letzten Atemzuges auf einer zufälligen, zum Opfer angrenzenden Kreatur, wodurch diese 20 Temporäre Trefferpunkte und für 10 Minuten einen Zustandsbonus von +1 auf Angriffs- und Schadenswürfe erhält.  
+  **Rettungswurf** ZÄH SG 34  
+  **Maximaldauer** 6 Runden  
+  **Phase 1** 7W6 Giftschaden (1 Runde)  
+  **Phase 2** 9W6 Giftschaden (1 Runde)  
+  **Phase 3** 12W6 Giftschaden (1 Runde)
 - **Seite 71: Wechselschadenöl**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Interagieren" durch "(Handhaben)"
 - **Seite 71: Verzerrungsgift**  
@@ -703,6 +741,22 @@
 - **Seite 95: Empathischer Sirup**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze außerdem "Eine Kreatur, die ihren Rettungswurf gegen Gefühle besänftigen nicht geschafft hat" durch "Eine Kreatur, die ihren Rettungswurf gegen Besänftigen nicht geschafft hat"
+- **Seite 95: Feendrachen-Likör**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Feendrachlinglikör Gegenstand 7+**  
+  Ungewöhnlich, Magisch, Mental, Trank, Verbrauch  
+  **Nutzung** In 1 Hand gehalten; **Last** L  
+  **Aktivierung** (Handhaben)  
+  Jeder Schluck eines Feendrachlinglikörs schmeckt anders. Nach dem Trinken kannst du für die Dauer von 1 Stunde mit einer einzelnen Aktion einen 4,50 m Kegel aus Euphoriegas speien. Jeder im Kegel befindlichen Kreatur muss ein Willenswurf gegen SG 23 gelingen. Du kannst diese Aktion anschließend für 1W4 Runden nicht einsetzen.  
+  **Kritischer Erfolg** Die Kreatur ist nicht betroffen.  
+  **Erfolg** Die Kreatur erhält für 1 Runde den Zustand Benommen 1.  
+  **Fehlschlag** Die Kreatur erhält für 1 Minute den Zustand Benommen 1 und für 1W4 Runden den Zustand Verlangsamt 1.  
+  **Kritischer Fehlschlag** Die Kreatur erhält für 1 Minute den Zustand Benommen 2 und Verlangsamt 1.
+  **Variante** Schwacher Feendrachlinglikör; **Stufe** 7; **Preis** 70 GM  
+  **Variante** Feendrachlinglikör; **Stufe** 12; **Preis** 400 GM  
+  Der SG beträgt 29.  
+  **Variante** Starker Feendrachlinglikör; **Stufe** 17; **Preis** 3.000 GM  
+  Der SG beträgt 37.
 - **Seite 95: Geisttauschtrank**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 95: Klontrank**  
@@ -736,6 +790,25 @@
   Ersetze "Vorstellung" durch "(Konzentration)"
 - **Seite 88: Nachtragender Stein**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 98: Bralanihauch Gegenstand 3+**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Stoßminze**  
+  Katalysator, Magisch, Verbrauch  
+  **Nutzung** In 1 Hand gehalten; **Last** L  
+  **Aktivierung** Wirke einen Zauber (füge 1 Aktion hinzu)  
+  Stoßminze ist eine Minzeart mit kleinen, grünen Blüten, von der man sagt, dass sie auf einem Schlachtfeld wächst, auf dem beide Seiten gleich stark waren. Die Blütenzweige wehen sanft in einer Brise, die sie selbst erschaffen haben. Wirkst du Mystische Rüstung und verwendest dabei Stoßminze, setzt du einen kleinen Stoß konzentrierter Luft frei, dessen Ausstrahlungsgröße von der Variante des Zauberverstärkers abhängt. Nicht am Leib oder in Händen getragene Gegenstände bis zu einer bestimmten Last werden von dir weggestoßen. Großen oder kleineren Kreaturen muss ein Zähigkeitswurf gegen deinen Zauber-SG gelingen oder sie werden alle dieselbe Entfernung weit von dir weggestoßen.  
+  **Variante** Stoßminze; **Stufe** 3; **Preis** 11 GM  
+  Objekte mit einer Last von 1 oder weniger und Kreaturen, die den Rettungswurf nicht schaffen, werden 1,50 m weggestoßen.  
+  **Variante** Starke Stoßminze; **Stufe** 9; **Preis** 110 GM  
+  Objekte mit einer Last von 1 oder weniger und Kreaturen, die den Rettungswurf nicht schaffen, werden 3 m weggestoßen. Objekte mit einer Last von 2 oder weniger und Riesige Kreaturen, die den Rettungswurf nicht schaffen, werden 1,50 m weggestoßen.
+- **Seite 98: Furchtkracher**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Geisterkracher Gegenstand 5**  
+  Katalysator, Magisch, Verbrauch  
+  **Preis** 25 GM  
+  **Nutzung** In 1 Hand gehalten; **Last** L  
+  **Aktivierung** Wirke einen Zauber  
+  Ein Geisterkracher knallt und raucht beim Verbrauchen. Wird er als Teil des Zaubers Scheinkreatur auf dein Feld geworfen, verzerrt sich das Erscheinungsbild der Kreatur in albtraumhafter Weise. Wenn ein gegnerischer Angriff oder Zauber den Zauber Scheinkreatur beendet, „stirbt“ die Kreatur auf gruselige Weise und macht den Gegner Verängstigt 1. Durch diesen Effekt fügt der Geisterkracher dem Zauber die Kategorien Furcht, Gefühl und Mental hinzu.
 - **Seite 98: Drachenkehlenschuppen**  
   Ersetze den gesamten Gegenstand durch:  
   **Drachenodemschuppe Gegenstand 7**  
@@ -1103,6 +1176,16 @@
   Die Tätowierung des Windclans zeigt einen Pegasus, der auf einer Windböe reitet. Sie wirkt Rückenwind.
 - **Seite 132: Erhebende Schwingen**  
   Ersetze "Befehl, Vorstellung" durch "(Konzentration)"
+- **Seite 132: Gebundener Wächter**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Tierwächter Gegenstand 9**  
+  Ungewöhnlich, Magisch, Resonanz, Tätowierung
+  **Preis** 675 GM  
+  **Nutzung** Auf den Leib tätowiert; **Last** –  
+  Ein Tierwächter ist eine Tätowierung von einem Tier, die du vorübergehend zum Leben erwecken kannst, um dich zu beschützen. Das Tier musst du auswählen, wenn du die Tätowierung erhältst, und es kann jedes gewöhnliche Tier der Stufe 4 oder niedriger sein. (Dein Spielleiter lässt vielleicht auch andere Optionen zu.)  
+  **Aktivierung** \[3 Aktionen\] (Handhaben, Konzentration)  
+  **Häufigkeit** Einmal pro Tag  
+  **Effekt** Du animierst deine Tätowierung mit der Wirkungsdauer und anderen Parametern des Zaubers Beschwörung eines Tieres des  5. Grades. Es erscheint in einem Feld neben dir. Wenn dein Tätowierungstier auf 0 TP fällt, endet die Aktivierung und die leblose Tätowierung kehrt auf deine Haut zurück.
 - **Seite 133: Glaubenstätowierung**  
   Ersetze in den Voraussetzungen "Verehrer einer Gottheit, Gesinnung entspricht der Gesinnung der Gläubigen dieser Gottheit" durch "Verehrer einer Gottheit"  
   Ersetze außerdem "Vorausgesetzt du bedeckst die Tätowierung nicht, musst du sie nicht einsetzen, um diesen Vorteil zu erlangen." durch "Vorausgesetzt du bedeckst die Tätowierung nicht, musst du sie nicht einsetzen, um diesen Vorteil zu erlangen. Wenn du die Tätowierung erhältst und keine Weihe besitzt kannst du dich dazu entscheiden, dich auf deine Gottheit zu Weihen."  
