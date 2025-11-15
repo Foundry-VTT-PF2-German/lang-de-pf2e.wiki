@@ -17,6 +17,13 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 13: Vorrückend**  
   Ersetze in der Aktivierungsfähigkeit die Kategorie "Befehlswort" durch "(Konzentration)".
+- **Seite 13: Zauberbrechend**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Zauberschützend Gegenstand 13**  
+  Magisch  
+  **Preis** 3.000 GM  
+  **Nutzung** In Rüstung graviert  
+  Gegenrunen machen unerwünschte Magie, die dich behindern würde, zunichte. Du kannst zu Beginn jedes deiner Züge einen neuen Rettungswurf gegen einen feindlichen Zauber ablegen, der dich betrifft. Wenn du Erfolg hast, endet der Zauber, und wenn du scheiterst, geht er unverändert weiter, ohne zusätzliche negative Auswirkungen. Wenn du von mehreren feindlichen Zaubern betroffen bist, wähle pro Runde nur einen aus, gegen den du einen zusätzlichen Rettungswurf ablegen möchtest.
 - **Seite 13: Zusammenfaltbar**  
   Ersetze "Die Rune erlaubt es dir, deine Rüstung in eine tragbare, versteckte Form zusammen zu falten" durch "Die Rune erlaubt es der Rüstung, sich in eine tragbare, versteckte Form zusammen zu falten"  
   Ersetze "Befehlswort, Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
@@ -36,6 +43,22 @@
 - **Seite 15: Ouroborosschnallen**  
   Ersetze in der ersten Aktivierung "Vorstellung" durch "(Handhaben, Konzentration)" und erhöhe die Anzahl der benötigten Aktionen auf 2.  
   Ersetze in der zweiten Aktivierung "Vorstellung" durch "(Konzentration)"
+- **Seite 15: Remorhaz-Rüstung**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Schwelende Rüstung Gegenstand 10**  
+  Ungewöhnlich, Feuer, Magisch, Resonanz  
+  **Preis** 975 GM  
+  **Nutzung** als Rüstung getragen; **Last** 2  
+  Diese +1 Feuerresistente Niyaháat des Widerstandes wird häufig hergestellt, um den Übergang eines Erutakikriegers in das Erwachsensein zu markieren. Sie wird aus den explodierten Überresten eines Feuerwyrms gefertigt, wobei die größeren Teile Brust, Schultern und den Kopf schützen. Während du kämpfst, glüht die Rüstung rot.  
+  **Aktivierung** \[2 Aktionen\] (Konzentration)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Die Rüstung wird in einen Feuerschild gehüllt.  
+  **Aktivierung \[Reaktion\] (Konzentration)  
+  **Häufigkeit** Einmal am Tag  
+  **Auslöser** Dir werden 30 oder mehr Punkte Feuerschaden zugefügt, bevor eine Reduktion durch deine Feuerresistenz angewandt wird  
+  **Voraussetzungen** Du hast bereits die Feuerschild-Aktivierung an diesem Tag genutzt  
+  **Effekt** Die Feuerschild-Aktivierung wird wiederaufgeladen.  
+  **Herstellungsvoraussetzungen** Die ursprünglichen Rohmaterialien müssen die Überreste eines Feuerwyrms beinhalten.
 - **Seite 15: Riffherz**  
   Ersetze in der Aktivierung "Befehlswort, Vorstellung, Interagieren" durch "(Handhaben, Konzentration)"
 - **Seite 15: Lindwurm-Sankeit**  
@@ -230,6 +253,20 @@
   Ersetze bei der Stufe 1 Variante "Gering" durch "Schwach"
 - **Seite 45: Wahre-Gestalt-Bombe**  
   Ersetze in der Starken Variante "3 Punkte Giftflächenschaden" durch "4 Punkte Giftflächenschaden"
+- **Seite 47: Abwehrpunsch**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Elementarschutzarznei Gegenstand 7**  
+  Alchemistisch, Elixier, Verbrauch  
+  **Preis** 60 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Eine Elementarschutzarznei, die aus reinen Elementarquellen gewonnen wird, gibt demjenigen, der sie trinkt, genug von der Essenz des Elements, um ihn teilweise davor zu schützen. Jede Arznei enthält eine der folgenden Zutaten, die bei der Herstellung des Elixiers ausgewählt wird, und gibt 10 Minuten lang einen Bonus von +1 auf die Rüstungsklasse und auf Rettungswürfe gegen alchemistische Effekte, Zauber und magische Effekte mit der angegebenen Elementarkategorie.  
+  **Blut** Metall  
+  **Getreidekörner** Erde  
+  **Peperoni** Feuer  
+  **Quellwasser** Wasser  
+  **Sprudelgas** Luft  
+  **Wermut** Holz
 - **Seite 47: Beruhigungstee**  
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 47: Botschaftsminzbonbon**  
@@ -238,6 +275,18 @@
   Ersetze "(Interagieren)" durch "(Handhaben)".
 - **Seite 47: Eischaumbrause**
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 47: Eulenbärei**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Eulenschrei-Ei Gegenstand 7**  
+  Alchemistisch, Furcht, Gefühl, Hörbar, Mental, Verbrauch  
+  **Preis** 60 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[2 Aktionen\] (Handhaben)  
+  Die Eier von Rieseneulen sind nicht nur lecker, wenn sie gekocht werden, wenn sie mit einer Mischung aus alchemistischen Reagenzien versehen werden, lassen sie dich einen langen Schrei ausstoßen. Alle Kreaturen innerhalb einer 9 m-Ausstrahlung müssen einen Willenswurf gegen SG 23 ablegen. Unabhängig von dem Ergebnis sind Kreaturen innerhalb der Ausstrahlung eine Minute lang temporär immun gegen diesen Schrei.  
+  **Kritischer Erfolg** Die Kreatur wird nicht betroffen.  
+  **Erfolg** Die Kreatur ist Verängstigt 1.  
+  **Fehlschlag** Die Kreatur ist Verängstigt 2.  
+  **Kritischer Fehlschlag** Die Kreatur ist Verängstigt 3 und Fliehend für 1 Runde.
 - **Seite 47: Feuerfußpopcorn**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 48: Freund des Saboteurs**  
@@ -466,6 +515,16 @@
   **Aktivierung** \[1 Aktion\] (Handhaben)  
   **Anforderungen** Zwei Lebenselixiere sind in der Rüstung installiert  
   **Effekt** Regenerationsgewebe aus der Rüstung füllt 8 Runden lang deine Wunden. Zu Beginn jeder Runde erhältst du Trefferpunkte in Höhe der Stufe der geladenen Elixiere zurück. Jedes Mal, wenn du mindestens 13 Trefferpunkte von der Rüstung zurückerlangst, regenerierst du ein verletztes oder zerstörtes Organ. Während einer Runde, in der du 9 oder mehr Trefferpunkte durch die Rüstung regeneriert hast, kannst du einen Körperteil wieder anbringen, indem du eine Interagieren-Aktion nutzt, um ihn an die Stelle zu halten, an der das Körperteil abgetrennt wurde. Wenn du Elektrizitäts- oder Feuerschaden nimmst, wird die Rüstung bis zum Ende deines nächsten Zuges deaktiviert. (Ähnliche Rüstungen von anderen Trollarten können durch andere Schadensarten deaktiviert werden.) Wenn die Rüstung selbst beschädigt werden sollte, stellt sie ihre eigenen Trefferpunkte wieder her, bevor sie dich weiter heilt. Die Rüstung verbraucht die Lebenselixiere während der Wirkungsdauer und kann nicht erneut aktiviert werden, bis neue Elixiere angebracht wurden.
+- **Seite 65: Verstrickungsdrüse**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Stolperseildüse Gegenstand 3**  
+  Alchemistisch  
+  **Preis** 50 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  Dieses tragbare Gerät ist den Spinndrüsen einer Spinne nachempfunden und kann alchemistische Reagenzien ausstoßen und in temporäre Konstruktionen verweben. Mit einer Interagieren-Aktion kannst du eine Klebstoffbombe an der Düse anbringen.  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  **Anforderungen** Eine Klebstoffbombe ist in der Düse installiert.  
+  **Effekt** Die Stolperseildüse verwandelt die Klebstoffbombe in ein 9 m langes Seil, eine Peitsche oder ein Netz, abhängig von dem Aufsatz, den du angebracht hast, als du das Gerät aktiviert hast. Der erschaffene Gegenstand hält für 1 Stunde. Der SG, um dem erschaffenen Seil (wenn es zum Fesseln einer Kreatur genutzt wird) oder Netz zu Entkommen, entspricht dem SG der angebrachten Klebstoffbombe. Entkommt man dem Gegenstand, wird dieser dabei zerstört.
 - **Seite 65: Waffenbombenhalterung**  
   Ersetze "Interagieren" durch "(Handhaben)". Ersetze "Donnerstein" durch "Sprengstein".
 - **Seite 66: Achaekeks Kuss**  
@@ -478,6 +537,20 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Blaulibellengift**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 67: Blendgrieß**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Blendtinktur Gegenstand 9**  
+  Ungewöhnlich, Alchemistisch, Eingenommen, Gift, Verbrauch  
+  **Preis** 115 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[1 Aktion\] (Handhaben)  
+  Mit seiner unglaublich tiefen schwarzen Farbe ist die Blendtinktur normalerweise in Wein, Blutpudding oder anderen dunklen Lebensmitteln verborgen. Das Öl macht die Sicht des Opfers erst ein bisschen trüb und dann komplett schwarz.  
+  **Rettungswurf** ZÄH, SG 28  
+  **Verzögerung** 10 Minuten  
+  **Maximaldauer** 14 Stunden  
+  **Phase 1** Geblendet und ein Zustandsmalus von -2 auf visuelle Wahrnehmungswürfe (1 Stunde)  
+  **Phase 2** Geblendet und ein Zustandsmalus von -4 auf visuelle Wahrnehmungswürfe (1 Stunde)  
+  **Phase 3** Blind (2W6 Stunden); Stufe 3 ist ein Effekt der Kategorie Kampfunfähig, und wenn das Opfer nach Ablauf der Wirkung des Giftes immer noch Blind ist, dauert die Blindheit noch weitere 24 Stunden an.
 - **Seite 67: Blutnebel**  
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 67: Des Lügners Tod Gegenstand 14**  
@@ -504,6 +577,20 @@
   Ersetze "Interagieren" durch "(Handhaben)".
 - **Seite 68: Gorgonenatem**  
   Ersetze "Interagieren" durch "(Handhaben)".
+- **Seite 68: Hungeröl**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Hungergift Gegenstand 11**  
+  Alchemistisch, Gift, Kontakt, Verbrauch  
+  **Preis** 235 GM  
+  **Nutzung** in 1 Hand gehalten; **Last** L  
+  **Aktivierung** \[3 Aktionen\] (Handhaben)  
+  Hungergift wird aus gemahlenen Knochen von Ghulen oder anderen kannibalistischen Kreaturen gemacht, die zu einer grün-grauen Paste verarbeitet werden. Es erzeugt ein unstillbares Verlangen, das Fleisch intelligenter Wesen zu verzehren. Wenn das Opfer mindestens einen Mundvoll humanoiden Fleisches zu sich nimmt, ignoriert es den Zustand Kraftlos, der durch das Hungergift ausgelöst wird, für 1 Minute. Opfer, die unter dem Effekt von Hungergift stehen, erhalten nur halb so viele Trefferpunkte aus Heilungseffekten, außer sie haben mindestens einen Mundvoll humanoiden Fleisches in der letzten Minute zu sich genommen.  
+  **Rettungswurf** ZÄH, SG 30  
+  **Verzögerung** 1 Minute  
+  **Maximaldauer** 6 Minuten  
+  **Phase 1** Kraftlos 2 (1 Minute)  
+  **Phase 2** Kraftlos 3 (1 Minute)  
+  **Phase 3** Kraftlos 4 (1W4 Minuten)
 - **Seite 69: Knüppelkopfgift**  
   Ersetze "Interagieren" durch "(Handhaben)".  
   Ersetze bei Phase 3 "kann keine Reaktionen ausführen und Betäubt 2" durch "kann keine Reaktionen ausführen und Betäubt 1"
@@ -724,6 +811,18 @@
 - **Seite 92: Windokarina**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".  
   Ersetze "Kreaturen in gasförmiger Gestalt" durch "Kreaturen in Dampfförmiger Gestalt"
+- **Seite 93: Wunderfarbe**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Wunderpinsel Gegenstand 12**  
+  Ungewöhnlich, Magisch, Verbrauch  
+  **Preis** 325 GM  
+  **Nutzung** In 1 Hand gehalten; **Last** -  
+  **Aktivierung** 10 Minuten (Konzentration, Handhaben)  
+  Die Borsten eines Wunderpinsels leuchten in allen Farben des Regenbogens und können ein Objekt, das damit gemalt wird, magisch erschaffen. Die Farben fließen, wenn der Wunderpinsel aktiviert wird und verändern beim Malen die Farbe nach deinem Willen. Die Farbe kann eine Oberfläche eines zweidimensionalen Feldes von 3 m Kantenlänge bedecken. Nachdem du gemalt hast, lege einen Wurf für Handwerkskunst gegen SG 30 ab.  
+  **Kritischer Erfolg** Das von dir gemalte Objekt entsteht aus der Oberfläche als ein reales, permanentes Objekt, das in keiner Dimension länger als 3 m sein darf. Es ist nicht magisch, unbelebt und hat keinerlei Wert, außer für spezielle Kunstsammler. Falls du eine Kreatur, Maschine oder Energiequelle (z.B. ein Lagerfeuer) malst, erscheinen die Darstellungen als unbelebte Skulpturen. Das erschaffene Objekt hat ein malerisches Erscheinungsbild, das seinen ungewöhnlichen Ursprung deutlich erkennen lässt, ist aber so real wie jedes andere.  
+  **Erfolg** Wie ein Kritischer Erfolg, aber das Objekt verliert Farbbrösel, bis es nach 24 Stunden schließlich auseinanderfällt und zerstört ist.  
+  **Fehlschlag** Die Farbe hinterlässt ein Gemälde, das nicht echt aussieht und auch nicht zu einem Objekt wird.  
+  **Kritischer Fehlschlag** Ist das ein Hund? Egal was du gemacht hast, es ist ein lausiges Bild und erinnert nicht im Entferntesten daran, was du erschaffen wolltest.
 - **Seite 93: Zündender Zauberschuss**  
   Ersetze "Angriff, Interaktion" durch "Angriff"
 - **Seite 94: Caydens Bockbier**  
@@ -852,6 +951,21 @@
   Ersetze in den Herstellungsvorraussetzungen "Orakel" durch "Mystiker"
 - **Seite 103: Hexenglas**  
   Ersetze in beiden Aktivierungen "Vorstellung" durch "(Konzentration)"
+- **Seite 103: Ki-fokussierende Meditationsperlen**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Malaperlen der Vorahnung Gegenstand 11**  
+  Extrafokus, Göttlich, Resonanz  
+  **Preis** 1.300 GM  
+  **Nutzung** Getragen; **Last** L  
+  Bei den Bewegungen deines Körpers fließt Qi in die Malaperlen der Vorahnung, die du trägst und zu der du Resonanz aufgebaut hast, so dass sie mit deiner Lebenskraft eins werden. In ihrer normalen Gestalt sind die Perlen der Kette hölzerne Kugeln, aber für unterschiedliche Kriegerorden maßgeschneiderte Modelle sind häufig. Du erlangst einen Gegenstandsbonus von +2 auf Würfe für Religion.  
+  **Aktivieren** \[Freie Aktion\] (Konzentration)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du erlangst 1 Fokuspunkt, den du nur benutzen kannst, um einen göttlichen Qi-Mönchszauber zu wirken. Wenn du ihn bis zum Ende deiner Runde nicht benutzt hast, ist der Fokuspunkt verloren.  
+  **Aktivieren** \[Freie Aktion\] (Konzentration)  
+  **Häufigkeit** Einmal pro Stunde  
+  **Anforderungen** Durch Meditation hast du gerade deinen Fokus erneuert  
+  **Effekt** Während der Meditation hast du deine Gefühle nach Vorzeichen für die Zukunft durchsucht. Du bist vom Zauber Vorahnung betroffen.  
+  **Herstellungsvoraussetzung** Du bist ein Mönch mit göttlichen Qi-Zaubern.
 - **Seite 103: Klosterrobe**  
   Ersetze den Beschreibungstext bei der Stufe 15 Variante durch "Die Robe ist eine +2 Entdeckerkleidung des Starken Widerstandes mit der Kategorie Extrafokus. Sie besitzt zudem jeden Fertigkeitsbonus und die Aktivierung eines Gewands der Frömmigkeit".
   Ersetze bei der Stufe 19 Variante "Wie Mächtige Kloserrobe" durch "Wie Starke Klosterrobe".
@@ -926,6 +1040,18 @@
   Ersetze "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 108: Stirnbänder der Translokation**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 108: Tauchhelm**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Unterwasserhelm Gegenstand 9+**  
+  Magisch, Resonanz  
+  **Nutzung** Getragene Kopfbedeckung; **Last** L  
+  Ein Unterwasserhelm ist eine stromlinienförmige Sturmhaube mit einem Visier und einer verbreiteten Rückseite. Solange du den Helm mit heruntergelassenem Visier trägst, kannst du unter Wasser klar sehen, hören und sprechen. Du besitzt zudem einen Gegenstandsbonus von +1 auf Würfe für Athletik, um zu Schwimmen.  
+  **Aktivieren** \[3 Aktionen\] (Handhaben, Konzentration)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du kannst 8 Stunden lang unter Wasser atmen. In dieser Zeit entspricht deine Bewegungsrate beim Schwimmen deiner Bewegungsrate an Land.  
+  **Variante** Unterwasserhelm; **Stufe** 9; **Preis** 660 GM  
+  **Variante** Starker Unterwasserhelm; **Stufe** 13; **Preis** 2.700 GM  
+  Der Helm gewährt einen Gegenstandsbonus von +2. Seine Aktivierung währt an, bis du das nächste Mal deine täglichen Vorbereitungen triffst.
 - **Seite 109: Herdenmaske**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze in den Herstellungsvoraussetzungen "Du stellst beim Wirken Dimensionstür zur Verfügung." durch "Du stellst beim Wirken Translokation zur Verfügung."
@@ -1140,6 +1266,16 @@
   Ersetze "Befehl" durch "(Konzentration)"
 - **Seite 128: Taschenspielertuch**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)"
+- **Seite 128: Tragbares Loch**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Planarer Tunnel Gegenstand 15**  
+  Ungewöhnlich, Extradimensional, Magisch  
+  **Preis** 6.000 GM  
+  **Nutzung** In 2 Händen gehalten; **Last** L  
+  Ein komplexer, zusammenklappbarer Mechanismus bildet die Außenfläche eines Planaren Tunnels. Er ist mit einem Durchgang verbunden, der Zutritt gewährt, wenn der Tunnel völlig geöffnet ist. Der Durchgang ist extradimensional, grenzt aber an eine andere Ebene der Existenz. Jeder Planare Tunnel ist auf eine bestimmte Ebene ausgerichtet. Wenn ein anderer extradimensionaler Raum innerhalb des Planaren Tunnels geöffnet wird, werden die beiden Gegenstände nicht wie bei extradimensionalen Räumen üblich deaktiviert, sondern es reißt einen Riss zur Schlüsselebene auf, der beide Gegenstände zerstört. Jede Kreatur oder jeder nicht am Leib oder in Händen getragener Gegenstand im Planaren Tunnel wird sofort auf die Schlüsselebene transportiert, wobei eine Kreatur dies durch einen erfolgreichen Reflexwurf gegen SG 30 vermeiden kann.  
+  **Aktivieren** \[3 Aktionen\] (Handhaben)  
+  **Effekt** Du öffnest den zusammengeklappten Mechanismus, um den Tunnel komplett zu öffnen, womit du einen extradimensionalen Raum enthüllst, der an seinem Platz bleibt. Der Tunnel hat einen Durchmesser 1,80 m – gerade groß genug, um ein Feld mit einer Kantenlänge von 1,50 m abzudecken – und ist 3 m tief. Der Durchgang erstreckt sich lotrecht zur Oberfläche in die Tiefe, daher platziert man es in den allermeisten Fällen auf dem Boden, um ein Loch zu bekommen, das gerade nach unten geht, oder an einer Wand, um einen horizontalen Gang durch sie hindurch zu erschaffen. Die Atmosphäre ist einladend zum Reisen, auch wenn die Schlüsselebene das nicht wäre. Jeder, der angrenzend zu einer Kante des Tunnels ist, kann Interagieren nutzen, um die Öffnung zusammenzulegen. Das verschließt beide Eingänge zum extradimensionalen Raum. Alle Objekte oder Kreaturen im Tunnel bleiben darin und alle, die nicht ganz hineinpassen, werden in das nächsten freie Feld ausgestoßen. Egal wie viele Gegenstände im Planaren Tunnel sind, ändert sich seine Last niemals. Gegenstände können nur dann darin gelagert oder daraus herausgenommen werden, wenn der Tunnel vollständig geöffnet ist. Wenn der Tunnel zu ist, bleibt es im Inneren 10 Minuten lang ruhig. Danach werden alle Lebewesen und Sachen, die drin sind, von der Umgebung der Schlüsselebene beeinflusst, die durch die Grenze sickert. Eine lebende Kreatur, die hineingesteckt wird, kann versuchen zu Entkommen (SG 13). Ein Gegenstand im Tunnel liefert keine Vorteile, wenn man ihn nicht zuerst herausholt. Nichts im Tunnel kann von Magie entdeckt werden, die nur Dinge auf derselben Ebene entdeckt.  
+  **Speziell** Ein Planarer Tunnel kann als planarer Schlüssel für den Zauber Interplanares Teleportieren benutzt werden und hat die gleiche Seltenheit wie der Schlüssel, wie im Zauber angegeben.
 - **Seite 128: Violine der Wellen**  
   Ergänze am Ende der allgemeinen Beschreibung den Satz "Die Violine wurde so geschaffen, dass sie jedem, selbst wenn man nur ein wenig herumklimpert, eine spezifische Melodie ins Gedächtnis ruft. Diese klingt nach ruhigen Wassern und Geborgenheit, aber auch nach wilden Gelagen und Streichen die man Schiffskameraden spielt."
 - **Seite 129: Würfel des Rückrufs**  
@@ -1303,7 +1439,29 @@
   Ersetze im Eintrag Rüstung "Kreaturen auf Augenhöhe" durch "Kreaturen auf der gleichen Stufe"  
   Ersetze außerdem im Eintrag Waffe "das Getarnt ist" durch "das Verborgen ist" und "wenn es Verborgen oder Unentdeckt ist" durch "wenn es Versteckt oder Unentdeckt ist"
 - **Seite 141: Wyrmklaue**  
-  Entferne in der Starken Variante den gesamte Aktivierungsfähigkeit zum "Blutsaugenden Nebel"
+  Ersetze den gesamten Gegenstand durch:  
+  **Wyrmspindel Gegenstand 12+**  
+  Magisch, Resonanz  
+  **Nutzung** An einer Rüstung oder Waffe angebracht; **Last** -  
+  Die abgebrochenen Spitzen von vier Drachenklauen - eine von jeder magischen Tradition - sind in eine silberne Fassung eingesetzt. Sie ragen in Form eines Sterns oder Kompasses heraus.  
+  **Rüstung** Nachdem du die Wyrmspindel aktiviert und daraus einen Zauber (keinen Zaubertrick) gewirkt hast, erlangst du für die nächste Minute Resistenz 5 gegen Feuer-, Kraft-, Mentalen und Seelenschaden.  
+  **Waffe** Nachdem du die Wyrmspindel aktiviert und daraus einen Zauber (keinen Zaubertrick) gewirkt hast, erlangst du eine Aktivität Drachenodem, die 2 Aktionen benötigt und 6W6 Punkte Schaden in einem 9 m-Kegel verursacht (einfacher REF, SG 28). Wähle den Schadenstyp aus, wenn du Drachenodem benutzt: Feuerschaden, Kraftschaden, Mentaler Schaden oder Seelenschaden. Du kannst diese Aktivität einmal vor dem Ende deines nächsten Zuges benutzen.  
+  **Aktivierung** Wirke einen Zauber  
+  **Effekt** Du wirkst Reißende Klaue.  
+  **Variante** Wyrmspindel; **Stufe** 12; **Preis** 1.000 GM  
+  **Aktivierung** Wirke einen Zauber  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du wirkst Beschwörung eines Drachen.  
+  **Variante** Starke Wyrmspindel; **Stufe** 15; **Preis** 6.500 GM  
+  Die Resistenz beträgt 10, wenn sie an der Rüstung angebracht ist; der Schaden durch Drachenodem, wenn sie an einer Waffe angebracht ist, beträgt 9W6 Punkte (SG 34).  
+  **Aktivierung** Wirke einen Zauber  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du wirkst Beschwörung eines Drachen des 7. Grades.  
+  **Variante** Mächtige Wyrmspindel; **Stufe** 19; **Preis** 40.000 GM  
+  Die Resistenz beträgt 15, wenn sie an der Rüstung angebracht ist; der Schaden durch Drachenodem, wenn sie an einer Waffe angebracht ist, beträgt 12W6 Punkte (SG 41).  
+  **Aktivierung** Wirke einen Zauber  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Du wirkst Beschwörung einer Drachenlegion.
 - **Seite 143: Zauberstab der Farbexplosion**  
   Ersetze bei der Aktion Farbrüstungsexplosion "(Licht, Hervorrufung, Konzentrieren, Magisch)" durch "(Konzentration, Licht, Magisch)".
 - **Seite 143: Zauberstab der Giftigen Klingen**  
@@ -1314,6 +1472,17 @@
   Ersetze in der Aktivierung "Vorstellung" durch "(Konzentration)"
 - **Seite 145: Zauberstab der Wogenden Flammen**  
   Ersetze "Der Boden im Feld der Kugel und alle angrenzenden Felder werden bis zum Ende deiner nächsten Runde von Flammen bedeckt." durch "Erschaffst du die Kugel am Boden, dann wird der Boden im Feld der Kugel und alle angrenzenden Felder bis zum Ende deiner nächsten Runde von Flammen bedeckt." und "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen)." durch "Das erste Mal, wenn du den Zauber in jeder Runde Aufrechterhältst, erschafft die Kugel wieder wogende Flammen an ihrem neuen Platz (oder auf demselben Platz, wenn du dich entscheidest, sie nicht zu bewegen), sofern sie sich am Boden befindet."
+- **Seite 146: Zauberstab der Zerspringenden Bilder**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Zauberstab des Geladenen Dunstes Gegenstand 6**  
+  Magisch, Sichtbar, Zauberstab  
+  **Preis** 250 GM  
+  **Nutzung** In 1 Hand gehalten; **Last** 1  
+  Dünne, glänzende Drähte laufen kreuz und quer über die Oberfläche dieses glatten, schwarzen Stabes. Der Knauf ist mit einer polierten Metallkugel bedeckt, die manchmal kleine elektrische Funken abgibt.  
+  **Aktivieren** Wirke einen Zauber  
+  **Häufigkeit** Einmal am Tag, plus Überladen  
+  **Effekt** Du wirkst Verschwimmen und der Zauberstab erzeugt schwache Elektrizitätskugeln, Verborgen im Nebel um dich herum. Jedes Mal, wenn einer angrenzenden Kreatur ein Einfacher Wurf gegen die Verborgenheit durch Verschwimmen misslingt, lässt dies eine der Kugeln explodieren, was 5 Punkte Elektrizitätsschaden verursacht.  
+  **Herstellungsvoraussetzung** Das Wirken von Verschwimmen
 - **Seite 146: Zauberstab des Erstickenden Nebels**  
   Ersetze "Grundregelwerk, S.478" durch "Kernregeln Spieler, S. 437".  
   Ersetze außerdem in der Stufe 6 Variante sowie in den Herstellungsvoraussetzungen "Verhüllender Nebel" durch "Nebel" und in der Stufe 10 Variante sowie in den Herstellungsvoraussetzungen "Fester Nebel" durch "Funkenschwarm".
@@ -1561,6 +1730,18 @@
   **Effekt** Du trinkst aus der Flasche und musst einen erfolgreichen Zähigkeitswurf gegen SG 25 ablegen, sonst erleidest du den Zustand Kränkelnd 1 (Kränkelnd 2 bei einem Kritischen Fehlschlag) und würgst den Trank direkt auf dich selbst, wodurch du 5W6 Schaden derselben Schadensart erleidest, die der Trank verursacht, was den Gegenstand verbraucht. Wenn du einen erfolgreichen Willenswurf ablegst, erhältst du den Zustand Kränkelnd 1, aber ansonsten kannst du wie gewohnt einen Energiestrahl eines Schwachen Energieodemtranks der entsprechenden Art entfesseln.
 - **Seite 190: Erdrückende Windungen**  
   Ersetze "Befehl, Handhaben" durch "(Handhaben, Konzentration)".
+- **Seite 190: Furchtbarer Verkleidungshut**  
+  Ersetze den gesamten Gegenstand durch:  
+  **Furchtbares Verkleidungseinstecktuch Gegenstand 2+**  
+  Selten, Magisch, Resonanz, Verflucht  
+  **Nutzung** Getragener; **Last** -  
+  Dieser elegante Schal sieht aus wie ein Verkleidungsschal und funktioniert auch so. Wenn du mit dem Schal Resonanz aufbaust, verschmilzt er mit dir.  
+  **Aktivieren** 1 Minute (Handhaben)  
+  **Häufigkeit** Einmal am Tag  
+  **Effekt** Wie ein Verkleidungsschal wirkt dieser Schal auf dich den Zauber Verkleidende Illusion (1. Grad). Die Illusion ist für dich aber nachteilig (abhängig von deinen Zielen) – z.B. könntest du als verdächtiger Schläger erscheinen, wenn du an Wachen vorbeischleichen willst, oder als schmutziger Bettler, wenn du einen arroganten Aristokraten beeindrucken willst. Du und jene, die du als deine Verbündeten betrachtest, müssen erfolgreiche Willenswürfe gegen SG 16 ablegen, um die falsche Illusion wahrzunehmen, andernfalls seht ihr die beabsichtigte Illusion. Erlangst du einen Beweis für das Gegenteil, kannst du versuchen, die falsche Version der Illusion anzuzweifeln. Du kannst den Zauber nicht vorzeitig beenden.  
+  **Variante** Furchtbarer Verkleidungsschal; **Stufe** 2  
+  **Variante** Starker Furchtbarer Verkleidungsschal; **Stufe** 7  
+  Du kannst den Schal als Aktivität aus 2 Aktionen beliebig oft am Tag aktivieren; die Verkleidende Illusion wirkt auf Grad 2 (so dass auch falsche Geräusche und Gerüche dabei sind) und der SG des Willenswurfes beträgt 23.
 - **Seite 190: Kodex des Kopflosen**  
   Ersetze fast am Ende des Beschreibungstextes "Dies ist eine böse Handlung." durch "Dies ist eine Unheilige Handlung und Anathema für viele Gottheiten."
 - **Seite 191: Laubenfrucht**  
