@@ -9,13 +9,16 @@
 - **Seite 25: Aufladende Erscheinung**  
   Ersetze die Kategorie "Zauberformend" durch "Zaubermodifizierend".
 - **Seite 26: Monströse Gestalt**  
-  Entferne das Aktionssymbol.
+  Entferne das Aktionssymbol.  
+  Ersetze "so füge die Höhlenwurm- und Seeschlangengestalten der Monströsen Gestalt den Optionen deiner Gestalt des Dunklen Waldes als Gestaltwandeleffekte hinzu" durch "so füge die Höhlenwurm- und Seeschlangengestalten der Monströsen Gestalt den Optionen deiner Gestalt der Verschlingenden Dunkelheit als Gestaltwandeleffekte hinzu"
 - **Seite 26: Zeitsparende Erscheinung**  
   Ersetze die Kategorie "Zauberformend" durch "Zaubermodifizierend".
 - **Seite 27: Widerhallende Übertragung**  
   Ersetze die Kategorie "Zauberformend" durch "Zaubermodifizierend".
 - **Seite 27: Zauberformende Haltung**  
   Ersetze "Während du diese Haltung nutzt, kannst du einmal pro Zug als Freie Aktion ein Talent der Kategorie Zauberformend nutzen, das normalerweise eine Aktion erfordert – allerdings nur, um auf Zauber einzuwirken, die Lebens-, Leeren- oder Seelenschaden verursachen. Dies erlaubt dir jedoch nicht, andere Einschränkungen zu ignorieren oder zu umgehen, die normalerweise mit dem Talent der Kategorie Zauberformend verbunden sind." durch "Während du diese Haltung nutzt, kannst du einmal pro Zug als Freie Aktion ein Talent der Kategorie Zaubermodifizierend nutzen, das normalerweise eine Aktion erfordert – allerdings nur, um auf Zauber einzuwirken, die Lebens-, Leeren- oder Seelenschaden verursachen. Dies erlaubt dir jedoch nicht, andere Einschränkungen zu ignorieren oder zu umgehen, die normalerweise mit dem Talent der Kategorie Zaubermodifizierend verbunden sind."
+- **Seite 31: Der Listige**  
+  Ersetzte "kannst du als Freie Aktion eine Ablenkung erschaffen" durch "kannst du als Freie Aktion eine Ablenkung erschaffen oder Fintieren"
 - **Seite 33: Der Unvergleichliche unter dem Himmel**  
   Ergänze am Ende des Beschreibungstextes: "Nachdem du Transzendenz entfachen genutzt hast, verursacht deine makellose Haltung Furcht unter deinen Feinden. Du kannst einen Gegner innerhalb von 9 m auswählen, der einen Willenswurf gegen deinen Klassen-SG bestehen muss, oder den Zustand Verängstigt 1 erhält. Die Kreatur ist daraufhin 10 Minuten gegen den Effekt deiner makellosen Haltung immun. Dieser Effekt hat die Kategorien Gefühl, Furcht, Mental und Visuell."
 - **Seite 35: Blitzartiges Ziehen**  
@@ -41,3 +44,9 @@
   Ersetze die Kategorie "Zauberformend" durch "Zaubermodifizierend".
 - **Seite 109: Gottesmacht**  
   Entferne die Kategorie "Zugang".
+- **Seite 121: Beende ihre Geschichte**  
+  Entferne "(insgesamt fünf zusätzliche Würfel)"
+- **Seite 140: Nachtangst**  
+  Ergänze am Ende den folgenden Satz: "Bei Nacht oder in einer Umgebung ohne natürliches Sonnenlicht erhält dein apokalyptisches Reittier einen Bonus von 3 m auf seine Fluggeschwindigkeit, und kritische Misserfolge bei Akrobatik-Proben für Manöver im Flug werden stattdessen zu Misserfolgen."
+- **Seite 151: Letzter Schuppenumhang**  
+  Ersetze bei Sei der Sturm "diese Kreatur 3W10 Punkte Elektrizitätsschaden." durch "diese Kreatur 3W10 Punkte Elektrizitätsschaden (einfacher REF, SG 40)."
