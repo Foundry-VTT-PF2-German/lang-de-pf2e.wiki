@@ -34,6 +34,7 @@
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
   - [Der Pakt des Wildwaldes](Der-Pakt-des-Wildwaldes)
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
+  - [Klauen des Tyrannen](Klauen des Tyrannen)
 
   ### Mini-Pdfs
   - [Mehr Monster aus Tian Xia](Mehr-Monster-aus-Tian-Xia)
