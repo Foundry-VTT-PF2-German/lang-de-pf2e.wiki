@@ -107,6 +107,7 @@
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG der Tradition deiner Blutlinie steigt auf Legende." durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende."
 - **Seite 162: Drachenblutlinie**  
   Ersetze bei den verschiedenen Drachenarten "Verliehene Zaubers" durch "Verliehene Zauber"  
+  Ersetze außerdem beim Blutlinienzauber den Anfangszauber durch "Klauenhagel".  
   Ersetze außerdem bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
 - **Seite 162: Elementarblutlinie**  
   Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Sturm der Vergeltung" durch "4.: Uneingeschränkte Bewegung; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Rasender Sturm"
