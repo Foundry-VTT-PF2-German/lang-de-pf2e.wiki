@@ -1,4 +1,6 @@
 - **Seite 32: Untoter Krähenschwarm/Schwarmhunger**  
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
+- **Seite 69: A9. / Schätze**  
+  Erstze "Eisenpfeile" durch "Pfeile aus Kaltem Eisen" und "Eisbolzen" durch "Bolzen aus Kaltem Eisen"
 - **Seite 125: Seldeg Bhedlis/Eiserner Befehl**  
   Ersetze "Der Gegner kniet nieder und legt sich als freie Aktion flach auf den Boden," durch "Der Gegner kniet nieder, erhält als freie Aktion den Zustand Liegend,"
