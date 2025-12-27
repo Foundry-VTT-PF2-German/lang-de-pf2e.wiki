@@ -1,5 +1,7 @@
 - **Seite 19: Bicky und Kleb**  
   Ersetze Kategorie TIER durch HUMANOIDER und "Musikerinnen" durch "Musikerschwestern"
+- **Seite 31: Die Reise nach Vellumis** / 2. Absatz  
+  Ersetze "und die verbleibende Zeit zum Essen und Ausruhen nutzt" durch "und die verbleibende Zeit zum Überleben und Ausruhen nutzt"
 - **Seite 32: Untoter Krähenschwarm/Schwarmhunger**  
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
 - **Seite 69: A9. / Schätze**  
