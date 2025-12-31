@@ -4,6 +4,8 @@
   Ersetze "und die verbleibende Zeit zum Essen und Ausruhen nutzt" durch "und die verbleibende Zeit zum Überleben und Ausruhen nutzt"
 - **Seite 32: Untoter Krähenschwarm/Schwarmhunger**  
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
+- **Seite 49: Der Verfallene Bergfried / Türen  
+  Ersetze "Alle Türen sind verschlossen." durch "Keine der Türen ist verschlossen."
 - **Seite 55: Die Katakomben / 2. Absatz**  
   Ersetze den Schwierigkeitsgrad SG 23 durch SG 24
 - **Seite 69: A9. / Schätze**  
