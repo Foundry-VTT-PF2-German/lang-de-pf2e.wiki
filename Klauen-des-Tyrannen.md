@@ -6,6 +6,8 @@
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
 - **Seite 49: Der Verfallene Bergfried / Türen**  
   Ersetze "Alle Türen sind verschlossen." durch "Keine der Türen ist verschlossen."
+- **Seite 54: Schreibtisch:**  
+  Ersetze "Der Leitfaden ist in Code geschrieben" durch "Der Leitfaden ist verschlüsselt"
 - **Seite 55: Die Katakomben / 2. Absatz**  
   Ersetze den Schwierigkeitsgrad SG 23 durch SG 24
 - **Seite 69: A9. / Schätze**  
