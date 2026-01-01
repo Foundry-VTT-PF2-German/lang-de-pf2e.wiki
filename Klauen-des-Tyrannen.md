@@ -4,6 +4,8 @@
   Ersetze "und die verbleibende Zeit zum Essen und Ausruhen nutzt" durch "und die verbleibende Zeit zum Überleben und Ausruhen nutzt"
 - **Seite 32: Untoter Krähenschwarm/Schwarmhunger**  
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
+- **Seite 43: Das Geschundene Archiv**  
+  Ersetze "BIBLIOTHEK 7" durch "FORSCHUNG 7"
 - **Seite 49: Der Verfallene Bergfried / Türen**  
   Ersetze "Alle Türen sind verschlossen." durch "Keine der Türen ist verschlossen."
 - **Seite 54: Schreibtisch:**  
