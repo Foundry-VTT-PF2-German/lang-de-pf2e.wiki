@@ -15,6 +15,8 @@
   Ersetze "Der Leitfaden ist in Code geschrieben" durch "Der Leitfaden ist verschlüsselt"
 - **Seite 55: Die Katakomben / 2. Absatz**  
   Ersetze den Schwierigkeitsgrad SG 23 durch SG 24
+- **Seite 68: A6. Stallungen**  
+  Ersetze "Zerfallende Rösser" durch "Faulige Rösser"
 - **Seite 69: A9. / Schätze**  
   Ersetze "Eisenpfeile" durch "Pfeile aus Kaltem Eisen"  
   Ersetze "Eisbolzen" durch "Bolzen aus Kaltem Eisen"
