@@ -5,7 +5,7 @@
 - **Seite 32: Untoter Krähenschwarm/Schwarmhunger**  
   Ersetze "erhält für 1W4 Runden den Zustand Geblendet" durch "erhält für 1W4 Runden den Zustand Blind"
 - **Seite 43: Das Geschundene Archiv**  
-  Ersetze "BIBLIOTHEK 7" durch "FORSCHUNG 7" und "Athletik (SG 20), um ein Buch zu öffnen" durch "Athletik (SG 20), um ein Buch Gewaltsam zu öffnen"
+  Ersetze "BIBLIOTHEK 7" durch "FORSCHUNG 7", "Athletik (SG 20), um ein Buch zu öffnen" durch "Athletik (SG 20), um ein Buch Gewaltsam zu öffnen" und "um die Worte still zu halten" durch "um zu wollen, dass die Worte still halten"
 - **Seite 49: Der Verfallene Bergfried / Türen**  
   Ersetze "Alle Türen sind verschlossen." durch "Keine der Türen ist verschlossen."
 - **Seite 54: Schreibtisch:**  
