@@ -20,7 +20,9 @@
 - **Seite 69: A9. / Schätze**  
   Ersetze "Eisenpfeile" durch "Pfeile aus Kaltem Eisen"  
   Ersetze "Eisbolzen" durch "Bolzen aus Kaltem Eisen"
-- **Seite 74: A18 Reinigungskammer / Gefahr:**  
+- **Seite 74: A18. Reinigungskammer / Gefahr:**  
   Ersetze "Bereichen A17 oder A20" durch "Bereichen A17 und A20"
+- **Seite 76: A19. Sakristei / Kreaturen:**  
+  Ersetze "Verzauberungen, die Araznis Blutstein" durch "Verzauberungen, die Araznis Milz-Blutstein"
 - **Seite 125: Seldeg Bhedlis/Eiserner Befehl**  
   Ersetze "Der Gegner kniet nieder und legt sich als freie Aktion flach auf den Boden," durch "Der Gegner kniet nieder, erhält als freie Aktion den Zustand Liegend,"
