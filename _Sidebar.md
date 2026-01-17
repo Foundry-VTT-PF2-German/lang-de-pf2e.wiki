@@ -4,7 +4,7 @@
  ### Kern-Regelbücher
    - [Kernregeln Spieler](Kernregeln-Spieler)
    - [Kernregeln Spieler 2](Kernregeln-Spieler-2)
-   - [Kernregeln Spielleitung](Kernregeln-Spielleitung)
+   - [Kernregeln Spielleitung (1.Auflage)](Kernregeln-Spielleitung-(1.Auflage))
    - [Kernregeln Monster](Kernregeln-Monster)
 
  ### Regelbücher
