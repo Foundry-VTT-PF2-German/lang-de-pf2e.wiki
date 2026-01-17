@@ -82,9 +82,9 @@
   Ändere die Gegenstandsstufe auf 25
 - **Seite 309: Ein Relikt weiterentwickeln**  
   Ersetze im ersten Absatz "Waffen und Rüstungen können regulär normale Runen erhalten." durch "Waffen, Schilde und Rüstungen können regulär normale Runen erhalten."
-- **Seite 310: Tragende Winde**  
+- **Seite 314: Tragende Winde**  
   Es handelt sich um eine Mächtige Gabe.
-- **Seite 310: Gewaltige Gabe Luft**  
+- **Seite 314: Gewaltige Gabe Luft**  
   Ergänze folgenden Eintrag bei den Luftgaben als Gewaltige Gabe:  
   **Lebender Sturm**  
   **Kategorie** Luft, Elektrizität  
