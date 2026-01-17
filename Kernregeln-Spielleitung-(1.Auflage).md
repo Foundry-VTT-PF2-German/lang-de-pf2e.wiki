@@ -98,7 +98,7 @@ Hitze. Der Kristall kann abgedeckt, nicht aber gelöscht werden."
 - **Seite 289: Höllenfeuerstiefel**  
   Ersetze in der Nutzung "Getragene Stiefel" durch "Getragene Schuhe"
 - **Seite 291: Lügnerring**  
- Ergänze bei der Aktivierung Süße Lügen: **Häufigkeit* Einmal am Tag
+ Ergänze bei der Aktivierung Süße Lügen: **Häufigkeit** Einmal am Tag
 - **Seite 294: Umhang des Illusionisten**  
  Entferne bei der Aktivierung Kapuze überstülpen den 3. Satz komplett.
 - **Seite 300: Apparatur der Weisen**  
