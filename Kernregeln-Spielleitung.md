@@ -1,14 +1,16 @@
 - **Seite 102: Geisterchor**  
   Ersetze bei Profaner Gesang "Der Chor erhebt sich und sein Lied fügt nichtbösen Kreaturen" durch "Der Chor erhebt sich und sein Lied fügt lebenden Kreaturen"
 - **Seite 126: Archon**  
-  Ergänze "**Immunitäten** Furchteffekte"
+  Ergänze "**Immunitäten** Furcht"
 - **Seite 126: Feuer**  
-  Ersetze "**Resistenzen** Kälte" durch "**Schwächen** in der Regel Kälte oder Wasser
+  Ersetze "**Resistenzen** Kälte" durch "**Schwächen** meistens Kälte oder Wasser
 - **Seite 127: Körperlos**  
-  Ergänze "Blutung" bei den Immunitäten.  
+  Ergänze "Blutungsschaden" bei den Immunitäten.  
   Ergänze außerdem bei Resistenzen "Die Resistenz untoter körperloser Kreaturen kann auch durch Lebensschaden umgangen werden, dies gilt aber nicht generell für alle körperlosen Kreaturen."
 - **Seite 127: Schlick**  
-  Ergänze "**Immunitäten** Blutung"
+  Ergänze "**TP** TP meistens etwa verdoppelt
+"**Immunitäten** Blutungsschaden, Bewusstlosigkeit, Kritische Treffer Präzisionsschaden; meistens Säure; sofern Geistlos auch Mental;
+sofern Keine Sicht auch Visuelle Effekte"
 - **Seite 127: Schwarm**  
   Ersetze die Immunitäten durch "Gebunden, Gegriffen, Liegend, Präzision, Schwarmbewusstsein (Kernregeln Monster S. 259)"
 - **Seite 127: Seelenbegleiter**  
