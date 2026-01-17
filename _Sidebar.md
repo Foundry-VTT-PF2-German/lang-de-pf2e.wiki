@@ -29,6 +29,7 @@
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
+  - [Schreckensgewölbe](Schreckensgewölbe)
   - [Die Flamme des Lebens](Die-Flamme-des-Lebens)
   - [Träume der Namenlosen Türme](Träume-der-Namenlosen-Türme)
   - [Träume der Namenlosen Türme - Spielerleitfaden](Träume-der-Namenlosen-Türme-Spielerleitfaden)
