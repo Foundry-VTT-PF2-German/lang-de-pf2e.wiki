@@ -77,17 +77,24 @@ Gegenstände keine magischen Auren ab und können auch nicht von Magie bannen be
   Ersetze den ersten Absatz durch "Einige Waffen und Effekte – wie z.B. alchemistische Bomben – besitzen die Kategorie Alchemistischer Flächenschaden (oder aus Platzgründen kurz AlchFläSchaden). Wenn du eine Waffe oder einen Effekt der Kategorie Alchemistischer Flächenschaden einsetzt, wird dein Stärkemodifikator nicht dem Schadenswurf hinzuaddiert. Wenn ein Angriff mit einer Waffe mit Alchemistischem Flächenschaden zu einem normalen Fehlschlag, normalem Erfolg oder Kritischem Erfolg führt, erleiden alle Kreaturen innerhalb von 1,50 m Entfernung zum Ziel den aufgeführten Flächenschaden, das Ziel eingeschlossen. Bei einem kritischen Fehlschlag dagegen verfehlt die Waffe oder der Effekt vollkommen und verursacht gar keinen Schaden. Addiere den Flächenschaden zum Ausgangsschaden beim Ziel, ehe Resistenzen oder Schwächen berücksichtigt werden. Der Alchemistische Flächenschaden wird bei einem Kritischen Treffer nicht multipliziert."  
   Ersetze außerdem im zweiten Absatz "Verfehlst du das Ziel, so erleiden das Ziel und alle Kreaturen innerhalb von 1.50 m Entfernung zum Ziel nur 1 Punkt Alchemistischen Flächenschaden." durch "Verfehlst du das Ziel, so erleidet das Ziel nur 1 Punkt Alchemistischen Flächenschaden."
 - **Seite 248: Kontaktarten**  
-  Ergänze bei der Kontaktart Verwundung am Ende des Beschreibungstextes "Es kann immer nur ein Verwundungsgift gleichzeitig auf eine Waffe oder ein Stück Munition aufgetragen sein."
+  Ergänze bei der Kontaktart Verwundung am Ende des Beschreibungstextes "Eine Waffe oder ein Stück Munition kann stets nur mit einem Verwundungsgift bestrichen werden."
 - **Seite 250: Schierling**  
   Erhöhe den in Phase 3 verursachten Schaden auf 18W6 Punkte Giftschaden.
+- **Seite 250: Schwarzviperngift**  
+  Ändere den Schaden in Phase eins zu 1W4, in Phase 2 zu 1W6 und in Phase 3 zu 2W8
+- **Seite 250: Schwefelschwaden**  
+  Ändere den Schaden in Phase eins zu 7W8, in Phase 2 zu 8W8 und in Phase 3 zu 10W8
 - **Seite 259: Fluchttrank**  
-  Ersetze "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend und einen Zustandsbonus von 12 m auf all deine Bewegungsraten" durch "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend gegenüber allen feindseligen Kreaturen, denen du dir bewusst bist, und einen Zustandsbonus von 12 m auf all deine Bewegungsraten"
+  Ersetze "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend und einen Zustandsbonus von 12 m auf all deine Bewegungsraten" durch "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend vor allen feindlichen Kreaturen, von denen du weißt, und einen Zustandsbonus von +12 m auf all deine Bewegungsraten,"
 - **Seite 276: Lichtkristall**  
-  Ersetze den Beschreibungstext durch "Der Lichtkristall gehört zu den geläufigsten Anwendungen permanenter Magie. Dieser Stein oder Edelstein gibt ununterbrochen magisches Helles Licht in einem 6 m-Radius ab (und Dämmerlicht auf den nächsten 6 m). Das Licht benötigt keinen Sauerstoff, erzeugt keine Hitze und kann nicht gelöscht werden, der Kristall selbst kann aber abgedeckt werden."
+  Ersetze den Beschreibungstext durch "Der Lichtkristall gehört zu den geläufigsten Anwendungen permanenter Magie. Dieser Stein oder Edelstein gibt ununterbrochen magisches Licht ab (Helles Licht auf 6 m Radius, Dämmerlicht auf weitere 6 m), braucht dafür auch keinen Sauerstoff, erzeugt keine
+Hitze. Der Kristall kann abgedeckt, nicht aber gelöscht werden."
 - **Seite 295: Umhang des Illusionisten**  
   Entferne in der Aktivierungsfähigkeit den Satz "Während du Unsichtbar bist, erhalten deine Hirngespinste die Kategorie Subtil, so dass die sichtbaren Effekte deines Zauberwirkens verborgen werden."
 - **Seite 286: Aufbewahrungsgürtel**  
   Ersetze in der Nutzung "Getragen" durch "Getragener Gürtel"
+- **Seite 288: Glücksbringer der Energieresistenz**  
+  Ersetze im Beschreibungstext "Ring" durch "Glücksbringer"
 - **Seite 289: Höllenfeuerstiefel**  
   Ersetze in der Nutzung "Getragene Stiefel" durch "Getragene Schuhe"
 - **Seite 300: Apparatur der Weisen**  
