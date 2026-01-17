@@ -19,11 +19,11 @@ sofern Keine Sicht auch Visuelle Effekte
 - **Seite 129: Klassen-Leitfäden**  
   Ersetze beim Haudegen den Eintrag für Fähigkeiten durch "Zuversichtlicher Abschluss, Elan, Präzisionsangriff, Eleganter Kombattant, Fasson (außerdem Vorbildlicher Abschluss auf Stufe 9)"  
   
-Ersetze beim Mönch "Ki-Fähigkeiten" durch "Qi-Fähigkeiten"  
+       Ersetze beim Mönch "Ki-Fähigkeiten" durch "Qi-Fähigkeiten"  
   
-Ersetze beim Mystiker den Eintrag für Fähigkeiten durch "Spontanes göttliches Zauberwirken wie ein Mystiker seiner Stufe; Mysterium und in Bezug stehende Fertigkeiten, Talente, Zauber, Offenbarungszauber sowie der zugehörige Fluch"  
+       Ersetze beim Mystiker den Eintrag für Fähigkeiten durch "Spontanes göttliches Zauberwirken wie ein Mystiker seiner Stufe; Mysterium und in Bezug stehende Fertigkeiten, Talente, Zauber, Offenbarungszauber sowie der zugehörige Fluch"  
   
-Ersetze beim Streiter den Eintrag für Fähigkeiten durch "Segnung des Gläubigen und zugehörige Talente, Berufung, Streiteraura, Stoßgebetszauber, Erhebung, zur Berufung gehörende Talente, Weihe, Schildblock, Niederstrecken"
+       Ersetze beim Streiter den Eintrag für Fähigkeiten durch "Segnung des Gläubigen und zugehörige Talente, Berufung, Streiteraura, Stoßgebetszauber, Erhebung, zur Berufung gehörende Talente, Weihe, Schildblock, Niederstrecken"
 - **Seite 161: Desna**  
   Ersetze in den Anathemata “Verursache niemals Angst oder Verzweiflung” durch “Rufe keine Verzweiflung oder Schrecken bei den Unschuldigen hervor”.
 - **Seite 162: Irori**  
