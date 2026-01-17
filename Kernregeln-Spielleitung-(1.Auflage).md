@@ -42,7 +42,7 @@ sofern Keine Sicht auch Visuelle Effekte
 - **Seite 175: Das Universum**  
   Ersetze den zweiten Absatz des Beschreibungstexts in den Spielwerten durch "Doch bei all den Wundern und der Vielfalt des Lebens, welches das Universum beherbergt, lauern an den dunklen Orten zwischen den Sternen, dem Dunklen Firmament, seltsame außerirdische Götter und ein finsteres Kollektiv bösartiger Wesen, bekannt als das Reich der Schwärze."
 - **Seite 216: Wasserfahrzeuge**     
-  Ersetze bei der Bathysphäre "Kenntnis (Baukunst)" durch "Kenntnis (Ingenieurswesen)"
+  Ersetze bei der Bathysphäre "Kenntnis (Baukunst)" durch "Kenntnis (Ingenieurswesen)"   
   Ersetze bei allen Wasserfahrzeugen "Kenntnis (Segeln) durch "Kenntnis (Seefahrt)"
 - **Seite 219: Zu magischen Gegenständen Resonanz aufbauen**  
   Ersetze die ersten drei Sätze durch "Bestimmte magische Gegenstände offenbaren ihre magischen Vorzüge nur dann, wenn man bei ihnen die Aktivität Resonanz aufbauen nutzt. Auf diese Weise bindest du sie an dein inneres Potenzial. Diese Gegenstände besitzen die Kategorie Resonanz und sind meistens getragene Gegenstände."
