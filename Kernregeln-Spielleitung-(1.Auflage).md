@@ -41,7 +41,7 @@ sofern Keine Sicht auch Visuelle Effekte
   Ersetze in den Anathemata “zerstöre keine Untoten” durch “zerstöre keine Untoten, die keine Bedrohung für dich sind”
 - **Seite 175: Das Universum**  
   Ersetze den zweiten Absatz des Beschreibungstexts in den Spielwerten durch "Doch bei all den Wundern und der Vielfalt des Lebens, welches das Universum beherbergt, lauern an den dunklen Orten zwischen den Sternen, dem Dunklen Firmament, seltsame außerirdische Götter und ein finsteres Kollektiv bösartiger Wesen, bekannt als das Reich der Schwärze."
-- **Seite 216: Wasserfahrzeuge**
+- **Seite 216: Wasserfahrzeuge**     
   Ersetze bei der Bathysphäre "Kenntnis (Baukunst)" durch "Kenntnis (Ingenieurswesen)"
   Ersetze bei allen Wasserfahrzeugen "Kenntnis (Segeln) durch "Kenntnis (Seefahrt)"
 - **Seite 219: Zu magischen Gegenständen Resonanz aufbauen**  
