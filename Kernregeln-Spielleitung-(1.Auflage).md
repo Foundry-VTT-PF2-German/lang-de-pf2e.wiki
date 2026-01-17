@@ -18,8 +18,7 @@ sofern Keine Sicht auch Visuelle Effekte
   Ersetze "**Schaden** Geisterhafte Berührung (Kern Monster)" durch "**Schaden** Hand des Hirten (Kernregeln Monster S. 288)"
 - **Seite 129: Klassen-Leitfäden**  
   Ersetze beim Haudegen den Eintrag für Fähigkeiten durch "Zuversichtlicher Abschluss, Elan, Präzisionsangriff, Eleganter Kombattant, Fasson (außerdem Vorbildlicher Abschluss auf Stufe 9)"  
-  
-       Ersetze beim Mönch "Ki-Fähigkeiten" durch "Qi-Fähigkeiten"  
+      Ersetze beim Mönch "Ki-Fähigkeiten" durch "Qi-Fähigkeiten"  
   
        Ersetze beim Mystiker den Eintrag für Fähigkeiten durch "Spontanes göttliches Zauberwirken wie ein Mystiker seiner Stufe; Mysterium und in Bezug stehende Fertigkeiten, Talente, Zauber, Offenbarungszauber sowie der zugehörige Fluch"  
   
