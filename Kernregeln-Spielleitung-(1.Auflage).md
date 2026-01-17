@@ -25,22 +25,25 @@ sofern Keine Sicht auch Visuelle Effekte
      
   Ersetze beim Streiter den Eintrag für Fähigkeiten durch "Segnung des Gläubigen und zugehörige Talente, Berufung, Streiteraura, Stoßgebetszauber, Erhebung, zur Berufung gehörende Talente, Weihe, Schildblock, Niederstrecken"
 - **Seite 161: Desna**  
-  Ersetze in den Anathemata “Verursache niemals Angst oder Verzweiflung” durch “Rufe keine Verzweiflung oder Schrecken bei den Unschuldigen hervor”.
+  Ersetze in den Anathemata “Verursache niemals Angst oder Verzweiflung” durch “Nähre niemals Angst oder Verzweiflung bei den Unschuldigen"
 - **Seite 162: Irori**  
-  Ersetze in den Anathemata "Werde nicht abhängig von Drogen" durch "Lass dich nicht auf übermäßig ungesunde oder selbstzerstörerische Verhaltensweisen ein"
+  Ersetze in den Anathemata "Werde nicht abhängig von Drogen" durch "Widme dich keinem überaus ungesundem oder selbstzerstörerischen Verhalten"
 - **Seite 162: Lamaschtu**  
   Ersetze in den Geboten "indoktriniere Kinder in die Lehren Lamaschtus" durch "indoktriniere Andere in die Lehren Lamaschtus".  
-  Ersetze außerdem in den Anathemata "Versuche nicht, Geisteskrankheiten oder körperliche Missbildungen zu behandeln" durch "Versuche nicht zu verändern, was dich anders macht"
+  Ersetze außerdem in den Anathemata "Versuche nicht, Geisteskrankheiten oder körperliche Missbildungen zu behandeln" durch "Folge nicht beständig profanen Wegen, wo sich magische Möglichkeiten eröffnen"
 - **Seite 162: Nethys**  
-  Ersetze in den Anathemata “Bevorzuge niemals gewöhnliche Methoden vor der Anwendung von Magie” durch “Bevorzuge nicht wiederholt gewöhnliche Methoden vor der Anwendung von Magie”
+  Ersetze in den Anathemata “Bevorzuge niemals gewöhnliche Methoden vor der Anwendung von Magie” durch “Folge nicht beständig profanen Wegen, wo sich magische Möglichkeiten eröffnen”
 - **Seite 162: Pharasma**  
-  Ersetze außerdem in den Anathemata “plündere keine Gräber” durch “Nimm nicht in böser Absicht von den Toten”
+  Ersetze in den Anathemata “plündere keine Gräber” durch “plündere keine Gräber böswillig”
 - **Seite 163: Torag**  
-  Ersetze in den Anathemata "zeige gegenüber Feinden deines Volkes kein Erbarmen" durch "zeige gegenüber Feinden deines Volkes nicht wiederholt Erbarmen, wenn diese es nicht verdienen"
+  Ersetze in den Anathemata "zeige gegenüber Feinden deines Volkes kein Erbarmen" durch "zeige gegenüber Feinden deines Volkes nicht wiederholt Gnade, wenn diese es nicht verdienen"
 - **Seite 163: Urgathoa**  
   Ersetze in den Anathemata “zerstöre keine Untoten” durch “zerstöre keine Untoten, die keine Bedrohung für dich sind”
 - **Seite 175: Das Universum**  
   Ersetze den zweiten Absatz des Beschreibungstexts in den Spielwerten durch "Doch bei all den Wundern und der Vielfalt des Lebens, welches das Universum beherbergt, lauern an den dunklen Orten zwischen den Sternen, dem Dunklen Firmament, seltsame außerirdische Götter und ein finsteres Kollektiv bösartiger Wesen, bekannt als das Reich der Schwärze."
+- **Seite 216: Wasserfahrzeuge**
+  Ersetze bei der Bathysphäre "Kenntnis (Baukunst)" durch "Kenntnis (Ingenieurswesen)"
+  Ersetze bei allen Wasserfahrzeugen "Kenntnis (Segeln) durch "Kenntnis (Seefahrt)"
 - **Seite 219: Zu magischen Gegenständen Resonanz aufbauen**  
   Ersetze die ersten drei Sätze durch "Bestimmte magische Gegenstände offenbaren ihre magischen Vorzüge nur dann, wenn man bei ihnen die Aktivität Resonanz aufbauen nutzt. Auf diese Weise bindest du sie an dein inneres Potenzial. Diese Gegenstände besitzen die Kategorie Resonanz und sind meistens getragene Gegenstände."
 - **Seite 221: Wichtige Gegenstandskategorien**  
