@@ -8,8 +8,8 @@
   Ergänze "Blutungsschaden" bei den Immunitäten.  
   Ergänze außerdem bei Resistenzen "Die Resistenz untoter körperloser Kreaturen kann auch durch Lebensschaden umgangen werden, dies gilt aber nicht generell für alle körperlosen Kreaturen."
 - **Seite 127: Schlick**  
-  Ergänze       
-"**TP** TP meistens etwa verdoppelt                    
+  Ergänze unter dem Eintrag RK folgende Einträge:       
+"**TP** meistens etwa verdoppelt                    
  **Immunitäten** Blutungsschaden, Bewusstlosigkeit, Kritische Treffer Präzisionsschaden; meistens Säure; sofern Geistlos auch Mental;
 sofern Keine Sicht auch Visuelle Effekte"
 - **Seite 127: Schwarm**  
