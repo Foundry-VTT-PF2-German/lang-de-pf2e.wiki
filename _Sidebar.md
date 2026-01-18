@@ -20,14 +20,14 @@
 
  ### Zeitalter der verlorenen Omen
   - [ZdvO - Legenden](ZdvO-‐-Legenden)
-  - [ZdvO ‐ Abstammungen & Herkünfte](ZdvO-‐-Abstammungen-&-Herkünfte)
+  - [ZdvO ‐ Abstammungen & Herkünfte](ZdvO-‐-Abstammungen---&---Herkünfte)
   - [ZdvO - Das Mwangibecken](ZdvO-‐-Das-Mwangibecken)
   - [ZdvO - Die Unfassbaren Lande](ZdvO-‐-Die-Unfassbaren-Lande)
   - [ZdvO - Die Heißsporne](ZdvO-‐-Die-Heißsporne)   
   - [ZdvO - Der Weltenband](ZdvO-‐-Der-Weltenband)
   - [ZdvO - Völker von Tian Xia](ZdvO-‐-Völker-von-Tian-Xia)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
-  - [ZdvO ‐ Die-Strahlenden-Reiche](ZdvO-‐-Die-Strahlenden-Reiche)
+  - [ZdvO ‐ Die-Strahlenden-Reiche](ZdvO-‐-Die---Strahlenden---Reiche)
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
