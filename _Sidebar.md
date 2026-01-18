@@ -27,7 +27,7 @@
   - [ZdvO - Der Weltenband](ZdvO-‐-Der-Weltenband)
   - [ZdvO - Völker von Tian Xia](ZdvO-‐-Völker-von-Tian-Xia)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
-  - [ZdvO - Die Strahlenden Reiche(ZdvO---Die---Strahlenden---Reiche)
+  - [ZdvO - Die Strahlenden Reiche](ZdvO---Die---Strahlenden---Reiche)
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
