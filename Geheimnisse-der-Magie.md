@@ -317,6 +317,8 @@
   Ersetze außerdem bei der Starken Variante "und erhält durch die erste Aktivierung die Rune anstelle der Grundversion Stark Ätzend, Stark Flammend, Stark Frostig oder Stark Elektrisch. Wird die Klinge aktiviert, um einen Zauber zu wirken, so wird der Zauber auf den 7. Grad erhöht. Der SG für diese Zauber beträgt 38 und der Zauberangriffsmodifikator beträgt +28."
 - **Seite 201: Vertiefter Elementarzauber**  
   Ersetze "Du erlangst den mit deinem Orden assoziierten Mächtigen Ordenszauber:" durch "Du erlangst einen mit deinem Orden assoziierten Mächtigen Ordenszauber:"
+- **Seite 203: Zerdrückender Boden**  
+  In Erhöhung ersetze "1W6" durch "2W6"
 - **Seite 208: Elementarzauberer**  
   Die überarbeitete Version des Elementarzauberers ist im Buch "Zorn der Elemente" zu finden.
 - **Seite 214: Raues-Gelände-Haltung**  
