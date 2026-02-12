@@ -26,6 +26,7 @@
   - [ZdvO - Die Heißsporne](ZdvO-‐-Die-Heißsporne)   
   - [ZdvO - Der Weltenband](ZdvO-‐-Der-Weltenband)
   - [ZdvO - Völker von Tian Xia](ZdvO-‐-Völker-von-Tian-Xia)
+  - [ZdvO - Tian Xia Kompendium](ZdvO-‐-Tian-Xia-Kompendium)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
   - [ZdvO - Die Strahlenden Reiche](ZdvO-‐-Strahlenden-Reiche)
 
