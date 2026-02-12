@@ -1,0 +1,1 @@
+- **Seite 18: Zyklus der Vergeltung**
