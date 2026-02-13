@@ -1,3 +1,4 @@
+**Vor der Remaster-Überarbeitung des Buchs**  
 - Die Änderung einiger Zaubertricks im Rahmen des Remaster betrifft zwei Ausprägungen des bewussten Verstands beim Mentalisten. Du kannst weiterhin die Zaubertricks aus dem Grundregelwerk verwenden, damit der Mentalist weiterhin wie im Buch beschrieben handeln kann, beachte aber die Errata, um diese Zauber mit den anderen Remaster-Zaubern in Einklang zu bringen.
   Wenn du stattdessen die Remaster-Zaubertricks verwenden möchtest, gibt es einige Änderungen an den zugehörigen Ausprägungen des bewussten Verstands.
   - **Seite 19:** Der bewusste Verstand „Die schwingende Welle“ erhält _Entzünden_ und _Erfrierung_ statt _Flammen erzeugen_ und _Kältestrahl_ als Mentale Zaubertricks. Ersetze den zugehörigen Text wie folgt:
@@ -22,3 +23,42 @@
   - **Seite 104:** Ersetze beim Zaubertrick _Ätherbolzen_ „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
 - **Seite 23: Tesserakttunnel**  
   Ersetze "nutzt du Laufen und erzeugst ein weiteres Standhaftes Zauberwirken 6 Portal" durch "nutzt du Laufen und erzeugst ein weiteres Portal"
+**Ab der Remaster-Überarbeitung des Buchs**  
+- **Seite 11: Tabelle Progression des Mystikers**  
+  Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
+- **Seite 14: Große Zähigkeit**  
+  Ersetze das Klassenmerkmal durch:  
+  **Zähigkeitsexpertise 9.**  
+  Dein Geist hält deinen Körper an einem unterbewussten Selbstbild fest. Dein Kompetenzgrad für Zähigkeitswürfe steigt auf Experte.
+- **Seite 14: Waffenexpertise**  
+  Ersetze "Übung und Magie verbessern deine Kampftechnik." durch "Übung hat deine Kampftechnik verbessert, möglicherweise verstärkt durch deine Okkulte Magie."
+- **Seite 15: Zaubermeister**  
+  Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
+- **Seite 15: Zauberlegende**  
+  Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
+- **Seite 32: Tabelle Progression des Thaumaturgen**  
+  Ersetze auf Stufe 5 "Thaumaturgenwaffenexpertise" durch "Waffenexpertise"
+- **Seite 34: Thaumaturgenwaffenexpertise**  
+  Benenne das Klassenmerkmal um in "Waffenexpertise".
+- **Seite 188: Zeit (Mystikermysterium)**  
+  Ersetze den gesamten Text ab der Beschreibung des Vorteils bis einschließlich dem Fluch der Dahinrasenden Momente durch:
+  **Verliehene Zauber**  Zaubertrick: Zeitsinn; 1.: Déjà Vu; 3.: Zeittasche; 7.: Zeitanker  
+  **Offenbarungszauber** Grundlagenzauber: Zeitverzerrung; Vertiefter Zauber: Zeitschub; Mächtiger Zauber: Schmerzvolle Alternativen  
+  **Assoziierte Domänen**  Nichts, Schicksal, Veränderung, Zeit  
+  **Mysteriumsfertigkeit** Okkultismus  
+  **Mystikertalent** Trance der Schnelligkeit
+  **Fluch der dahinrasenden Momente**  
+  *Fluch, Göttlich, Mystiker*  
+  Die Zeit verstreicht für dich anders als für alle anderen. Dir widerfahren Wandel, die sich in kleineren alltäglichen Veränderungen niederschlagen und dein augenscheinliches Alter verändern können, seien es ergrauende Haare, verschwindende Falten oder geisterhafte temporäre Schattenerscheinungen, die deinen Bewegungen folgen. Je stärker du von deinem Fluch betroffen bist, desto unkontrollierter vergeht die Zeit für dich, was es dir erschwert, auf die schnellen Handlungen anderer zu reagieren. Du erleidest einen Malus auf deine RK gegen Angriffe, die aus Reaktionen oder freien Handlungen gegen dich gerichtet sind, und einen Malus in Höhe deines Wertes für Fluchgebunden auf Rettungswürfe gegen Effekte, die dir den Zustand Erschöpft oder Verlangsamt zufügen würden.  
+  **Mystikertalente**  
+  Die folgenden Klassentalente stehen im Zusammenhang mit Mystikern des Zeitmysteriums, sind jedoch nicht zwangsläufig auf diese beschränkt. Diese Talente besitzen die Kategorie Fluchgebunden. Wenn ein Mystiker die zugehörige Fähigkeit einsetzt, wird er Fluchgebunden 1 oder erhöht den Wert seines Zustands Fluchgebunden um 1. Dieser Zustand ist einzigartig für die Klasse des Mystikers und ein wesentlicher Bestandteil vieler seiner Fähigkeiten. Weitere Informationen dazu finden sich auf Seite 130 der Kernregeln Spieler 2.  
+  **Trance der Schnelligkeit \[1 Aktion\] Talent 1**  
+  *Fluchgebunden, Göttlich, Mystiker**  
+  Deine Füße bewegen sich schneller, beinahe außerhalb deiner bewussten Kontrolle. Du erhältst für 1 Minute einen Zustandsbonus von 1,50 m auf deine Bewegungsraten.  
+  Wenn du während der Wirkungsdauer Fluchgebunden 2 wirst, erhöht sich der Zustandsbonus auf +3 m. Wenn du während der Wirkungsdauer Fluchgebunden 3 wirst, erhöht sich der Zustandsbonus auf +4,50 m. Und wenn du während der Wirkungsdauer Fluchgebunden 4 wirst, erhöht sich der Zustandsbonus auf +6 m.  
+  **Auf Geborgter Zeit Talent 10**  
+  *Fluchgebunden, Göttlich, Mystiker*  
+  **Anforderungen** Mysterium der Zeit  
+  Du beschleunigst den persönlichen Zeitstrom eines Feindes, sodass er die Zeit schneller erlebt, was eine schreckliche Belastung für Geist und Körper darstellt. Eine Kreatur, die du als Ziel innerhalb von 9 m wählst, erleidet 3W6 Anhaltenden Mentalen Schaden mit einem einfachen Willenswurf. Am Ende des Zuges des Ziels erleidet es diesen Anhaltenden Schaden nach allen anderen Anhaltenden Schadenseffekten. Bevor das Ziel seinen Einfachen Wurf ablegt, um den Anhaltenden Schaden zu beenden, vergeht für es eine zusätzliche Runde. Dies beeinflusst die Dauer aller positiven Effekte, negativen Effekte, Leiden, Zustände und anderen Anhaltenden Schadensquellen. Das Ziel legt Rettungswürfe, Einfache Würfe und alle anderen Würfe ab und erleidet Schaden, als wäre diese Zeit tatsächlich vergangen. Das Ziel erleidet den Anhaltenden Mentalen Schaden durch Auf Geborgter Zeit nicht mehr als einmal pro Runde.  
+  Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 2 bist, steigt der Anhaltende Schaden auf 4W6.  
+  Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 3 bist, steigt der Anhaltende Schaden auf 5W6.

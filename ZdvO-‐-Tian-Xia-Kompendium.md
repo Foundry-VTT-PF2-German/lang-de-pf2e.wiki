@@ -16,3 +16,10 @@
   Ersetze außerdem "du kannst diesen Zauber einmal Tag als immanenten göttlichen Zauber wirken, musst dafür aber keine Gottheit verehren" durch "du kannst diesen Zauber einmal Tag als immanenten göttlichen Zauber des 9. Grades wirken."
 - **Seite 26: Wir sehen uns in der Hölle**  
   Ersetze "Die Kreatur erleidet Mentalen Schaden in Höhe des Schadens" durch "Die Kreatur erleidet Seelenschaden in Höhe des Schadens"
+- **Seite 27: Feuerwerksfulu**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 27: Fulu des Reisenden**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze außerdem "Der auslösende Wurf zählt als Erfolg." durch "Dein Versuch zum Einsetzen von Richtungssinn funktioniert so, als hättest du einen Kompass, und du verwendest das Ergebnis deines Wurfs für Überlebenskunde zum Richtungssinn um einen Erfolgsgrad verbessert – oder um zwei Erfolgsgrade, wenn du in Überlebenskunde ein Meister bist."
+- **Seite 27: Tiere abweisender Fulu**  
+  Ersetze "Vorstellung" durch "(Konzentration)"
