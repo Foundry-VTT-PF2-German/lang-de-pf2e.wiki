@@ -1,0 +1,2 @@
+- **Seite 44: Silberklinge manifestieren**  
+  Ergänze am Ende der Fähigkeit: "Manchmal manifestiert ein Argyrzei eine andere Art von Waffe als eine Klinge – insbesondere, wenn er eine Organisation infiltriert oder jagt, die eine charakteristische Waffe verwendet. In diesem Fall kann sich das Erscheinungsbild der silbernen Klinge verändern und sie kann Wucht- oder Stichschaden verursachen, doch ihre übrigen Effekte bleiben unverändert."
