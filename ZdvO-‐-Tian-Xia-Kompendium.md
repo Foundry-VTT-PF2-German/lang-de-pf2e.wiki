@@ -23,5 +23,15 @@
   Ersetze außerdem "Der auslösende Wurf zählt als Erfolg." durch "Dein Versuch zum Einsetzen von Richtungssinn funktioniert so, als hättest du einen Kompass, und du verwendest das Ergebnis deines Wurfs für Überlebenskunde zum Richtungssinn um einen Erfolgsgrad verbessert – oder um zwei Erfolgsgrade, wenn du in Überlebenskunde ein Meister bist."
 - **Seite 27: Tiere abweisender Fulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 40: Falsche Erinnerungen manifestieren**  
+  Ersetze "Der Ijda setzt eine Wolke roter Schmetterlinge" durch "Der Ijda setzt eine Wolke Nidoru-Schmetterlinge"  
+  Ersetze beim Erfolgseintrag "Die Kreatur erhält bis zum Ende ihres nächsten Zuges den Zustand Benommen 1" durch "Die Kreatur erhält durch die Flut falscher Erinnerungen bis zum Ende ihres nächsten Zuges den Zustand Benommen 1"
+- **Seite 40: Aura der Vergesslichkeit**  
+  Ersetze "(Aura, Mental, Okkult, Verzauberung) 9 m. Eine Kreatur, die ihren Zug in der Aura beginnt, muss einen Willenswurf gegen SG 21 ablegen." durch "(Aura, Mental, Okkult) 9 m. Eine Kreatur, die ihren Zug innerhalb der Aura beginnt, hat Schwierigkeiten, sich an Erinnerungen zu klammern oder sich auf das zu konzentrieren, was sie gerade zu tun versucht, und muss einen Willenswurf gegen SG 21 ablegen."  
+  Ersetze außerdem den Eintrag für einen Fehlschlag durch: "Die Kreatur erhält bis zum Ende seines nächsten Zuges den Zustand Verlangsamt 1, da sie sich nur schwer daran erinnern kann, was sie tun wollte, und zusätzliche Zeit damit verbringt, sich ins Gedächtnis zu rufen, was sie geplant hatte."
+- **Seite 41: Bündel abwerfen**  
+  Ergänze am Ende des Effekts "Das Ziel ist gegen beide Angriffe Auf dem Falschen Fuß."
+- **Seite 43: Verwesung verbreiten**  
+  Ersetze "Der Shisagishin bewirkt, dass das Fleisch einer beliebigen Anzahl von Kreaturen" durch "Das Laternengesicht des Shisagishin leuchtet und bewirkt, dass das Fleisch einer beliebigen Anzahl von Kreaturen"
 - **Seite 44: Silberklinge manifestieren**  
   Ergänze am Ende der Fähigkeit: "Manchmal manifestiert ein Argyrzei eine andere Art von Waffe als eine Klinge – insbesondere, wenn er eine Organisation infiltriert oder jagt, die eine charakteristische Waffe verwendet. In diesem Fall kann sich das Erscheinungsbild der silbernen Klinge verändern und sie kann Wucht- oder Stichschaden verursachen, doch ihre übrigen Effekte bleiben unverändert."
