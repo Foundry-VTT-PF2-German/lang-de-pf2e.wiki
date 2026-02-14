@@ -124,7 +124,7 @@
   Ergänze am Ende des ersten Absatzes "Du kannst nur ein Zeremonielles Messer zeitgleich besitzen."
 - **Seite 135: Hexenhütte**  
   Ergänze in der Aufzählung folgenden Befehl: "**Springen** Die Hütte dreht sich im Kreis oder springt in die Luft und wirkt dann Teleportieren des 10. Grades, der die Hütte und alle Kreaturen darin teleportiert."
-- **Seite 140: Einschätzender Angriff**
+- **Seite 140: Einschätzender Angriff**  
   Ersetze den Namen durch "Gegner einschätzen" [Neuer Name durch Schlachtgetümmel]
 - **Seite 141: Abprallender Wurf**  
   Ergänze am Ende des Beschreibungstextes den folgenden Satz: "Beide Angriffe zählen gegen deinen Malus für Mehrfachangriffe, allerdings steigt der Malus erst nach dem zweiten Angriff."
