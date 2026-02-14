@@ -23,9 +23,16 @@
   - **Seite 104:** Ersetze beim Zaubertrick _Ätherbolzen_ „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
 - **Seite 23: Tesserakttunnel**  
   Ersetze "nutzt du Laufen und erzeugst ein weiteres Standhaftes Zauberwirken 6 Portal" durch "nutzt du Laufen und erzeugst ein weiteres Portal"
+
+
+
+
+
 **Ab der Remaster-Überarbeitung des Buchs**  
 - **Seite 11: Tabelle Progression des Mystikers**  
   Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
+- **Seite 12: Psyche entfesseln**  
+  Ersetze den Text des zweiten Spiegelstrichs durch "Wirkst du einen Schadenszauber mit Mentalistenzauberei, erlangst du einen Zustandsbonus auf den Schaden in Höhe des doppelten Zaubergrades. Dies gilt nur für den initialen Schaden beim Wirken des Zaubers, und eine Kreatur erleidet den Schaden nur einmal pro Zauber, selbst wenn der Zauber die Kreatur mehrfach schädigen würde."
 - **Seite 14: Große Zähigkeit**  
   Ersetze das Klassenmerkmal durch:  
   **Zähigkeitsexpertise 9.**  
@@ -36,10 +43,28 @@
   Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
 - **Seite 15: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
+- **Seite 32: Schwachstellen ausnutzen**  
+  Ersetze "z.B. welche Zauber die Antimagie eines Golems durchdringen" durch "z.B. die Angst vor Bohnen eines Oni"
 - **Seite 32: Tabelle Progression des Thaumaturgen**  
   Ersetze auf Stufe 5 "Thaumaturgenwaffenexpertise" durch "Waffenexpertise"
 - **Seite 34: Thaumaturgenwaffenexpertise**  
   Benenne das Klassenmerkmal um in "Waffenexpertise".
+- **Seite 37: Glocke läuten**  
+  Ersetze bei Ablenkende Kakophonie "senkt der Zustand Benommen den Zauberangriffswurf" durch "senkt der Zustand Benommen den Zauberangriffsmodifikator"
+- **Seite 38: Aus dem Kelch trinken**  
+  Ersetze "Temporäre Trefferpunkte in Höhe deiner halben Stufe +2" durch "Temporäre Trefferpunkte in Höhe deiner Stufe (mindestens 3)"
+- **Seite 41: Mgie schleudern**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  **Anforderungen** Du hältst dein Stabparaphernum.  
+  Du schleuderst magische Energie auf ein Ziel innerhalb von 18 m und verursachst ihm 3W4 Schaden (einfacher REF gegen deinen Klassen-SG). Die Schadensart richtet sich nach der Energieart, auf die dein Stabparaphernum eingestimmt ist. Mit der 3. Stufe und dann jeder weiteren ungeraden Stufe steigt der Schaden jeweils um 1W4 Punkte.  
+  Du kannst mehr Energie einsetzen, um den Effekt von Magie schleudern zu verstärken und W6 als Schadenswürfel zu nutzen statt W4. Danach ist die zusätzliche Energie des Stabes allerdings entladen und du kannst den Schaden nicht erneut verstärken; du kannst aber normal Magie schleudern weiterhin nutzen. Die zusätzliche Energie lädt sich am Ende deines nächsten Zuges wieder auf.  
+  **Speziell** Diese Aktivität besitzt die Kategorie passend zur gewählten Schadensart.
+- **Seite 55: Echo der Gefallenen**  
+  Ersetze bei Echo akzeptieren "mit der Materiellen Ebene" durch "mit dem Universum"
+- **Seite 140: Lebendes-Gefäß-Zugang**  
+  Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"
+- **Seite 166: Paktbinder-Zugang**  
+  Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
 - **Seite 188: Zeit (Mystikermysterium)**  
   Ersetze den gesamten Text ab der Beschreibung des Vorteils bis einschließlich dem Fluch der Dahinrasenden Momente durch:
   **Verliehene Zauber**  Zaubertrick: Zeitsinn; 1.: Déjà Vu; 3.: Zeittasche; 7.: Zeitanker  
@@ -62,3 +87,7 @@
   Du beschleunigst den persönlichen Zeitstrom eines Feindes, sodass er die Zeit schneller erlebt, was eine schreckliche Belastung für Geist und Körper darstellt. Eine Kreatur, die du als Ziel innerhalb von 9 m wählst, erleidet 3W6 Anhaltenden Mentalen Schaden mit einem einfachen Willenswurf. Am Ende des Zuges des Ziels erleidet es diesen Anhaltenden Schaden nach allen anderen Anhaltenden Schadenseffekten. Bevor das Ziel seinen Einfachen Wurf ablegt, um den Anhaltenden Schaden zu beenden, vergeht für es eine zusätzliche Runde. Dies beeinflusst die Dauer aller positiven Effekte, negativen Effekte, Leiden, Zustände und anderen Anhaltenden Schadensquellen. Das Ziel legt Rettungswürfe, Einfache Würfe und alle anderen Würfe ab und erleidet Schaden, als wäre diese Zeit tatsächlich vergangen. Das Ziel erleidet den Anhaltenden Mentalen Schaden durch Auf Geborgter Zeit nicht mehr als einmal pro Runde.  
   Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 2 bist, steigt der Anhaltende Schaden auf 4W6.  
   Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 3 bist, steigt der Anhaltende Schaden auf 5W6.
+- **Seite 201: Neuzentrieren**  
+  Ersetze "Kompetenzgrad Geübt in der Fertigkeit" durch "Kompetenzgrad Geübt in dem Wert"
+- **Seite 206: Schlafwandler-Zugang**  
+  Ersetze bei Tagtraumtrance "Du kannst deine Trance freiwillig beenden, indem du eine Aktion der Kategorie Konzentration aufwendest und einen erfolgreichen Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) ablegst." durch "Du kannst versuchen deine Trance Aufzuheben, aber dazu muss dir ein Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) gelingen."
