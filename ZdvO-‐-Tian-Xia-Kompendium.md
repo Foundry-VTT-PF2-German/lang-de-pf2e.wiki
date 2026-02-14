@@ -23,3 +23,5 @@
   Ersetze außerdem "Der auslösende Wurf zählt als Erfolg." durch "Dein Versuch zum Einsetzen von Richtungssinn funktioniert so, als hättest du einen Kompass, und du verwendest das Ergebnis deines Wurfs für Überlebenskunde zum Richtungssinn um einen Erfolgsgrad verbessert – oder um zwei Erfolgsgrade, wenn du in Überlebenskunde ein Meister bist."
 - **Seite 27: Tiere abweisender Fulu**  
   Ersetze "Vorstellung" durch "(Konzentration)"
+- **Seite 44: Silberklinge manifestieren**  
+  Ergänze am Ende der Fähigkeit: "Manchmal manifestiert ein Argyrzei eine andere Art von Waffe als eine Klinge – insbesondere, wenn er eine Organisation infiltriert oder jagt, die eine charakteristische Waffe verwendet. In diesem Fall kann sich das Erscheinungsbild der silbernen Klinge verändern und sie kann Wucht- oder Stichschaden verursachen, doch ihre übrigen Effekte bleiben unverändert."
