@@ -41,7 +41,6 @@
 
   ### Mini-Pdfs
   - [Mehr Monster aus Tian Xia](Mehr-Monster-aus-Tian-Xia)
-  - [Tian Xia Kompendium](Tian-Xia-Kompendium)
     
 # [Style Guide](Style-Guide)
   - [Objekttemplates](Objekttemplates)
