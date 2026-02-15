@@ -33,26 +33,48 @@
   Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
 - **Seite 12: Psyche entfesseln**  
   Ersetze den Text des zweiten Spiegelstrichs durch "Wirkst du einen Schadenszauber mit Mentalistenzauberei, erlangst du einen Zustandsbonus auf den Schaden in Höhe des doppelten Zaubergrades. Dies gilt nur für den initialen Schaden beim Wirken des Zaubers, und eine Kreatur erleidet den Schaden nur einmal pro Zauber, selbst wenn der Zauber die Kreatur mehrfach schädigen würde."
+- **Seite 13: Schlüsselbegriff Verstärkung**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Verstärkungen sind spezielle Gedankenformen, welche die Eigenschaften deiner Mentalen Zaubertricks modifizieren. Du kannst einen Verstärker nur auf einen mentalen Zaubertrick anwenden, indem du 1 Fokuspunkt als freie Aktion ausgibst. Wenn deine nächste Aktion das Wirken eines mentalen Zaubertricks ist, erlangst du dessen verstärkte Effekte. Da eine Verstärkung absolute Konzentration erfordert, kannst du einen Mentalen Zaubertrick nur mit insgesamt einer Verstärkung versehen; du kannst auch nicht zugleich eine Verstärkung und eine Zaubermodifizierende Fähigkeit beim selben Zaubertrick anwenden. Sollten eine Verstärkung und der Verstärkte Zaubertrick Schaden derselben Art verursachen, so kombiniere den Schaden, ehe Resistenzen und Schwächen des Zieles angerechnet werden. Talente der Kategorie Verstärkung erhöhen deine Optionen an verfügbaren Verstärkungen. Sollte eine Verstärkung einen eigenen Effekt entfalten, so entspricht dessen Grad dem des Verstärkten Zaubertricks.
 - **Seite 14: Große Zähigkeit**  
   Ersetze das Klassenmerkmal durch:  
   **Zähigkeitsexpertise 9.**  
   Dein Geist hält deinen Körper an einem unterbewussten Selbstbild fest. Dein Kompetenzgrad für Zähigkeitswürfe steigt auf Experte.
+- **Seite 14: Fokussierte Klarheit**  
+  Entferne den Satz "Diese Fähigkeit ändert nicht die Anzahl an Fokuspunkten, die du durch Fokus erneuern zurückerlangst."
 - **Seite 14: Waffenexpertise**  
   Ersetze "Übung und Magie verbessern deine Kampftechnik." durch "Übung hat deine Kampftechnik verbessert, möglicherweise verstärkt durch deine Okkulte Magie."
 - **Seite 15: Zaubermeister**  
   Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
 - **Seite 15: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für okkulte Zauberangriffswürfe und Zauber-SG steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
+- **Seite 15: Emotionale Akzeptanz**  
+  Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Gefühlskomponenten" durch "Gefühls-Gedankenformen".
+- **Seite 15: Gesammeltes Wissen**  
+  Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Gefühlskomponenten" durch "Mantra-Gedankenformen".
 - **Seite 32: Schwachstellen ausnutzen**  
   Ersetze "z.B. welche Zauber die Antimagie eines Golems durchdringen" durch "z.B. die Angst vor Bohnen eines Oni"
 - **Seite 32: Tabelle Progression des Thaumaturgen**  
   Ersetze auf Stufe 5 "Thaumaturgenwaffenexpertise" durch "Waffenexpertise"
+- **Seite 32: Esoterisches Wissen**  
+  Ersetze "Deine Erfahrungen mit dem Unbekannten und die Dinge, die du von anderen Thaumaturgen erfahren hast," durch "Deine Erfahrungen mit dem Unbekannten"
 - **Seite 34: Thaumaturgenwaffenexpertise**  
   Benenne das Klassenmerkmal um in "Waffenexpertise".
 - **Seite 37: Glocke läuten**  
   Ersetze bei Ablenkende Kakophonie "senkt der Zustand Benommen den Zauberangriffswurf" durch "senkt der Zustand Benommen den Zauberangriffsmodifikator"
+- **Seite 37: Glocke Schwachstellen intensivieren**  
+  Ersetze "Dieser Effekt besitzt die Kategorien Gefühl, Hörbar und Mental." durch "Dieser Effekt besitzt die Kategorie Hörbar."
 - **Seite 38: Aus dem Kelch trinken**  
   Ersetze "Temporäre Trefferpunkte in Höhe deiner halben Stufe +2" durch "Temporäre Trefferpunkte in Höhe deiner Stufe (mindestens 3)"
+- **Seite 39: Kelch Adeptenvorteil**  
+  Ersetze "Ein Schluck verleiht Temporäre Trefferpunkte in Höhe deiner Stufe + deines CH-Modifikators +2. Austrinken heilt die trinkende Kreatur um deine fünffache Stufe." durch "Ein Schluck verleiht Temporäre Trefferpunkte in Höhe deiner doppelten Stufe. Austrinken heilt die trinkende Kreatur um 5 TP für jede deiner Stufen."
+- **Seite 39: Kelch Schwachstellen intensivieren**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Dein Kelch kann die Lebenskraft einer Kreatur aus Entfernung aufnehmen, um an Stärke zu gewinnen. Wenn du dich innerhalb von 9 m vom Ziel deines Schwachstellen ausnutzen befindest, verstärkst du den Effekt, wenn jemand aus dem Kelch trinkt. Ein Schluck bringt zusätzliche Temporäre Trefferpunkte in Höhe deiner Stufe, Austrinken heilt zusätzlich TP in Höhe deiner doppelten Stufe.
+- **Seite 39: Laterne Adeptenvorteil**  
+  Ersetze "Das Helle Licht reicht 9 m weit plus 9 m Dämmerlicht. Während du deine Laterne hältst, werden Unsichtbare und ätherische Kreaturen im Hellen Licht als wellenwerfende Verzerrungen sichtbar" durch "Die Aura des Lichts erhöht sich auf eine Ausstrahlung von 9 m. Während du deine Laterne hältst, werden unsichtbare und ätherische Kreaturen in der Aura als wellenwerfende Verzerrungen sichtbar"
+- **Seite 40: Spiegel Adeptenvorteil**  
+  Ersetze "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, explodiert diese Version in einem Scherbenregen" durch "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, kannst du mit einer freien Aktion diese Version in einem Scherbenregen explodieren lassen"
 - **Seite 41: Mgie schleudern**  
   Ersetze den gesamten Beschreibungstext durch:  
   **Anforderungen** Du hältst dein Stabparaphernum.  
