@@ -23,8 +23,13 @@
 **Ab der Remaster-Überarbeitung des Buchs**  
 - **Seite 11: Tabelle Progression des Mystikers**  
   Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
+- **Seite 11: Mentale Zaubertricks und Verstärkungen**  
+  Ersetze "Wenn du einen Mentalen Zaubertrick wirkst, kannst du 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen." durch "Wenn du einen Mentalen Zaubertrick wirkst, kannst du als freie Aktion 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen. Ist deine nächste Aktion das Wirken eines mentalen Zaubertricks, fügst du diesem die Verstärkung hinzu."  
+  Ersetze außerdem "Hast du deine Fokuspunkte seit dem letzten Fokus erneuern nur genutzt, um Mentale Zaubertricks zu verstärken oder übersinnliche Fähigkeiten einzusetzen, so erlangst du 2 Fokuspunkte zurück (bis zu deinem Maximum von 2 Punkten)" durch "Hast du deine Fokuspunkte seit dem letzten Fokus erneuern nur genutzt, um Mentale Zaubertricks zu verstärken oder übersinnliche Fähigkeiten einzusetzen, so erlangst du 2 Fokuspunkte statt 1 zurück."
 - **Seite 12: Psyche entfesseln**  
   Ersetze den Text des zweiten Spiegelstrichs durch "Wirkst du einen Schadenszauber mit Mentalistenzauberei, erlangst du einen Zustandsbonus auf den Schaden in Höhe des doppelten Zaubergrades. Dies gilt nur für den initialen Schaden beim Wirken des Zaubers, und eine Kreatur erleidet den Schaden nur einmal pro Zauber, selbst wenn der Zauber die Kreatur mehrfach schädigen würde."
+- **Seite 12: Unterbewusster Verstand**  
+  Ersetze "Diese Zahl bestimmt dein Schlüsselattribut, welche besonderen Zauberkomponenten du nutzt und welche Aktion dir im Rahmen von Psyche entfesseln zur Verfügung steht. Die folgenden Optionen findest du in diesem Buch:" durch "Diese Wahl bestimmt dein Schlüsselattribut, welche besonderen Zauberkomponenten du nutzt und welche Aktion dir im Rahmen von Psyche entfesseln zur Verfügung steht. Die folgenden Optionen findest du in diesem Buch:"
 - **Seite 13: Schlüsselbegriff Verstärkung**  
   Ersetze den gesamten Beschreibungstext durch:  
   Verstärkungen sind spezielle Gedankenformen, welche die Eigenschaften deiner Mentalen Zaubertricks modifizieren. Du kannst einen Verstärker nur auf einen mentalen Zaubertrick anwenden, indem du 1 Fokuspunkt als freie Aktion ausgibst. Wenn deine nächste Aktion das Wirken eines mentalen Zaubertricks ist, erlangst du dessen verstärkte Effekte. Da eine Verstärkung absolute Konzentration erfordert, kannst du einen Mentalen Zaubertrick nur mit insgesamt einer Verstärkung versehen; du kannst auch nicht zugleich eine Verstärkung und eine Zaubermodifizierende Fähigkeit beim selben Zaubertrick anwenden. Sollten eine Verstärkung und der Verstärkte Zaubertrick Schaden derselben Art verursachen, so kombiniere den Schaden, ehe Resistenzen und Schwächen des Zieles angerechnet werden. Talente der Kategorie Verstärkung erhöhen deine Optionen an verfügbaren Verstärkungen. Sollte eine Verstärkung einen eigenen Effekt entfalten, so entspricht dessen Grad dem des Verstärkten Zaubertricks.
@@ -44,6 +49,17 @@
   Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Gefühlskomponenten" durch "Gefühls-Gedankenformen".
 - **Seite 15: Gesammeltes Wissen**  
   Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Gefühlskomponenten" durch "Mantra-Gedankenformen".
+- **Seite 16: Präzise Disziplin**  
+  Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Berechnungs-komponenten" durch "Berechnungs-Gedankenformen".
+- **Seite 16: Die Unsichtbare Hand**  
+  Ersetze bei den Verliehenen Zaubern "Schweben" durch "Schwerkraftfeld".  
+  Ersetze im gesamten Eintrag "Magierhand" durch "Telekinetische Hand"
+- **Seite 17: Das Weitreichende Auge**  
+  Ersetze bei den Verliehenen Zaubern "Zielsicherer Schlag" durch "Zielsicherer Angriff", "Anatomieblick" durch "Gegenstand aufspüren", "Ausspähende Augen" durch "Ausspähendes Auge" und "Wahrer Blick" durch "Wahre Sicht"
+- **Seite 18: Göttliche Führung**  
+  Ersetze "Deine Augen sind überall und erlauben dir, andere über große Entfernung anzuleiten." durch "Dein Hellseherblick reicht weiter als der der meisten anderen und erlaubt dir, andere über große Entfernung anzuleiten."
+- **Seite 18: Magie entdecken**  
+  Ersetze "Du besitzt eine Feinkontrolle über deine magischen Sinne, von der andere Zauberkundige nur träumen können." durch "Du besitzt eine Feinkontrolle, von der andere Zauberkundige nur träumen können."
 - **Seite 21: Der Greifbare Traum**  
   Ersetze bei den Verliehenen Zaubern "Sprühende Farben" durch "Wirbelnde Farben", "Spiegelbilder" durch "Unsichtbarkeit", "Widerstandsfähige Kugel" durch "Eindämmung", "Klingenbarriere" durch "Schillernder Schutz", "Schillerndes Muster" durch "Verwirrende Farben" und "Regenbogensphäre" durch "Prächtiges Herrenhaus"
 - **Seite 21: Der Greifbare Traum**
@@ -73,10 +89,14 @@
   Ersetze "Deine Erfahrungen mit dem Unbekannten und die Dinge, die du von anderen Thaumaturgen erfahren hast," durch "Deine Erfahrungen mit dem Unbekannten"
 - **Seite 34: Thaumaturgenwaffenexpertise**  
   Benenne das Klassenmerkmal um in "Waffenexpertise".
+- **Seite 34: Schwachstellen intensivieren**  
+  Ersetze "Du lernst, dein Paraphernum zu nutzen, um eine Kreatur weiteranzugreifen, deren Schwachstellen du ausnutzt." durch "Du lernst, dein Paraphernum zu nutzen, um deine Beute weiter anzugreifen."
 - **Seite 37: Glocke läuten**  
   Ersetze bei Ablenkende Kakophonie "senkt der Zustand Benommen den Zauberangriffswurf" durch "senkt der Zustand Benommen den Zauberangriffsmodifikator"
 - **Seite 37: Glocke Schwachstellen intensivieren**  
   Ersetze "Dieser Effekt besitzt die Kategorien Gefühl, Hörbar und Mental." durch "Dieser Effekt besitzt die Kategorie Hörbar."
+- **Seite 38: Insignie Ausgangsvorteil**  
+  Ersetze "Wenn du deine Insignien hältst, erlangst du eine inspirierende Aura, die deinen Mut und den aller Verbündeter innerhalb einer 4,50 m-Ausstrahlung anfacht, welche dich sehen können; dies gibt ihnen einen Zustandsbonus von +1 auf Rettungswürfe gegen Furcht." durch "Du schürst Mut, selbst wenn die Chancen aussichtslos sind. Wenn du deine Insignien hältst, erlangst du eine inspirierende Aura, die dich und alle Verbündete innerhalb einer 4,50 m-Ausstrahlung betrifft, welche dich sehen können; dies gibt ihnen einen Zustandsbonus von +1 auf Rettungswürfe gegen Furcht."
 - **Seite 38: Aus dem Kelch trinken**  
   Ersetze "Temporäre Trefferpunkte in Höhe deiner halben Stufe +2" durch "Temporäre Trefferpunkte in Höhe deiner Stufe (mindestens 3)"
 - **Seite 39: Kelch Adeptenvorteil**  
@@ -84,8 +104,17 @@
 - **Seite 39: Kelch Schwachstellen intensivieren**  
   Ersetze den gesamten Beschreibungstext durch:  
   Dein Kelch kann die Lebenskraft einer Kreatur aus Entfernung aufnehmen, um an Stärke zu gewinnen. Wenn du dich innerhalb von 9 m vom Ziel deines Schwachstellen ausnutzen befindest, verstärkst du den Effekt, wenn jemand aus dem Kelch trinkt. Ein Schluck bringt zusätzliche Temporäre Trefferpunkte in Höhe deiner Stufe, Austrinken heilt zusätzlich TP in Höhe deiner doppelten Stufe.
+- **Seite 39: Laterne Ausgangsvorteil**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Während du deine Laterne hältst, gestattet ihr brennendes Licht Geheimnissen keinen Ort, um sich zu verbergen. Du kannst deine Laterne allein mit einem Gedanken entzünden oder löschen (nutze dafür eine Freie Aktion der Kategorie Konzentration). Wenn die Laterne angezündet ist, strahlt sie eine Aura aus Licht in einer Ausstrahlung von 6 m aus; die Aura hat die Kategorien Licht und Magisch. Alles innerhalb der Aura wird unabhängig von der Deckung magisch mit hellem Licht beleuchtet, und Dämmerlicht erstreckt sich über die Aura hinaus um deren Größe aus. Der Entgegenwirkengrad der Aura gegen magische Dunkelheit beträgt eine halbe Stufe (aufgerundet).  
 - **Seite 39: Laterne Adeptenvorteil**  
   Ersetze "Das Helle Licht reicht 9 m weit plus 9 m Dämmerlicht. Während du deine Laterne hältst, werden Unsichtbare und ätherische Kreaturen im Hellen Licht als wellenwerfende Verzerrungen sichtbar" durch "Die Aura des Lichts erhöht sich auf eine Ausstrahlung von 9 m. Während du deine Laterne hältst, werden unsichtbare und ätherische Kreaturen in der Aura als wellenwerfende Verzerrungen sichtbar"
+- **Seite 39: Laterne Schwachstellen intensivieren**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Das Licht deiner Laterne flackert und brennt hell und lässt keine Schatten bestehen, in denen sich Geheimnisse und Gegner verstecken können. Die Ausstrahlung deiner Laterne verdoppelt ihre Größe. Gegen das Ziel deiner Aktion Schwachstellen ausnutzen steigt der Zustandsbonus aus dem Ausgangsvorteil auf +2. Die Kreatur erleidet einen Zustandsmalus von –2 auf Fertigkeitswürfe für Heimlichkeit und Täuschung, solange sie sich in der Aura aufhält. Die Kreatur kann nicht den Zustand Verborgen erlangen, während sie in der Aura der Laterne ist; sie kann aber möglicherweise den Zustand Unentdeckt oder Versteckt erlangen, indem sie Deckung oder andere Methoden nutzt als den Zustand Verborgen.
+- **Seite 39: Laterne Paragonvorteil**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Neben den anderen Vorteilen enthüllt deine Laterne alle Dinge, wie sie wirklich sind. Die Aura der Laterne vergrößert sich auf eine Ausstrahlung von 12 m. Während du deine Laterne hältst, legt die SL einen verdeckten Wurf zum Entgegenwirken gegen alle Effekte der Kategorie Formwandel, Gestaltwandel oder Illusion ab, welche in die Aura der Laterne kommen. Dies betrifft aber nur die Frage, ob du und andere den fraglichen Effekt durchschauen können (sollte der Wurf z.B. gegen einen Gestaltwandelzauber gelingen, kannst du die wahre Gestalt der Kreatur sehen, es beendet den Zauber aber nicht). Dein Entgegenwirkengrad entspricht deiner halben Stufe (aufgerundet), dein Entgegenwirkenmodifikator ist dein Klassen-SG – 10. Bei einem misslungenen Wurf zum Entgegenwirken kann die Laterne dem fraglichen Formwandel-, Gestaltwandel- oder Illusionseffekt erst wieder nach der nächsten Mitternacht versuchen Entgegenzuwirken. Du kannst wählen, einen entdeckten Illusions- oder Verwandlungseffekt intakt zu lassen, statt ihm entgegenzuwirken.
 - **Seite 40: Spiegel Adeptenvorteil**  
   Ersetze "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, explodiert diese Version in einem Scherbenregen" durch "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, kannst du mit einer freien Aktion diese Version in einem Scherbenregen explodieren lassen"
 - **Seite 41: Mgie schleudern**  
