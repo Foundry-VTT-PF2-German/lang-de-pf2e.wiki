@@ -1,26 +1,6 @@
-**Vor der Remaster-Überarbeitung des Buchs**  
-- Die Änderung einiger Zaubertricks im Rahmen des Remaster betrifft zwei Ausprägungen des bewussten Verstands beim Mentalisten. Du kannst weiterhin die Zaubertricks aus dem Grundregelwerk verwenden, damit der Mentalist weiterhin wie im Buch beschrieben handeln kann, beachte aber die Errata, um diese Zauber mit den anderen Remaster-Zaubern in Einklang zu bringen.
-  Wenn du stattdessen die Remaster-Zaubertricks verwenden möchtest, gibt es einige Änderungen an den zugehörigen Ausprägungen des bewussten Verstands.
-  - **Seite 19:** Der bewusste Verstand „Die schwingende Welle“ erhält _Entzünden_ und _Erfrierung_ statt _Flammen erzeugen_ und _Kältestrahl_ als Mentale Zaubertricks. Ersetze den zugehörigen Text wie folgt:
-    **Erfrierung  
-    **Du kannst Kreaturen auf noch größere Entfernung einfrieren – die Reichweite steigt auf 36 m. Der Zauber erlangt zudem die folgende Verstärkung:
-    **Verstärkung** Du entziehst Wärmeenergie auf Entfernung und stärkst dich an der erlangten Energie. Die Kugel verursacht 3W4 Punkte Kälteschaden. Du erlangst Temporäre Trefferpunkte in Höhe des halben Schadens, den das Ziel erleidet (nachdem Resistenzen usw. zur Anwendung gekommen sind). Du verlierst alle verbleibenden Temporären Trefferpunkte nach 1 Minute.
-    **Erhöhte Verstärkung (+1)** Der Ausgangsschaden steigt um 2W4 statt um 1W4 und die Schwäche bei einem Kritischen Fehlschlag erhöht sich um 1.
-    **Entzünden  
-    **Du kannst die Hitze drastisch erhöhen und gegen entfernte Ziele einsetzen. Wenn du _Entzünden_ als Fernkampfangriff nutzt, erhöhe die Reichweite auf 18 m. Wenn du _Entzünden_ als Nahkampfangriff nutzt, so erhöhe den Angriffsradius um 1,50 m. Der Zauber erhält zudem die folgende Verstärkung:
-    **Verstärkung** Du projizierst reine Hitze, die ein Ziel zur Selbstentzündung bringt. Der Ausgangsschaden wird zu 1W10 Punkte Feuerschaden plus 1 Punkt Feuerflächenschaden. Nutzt du ein Verstärktes _Entzünden_ als Nahkampfangriff, so erhöhe den Schadenswürfel des Ausgangsschadens von W10 auf W12. Du erleidest keinen Schaden durch den Flächenschaden des Verstärkten _Entzündens_.
-    **Erhöhte Verstärkung (+1)** Anstelle des normalen Eintrages für Erhöht nutze folgende Modifikationen: Der Ausgangsschaden steigt um 1W10 (1W12 für Nahkampf) und der Flächenschaden steigt um 1 Punkt. Bei einem Kritischen Treffer steigt der Anhaltende Feuerschaden um 1W4 Punkte.
-- Der Schaden vieler einzigartiger Mentaler Zaubertricks des Mentalisten wurde angepasst, um ihn mit den Schadenszaubern des Remaster in Einklang zu bringen.
-  - **Seite 17:** Ersetze beim Zaubertrick Tanzende Klinge „Schaden in Höhe deines Zauberattributsmodifikators + 2W6“ durch „3W6 Schaden“.
-  - **Seite 21:** Ersetze beim Zaubertrick _Verbotener Gedanke_ „Mentalen Schaden in Höhe deines Zauberattributmodifikator plus 1W6 Punkten“ durch „2W6 Punkte Mentalen Schaden“.
-  - **Seite 21:** Ersetze beim Zaubertrick _Verstand zerschmettern_ „2W4 plus deinen Zauberattributsmodifikator“ durch „3W4“.
-  - **Seite 104:** Ersetze beim Zaubertrick _Ätherbolzen_ „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
-
-
-
-
-
-**Ab der Remaster-Überarbeitung des Buchs**  
+- **Seite 10: Mentalistenzauberei**  
+  Ersetze den ersten Abschnitt durch:  
+  Du greifst auf den kräftig sprudelnden Quell der Macht zurück, welcher in deinem eigenen Verstand existiert, und wirkst Mentalmagie nur Kraft deiner Gedanken und deines Willens. Du kannst okkulte Zauber wirken (Kern: Spieler, S. 299). Du nutzt keine Worte zum wirken, sondern konzentrierst dich einfach auf den gewünschten Effekt, wie dein Klassenmerkmal Unterbewusster Verstand festlegt. Deine Zauber besitzen immer noch die üblichen klaren und erkennbaren hör- und sichtbaren Manifestationen.
 - **Seite 11: Tabelle Progression des Mystikers**  
   Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
 - **Seite 11: Mentale Zaubertricks und Verstärkungen**  
@@ -51,15 +31,35 @@
   Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Gefühlskomponenten" durch "Mantra-Gedankenformen".
 - **Seite 16: Präzise Disziplin**  
   Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Berechnungs-komponenten" durch "Berechnungs-Gedankenformen".
+- **Seite 16: Umherziehender Träumer**  
+  Ersetze "Gedankenkomponenten" durch "Gedankenformen" und "Vorstellungskomponenten" durch "Vorstellungs-Gedankenformen".
 - **Seite 16: Die Unsichtbare Hand**  
   Ersetze bei den Verliehenen Zaubern "Schweben" durch "Schwerkraftfeld".  
-  Ersetze im gesamten Eintrag "Magierhand" durch "Telekinetische Hand"
+  Ersetze im gesamten Eintrag "Magierhand" durch "Telekinetische Hand"  
+  Ersetze im gesamten Eintrag "Telekinetisches Projektil" durch "Telekinetisches Geschoss".
 - **Seite 17: Das Weitreichende Auge**  
   Ersetze bei den Verliehenen Zaubern "Zielsicherer Schlag" durch "Zielsicherer Angriff", "Anatomieblick" durch "Gegenstand aufspüren", "Ausspähende Augen" durch "Ausspähendes Auge" und "Wahrer Blick" durch "Wahre Sicht"
+- **Seite 17: Tanzende Klinge**  
+  Ersetze „Schaden in Höhe deines Zauberattributsmodifikators + 2W6“ durch „3W6 Schaden“.
 - **Seite 18: Göttliche Führung**  
   Ersetze "Deine Augen sind überall und erlauben dir, andere über große Entfernung anzuleiten." durch "Dein Hellseherblick reicht weiter als der der meisten anderen und erlaubt dir, andere über große Entfernung anzuleiten."
 - **Seite 18: Magie entdecken**  
   Ersetze "Du besitzt eine Feinkontrolle über deine magischen Sinne, von der andere Zauberkundige nur träumen können." durch "Du besitzt eine Feinkontrolle, von der andere Zauberkundige nur träumen können."
+- **Seite 19: Die Schwingende Welle**  
+  Ersetze bei den Verliehenen Zaubern "Brennende Hände" durch "Feueratem" und "Meteoritenschwarm" durch "Stenschnuppen"  
+  Ersetze den gesamten Eintrag zu Flammen erzeugen und Kältestrahl durch den folgenden neuen Eintrag:  
+  **Entzünden**  
+   Du kannst drastisch die Hitze erhöhen und gegen entfernte Ziele einsetzen. Wenn du Entzünden als Fernkampfangriff nutzt, so erhöhe die Reichweite auf 18 m. Wenn du Entzünden als Nahkampfangriff nutzt, so erhöhe den Angriffsradius um 1,50 m. Der Zauber erhält zudem die folgende Verstärkung:  
+   **Verstärkung**  Du projizierst reine Hitze, die ein Ziel zur Selbstentzündung bringt. Der Ausgangsschaden wird zu 1W10 Punkte Feuerschaden plus 1 Punkt Feuerflächenschaden. Nutzt du ein Verstärktes Entzünden als Nahkampfangriff, so erhöhe den Schadenswürfel des Ausgangsschadens von W10 auf W12. Du erleidest keinen Schaden durch den Flächenschaden des Verstärkten Entzündens.  
+   **Erhöhte Verstärkung (+1)**  Anstelle des normalen Eintrages für Erhöhung von Entzünden steigt der Ausgangsschaden um 1W10 (1W12 für Nahkampf) und der Flächenschaden steigt um 1 Punkt. Bei einem Kritischen Treffer steigt der Anhaltende Feuerschaden um 1W4 Punkte.  
+  **Erfrierung**  
+  Du kannst Personen aus noch größerer Entfernung gefrieren. Die Reichweite deiner Erfrierung erhöht sich auf 36 m. Deine Erfrierung erhält außerdem die folgende Verstärkung:  
+  **Verstärkung** Du entziehst Wärmeenergie auf Entfernung und stärkst dich an der erlangten Energie. Die Kugel verursacht 3W4 Punkte Kälteschaden. Du erlangst Temporäre Trefferpunkte in Höhe des halben Schadens, den das Ziel erleidet (nachdem Resistenzen usw. zur Anwendung gekommen sind). Die Temporären Trefferpunkte währen 1 Minute lang.  
+  **Erhöhe Verstärkung (+1)** Der Ausgangsschaden steigt um 2W4 statt 1W4. Die Schwäche bei einem Kritischen Fehlschlag steigt um 1.
+- **Seite 20: Das Lautlose Flüstern**  
+  Ersetze bei den Verliehenen Zaubern "Hauch des Stumpfsinns" durch "Stumpfsinn"  
+  Ersetze den Beschreibungstext bei Botschaft durch:  
+  Deine Botschaft kann bis zu 36 m zurücklegen, um das Ziel zu erreichen, wobei er sich auch um Ecken und Hindernisse herumbewegt; du benötigst daher keine gerade Sicht- oder Schusslinie, um Botschaft zu wirken, solange du weißt, auf welchem Feld sich das Ziel befindet, und sich zwischen euch ein freier Weg von maximal 36 m Länge befindet. Du kannst Botschaft auf rein telepathische Weise wirken, wodurch der Zauber die Kategorie Hörbar verliert. Der Zauber erhält die folgende Verstärkung:
 - **Seite 21: Der Greifbare Traum**  
   Ersetze bei den Verliehenen Zaubern "Sprühende Farben" durch "Wirbelnde Farben", "Spiegelbilder" durch "Unsichtbarkeit", "Widerstandsfähige Kugel" durch "Eindämmung", "Klingenbarriere" durch "Schillernder Schutz", "Schillerndes Muster" durch "Verwirrende Farben" und "Regenbogensphäre" durch "Prächtiges Herrenhaus"
 - **Seite 21: Der Greifbare Traum**
@@ -67,6 +67,10 @@
   **Hirngespinst**  
   Deine einfachen Illusionen bewegen sich und tanzen auf eine Weise, die die Blicke auf sich zieht. Die Reichweite des Hirngespinstes erhöht sich auf 18 m. Wenn du den Zauber Aufrechterhältst, kannst du das illusorische Geräusch oder die Vision um bis zu 4,50 m bewegen. Du kannst dann wie gewohnt für Ablenkung zu sorgen. Kreaturen, die der Illusion keinen Glauben schenken, sind von dieser Ablenkung nicht betroffen. Dein Hirngespinst erhält außerdem die folgende Verstärkung:
   **Verstärkung** Wenn du den Zauber verstärkst, kannst du als Teil seiner normalen Effekte eine besonders ablenkende Illusion erzeugen. Wähle ein freies Feld innerhalb der Reichweite des Zaubers. Die Illusion in diesem Feld gewährt Flankieren für einen einzelnen Nahkampfangriff, der vor Beginn deines nächsten Zuges ausgeführt wird. Wenn du den Zauber Aufrechterhältst, ändern sich die Details der Illusion und verschieben sich, um deine Feinde zu verunsichern; die Dauer der flankierenden Illusion verlängert sich bis zum Beginn deines nächsten Zuges und du kannst sie auf ein beliebiges freies Feld innerhalb der Reichweite des Zaubers verschieben. Die flankierende Illusion kann ihren Vorteil nicht gegenüber Kreaturen bieten, welche nicht an das Hirngespinst glauben.
+- **Seite 21: Verbotener Gedanke**  
+  Ersetze „Mentalen Schaden in Höhe deines Zauberattributmodifikator plus 1W6 Punkten“ durch „2W6 Punkte Mentalen Schaden“.
+- **Seite 21: Verstand zermschettern**  
+  Ersetze „2W4 plus deinen Zauberattributsmodifikator“ durch „3W4“.
 - **Seite 22: Imaginäre Waffe**
   Ersetze den Beschreibungstext durch:  
   Du erschaffst eine einfache Kraftwaffe und schlägst zu, wobei der Schwung deiner Hand folgt. Führe einen Nahkampf-Zauberangriffswurf gegen die RK des Ziels durch. Bei einem Treffer verursachst du 2W6 Kraftschaden. Bei einem Kritischen Treffer verursachst du doppelten Schaden und kannst deine Waffe detonieren lassen, um das Ziel 3 m von dir fortzustoßen.  
@@ -76,11 +80,14 @@
 - **Seite 22: Astralhagel** Ersetze „Stich- oder Wuchtschaden (deine Wahl) in Höhe deines Zauberattributmodifikators plus 2W4 Punkten (einfacher REF)“ durch „4W4 Punkte Stich- oder Wuchtschaden (deine Wahl, einfacher REF)“.
 - **Seite 23: Der Entfesstelte Schritt**  
   Ersetze bei den Verliehenen Zaubern "Dimensionstür" durch "Translokation" und "Irrgarten" durch "Zwickmühle"
-- **Seite 23: Verzerrende Lins**  
+- **Seite 23: Verzerrende Linse**  
   Ersetze den Beschreibungstext der Verstärkung durch:  
   Du kannst die Linse fixieren, damit sie auf Kreaturen stärker wirkt. Der Zauber hält dann 1 Minute lang an, aber du kannst ihn nicht Aufrechterhalten, um die Linse neu zu positionieren. Während der Bewegungsaktion eines maximal Mittelgroßen Verbündeten kann dieser sich einmal durch das Feld der Linse bewegen, ohne dass dieses Feld gegen die zurückgelegte Gesamtentfernung zählt. Für deine Gegner zählt das Feld der Linse dagegen als Schwieriges Gelände.
 - **Seite 23: Tesserakttunnel**  
   Ersetze "nutzt du Laufen und erzeugst ein weiteres Standhaftes Zauberwirken 6 Portal" durch "nutzt du Laufen und erzeugst ein weiteres Portal"
+- **Seite 26: Eingeflüsterter Schritt**  
+  Ersetze die Verstärkung durch:  
+  Wähle einen Gegner, der Ziel des Zaubers ist. Sollte der Zauber den Gegner treffen oder dessen Rettungswurf misslingen, so wisperst du in seinen Verstand und zwingst ihn sich mit bis zu seiner halben Bewegungsrate in eine Richtung deiner Wahl zu bewegen. Da dies eine erzwungene Bewegung ist, kannst du ihn nicht zu einer Bewegung in Gefährliches Gelände, über eine Klippe oder ähnliches zwingen. Nach der Bewegung wird die Kreatur vorübergehend für 24 Stunden gegen diese Verstärkung immun.
 - **Seite 32: Schwachstellen ausnutzen**  
   Ersetze "z.B. welche Zauber die Antimagie eines Golems durchdringen" durch "z.B. die Angst vor Bohnen eines Oni"
 - **Seite 32: Tabelle Progression des Thaumaturgen**  
@@ -117,18 +124,54 @@
   Neben den anderen Vorteilen enthüllt deine Laterne alle Dinge, wie sie wirklich sind. Die Aura der Laterne vergrößert sich auf eine Ausstrahlung von 12 m. Während du deine Laterne hältst, legt die SL einen verdeckten Wurf zum Entgegenwirken gegen alle Effekte der Kategorie Formwandel, Gestaltwandel oder Illusion ab, welche in die Aura der Laterne kommen. Dies betrifft aber nur die Frage, ob du und andere den fraglichen Effekt durchschauen können (sollte der Wurf z.B. gegen einen Gestaltwandelzauber gelingen, kannst du die wahre Gestalt der Kreatur sehen, es beendet den Zauber aber nicht). Dein Entgegenwirkengrad entspricht deiner halben Stufe (aufgerundet), dein Entgegenwirkenmodifikator ist dein Klassen-SG – 10. Bei einem misslungenen Wurf zum Entgegenwirken kann die Laterne dem fraglichen Formwandel-, Gestaltwandel- oder Illusionseffekt erst wieder nach der nächsten Mitternacht versuchen Entgegenzuwirken. Du kannst wählen, einen entdeckten Illusions- oder Verwandlungseffekt intakt zu lassen, statt ihm entgegenzuwirken.
 - **Seite 40: Spiegel Adeptenvorteil**  
   Ersetze "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, explodiert diese Version in einem Scherbenregen" durch "Während die Aktion Spiegelung aktiv ist und ein zu einem der beiden Felder angrenzender Gegner dir Schaden zufügt, kannst du mit einer freien Aktion diese Version in einem Scherbenregen explodieren lassen"
-- **Seite 41: Mgie schleudern**  
+- **Seite 41: Magie schleudern**  
   Ersetze den gesamten Beschreibungstext durch:  
   **Anforderungen** Du hältst dein Stabparaphernum.  
   Du schleuderst magische Energie auf ein Ziel innerhalb von 18 m und verursachst ihm 3W4 Schaden (einfacher REF gegen deinen Klassen-SG). Die Schadensart richtet sich nach der Energieart, auf die dein Stabparaphernum eingestimmt ist. Mit der 3. Stufe und dann jeder weiteren ungeraden Stufe steigt der Schaden jeweils um 1W4 Punkte.  
   Du kannst mehr Energie einsetzen, um den Effekt von Magie schleudern zu verstärken und W6 als Schadenswürfel zu nutzen statt W4. Danach ist die zusätzliche Energie des Stabes allerdings entladen und du kannst den Schaden nicht erneut verstärken; du kannst aber normal Magie schleudern weiterhin nutzen. Die zusätzliche Energie lädt sich am Ende deines nächsten Zuges wieder auf.  
   **Speziell** Diese Aktivität besitzt die Kategorie passend zur gewählten Schadensart.
+- **Seite 41: Stab Schwachstellen intensiviren**  
+  Ersetze den Beschreibungstext durch:  
+  Dein Stab pulsiert mit noch mächtigerer Magie. Wenn du Magie schleudern nutzt, um dem Ziel deiner Aktion Schwachstellen ausnutzen Schaden zuzufügen, erhält Magie schleudern einen Zustandsbonus auf den Schaden in Höhe deiner Stufe.
 - **Seite 55: Echo der Gefallenen**  
   Ersetze bei Echo akzeptieren "mit der Materiellen Ebene" durch "mit dem Universum"
+- **Seite 62: Chimärenstrang**  
+  Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 62: Unheilsbluttrank**  
+  Ersetze "Interagieren" durch "(Handhaben)" und "Schwächeres Gedpardenelixier" durch "Schwaches Gepardenelixier"
+- **Seite 63: Kryptidenumhang**  
+  Ersetze "Aktivierung" durch "Aktivierung - Kryptidengestalt" und "Interagieren (Gestaltwandel, Natur, Verwandlung)" durch "(Gestaltwandel, Handhaben, Natur)"
+- **Seite 82: Benommenheitstropfen**  
+  Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 104: Ätherbolzen**  
+  Ersetze „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
+- **Seite 126: Alter Ego**  
+  Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
   Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"
+- **Seite 154: Translokationskompass**  
+  Ersetze in der ersten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Verfolgen" und "Interagieren, Konzentration" durch "(Handhaben, Konzentration)"  
+  Ersetze in der ersten Aktivierungsfähigkeit außerdem "Dimensionstür" durch "Translokation" und "(z.B. Ebenenwechsel, Teleportation oder interdimensionale Portale)" durch "(z.B. Interplanares Teleportieren, Teleportieren oder interdimensionale Portale)"
+  Ersetze in der zweiten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Triangulieren"
+- **Seite 155: Conrasumünze**  
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze bei der Variante Schlichter "solltest du eine Rechtschaffene Kreatur beeindrucken wollen" durch "solltest du eine Kreatur der Kategorie Aion beeindrucken wollen"
+- **Seite 160: Buch der verlorenen Tage**  
+  Ersetze "Aktivierung 1 Stunde (Interagieren, Vorstellung)" durch "Aktivierung - Gedächtnis untersuchen 1 Stunde (Handhaben, Konzentration)"
+- **Seite 160: Geschenk des vergifteten Herzens**  
+  Ersetze "(Befehl, Interagieren)" durch "(Handhaben, Konzentration)" und "Fluch brechen" durch "Leiden kurieren"
+- **Seite 160: Goldene Gans**  
+  Ersetze "Aktivierung" durch "Aktivierung - Goldene Gans", "Interagieren" durch "(Handhaben)", "Du verfütterst das noch warme, blutige Herz einer intelligenten, nichtbösen Kreatur" durch "Du verfütterst das noch warme, blutige Herz einer intelligenten, nichtunheiligen Kreatur" und "Fleisch zu Stein" durch "Versteinern"
+- **Seite 160: Katastrophenspiegel**  
+  Ersetze "Aktivierung" durch "Aktivierung - Spieglein, Spieglein" und "(Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"
+- **Seite 164: Bodenlose Börse**  
+  Ersetze "Aktivierung" durch "Aktivierung - Fairer Handel" und "Befehl, Vorstellung" durch "(Konzentration)"
+- **Seite 164: Kryolithauge**  
+  Ersetze "Aktivierung" durch "Aktivierung - Schau dahinter", "Befehl" durch "(Konzentration)" und "Unsichtbares sehen" durch "Unsichtbares wahrnehmen"
 - **Seite 166: Paktbinder-Zugang**  
   Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
+- **Seite 184: Chronomant**  
+  Entferne bei den Zusätzlichen Talenten das Stufe 12 Talent Schneller Zauber.
 - **Seite 188: Zeit (Mystikermysterium)**  
   Ersetze den gesamten Text ab der Beschreibung des Vorteils bis einschließlich dem Fluch der Dahinrasenden Momente durch:
   **Verliehene Zauber**  Zaubertrick: Zeitsinn; 1.: Déjà Vu; 3.: Zeittasche; 7.: Zeitanker  
