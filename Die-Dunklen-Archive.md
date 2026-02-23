@@ -40,7 +40,7 @@
 - **Seite 17: Das Weitreichende Auge**  
   Ersetze bei den Verliehenen Zaubern "Zielsicherer Schlag" durch "Zielsicherer Angriff", "Anatomieblick" durch "Gegenstand aufspüren", "Ausspähende Augen" durch "Ausspähendes Auge" und "Wahrer Blick" durch "Wahre Sicht"
 - **Seite 17: Tanzende Klinge**  
-  Ersetze „Schaden in Höhe deines Zauberattributsmodifikators + 2W6“ durch „3W6 Schaden“.
+  Ersetze "Die Waffe greift das Ziel mit deinem Zauberangriffswurf" durch "Die Waffe greift das Ziel mit deinem Zauberangriffsmodifikator" und "Schaden in Höhe deines Zauberattributsmodifikators + 2W6" durch „3W6 Schaden“.
 - **Seite 18: Göttliche Führung**  
   Ersetze "Deine Augen sind überall und erlauben dir, andere über große Entfernung anzuleiten." durch "Dein Hellseherblick reicht weiter als der der meisten anderen und erlaubt dir, andere über große Entfernung anzuleiten."
 - **Seite 18: Magie entdecken**  
@@ -135,20 +135,36 @@
   Dein Stab pulsiert mit noch mächtigerer Magie. Wenn du Magie schleudern nutzt, um dem Ziel deiner Aktion Schwachstellen ausnutzen Schaden zuzufügen, erhält Magie schleudern einen Zustandsbonus auf den Schaden in Höhe deiner Stufe.
 - **Seite 55: Echo der Gefallenen**  
   Ersetze bei Echo akzeptieren "mit der Materiellen Ebene" durch "mit dem Universum"
+- **Seite 62: Der alte Tillimaquin**  
+  Ersetze "Aktivierung Interagieren (Erkenntnis, Glück, Okkult)" durch "Aktivierung - Glück des Maskottchens \[1 Aktion\] (Handhaben, Glück, Okkult)"
 - **Seite 62: Chimärenstrang**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 62: Kryptidenjägerausrüstung**  
+  Ersetze "Eulenbär" durch "Ankhrav".
 - **Seite 62: Unheilsbluttrank**  
   Ersetze "Interagieren" durch "(Handhaben)" und "Schwächeres Gedpardenelixier" durch "Schwaches Gepardenelixier"
 - **Seite 63: Kryptidenumhang**  
   Ersetze "Aktivierung" durch "Aktivierung - Kryptidengestalt" und "Interagieren (Gestaltwandel, Natur, Verwandlung)" durch "(Gestaltwandel, Handhaben, Natur)"
 - **Seite 82: Benommenheitstropfen**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 82: Lautlose Glocke**  
+  Ersetze "Aktivierung" durch "Aktivierung - Glocke in der Stille" und "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Seite 83: Mondlichttinte**  
+  Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 83: Pergament der Geheimnisse**  
+  Ersetze "Aktivierung" durch "Aktivierung - Botschaft verstecken" und "(Interagieren)" durch "(Handhaben)"
+- **Seite 83: Selbstentzündende Notiz**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 104: Ätherbolzen**  
   Ersetze „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
+- **Seite 114: Blutwein**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 126: Alter Ego**  
   Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
   Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"
+- **Seite 142: Funkenblick**  
+  Ersetze "erlangst du zuerst Temporäre TP in Höhe deines magischen Schlüsselattributs +1 (und erleidest dann den Schaden)" durch "erlangst du zuerst 6 Temporäre TP (und erleidest dann den Schaden)"
 - **Seite 154: Translokationskompass**  
   Ersetze in der ersten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Verfolgen" und "Interagieren, Konzentration" durch "(Handhaben, Konzentration)"  
   Ersetze in der ersten Aktivierungsfähigkeit außerdem "Dimensionstür" durch "Translokation" und "(z.B. Ebenenwechsel, Teleportation oder interdimensionale Portale)" durch "(z.B. Interplanares Teleportieren, Teleportieren oder interdimensionale Portale)"
@@ -164,10 +180,31 @@
   Ersetze "Aktivierung" durch "Aktivierung - Goldene Gans", "Interagieren" durch "(Handhaben)", "Du verfütterst das noch warme, blutige Herz einer intelligenten, nichtbösen Kreatur" durch "Du verfütterst das noch warme, blutige Herz einer intelligenten, nichtunheiligen Kreatur" und "Fleisch zu Stein" durch "Versteinern"
 - **Seite 160: Katastrophenspiegel**  
   Ersetze "Aktivierung" durch "Aktivierung - Spieglein, Spieglein" und "(Interagieren, Vorstellung)" durch "(Handhaben, Konzentration)"
+- **Seite 161: Rose der verlorenen Liebe**  
+  Ersetze "Interagieren" durch "(Handhaben)"  
+  Ersetze außerdem "die Verzauberung abschüttelt. Ein erfolgreicher Rettungswurf oder Fluch brechen beendet die Effekte von Kreatur bezaubern" durch "den Fluch abschüttelt. Ein erfolgreicher Rettungswurf oder Leiden kurieren (4. Grad, oder höher) beendet die Effekte von Kreatur bezaubern"
+- **Seite 161: Tafel der angeketteten Seelen**  
+  Ersetze "Aktivierung" durch "Aktivierung - Zur Ruhe legen" und "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
+- **Seite 161: Trunk des irrenden Übersetzers**  
+  Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 164: Bodenlose Börse**  
   Ersetze "Aktivierung" durch "Aktivierung - Fairer Handel" und "Befehl, Vorstellung" durch "(Konzentration)"
 - **Seite 164: Kryolithauge**  
   Ersetze "Aktivierung" durch "Aktivierung - Schau dahinter", "Befehl" durch "(Konzentration)" und "Unsichtbares sehen" durch "Unsichtbares wahrnehmen"
+- **Seite 164: Lehmgesicht**  
+  Ersetze "Aktivierung" durch "Aktivierung - Frisches Gesicht" und "Interagieren" durch "(Handhaben)"
+- **Seite 165: Schlüssel zum Magen**  
+  Ersetze "Aktivierung" durch "Aktivierung - Eisenmagen" und "Befehl" durch "(Konzentration)"  
+  Ersetze außerdem "Du erlangst die Vorteile von Gift neutralisieren." durch "Du erlangst die Vorteile von Leiden kurieren des 5. Grades um ein Gift zu neutralisieren (Entgegenwirkenmodifikator +15)."
+- **Seite 165: Selbstleerende Tasche**  
+  Ersetze "Aktivierung" durch "Aktivierung - Bezaubernde Präsenz" und "Befehl, Vorstellung" durch "(Konzentration)"  
+  Ersetze "Wurf für Täuschung zum Schaffen einer Ablenkung betroffen" durch "Wurf für Täuschung zum Für Ablenkung sorgen"
+- **Seite 165: Stein des unvergleichlichen Könnens**  
+  Ersetze "Aktivierung" durch "Aktivierung - Leichter Geschmack" und "Befehl" durch "(Konzentration)"
+- **Seite 165: Verlorener Funke**  
+  Ersetze "Aktivierung" durch "Aktivierung - Fokus wiederherstellen" und "Befehl" durch "(Konzentration)"
+- **Seite 165: Wasser der Unsterblichkeit**  
+  Ersetze "Aktivierung" durch "Aktivierung - Lebensquell" und "Befehl" durch "(Konzentration)"
 - **Seite 166: Paktbinder-Zugang**  
   Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
 - **Seite 184: Chronomant**  
