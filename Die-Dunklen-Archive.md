@@ -43,6 +43,8 @@
   Ersetze "Die Waffe greift das Ziel mit deinem Zauberangriffswurf" durch "Die Waffe greift das Ziel mit deinem Zauberangriffsmodifikator" und "Schaden in Höhe deines Zauberattributsmodifikators + 2W6" durch „3W6 Schaden“.
 - **Seite 18: Göttliche Führung**  
   Ersetze "Deine Augen sind überall und erlauben dir, andere über große Entfernung anzuleiten." durch "Dein Hellseherblick reicht weiter als der der meisten anderen und erlaubt dir, andere über große Entfernung anzuleiten."
+- **Seite 18: Handlung voraussehen**  
+  Ersetze "Gelegenheitsangriff" durch "Reaktionsangriff"
 - **Seite 18: Magie entdecken**  
   Ersetze "Du besitzt eine Feinkontrolle über deine magischen Sinne, von der andere Zauberkundige nur träumen können." durch "Du besitzt eine Feinkontrolle, von der andere Zauberkundige nur träumen können."
 - **Seite 19: Die Schwingende Welle**  
@@ -156,15 +158,37 @@
 - **Seite 83: Selbstentzündende Notiz**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 104: Ätherbolzen**  
-  Ersetze „1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator“ durch „3W4 Punkte Stichschaden“.
+  Ersetze „Bei einem Erfolg verursachst du 1W4 Punkte Stichschaden plus deinen Zauberattributsmodifikator. Bei einem Kritischen Treffer nimmt das Ziel doppelten Schaden.“ durch:  
+  Bei einem Erfolg verursachst du 3W4 Punkte Stichschaden.  
+  **Kritischer Erfolg** Das Ziel erleidet doppelten Schaden.  
+  **Erfolg** Das Ziel erleidet vollen Schaden.
+- **Seite 106: Telekinetische Bombardierung**  
+  Ersetze beim Fehlschlag "Die Kreatur nimmt halben Schaden" durch "Die Kreatur nimmt vollen Schaden"
+- **Seite 106: Sammelpunkt**  
+  Ersetze den Eintrag für die Erhöhung durch:  
+  **Erhöhung (7.)**  Du kannst zusätzlich zu dir bis zu vier weitere Kreaturen innerhalb 9 m benennen. Jede dieser Kreaturen kann sich einmalig während der Wirkungsdauer zum Sammelpunkt teleportieren, indem sie eine einzelne Aktion dafür verwendet, welche die Kategorie Konzentration hat. Die Wirkungsdauer des Zaubers endet nicht mehr, wenn du dich zum Sammelpunkt teleportiert hast, jedoch kannst du nicht noch einmal zum Sammelpunkt teleportieren.
 - **Seite 114: Blutwein**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 122 ff**  
+  Verändere die Rücksetzer der Gefahren in die Form "Die Falle setzt sich nach XX zurück."
+- **Seite 122: Seitwärtsverschiebung**  
+  Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
+- **Seite 123: Falscher Boden**  
+  Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
+- **Seite 123: Spiegel der Tiefsten Wünsche**  
+  Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
+- **Seite 124: Klonspiegel**  
+  Ersetze in der Beschreibung "Zwei gegenüberliegende Spiegel generieren illusionäre Duplikate der Kreaturen im Gang in einer endlosen Flut." durch "Zwei gegenüberliegende Spiegel generieren endlose illusionäre Duplikate der Kreaturen im Gang."
 - **Seite 126: Alter Ego**  
   Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
   Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"
 - **Seite 142: Funkenblick**  
   Ersetze "erlangst du zuerst Temporäre TP in Höhe deines magischen Schlüsselattributs +1 (und erleidest dann den Schaden)" durch "erlangst du zuerst 6 Temporäre TP (und erleidest dann den Schaden)"
+- **Seite 146: Erinnerungen an früheres Leben**  
+  Ersetze die Einträge für Fehlschlag und Kritischer Fehlschlag durch:  
+  **Fehlschlag** Nichts geschieht, nur die Bewusstlosigkeit des Zieles ist beunruhigend und es erwacht mit dem Zustand Erschöpft. Zudem ist es wahrscheinlich desorientiert.  
+  **Kritischer Fehlschlag** Die Siegel wurden inkorrekt gezeichnet oder der Wein war verdorben. Die Orchideen stoßen in dem Moment einen Schrei aus, in welchem das Ziel normal erwacht wäre. Das Ziel stirbt und sein Körper wird sofort von einem bösartigen Geist besessen, der seine ehemaligen Verbündeten vernichten will. Nutze die Spielwerte für einen Geisterhafter Bürger (Kern: Monster, S. 131), der den Körper des Ziels mit Bösartiger Besessenheit belegt.
 - **Seite 154: Translokationskompass**  
   Ersetze in der ersten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Verfolgen" und "Interagieren, Konzentration" durch "(Handhaben, Konzentration)"  
   Ersetze in der ersten Aktivierungsfähigkeit außerdem "Dimensionstür" durch "Translokation" und "(z.B. Ebenenwechsel, Teleportation oder interdimensionale Portale)" durch "(z.B. Interplanares Teleportieren, Teleportieren oder interdimensionale Portale)"
@@ -207,6 +231,13 @@
   Ersetze "Aktivierung" durch "Aktivierung - Lebensquell" und "Befehl" durch "(Konzentration)"
 - **Seite 166: Paktbinder-Zugang**  
   Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
+- **Seite 181: Beschwörung eines Iriis**  
+  Ersetze bei Glück im Auftritt "(Chaotisch, Erkenntnis, Glück, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
+  Ersetze bei Schicksal im Auftritt "(Erkenntnis, Glück, Rechtschaffen, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
+- **Seite 182: Zeitbeschleunigen**  
+  Ersetze "erhält den Zustand Beschleunigt und kann die zusätzliche Aktion jede Runde für Angreifen oder Laufen nutzen" durch "erhält bis zum Ende ihres Zuges den Zustand Beschleunigt und kann die zusätzliche Aktion nur zum Angreifen oder Laufen nutzen."
+- **Seite 183: Zeitzwilling**  
+  Ersetze "Der als Ziel gewählte Verbündete wendet eine Reaktion auf" durch "Sobald du den Zauber wirkst wendet der als Ziel gewählte Verbündete eine Reaktion auf"
 - **Seite 184: Chronomant**  
   Entferne bei den Zusätzlichen Talenten das Stufe 12 Talent Schneller Zauber.
 - **Seite 188: Zeit (Mystikermysterium)**  
