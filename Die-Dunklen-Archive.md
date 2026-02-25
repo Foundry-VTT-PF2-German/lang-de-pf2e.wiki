@@ -171,14 +171,24 @@
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 122 ff**  
   Verändere die Rücksetzer der Gefahren in die Form "Die Falle setzt sich nach XX zurück."
+- **Seite 122: Desorientierende Illusionen**  
+  Ersetze die Beschreibung durch "Illusionen verhüllen diese Kammer und lassen die Wände und alles darin schräg, unregelmäßig und in Bewegung erscheinen."
 - **Seite 122: Seitwärtsverschiebung**  
   Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
+- **Seite 122: Spiegeltür**  
+  Ersetze den Rücksetzer durch "Die Falle wird zurückgesetzt, wenn die Tür geschlossen wird."
 - **Seite 123: Falscher Boden**  
   Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
 - **Seite 123: Spiegel der Tiefsten Wünsche**  
   Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
 - **Seite 124: Klonspiegel**  
   Ersetze in der Beschreibung "Zwei gegenüberliegende Spiegel generieren illusionäre Duplikate der Kreaturen im Gang in einer endlosen Flut." durch "Zwei gegenüberliegende Spiegel generieren endlose illusionäre Duplikate der Kreaturen im Gang."
+- **Seite 124: Spiegel der Tiefsten Furcht**  
+  Ersetze bei Stell dich der Angst "Entfernung zum Siegel sind von Unheimliches Schicksal" durch "Entfernung zum Siegel sind von Phantasmagorie"
+- **Seite 125: Angreifendes Gespenst**  
+  Ersetze den Rücksetzer durch "Der Spuk wird durch erneutes Verhüllen des Spiegels zurückgesetzt."
+- **Seite 125: Ausatmendes Portal**  
+  Ersetze den Rücksetzer durch "Die Falle setzt sich zurück, wenn die Tür geschlossen wird."
 - **Seite 126: Alter Ego**  
   Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
@@ -189,6 +199,10 @@
   Ersetze die Einträge für Fehlschlag und Kritischer Fehlschlag durch:  
   **Fehlschlag** Nichts geschieht, nur die Bewusstlosigkeit des Zieles ist beunruhigend und es erwacht mit dem Zustand Erschöpft. Zudem ist es wahrscheinlich desorientiert.  
   **Kritischer Fehlschlag** Die Siegel wurden inkorrekt gezeichnet oder der Wein war verdorben. Die Orchideen stoßen in dem Moment einen Schrei aus, in welchem das Ziel normal erwacht wäre. Das Ziel stirbt und sein Körper wird sofort von einem bösartigen Geist besessen, der seine ehemaligen Verbündeten vernichten will. Nutze die Spielwerte für einen Geisterhafter Bürger (Kern: Monster, S. 131), der den Körper des Ziels mit Bösartiger Besessenheit belegt.
+- **Seite 153: Inselmondblume**  
+  Entferne bei Schotenbrut den folgenden Text: Die neu geformte Mondblume hat ihr eigenes Bewusstsein, aber ein Aspekt ihres Stammes oder ihrer Blüten ähnelt der Kreatur, die darin gestorben ist.
+  Ersetze den Effekttext des Schotengefängnisses durch:  
+  Die verschluckte Kreatur wird in einen engen Kokon gewickelt und aus dem Körper der Mondblume in ein angrenzendes Feld ausgeschieden. Die Kreatur gilt weiterhin als Verschlungen und erleidet die Hälfte des Schadens, der dem Kokon zugefügt wird. Sobald der Kokon Zerborsten ist, entleert er sich und zerfällt.
 - **Seite 154: Translokationskompass**  
   Ersetze in der ersten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Verfolgen" und "Interagieren, Konzentration" durch "(Handhaben, Konzentration)"  
   Ersetze in der ersten Aktivierungsfähigkeit außerdem "Dimensionstür" durch "Translokation" und "(z.B. Ebenenwechsel, Teleportation oder interdimensionale Portale)" durch "(z.B. Interplanares Teleportieren, Teleportieren oder interdimensionale Portale)"
@@ -266,3 +280,6 @@
   Ersetze "Kompetenzgrad Geübt in der Fertigkeit" durch "Kompetenzgrad Geübt in dem Wert"
 - **Seite 206: Schlafwandler-Zugang**  
   Ersetze bei Tagtraumtrance "Du kannst deine Trance freiwillig beenden, indem du eine Aktion der Kategorie Konzentration aufwendest und einen erfolgreichen Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) ablegst." durch "Du kannst versuchen deine Trance Aufzuheben, aber dazu muss dir ein Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) gelingen."
+- **Seite214: K.H.W.S Echo**  
+  Ersetze bei Destabilisierte Gestalt "diese Aktion besitzt die Kategorien Beschwörung, Okkult und Teleportation" durch "diese Aktion besitzt die Kategorien Okkult und Teleportation"  
+  Ersetze bei Spindelnetz den Beschreibungstext für die Laterne durch "Die Laterne umgibt die Kreatur mit brennendem Enthüllendem Licht, das 2W6 Punkte Anhaltenden Feuerschaden verursacht."
