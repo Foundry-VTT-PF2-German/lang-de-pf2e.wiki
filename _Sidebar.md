@@ -17,6 +17,7 @@
   - [Zorn der Elemente](Zorn-der-Elemente)
   - [Ruf der Wildnis](Ruf-der-Wildnis)
   - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
+  - [Schlachtgetümmel](Schlachtgetümmel)
 
  ### Zeitalter der verlorenen Omen
   - [ZdvO - Legenden](ZdvO-‐-Legenden)
