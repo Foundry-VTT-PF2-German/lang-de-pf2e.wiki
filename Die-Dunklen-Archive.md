@@ -87,9 +87,13 @@
   Du kannst die Linse fixieren, damit sie auf Kreaturen stärker wirkt. Der Zauber hält dann 1 Minute lang an, aber du kannst ihn nicht Aufrechterhalten, um die Linse neu zu positionieren. Während der Bewegungsaktion eines maximal Mittelgroßen Verbündeten kann dieser sich einmal durch das Feld der Linse bewegen, ohne dass dieses Feld gegen die zurückgelegte Gesamtentfernung zählt. Für deine Gegner zählt das Feld der Linse dagegen als Schwieriges Gelände.
 - **Seite 23: Tesserakttunnel**  
   Ersetze "nutzt du Laufen und erzeugst ein weiteres Standhaftes Zauberwirken 6 Portal" durch "nutzt du Laufen und erzeugst ein weiteres Portal"
+- **Seite24: Ahnengedächtnis**  
+  Ersetze "mit Mentalen Zauberkomponenten wirken" durch "mit Mentalistenzauberei und Gedankenformen wirken" und "um deinen Zauberangriffswurf und Zauber-SG zu bestimmen" durch "um deinen Zauberangriffsmodifikator und Zauber-SG zu bestimmen"
 - **Seite 26: Eingeflüsterter Schritt**  
   Ersetze die Verstärkung durch:  
   Wähle einen Gegner, der Ziel des Zaubers ist. Sollte der Zauber den Gegner treffen oder dessen Rettungswurf misslingen, so wisperst du in seinen Verstand und zwingst ihn sich mit bis zu seiner halben Bewegungsrate in eine Richtung deiner Wahl zu bewegen. Da dies eine erzwungene Bewegung ist, kannst du ihn nicht zu einer Bewegung in Gefährliches Gelände, über eine Klippe oder ähnliches zwingen. Nach der Bewegung wird die Kreatur vorübergehend für 24 Stunden gegen diese Verstärkung immun.
+- **Seite 29: Gedankengestalt**  
+  Ersetze den Text des ersten Spiegelstrichs durch: "Du erlangst Resistenz 10 gegen Körperlichen Schaden, aber Schwäche 5 gegen Mentalen Schaden"
 - **Seite 32: Schwachstellen ausnutzen**  
   Ersetze "z.B. welche Zauber die Antimagie eines Golems durchdringen" durch "z.B. die Angst vor Bohnen eines Oni"
 - **Seite 32: Tabelle Progression des Thaumaturgen**  
@@ -245,6 +249,8 @@
   Ersetze "Aktivierung" durch "Aktivierung - Lebensquell" und "Befehl" durch "(Konzentration)"
 - **Seite 166: Paktbinder-Zugang**  
   Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
+- **Seite 169: Fluchmagie**  
+  Ersetze "zudem erlangst du den Kompetenzgrad Geübt in Zauberangriffswürfen und okkulten Zauber-SG." durch "zudem erlangst du den Kompetenzgrad Geübt im Zauberangriffsmodifikator und Zauber-SG"
 - **Seite 181: Beschwörung eines Iriis**  
   Ersetze bei Glück im Auftritt "(Chaotisch, Erkenntnis, Glück, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
   Ersetze bei Schicksal im Auftritt "(Erkenntnis, Glück, Rechtschaffen, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
