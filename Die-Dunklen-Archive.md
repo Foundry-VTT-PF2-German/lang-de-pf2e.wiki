@@ -92,6 +92,8 @@
 - **Seite 26: Eingeflüsterter Schritt**  
   Ersetze die Verstärkung durch:  
   Wähle einen Gegner, der Ziel des Zaubers ist. Sollte der Zauber den Gegner treffen oder dessen Rettungswurf misslingen, so wisperst du in seinen Verstand und zwingst ihn sich mit bis zu seiner halben Bewegungsrate in eine Richtung deiner Wahl zu bewegen. Da dies eine erzwungene Bewegung ist, kannst du ihn nicht zu einer Bewegung in Gefährliches Gelände, über eine Klippe oder ähnliches zwingen. Nach der Bewegung wird die Kreatur vorübergehend für 24 Stunden gegen diese Verstärkung immun.
+- **Seite 27: Traumverkleidung**  
+  Ersetze "Dann führt entweder der Verbündete oder du einen Schritt aus." durch "Dann nutzen entweder der Verbündete oder du Laufen."
 - **Seite 29: Gedankengestalt**  
   Ersetze den Text des ersten Spiegelstrichs durch: "Du erlangst Resistenz 10 gegen Körperlichen Schaden, aber Schwäche 5 gegen Mentalen Schaden"
 - **Seite 32: Schwachstellen ausnutzen**  
@@ -139,8 +141,14 @@
 - **Seite 41: Stab Schwachstellen intensiviren**  
   Ersetze den Beschreibungstext durch:  
   Dein Stab pulsiert mit noch mächtigerer Magie. Wenn du Magie schleudern nutzt, um dem Ziel deiner Aktion Schwachstellen ausnutzen Schaden zuzufügen, erhält Magie schleudern einen Zustandsbonus auf den Schaden in Höhe deiner Stufe.
+- **Seite 42: Paraphernum hereirufen**  
+  Ersetze "In diesem Fall kannst du das Paraphernum nicht erneut rufen, sondern musst die Kreatur aufspüren, um das Paraphernum zurückzubekommen." durch "Falls die Kreatur Erfolgreich ist, kannst du bis nach Mitternacht nicht erneut dieses Paraphernum herbeirufen."
+- **Seite 46: Esoterische Reflexe**  
+  Ersetze "Deine Bindung zu deinen Paraphernalien ist so ausgeprägt, dass du ihre Reaktionsfähigkeiten beinahe instinktiv nutzen kannst." durch "Deine Reaktion mit einem Paraphernum erfolgt instinktiv."
 - **Seite 55: Echo der Gefallenen**  
   Ersetze bei Echo akzeptieren "mit der Materiellen Ebene" durch "mit dem Universum"
+- **Seite 56: Kadenz des Elysiums**  
+  Ersetze "dieser Bonus steigt auf +2 bei einem Chaotisch Guten Ziel" durch "dieser Bonus steigt auf +2 bei einem Heiligen Ziel"
 - **Seite 62: Der alte Tillimaquin**  
   Ersetze "Aktivierung Interagieren (Erkenntnis, Glück, Okkult)" durch "Aktivierung - Glück des Maskottchens \[1 Aktion\] (Handhaben, Glück, Okkult)"
 - **Seite 62: Chimärenstrang**  
@@ -260,6 +268,10 @@
   Ersetze "Der als Ziel gewählte Verbündete wendet eine Reaktion auf" durch "Sobald du den Zauber wirkst wendet der als Ziel gewählte Verbündete eine Reaktion auf"
 - **Seite 184: Chronomant**  
   Entferne bei den Zusätzlichen Talenten das Stufe 12 Talent Schneller Zauber.
+- **Seite 184: Chronomantiesinn**  
+  Ersetze "Zeitstopp" durch "Zeit anhalten"
+- **Seite 184: Chronomantengeheimnisse**  
+  Entferne die Sätze "Die Anzahl der maximalen Punkte deines Fokusvorrats steigt um 1." und "Die Anzahl der maximalen Punkte deines Fokusvorrats steigt um 1 (maximal aber 3 Punkte)."
 - **Seite 188: Zeit (Mystikermysterium)**  
   Ersetze den gesamten Text ab der Beschreibung des Vorteils bis einschließlich dem Fluch der Dahinrasenden Momente durch:
   **Verliehene Zauber**  Zaubertrick: Zeitsinn; 1.: Déjà Vu; 3.: Zeittasche; 7.: Zeitanker  
