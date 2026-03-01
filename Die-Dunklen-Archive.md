@@ -92,6 +92,8 @@
 - **Seite 26: Eingeflüsterter Schritt**  
   Ersetze die Verstärkung durch:  
   Wähle einen Gegner, der Ziel des Zaubers ist. Sollte der Zauber den Gegner treffen oder dessen Rettungswurf misslingen, so wisperst du in seinen Verstand und zwingst ihn sich mit bis zu seiner halben Bewegungsrate in eine Richtung deiner Wahl zu bewegen. Da dies eine erzwungene Bewegung ist, kannst du ihn nicht zu einer Bewegung in Gefährliches Gelände, über eine Klippe oder ähnliches zwingen. Nach der Bewegung wird die Kreatur vorübergehend für 24 Stunden gegen diese Verstärkung immun.
+- **Seite 27: Entschwindende Präsenz**  
+  Ersetze "allerdings enthüllen dich Effekte wie Unsichtbares sehen nicht – du beeinflusst den Verstand des Zieles, nicht seine Sicht. Wahrer Blick" durch "allerdings enthüllen dich Effekte wie Unsichtbares wahrnehmen nicht – du beeinflusst den Verstand des Zieles, nicht seine Sicht. Wahre Sicht"
 - **Seite 27: Traumverkleidung**  
   Ersetze "Dann führt entweder der Verbündete oder du einen Schritt aus." durch "Dann nutzen entweder der Verbündete oder du Laufen."
 - **Seite 29: Gedankengestalt**  
@@ -143,12 +145,49 @@
   Dein Stab pulsiert mit noch mächtigerer Magie. Wenn du Magie schleudern nutzt, um dem Ziel deiner Aktion Schwachstellen ausnutzen Schaden zuzufügen, erhält Magie schleudern einen Zustandsbonus auf den Schaden in Höhe deiner Stufe.
 - **Seite 42: Paraphernum hereirufen**  
   Ersetze "In diesem Fall kannst du das Paraphernum nicht erneut rufen, sondern musst die Kreatur aufspüren, um das Paraphernum zurückzubekommen." durch "Falls die Kreatur Erfolgreich ist, kannst du bis nach Mitternacht nicht erneut dieses Paraphernum herbeirufen."
+- **Seite 43: Talisman-Esoterica**  
+  Ersetze "Talismane der Seltenheitskategorie Gewöhnlich im Grundregelwerk" durch "Talismane der Seltenheitskategorie Gewöhnlich in Kern: SL"
+- **Seite 43: Paarverbindung**  
+  Ersetze "Zauber und Thaumaturgenfähigkeiten mit Reichweite Berührung kannst du bei diesem Verbündeten auf bis zu 30 Fuß/9 m Entfernung anwenden, solange ihr beide jeweils eine Hälfte des Gegenstandes besitzt. Die" durch "Zauber und Thaumaturgenfähigkeiten kannst du bei diesem gepaarten Verbündeten anwenden, als ob ihr zueinander angrenzend wärt und der Verbündete kann Zauber auf die gleiche Weise auf dich wirken. Diese Effekte enden, wenn du oder dein Verbündeter ihre Hälfte nicht mehr haben; die"
+- **Seite 44: Sympathische Schwachtstellen**  
+  Ersetze "Hast du z.B. Persönliche Antithese bei einem Imp genutzt, gilt die individuelle Schwäche bei allen anderen Imps, aber nicht bei Teufeln, die keine Imps sind" durch "Hast du z.B. Persönliche Antithese bei einem Ort genutzt, gilt die individuelle Schwäche bei allen anderen Orts, aber nicht bei anderen Arten von Teufeln" und "gegen einen Roten Drachen" durch "gegen einen Feuerdrachen"
+- **Seite 45: Alleswisser**  
+  Ersetze den gesamten Bescheibungstext durch:  
+  Nachdem du jedes Gerücht und jede Geschichte in dem Buch gehört und genau unter die Lupe genommen hast, weißt du ganz sicher, dass du, wenn du überhaupt etwas gehört hast, wahrscheinlich schon ausführlich darüber informiert bist. Hast du bei einem Wurf zum Wissen abrufen einen Erfolg oder Kritischen Erfolg, kannst du eine zusätzliche Anschlussfrage stellen. Nach Maßgabe des SL könntest du noch mehr Informationen als üblich erlangen.
+- **Schwachstelle teilen**  
+  Ersetze "und überreichst ihn einem Verbündeten" durch "und überreichst ihn einem angrenzenden Verbündeten"
 - **Seite 46: Esoterische Reflexe**  
   Ersetze "Deine Bindung zu deinen Paraphernalien ist so ausgeprägt, dass du ihre Reaktionsfähigkeiten beinahe instinktiv nutzen kannst." durch "Deine Reaktion mit einem Paraphernum erfolgt instinktiv."
+- **Seite 46: Prächtige Talisman-Esoterica**  
+  Ersetze "Du beendest deine Studien esoterischer Talismane und erlangst die Fähigkeit, mehrere Talismane an einem Gegenstand anzubringen." durch "Du erlangst die Fähigkeit, mehrere Talismane an einem Gegenstand anzubringen."
+- **Seite 48: Mentalisten-Zugang**  
+  Ersetze den gesamten Eintrag durch:  
+  **Voraussetzungen** Intelligenz +2 oder Charisma +2  
+  Du spürst, wie etwas in deinem Geist erwacht. Du erlangst den Kompetenzgrad Geübt in Okkultismus; solltest du bereits in Okkultismus Geübt sein, erhältst du den Kompetenzgrad Geübt in einer Fertigkeit deiner Wahl.  
+  Du wirkst Zauber wie ein Mentalist und erlangst die Aktivität Zauber wirken. Da du nicht über das Klassenmerkmal Unterbewusster Verstand verfügst, sind deine Gedankenformen einfache Absichten. Wähle einen Bewussten Verstand. Du erlangst ein Zauberrepertoire mit einem Gewöhnlichen Mentalistenzaubertrick deiner Wahl aus der Liste der gewählten Option; diesen wirkst du als Mentalistenzaubertrick. Du erlangst die normalen Vorteile und die Verstärkung für diesen Mentalistenzauber-trick, aber keine anderen Vorteile aus dem Klassenmerkmal Bewusster Verstand. Du erhältst den Kompetenzgrad Geübt in Zauberangriffswürfen und Zauber-SG. Dein magisches Schlüsselattribut für Mentalistenzauber ist das Attribut, mit dem du dich für diesen Archetyp qualifizierst, und sie gelten als okkulte Mentalistenzauber.
+- **Seite 48: Mentale Entwicklung**  
+  Ersetze "Erhöhe die Anzahl der Fokuspunkte in deinem Fokusvorrat um 1." durch "Du erhältst die Fähigkeit, deine Mentalen Zaubertricks zu verstärken. Wenn du noch keinen hast, erhältst du einen Fokuspool von 1 Fokuspunkt, den du zum Verstärken deiner Mentalen Zaubertricks verwenden kannst, und du kannst durch Meditation auf deine neuen Kräfte deinen Fokus erneuern."
+- **Seite 49: Paraphernum-Initiand**  
+  Ergänze zu Beginn des Beschreibungstextes nach den Voraussetzungen "Die Meisterschaft über ein Paraphernum ist das Kennzeichen eines gelehrten Thaumaturgen."
+- **Seite 49: Magisches Wissen**  
+  Ersetze den Beschreibungstext durch:  
+  **Voraussetzungen**  
+  Thaumaturgen-Zugang, Kompetenzgrad Geübt in Arkane Künste, Naturkunde, Okkultismus oder Religionskunde und Kompetenzgrad Experte in mindestens einer weiteren dieser Fertigkeiten  
+  Erhöhe deinen Kompetenzgrad in Arkane Künste, Naturkunde, Okkultismus oder Religionskunde von Experte zu Meister und in einer weiteren dieser Fertigkeiten von Geübt zu Experte. Du erlangst je ein mit jeder gewählten Fertigkeit assoziiertes Fertigkeitstalent.
 - **Seite 55: Echo der Gefallenen**  
   Ersetze bei Echo akzeptieren "mit der Materiellen Ebene" durch "mit dem Universum"
+- **Seite 55: Nachhallendes Frösteln**  
+  Ersetze "Zaubertrick Kältestrahl" durch "Zaubertrick Erfrierung"
+- **Seite 56: Drachengeschenk**  
+  Ersetze den gesamten Beschreibungstext nach den Voraussetzungen durch:  
+  Nachdem du die Wünsche eines mächtigen Drachen erfüllt hast, hat dieser dir einen Teil seiner magischen Essenz verliehen. Deine Augen leuchten fortan, ebenso bildet sich schwache Schuppenhaut auf deinen Gliedern und am Hals aus - beides visuell passend zum Drachen. Zudem spürst du ein fast unersättliches Verlangen, selbst einen Schatzhort anzusammeln. Du erlangst den Zaubererblutlinienzauber Drachenodem, mit dem du den Odem „deines“ Drachen nachahmst. Solltest du noch keinen Fokusvorrat besitzen, dann erhältst du einen Fokusvorrat mit 1 Fokuspunkt. Du erneuerst deinen Fokus, indem du deine Schätze zählst und arrangierst.
 - **Seite 56: Kadenz des Elysiums**  
   Ersetze "dieser Bonus steigt auf +2 bei einem Chaotisch Guten Ziel" durch "dieser Bonus steigt auf +2 bei einem Heiligen Ziel"
+- **Seite 56: Versteinerte Haut**  
+  Ersetze "Du wurdest von einer Medusa, einem Drakolisken oder vielleicht auch einem Fossilgolem versteinert" durch "Du wurdest von einer Medusa, einem Basilisken oder vielleicht auch einem Paläohemoth versteinert"  
+  Ersetze außerdem "stattdessen ist Stein zu Fleisch mit einem Zaubergrad in Höhe deiner halben Stufe oder höher erforderlich sowie ein Wurf zum Entgegenwirken gegen den Schwierigen SG für deine Stufe. Ähnliche entsteinernde Effekte unterliegen denselben Beschränkungen nach Maßgabe des SL." durch "ein Effekt, der Versteinerung unterdrückt, neutralisiert oder auf andere Weise beendet (wie z.B. Sicherer Schritt), wirkt gegen diese Versteinerung, hat aber keine Wirkung gegen die Versteinerung, es sei denn, der Effekt hat einen Entgegenwirkengrad, der mindestens der Hälfte deiner Stufe entspricht, und der Erzeuger des Effekts besteht einen Entgegenwirkenwurf gegen den Schwierigen SG für deine Stufe."
+- **Seite 57: Feenkraft**  
+  Ersetze "Du kannst auf der Materiellen Ebene" durch "Du kannst im Universum"
 - **Seite 62: Der alte Tillimaquin**  
   Ersetze "Aktivierung Interagieren (Erkenntnis, Glück, Okkult)" durch "Aktivierung - Glück des Maskottchens \[1 Aktion\] (Handhaben, Glück, Okkult)"
 - **Seite 62: Chimärenstrang**  
@@ -159,6 +198,12 @@
   Ersetze "Interagieren" durch "(Handhaben)" und "Schwächeres Gedpardenelixier" durch "Schwaches Gepardenelixier"
 - **Seite 63: Kryptidenumhang**  
   Ersetze "Aktivierung" durch "Aktivierung - Kryptidengestalt" und "Interagieren (Gestaltwandel, Natur, Verwandlung)" durch "(Gestaltwandel, Handhaben, Natur)"
+- **Seite 64: Kryptidenzauber**  
+  Ersetze den gesamten Beschreibungstext nach den Anforderungen durch:  
+  Du verbirgst deine Magie im Quaken eines Frosches, im Wiegen der Bäume, im Heulen des Windes und dem Flackern des Irrlichts. Sofern du als nächste Handlung einen Zauber wirkst, erhält der Zauber die Kategorie Subtil und verbirgt dadurch die Manifestationen in den sicht- und hörbaren Elementen der Umgebung.  
+  Dies verbirgt nur die Handlung des Zauberwirkens und die Manifestationen des Zaubers, aber nicht seine Effekte, sodass z.B. ein Beobachter immer noch sehen könnte, wenn du dich in einen riesigen Bären verwandelst.
+- **Seite 78: Bollwerk des Skeptikers**  
+  Ersetze "Falls die Quelle des erfolgreich entgegengewirkten Effektes deine Sprache versteht und über einen Intelligenzmodifikator von -3 oder höher verfügt, so erhält sie für 1 Runde den Zustand Benommen 1." durch "Falls die Quelle des erfolgreich entgegengewirkten Effektes über einen Intelligenzmodifikator von -3 oder höher verfügt, so erhält sie für 1 Runde den Zustand Benommen 1. Dies ist ein Effekt der Kategorien Hörbar und Sprache."
 - **Seite 82: Benommenheitstropfen**  
   Ersetze "Interagieren" durch "(Handhaben)"
 - **Seite 82: Lautlose Glocke**  
@@ -181,6 +226,10 @@
   **Erhöhung (7.)**  Du kannst zusätzlich zu dir bis zu vier weitere Kreaturen innerhalb 9 m benennen. Jede dieser Kreaturen kann sich einmalig während der Wirkungsdauer zum Sammelpunkt teleportieren, indem sie eine einzelne Aktion dafür verwendet, welche die Kategorie Konzentration hat. Die Wirkungsdauer des Zaubers endet nicht mehr, wenn du dich zum Sammelpunkt teleportiert hast, jedoch kannst du nicht noch einmal zum Sammelpunkt teleportieren.
 - **Seite 114: Blutwein**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 120: Wandelgestalt**  
+  Ersetze "Du erlangst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte der Kategorie Verwandlung" durch "Du erlangst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte der Kategorien Formwandel und Gestaltwandel."
+- **Seite 121: Formwandel**  
+  Ersetze "Kategorien Formwandel und Verwandlung" durch "Kategorie Formwandel"
 - **Seite 122 ff**  
   Verändere die Rücksetzer der Gefahren in die Form "Die Falle setzt sich nach XX zurück."
 - **Seite 122: Desorientierende Illusionen**  
@@ -203,8 +252,14 @@
   Ersetze den Rücksetzer durch "Die Falle setzt sich zurück, wenn die Tür geschlossen wird."
 - **Seite 126: Alter Ego**  
   Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
+- **Seite 127: Geräuschkontrolle**  
+  Ersetze "Du kannst ferner als immanenten okkulten Zaubertrick Geisterhaftes Geräusch wirken. Du erhältst den Kompetenzgrad Geübt in Okkulten Zauberangriffswürfen und Zauber-SG; dein magisches Schlüsselattribut ist Charisma." durch "Du kannst ferner als immanenten okkulten Zaubertrick Hirngespinst wirken. Du erhältst den Kompetenzgrad Geübt in Zauberangriffsmodifikator und Zauber-SG; dein magisches Schlüsselattribut für Alter-Ego-Archetypzauber ist Charisma."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
-  Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"
+  Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"  
+  Entferne den Eintrag Speziell am Ende.
+- **Seite 141: Feentrickserei**  
+  Ersetze den Beschreibungstext nach der Häufigkeit durch:  
+  Du kannst dank der Verbindung zu dem Feentrickster in dir vorübergehend aus dem Blickfeld verschwinden. Dies hat die Effekte von Unsichtbarkeit.
 - **Seite 142: Funkenblick**  
   Ersetze "erlangst du zuerst Temporäre TP in Höhe deines magischen Schlüsselattributs +1 (und erleidest dann den Schaden)" durch "erlangst du zuerst 6 Temporäre TP (und erleidest dann den Schaden)"
 - **Seite 146: Erinnerungen an früheres Leben**  
@@ -256,9 +311,19 @@
 - **Seite 165: Wasser der Unsterblichkeit**  
   Ersetze "Aktivierung" durch "Aktivierung - Lebensquell" und "Befehl" durch "(Konzentration)"
 - **Seite 166: Paktbinder-Zugang**  
-  Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"
+  Ergänze vor der Aktion Bindender Schwur folgenden Text: "Viele Talente dieses Archetyps beinhalten das Schwören bestimmter Pakte. In der Regel kannst du diese Talente nicht umlernen. Du erhältst die Aktion Bindender Schwur."  
+  Ersetze bei Bindender Schwur "z.B. durch andere Paktbindertalente oder einen Streiterkodex" durch "z.B. durch andere Paktbindertalente oder die Berufung eines Streiters"  
+  Entferne den Eintrag Speziell
+- **Seite 167: Pakt des Höllenkönnens**  
+  Ersetze "mächtiger Magie wie Wunder" durch "mächtiger Magie wie Wunsch" und "dank der Effekte von Aufspüren" durch "dank der Effekte von Lokalisierenn"
+- **Seite 167: Pakt des Zauberblicks**  
+  Ersetze "Ausspähende Augen" durch "Ausspähendes Auge"
+- **Seite 169: Fluch bannen**  
+  Ersetze "Entgegenwirkenmodifikator nutzt du deinen Klassen- oder Zauber-SG (höherer Wert)" durch "Entgegenwirkenmodifikator nutzt du deinen Klassen-SG -10 oder Zauber-SG - 10 (höherer Wert)"
 - **Seite 169: Fluchmagie**  
   Ersetze "zudem erlangst du den Kompetenzgrad Geübt in Zauberangriffswürfen und okkulten Zauber-SG." durch "zudem erlangst du den Kompetenzgrad Geübt im Zauberangriffsmodifikator und Zauber-SG"
+- **Seite 169: Fluch zurückwerfen**  
+  Ersetze "Gelingt dir der Entgegenwirkenwurf" durch "Gelingt dir der Wurf zum Entgegenwirken von Fluch bannen"
 - **Seite 181: Beschwörung eines Iriis**  
   Ersetze bei Glück im Auftritt "(Chaotisch, Erkenntnis, Glück, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
   Ersetze bei Schicksal im Auftritt "(Erkenntnis, Glück, Rechtschaffen, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
@@ -272,6 +337,17 @@
   Ersetze "Zeitstopp" durch "Zeit anhalten"
 - **Seite 184: Chronomantengeheimnisse**  
   Entferne die Sätze "Die Anzahl der maximalen Punkte deines Fokusvorrats steigt um 1." und "Die Anzahl der maximalen Punkte deines Fokusvorrats steigt um 1 (maximal aber 3 Punkte)."
+- **Seite 185: Kenntnis Künftiger Zauber**  
+  Ersetze "Dies ermöglicht dir, diese Zauber zu erlernen, selbst wenn sie sich normalerweise nicht auf der Zauberliste deiner Tradition befinden sollten." durch "Wenn du eine Zaubersammlung hast, wie zum Beispiel den Vertrauten einer Hexe oder ein Zauberbuch, dann füge diese Zauber dort hinzu. Wenn du eine Zaubersammlung hast, kannst du, wenn du dieses Talent erlangst, einen Zauber darin umlernen und durch einen der hinzugefügten Zauber ersetzen."
+- **Seite 185: Verzögerter Zauber**  
+  Ersetze "z.B. die Reaktion Gelegenheitsangriff" durch "z.B. die Reaktion Reaktionssangriff"
+- **Seite 186: Zeitmanipulatoren-Zugang**  
+  Ersetze den Beschreibungstext durch:  
+  Du bist teilweise aus der Zeit gelöst und hast gelernt, deinen Platz im Fluss der Zeit zu manipulieren. Wenn du deine Initiative auswürfelst, wählst du eine von drei Optionen: Tue nichts und würfle normal, stabilisiere deinen Zeitstrom oder destabilisiere ihn und löse heftige Fluktuationen aus.  
+  • **Deinen Zeitstrom stabilisieren** (Glück) Du würfelst keine Initiative, sondern nutzt als deinen Initiativewert 10 + den Modifikator, den du als Initiativemodifikator nehmen würdest.  
+  • **Deinen Zeitstrom destabilisieren** (Glück) Du würfelst keine Initiative, sondern lege einen Einfachen Wurf gegen SG 11 ab; bei Erfolg ist dein Initiativewert gleich deinem Initiativemodifikator + 19, bei einem Fehlschlag ist er gleich deinem Initiativemodifikator + 1.  
+  Sollten du und ein Gegner denselben Platz in der Initiativereihenfolge belegen, handelst du zuerst.  
+  Deine Manipulation der Zeit verleiht dir Zugang zu einigen Fähigkeiten, von denen manche einen Rettungswurf verlangen. Der SG ist dein Klassen-SG oder dein Zauber-SG, so dieser höher ist, wir sprechen hier im Folgenden von deinem Zeitmanipulatoren-SG.
 - **Seite 188: Zeit (Mystikermysterium)**  
   Ersetze den gesamten Text ab der Beschreibung des Vorteils bis einschließlich dem Fluch der Dahinrasenden Momente durch:
   **Verliehene Zauber**  Zaubertrick: Zeitsinn; 1.: Déjà Vu; 3.: Zeittasche; 7.: Zeitanker  
@@ -296,8 +372,25 @@
   Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 3 bist, steigt der Anhaltende Schaden auf 5W6.
 - **Seite 201: Neuzentrieren**  
   Ersetze "Kompetenzgrad Geübt in der Fertigkeit" durch "Kompetenzgrad Geübt in dem Wert"
+- **Seite 203: Geistesduellanten-Zugang**  
+  Entferne den Eintrag Speziell.
+- **Seite 203: Duellzaubervorteil**  
+  Ersetze "Tiefe Verzweiflung" durch "Welle der Verzweiflung"
+- **Seite 204: Geistschmied-Zugang**  
+  Entferne den Eintrag Speziell.
+- **Seite 205: Geistschmiede**  
+  Ersetze "Modular (H, S, W)" durch "Modular (H, S oder W)"
+- **Seite 205: Geistgeschosse**  
+  Ersetze "Schaden und Zauberspeichernd besitzen, würde der Fernkampfangriff die Effekte der ersten beiden Runen genießen, aber nicht der Rune Zauberspeichernd" durch "Schaden und Zauberreservoir besitzen, würde der Fernkampfangriff die Effekte der ersten beiden Runen genießen, aber nicht der Rune Zauberreservoir"
+- **Seite 205: Runengeistschmiede**  
+  Ersetze "Ätzend, Donnernd, Flammend, Frost, Schock und Untote zerstörend" durch "Ätzend, Donnernd, Elektrisch, Flammend, Frostig und Untote zerstörend"
 - **Seite 206: Schlafwandler-Zugang**  
   Ersetze bei Tagtraumtrance "Du kannst deine Trance freiwillig beenden, indem du eine Aktion der Kategorie Konzentration aufwendest und einen erfolgreichen Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) ablegst." durch "Du kannst versuchen deine Trance Aufzuheben, aber dazu muss dir ein Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) gelingen."
-- **Seite214: K.H.W.S Echo**  
+- **Seite 206: Traummagie**  
+  Ersetze den gesamten Beschreibungstext zwischen der Voraussetzung und Speziell durch:  
+  Du erlernst traumbezogene Magie zur Unterstützung deiner Studien; wähle bei Wahl dieses Talents zwischen Schlaf und Traumnachricht; du erlernst den gewählten Zauber als Immanenten okkulten Zauber des 4. Grades, den du einmal am Tag wirken kannst. Solltest du Schlaf wählen, kannst du den Zauber nur wirken, während du dich in einer Tagtraumtrance befindest. Du erlangst den Kompetenzgrad Geübt in Zauberangriffsmodifikator und Zauber-SG; dein magisches Schlüsselattribut für diese Zauber ist Weisheit.
+- **Seite 207: Gemeinsamer Traum**  
+  Ersetze "Du kannst Gemeinsames Träumen als Immanenten okkulten Zauber wirken" durch "Du kannst Gemeinsames Träumen als Immanenten okkulten Zauber einmal am Tag wirken"
+- **Seite 214: K.H.W.S Echo**  
   Ersetze bei Destabilisierte Gestalt "diese Aktion besitzt die Kategorien Beschwörung, Okkult und Teleportation" durch "diese Aktion besitzt die Kategorien Okkult und Teleportation"  
   Ersetze bei Spindelnetz den Beschreibungstext für die Laterne durch "Die Laterne umgibt die Kreatur mit brennendem Enthüllendem Licht, das 2W6 Punkte Anhaltenden Feuerschaden verursacht."
