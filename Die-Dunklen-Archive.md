@@ -87,8 +87,14 @@
   Du kannst die Linse fixieren, damit sie auf Kreaturen stärker wirkt. Der Zauber hält dann 1 Minute lang an, aber du kannst ihn nicht Aufrechterhalten, um die Linse neu zu positionieren. Während der Bewegungsaktion eines maximal Mittelgroßen Verbündeten kann dieser sich einmal durch das Feld der Linse bewegen, ohne dass dieses Feld gegen die zurückgelegte Gesamtentfernung zählt. Für deine Gegner zählt das Feld der Linse dagegen als Schwieriges Gelände.
 - **Seite 23: Tesserakttunnel**  
   Ersetze "nutzt du Laufen und erzeugst ein weiteres Standhaftes Zauberwirken 6 Portal" durch "nutzt du Laufen und erzeugst ein weiteres Portal"
-- **Seite24: Ahnengedächtnis**  
+- **Seite 24: Ahnengedächtnis**  
   Ersetze "mit Mentalen Zauberkomponenten wirken" durch "mit Mentalistenzauberei und Gedankenformen wirken" und "um deinen Zauberangriffswurf und Zauber-SG zu bestimmen" durch "um deinen Zauberangriffsmodifikator und Zauber-SG zu bestimmen"
+- **Seite 25: Heftige Entfesselung**  
+  Das Talent ist nicht länger eine freie Aktion, sondern kostet eine Aktion.  
+  Ersetze den gesamten Beschreibungstext durch:  
+  **Anforderungen** Deine letzte Aktion war Psyche entfesseln  
+  Die Wucht, mit der sich dein Verstand aus seinen Fesseln löst, verheert deine Gegner mit einer heftigen Schockwelle. Du fügst allen Kreaturen innerhalb einer 6 m-Ausstrahlung 2W6 Punkte Kraftschaden zu (einfacher Reflexwurf).  
+  Mit der 5. Stufe und dann jeder weiteren ungeraden Stufe steigt der Schaden jeweils um 1W6.
 - **Seite 26: Eingeflüsterter Schritt**  
   Ersetze die Verstärkung durch:  
   Wähle einen Gegner, der Ziel des Zaubers ist. Sollte der Zauber den Gegner treffen oder dessen Rettungswurf misslingen, so wisperst du in seinen Verstand und zwingst ihn sich mit bis zu seiner halben Bewegungsrate in eine Richtung deiner Wahl zu bewegen. Da dies eine erzwungene Bewegung ist, kannst du ihn nicht zu einer Bewegung in Gefährliches Gelände, über eine Klippe oder ähnliches zwingen. Nach der Bewegung wird die Kreatur vorübergehend für 24 Stunden gegen diese Verstärkung immun.
@@ -96,18 +102,43 @@
   Ersetze "allerdings enthüllen dich Effekte wie Unsichtbares sehen nicht – du beeinflusst den Verstand des Zieles, nicht seine Sicht. Wahrer Blick" durch "allerdings enthüllen dich Effekte wie Unsichtbares wahrnehmen nicht – du beeinflusst den Verstand des Zieles, nicht seine Sicht. Wahre Sicht"
 - **Seite 27: Traumverkleidung**  
   Ersetze "Dann führt entweder der Verbündete oder du einen Schritt aus." durch "Dann nutzen entweder der Verbündete oder du Laufen."
+- **Seite 28: Mentalistentalente der 12. Stufe**  
+  Ergänze folgendes neues Talent:  
+  **Verbessertes Fokus erneuern  Talent 12**
+  *Mentalist*
+  Du hast einen Blick in die tiefsten Tiefen deines Geistes geworfen. Wenn du deinen Fokus erneuerst, erhältst du alle deine Fokuspunkte zurück (auch wenn du sie für etwas anderes als Verstärkungen ausgegeben hast).
 - **Seite 29: Gedankengestalt**  
   Ersetze den Text des ersten Spiegelstrichs durch: "Du erlangst Resistenz 10 gegen Körperlichen Schaden, aber Schwäche 5 gegen Mentalen Schaden"
+- **Seite 29: Zwillingspsyche**  
+  Das Talent ist jetzt ein Stufe 18 Talent.
+- **Seite 29: Mentalistentalente der 20. Stufe**  
+  Ergänze folgendes neues Talent:  
+  **Autonomer Mentalist  Talent 20**
+  *Mentalist*
+  Deine Kraft will frei sein. Du bist dauerhaft Beschleunigt, kannst die zusätzliche Aktion aber nur für Aktionen der Kategorie Psyche nutzen.
 - **Seite 32: Schwachstellen ausnutzen**  
   Ersetze "z.B. welche Zauber die Antimagie eines Golems durchdringen" durch "z.B. die Angst vor Bohnen eines Oni"
 - **Seite 32: Tabelle Progression des Thaumaturgen**  
-  Ersetze auf Stufe 5 "Thaumaturgenwaffenexpertise" durch "Waffenexpertise"
+  Ersetze auf Stufe 5 "Thaumaturgenwaffenexpertise" durch "Waffenexpertise"  
+  Ersetze auf Stufe 7 "Entschlossenheit" durch "Disziplinierter Verstand"  
+  Ersetze auf Stufe 13 "Mächtige Entschlossenheit" durch "Perfekter Verstand"  
+  Ersetze auf Stufe 15 "Gestählt" durch "Verdiente Widerstandskraft"
 - **Seite 32: Esoterisches Wissen**  
   Ersetze "Deine Erfahrungen mit dem Unbekannten und die Dinge, die du von anderen Thaumaturgen erfahren hast," durch "Deine Erfahrungen mit dem Unbekannten"
 - **Seite 34: Thaumaturgenwaffenexpertise**  
   Benenne das Klassenmerkmal um in "Waffenexpertise".
+- **Seite 34: Entschlossenheit**  
+  Benenne das Klassenmerkmal um in "Disziplinierter Verstand"
 - **Seite 34: Schwachstellen intensivieren**  
   Ersetze "Du lernst, dein Paraphernum zu nutzen, um eine Kreatur weiteranzugreifen, deren Schwachstellen du ausnutzt." durch "Du lernst, dein Paraphernum zu nutzen, um deine Beute weiter anzugreifen."
+- **Seite 35: Mächtige Entschlossenheit**  
+  Ersetze das Klassenmerkmal durch:  
+  **Perfekter Verstand 13.**  
+  Dein unglaubliches Training verleiht dir mentale Widerstandsfähigkeit. Dein Kompetenzgrad für Willenswürfe steigt auf Legende. Solltest du bei einem Willenswurf einen Kritischen Fehlschlag erleiden, zählt dieser als normaler Fehlschlag. Misslingt dir ein Willenswurf gegen einen Schaden erzeugenden Effekt, erleidest du nur halben Schaden.
+- **Seite 35: Gestählt**  
+  Ersetze das Klassenmerkmal durch:  
+  **Verdiente Widerstandskraft 15.**  
+  Dein Körper ist an körperliche Strapazen gewöhnt und widerstandsfähig gegen eine Vielzahl von Beschwerden. Dein Kompetenzgrad für Zähigkeitswürfe verbessert sich zu Meister. Erzielst du bei einem Zähigkeitswurf einen Erfolg, so zählt dies als Kritischer Erfolg.
 - **Seite 37: Glocke läuten**  
   Ersetze bei Ablenkende Kakophonie "senkt der Zustand Benommen den Zauberangriffswurf" durch "senkt der Zustand Benommen den Zauberangriffsmodifikator"
 - **Seite 37: Glocke Schwachstellen intensivieren**  
@@ -154,8 +185,11 @@
 - **Seite 45: Alleswisser**  
   Ersetze den gesamten Bescheibungstext durch:  
   Nachdem du jedes Gerücht und jede Geschichte in dem Buch gehört und genau unter die Lupe genommen hast, weißt du ganz sicher, dass du, wenn du überhaupt etwas gehört hast, wahrscheinlich schon ausführlich darüber informiert bist. Hast du bei einem Wurf zum Wissen abrufen einen Erfolg oder Kritischen Erfolg, kannst du eine zusätzliche Anschlussfrage stellen. Nach Maßgabe des SL könntest du noch mehr Informationen als üblich erlangen.
-- **Schwachstelle teilen**  
+- **Seite 45: Schwachstelle teilen**  
   Ersetze "und überreichst ihn einem Verbündeten" durch "und überreichst ihn einem angrenzenden Verbündeten"
+- **Seite 45: Thaumaturgenresonanz**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Magische Ausrüstungsstücke sind dein Handwerkszeug und du weißt, dass du so viele wie möglich als Hilfe gegen das Übernatürliche brauchst. Deshalb ist es echt wichtig, den effizienten Einsatz solcher magischer Ausrüstung zu beherrschen. Du erlangst das Fertigkeitstalent Unglaubliche Resonanz, welches deine Obergrenze an Resonanzgegenständen von 10 auf 12 hebt. Solltest du einen Charismamodifikator von +4 besitzen, steigt dieses Limit auf 14, bei CH +5 auf 16, bei CH +6 auf 18 und bei CH +7 auf 20.
 - **Seite 46: Esoterische Reflexe**  
   Ersetze "Deine Bindung zu deinen Paraphernalien ist so ausgeprägt, dass du ihre Reaktionsfähigkeiten beinahe instinktiv nutzen kannst." durch "Deine Reaktion mit einem Paraphernum erfolgt instinktiv."
 - **Seite 46: Prächtige Talisman-Esoterica**  
@@ -226,6 +260,9 @@
   **Erhöhung (7.)**  Du kannst zusätzlich zu dir bis zu vier weitere Kreaturen innerhalb 9 m benennen. Jede dieser Kreaturen kann sich einmalig während der Wirkungsdauer zum Sammelpunkt teleportieren, indem sie eine einzelne Aktion dafür verwendet, welche die Kategorie Konzentration hat. Die Wirkungsdauer des Zaubers endet nicht mehr, wenn du dich zum Sammelpunkt teleportiert hast, jedoch kannst du nicht noch einmal zum Sammelpunkt teleportieren.
 - **Seite 114: Blutwein**  
   Ersetze "Interagieren" durch "(Handhaben)"
+- **Seite 115: Aoyinhorn**  
+  Entferne die Kategorie "Verzauberung"  
+  Ersetze in der Aktivierungsfähigkeit "Aktivierung \[2 Aktionen\] Interagieren (Gefühl, Hörbar, Kampfunfähig, Magisch, Mental, Verzauberung)" durch "Aktivierung - Kannibalenruf \[2 Aktionen\] (Gefühl, Handhaben, Hörbar, Kampfunfähig, Magisch, Mental)"
 - **Seite 120: Wandelgestalt**  
   Ersetze "Du erlangst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte der Kategorie Verwandlung" durch "Du erlangst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte der Kategorien Formwandel und Gestaltwandel."
 - **Seite 121: Formwandel**  
@@ -242,6 +279,8 @@
   Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
 - **Seite 123: Spiegel der Tiefsten Wünsche**  
   Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
+- **Seite 123: Falsche Schwelle**  
+  Ersetze beim Rücksetzer "Automatisch" durch "Die Falle setzt sich nach 1 Runde zurück."
 - **Seite 124: Klonspiegel**  
   Ersetze in der Beschreibung "Zwei gegenüberliegende Spiegel generieren illusionäre Duplikate der Kreaturen im Gang in einer endlosen Flut." durch "Zwei gegenüberliegende Spiegel generieren endlose illusionäre Duplikate der Kreaturen im Gang."
 - **Seite 124: Spiegel der Tiefsten Furcht**  
@@ -250,10 +289,22 @@
   Ersetze den Rücksetzer durch "Der Spuk wird durch erneutes Verhüllen des Spiegels zurückgesetzt."
 - **Seite 125: Ausatmendes Portal**  
   Ersetze den Rücksetzer durch "Die Falle setzt sich zurück, wenn die Tür geschlossen wird."
+- **Seite 125: Phantomhunde**  
+  Ersetze diese Gefahr vollständig durch die folgende neue Gefahr:  
+  **Dunkler Spiegel  Gefahr 14**  
+  *Komplex, Magisch*  
+  **Heimlichkeit** +24 (Meister), um zu bemerken, dass es kein normaler Spiegel ist  
+  **Beschreibung** Ein magischer Spiegel tauscht Charaktere gegen böse Spiegelkopien aus einer anderen Dimension aus.  
+  **Ausschalten** Diebeskunst (Legende), SG 34, um ein Wesen aus der anderen Dimension innerhalb von 10 Minuten nach dem Wechsel zurückzuholen (das geht nur, wenn sein Spiegelbild tot ist), Diebeskunst (Meister), SG 39, um den Spiegel dauerhaft zu deaktivieren, so bald alle Spiegelduplikate nicht mehr funktionieren, oder Magie bannen (7. Grad, Entgegenwirken-SG 32),um dem Spiegel 1 Minute lang entgegenzuwirken und zusätzliche Auswechslungen während dieser Zeit zu verhindern.  
+  **RK** 34; **REF** +20, **ZÄH** +25  
+  **Härte** 1, **TP** 4 (BW 2), der Spiegel kann nicht beschädigt werden, solange ein Spiegel-Duplikat existiert.  
+  **Boshafte Reflektion** \[Reaktion\] (Arkan, Teleportation) **Auslöser** Ein Wesen spiegelt sich im Spiegel; **Effekt** Der Spiegel verschluckt die Kreatur und ersetzt sie durch ein boshaftes Spiegelbild (REF, SG 34, um nicht vom Spiegel verschluckt zu werden) und würfelt die Initiative.  
+  **Ablauf** (1 Aktion) Der Spiegel schluckt eine andere reflektierte Kreatur und ersetzt sie durch ein Spiegelbild. Ein Spiegelbild greift von sich aus an und hat die gleichen Werte wie die Originalkreatur, aber es hasst alle anderen Kreaturen, die keine Spiegelbilder sind. Ein Spiegelbild kann 3 Aktionen aufwenden, um mit dem Spiegel in Kontakt zu bleiben, in seine ursprüngliche Dimension zurückzukehren und die duplizierte Kreatur freizulassen.  
+  **Rücksetzer** Der Spiegel ist immer bereit, Kreaturen in die andere Dimension zu ziehen. Zehn Minuten nachdem eine Kreatur in den Spiegel gesaugt wurde, kommt sie in der anderen Dimension an, wenn sie nicht von einem Verbündeten gerettet wird. In der Spiegel-Dimension gilt sie als Spiegel-Duplikat. Diese Dimensionen sind alternative Realitäten, keine Ebenen, sodass selbst Zauber wie Interplanares Teleportieren sie nicht erreichen können.
 - **Seite 126: Alter Ego**  
   Ersetze in der Beschreibung "Möglicherweise staut sich aber auch ein gewisser Frust auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt." durch "Möglicherweise staut sich aber auch ein gewisser Frust aufgrund mangelnder Anerkennung - ein Knoten aufgestauter Unterschätzung, der immer weiter anwächst - auf, bis du nicht länger widerstehen kannst und dich vielleicht auf dramatische Weise zu erkennen gibst oder eine Visitenkarte als Beweis deines Besuchs hinterlässt."
 - **Seite 127: Geräuschkontrolle**  
-  Ersetze "Du kannst ferner als immanenten okkulten Zaubertrick Geisterhaftes Geräusch wirken. Du erhältst den Kompetenzgrad Geübt in Okkulten Zauberangriffswürfen und Zauber-SG; dein magisches Schlüsselattribut ist Charisma." durch "Du kannst ferner als immanenten okkulten Zaubertrick Hirngespinst wirken. Du erhältst den Kompetenzgrad Geübt in Zauberangriffsmodifikator und Zauber-SG; dein magisches Schlüsselattribut für Alter-Ego-Archetypzauber ist Charisma."
+  Ersetze "Du kannst ferner als immanenten okkulten Zaubertrick Geisterhaftes Geräusch wirken. Du erhältst den Kompetenzgrad Geübt in Okkulten Zauberangriffswürfen und Zauber-SG; dein magisches Schlüsselattribut ist Charisma." durch "Du kannst ferner als immanenten okkulten Zaubertrick Hirngespinst wirken. Du erhältst den Kompetenzgrad Geübt in Zauberangriff und Zauber-SG; dein magisches Schlüsselattribut für Alter-Ego-Archetypzauber ist Charisma."
 - **Seite 140: Lebendes-Gefäß-Zugang**  
   Ersetze bei Entität entfesseln "selbst eine böse Wesenheit" durch "selbst eine bösartige Wesenheit"  
   Entferne den Eintrag Speziell am Ende.
@@ -321,9 +372,11 @@
 - **Seite 169: Fluch bannen**  
   Ersetze "Entgegenwirkenmodifikator nutzt du deinen Klassen- oder Zauber-SG (höherer Wert)" durch "Entgegenwirkenmodifikator nutzt du deinen Klassen-SG -10 oder Zauber-SG - 10 (höherer Wert)"
 - **Seite 169: Fluchmagie**  
-  Ersetze "zudem erlangst du den Kompetenzgrad Geübt in Zauberangriffswürfen und okkulten Zauber-SG." durch "zudem erlangst du den Kompetenzgrad Geübt im Zauberangriffsmodifikator und Zauber-SG"
+  Ersetze "zudem erlangst du den Kompetenzgrad Geübt in Zauberangriffswürfen und okkulten Zauber-SG." durch "zudem erlangst du den Kompetenzgrad Geübt im Zauberangriff und Zauber-SG"
 - **Seite 169: Fluch zurückwerfen**  
   Ersetze "Gelingt dir der Entgegenwirkenwurf" durch "Gelingt dir der Wurf zum Entgegenwirken von Fluch bannen"
+- **Seite 175: Narrenspiel**  
+  Ersetze "Falls ein SC über die Kenntnis (Glücksspiel) oder ähnliches verfügen sollte, kann er alternativ für diese Fertigkeit würfeln; der SG ist dabei 5 niedriger. Allerdings ist dies während des ganzen Spieles insgesamt nur einmal möglich." durch "Falls ein SC in Kenntnis (Glücksspiel) Geübt ist, kann er damit alternativ für jede der Farben statt der angegebenen Fertigkeit würfeln. Das erste Mal, wenn ein SC dies tut, ist der SG um 5 niedriger. Der SL kann zulassen, dass ähnliche Kenntnisfertigkeiten auf die gleiche Weise funktionieren."
 - **Seite 181: Beschwörung eines Iriis**  
   Ersetze bei Glück im Auftritt "(Chaotisch, Erkenntnis, Glück, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
   Ersetze bei Schicksal im Auftritt "(Erkenntnis, Glück, Rechtschaffen, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
@@ -333,6 +386,9 @@
   Ersetze "Der als Ziel gewählte Verbündete wendet eine Reaktion auf" durch "Sobald du den Zauber wirkst wendet der als Ziel gewählte Verbündete eine Reaktion auf"
 - **Seite 184: Chronomant**  
   Entferne bei den Zusätzlichen Talenten das Stufe 12 Talent Schneller Zauber.
+- **Seite 184: Chronomanten-Zugang**  
+  Ersetze den gesamten Beschreibungstext nach der Voraussetzung durch:  
+  Möglicherweise bist du jetzt ein Neuling in den temporalen Künsten, doch in der Zukunft wirst du die Zeit in deiner Hand halten. Da ein Teil deines künftigen Wissens zurück zu deinem gegenwärtigen Selbst fließt, erlangst du den Domänenzauber Auswirkungen verzögern. Die Regeln für Fokuszauber findest du auf Seite 298 von Kern: Spieler. Du kannst die Aktivität Fokus erneuern nutzen, um dich an vergangene Momente zu erinnern und über das Kommende nachzudenken. Solltest du den Domänenzauber aufgrund eines Talents oder einer Fähigkeit bereits beherrschen, das dir einen Domänenzauber deiner Wahl verleiht – z.B. Domäneninitiant –, so kannst du diese Option umlernen, um einen anderen Domänenzauber zu erlangen, da sich deine persönliche Zeitlinie den Gegebenheiten anpasst. Du erlangst zudem Zeitsinn (siehe Seite 183) als immanenten, beliebig oft nutzbaren Zaubertrick. Dieser immanente Zauber und deine über diesen Archetypen erlangten Fokuszauber gehören derselben Tradition an wie die Zauber, mit denen du die Voraussetzung für dieses Talent erfüllst.
 - **Seite 184: Chronomantiesinn**  
   Ersetze "Zeitstopp" durch "Zeit anhalten"
 - **Seite 184: Chronomantengeheimnisse**  
@@ -341,6 +397,14 @@
   Ersetze "Dies ermöglicht dir, diese Zauber zu erlernen, selbst wenn sie sich normalerweise nicht auf der Zauberliste deiner Tradition befinden sollten." durch "Wenn du eine Zaubersammlung hast, wie zum Beispiel den Vertrauten einer Hexe oder ein Zauberbuch, dann füge diese Zauber dort hinzu. Wenn du eine Zaubersammlung hast, kannst du, wenn du dieses Talent erlangst, einen Zauber darin umlernen und durch einen der hinzugefügten Zauber ersetzen."
 - **Seite 185: Verzögerter Zauber**  
   Ersetze "z.B. die Reaktion Gelegenheitsangriff" durch "z.B. die Reaktion Reaktionssangriff"
+- **Seite 185: Chronomanten-Talente**  
+  Ergänze folgendes neues Stufe 16 Talent:  
+  **Zauberbeschleunigung  Talent 16**  
+  *Archetyp*  
+  **Voraussetzung** Chronomanten-Zugang  
+  Mit speziellen Zeitwebtechniken kannst du deine Zaubergesten und Beschwörungsformeln in einen kurzen Moment packen, sodass du mit unglaublicher Geschwindigkeit zaubern kannst – auch wenn das eine zeitliche Belastung mit sich bringt. Du erhältst das Talent Schnelles Zauberwirken (Kern: Spieler, S. 105). Es gilt für deine Zaubertricks und Zauber aus der Klasse, mit der du dich für den Chronomanten-Zugang qualifiziert hast.
+- **Seite 185: Zeitlinienauftrennender Zauber**  
+  Ersetze "Du wendest die Ressourcen für beide Zauber auf, z.B. Zauberplätze, Fokuspunkte und Materialkomponenten." durch "Du wendest die Ressourcen für beide Zauber auf, z.B. Zauberplätze, Fokuspunkte und Kosten wie z.B. GM oder Wertgegenstände."
 - **Seite 186: Zeitmanipulatoren-Zugang**  
   Ersetze den Beschreibungstext durch:  
   Du bist teilweise aus der Zeit gelöst und hast gelernt, deinen Platz im Fluss der Zeit zu manipulieren. Wenn du deine Initiative auswürfelst, wählst du eine von drei Optionen: Tue nichts und würfle normal, stabilisiere deinen Zeitstrom oder destabilisiere ihn und löse heftige Fluktuationen aus.  
@@ -384,13 +448,22 @@
   Ersetze "Schaden und Zauberspeichernd besitzen, würde der Fernkampfangriff die Effekte der ersten beiden Runen genießen, aber nicht der Rune Zauberspeichernd" durch "Schaden und Zauberreservoir besitzen, würde der Fernkampfangriff die Effekte der ersten beiden Runen genießen, aber nicht der Rune Zauberreservoir"
 - **Seite 205: Runengeistschmiede**  
   Ersetze "Ätzend, Donnernd, Flammend, Frost, Schock und Untote zerstörend" durch "Ätzend, Donnernd, Elektrisch, Flammend, Frostig und Untote zerstörend"
+- **Seite 206: Behüteter Schlaf**  
+  Ersetze "auf Rettungswürfe gegen Albtraum, die Nachtvettelfähigkeit Träume heimsuchen und andere Effekte" durch "auf Rettungswürfe gegen Albtraum und andere Effekte"
 - **Seite 206: Schlafwandler-Zugang**  
   Ersetze bei Tagtraumtrance "Du kannst deine Trance freiwillig beenden, indem du eine Aktion der Kategorie Konzentration aufwendest und einen erfolgreichen Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) ablegst." durch "Du kannst versuchen deine Trance Aufzuheben, aber dazu muss dir ein Willenswurf gegen deinen eigenen Klassen- oder Zauber-SG (höherer Wert) gelingen."
 - **Seite 206: Traummagie**  
   Ersetze den gesamten Beschreibungstext zwischen der Voraussetzung und Speziell durch:  
-  Du erlernst traumbezogene Magie zur Unterstützung deiner Studien; wähle bei Wahl dieses Talents zwischen Schlaf und Traumnachricht; du erlernst den gewählten Zauber als Immanenten okkulten Zauber des 4. Grades, den du einmal am Tag wirken kannst. Solltest du Schlaf wählen, kannst du den Zauber nur wirken, während du dich in einer Tagtraumtrance befindest. Du erlangst den Kompetenzgrad Geübt in Zauberangriffsmodifikator und Zauber-SG; dein magisches Schlüsselattribut für diese Zauber ist Weisheit.
+  Du erlernst traumbezogene Magie zur Unterstützung deiner Studien; wähle bei Wahl dieses Talents zwischen Schlaf und Traumnachricht; du erlernst den gewählten Zauber als Immanenten okkulten Zauber des 4. Grades, den du einmal am Tag wirken kannst. Solltest du Schlaf wählen, kannst du den Zauber nur wirken, während du dich in einer Tagtraumtrance befindest. Du erlangst den Kompetenzgrad Geübt in Zauberangriff und Zauber-SG; dein magisches Schlüsselattribut für diese Zauber ist Weisheit.
+- **Seite 206: Wachender Traum**  
+  Ersetze "Du erlangst den Kompetenzgrad Geübt in okkulten Zauberangriffswürfen und Zauber-SG" durch "Du erlangst den Kompetenzgrad Geübt in Zauberangriffen und Zauber-SG"
 - **Seite 207: Gemeinsamer Traum**  
   Ersetze "Du kannst Gemeinsames Träumen als Immanenten okkulten Zauber wirken" durch "Du kannst Gemeinsames Träumen als Immanenten okkulten Zauber einmal am Tag wirken"
+- **Seite 213: Becken der Blauen Tiefen**  
+  Ersetze bei Ausschalten "Diplomatie oder Täuschung (Meister)" durch "Diplomatie (Meister)"
 - **Seite 214: K.H.W.S Echo**  
   Ersetze bei Destabilisierte Gestalt "diese Aktion besitzt die Kategorien Beschwörung, Okkult und Teleportation" durch "diese Aktion besitzt die Kategorien Okkult und Teleportation"  
-  Ersetze bei Spindelnetz den Beschreibungstext für die Laterne durch "Die Laterne umgibt die Kreatur mit brennendem Enthüllendem Licht, das 2W6 Punkte Anhaltenden Feuerschaden verursacht."
+  Ersetze bei Spindelnetz den Beschreibungstext für die Laterne durch "Die Laterne umgibt die Kreatur mit brennendem Enthüllendem Licht, das 2W6 Punkte Anhaltenden Feuerschaden verursacht."  
+  Ersetze die Fähigkeit und Beschreibung von "Gelegenheitsangriff" durch:  
+  **Reaktionsangriff** \[Reaktion\]  
+  Das Echo verfügt über Angriffsradius 4,50 m hinsichtlich der Frage, wann ein Reaktionsangriff ausgelöst wird und wenn es treffen kann.
