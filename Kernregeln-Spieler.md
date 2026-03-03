@@ -1,3 +1,5 @@
+- **Seite 13: Ein Spielbeispiel**  
+  Ersetze im dritten Infokasten "Da Merisiel die Schurkenkarriere des Diebes gewählt hat, fügt Shay Merisiels +4 Geschicklichkeit zum Schaden hinzu und erhält insgesamt 9." durch "Da Merisiel mit einer Wurfwaffe angreift, fügt Shay Merisiels +1 Stärke zum Schaden hinzu und erhält insgesamt 9."
 - **Seite 35: Cayden Cailean**  
   Ersetze im Anathemata "sei im Rausch nicht gemein oder überheblich sein" durch "sei im Rausch nicht gemein oder überheblich".
 - **Seite 36: Desna**  
@@ -13,6 +15,8 @@
   Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "Nimm nicht in böser Absicht von den Toten"
 - **Seite 38: Urgathoa**  
   Ersetze in den Anathemata "zerstöre keine Untoten" durch "zerstöre keine Untoten, die keine Bedrohung für dich sind"
+- **Seite 41: Kategorien**  
+  Ersetze "Diese Stichworte besitzen keine spielmechanischen Vorteile" durch "Diese Stichworte besitzen für die Abstammungen in diesem Buch keine spielmechanischen Vorteile"
 - **Seite 44: Elfische Waffenvertrautheit**  
   Ersetze "Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Elf, sowie mit Kompositkurzbögen, Kompositlangbögen, Kurzbögen, Langbögen, Langschwertern und Rapieren" durch "Du erlangst Zugang zu allen Ungewöhnlichen Waffen der Kategorie Elf. Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Elf, sowie mit Kompositkurzbögen, Kompositlangbögen, Kurzbögen, Langbögen und Rapieren".
 - **Seite 44: Zeitlose Geduld**  
@@ -73,6 +77,8 @@
   Ersetze den Namen des Talents durch "Waffenexpertise".
 - **Seite 113: Zauberexperte**  
   Ersetze "Naturzauberangriffswürfe und Naturzauber-SG" durch "Zauberangriffswürfe und Zauber-SG".
+- **Seite 115: Ausgewachsener Tiergefährte**  
+  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (oder für Graben, Klettern, Fliegen oder Schwimmen, sollte es die entsprechende Bewegung besitzen)"
 - **Seite 116: Gestaltkontrolle**  
   Entferne in den Voraussetzungen "Stärke 14".
 - **Seite 117: Drohgebärden**  
@@ -138,11 +144,13 @@
   Ersetze den zweiten Absatz durch:  
   "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximale Sprungdistanz auf das doppelte deiner Bewegungsrate."
 - **Seite 148: Verbesserter Beinfeger**  
-  Ersetze "Wenn du Niederschlagen nutzt" durch "Wenn du Beinfeger nutzt".
+  Ersetze "Wenn du Niederschlagen nutzt, kannst du anstelle einer Kombination aus Angriff und Zu Fall bringen nur einen Angriff nutzen; solltest du in diesem Fall treffen, kommen auch die Kritischen Erfolgseffekte von Zu Fall bringen zur Anwendung." durch "Wenn dein Angriff mit Beinfeger trifft kannst du automatisch einen kritischen Erfolg für Zu Fall bringen erhalten, anstatt würfeln zu müssen (sowohl der Angriff wie auch das Zu Fall bringen zählen gegen deinen Mehrangriffsmalus)".
+- **Seite 149: Verbesserte Duellantenriposte**  
+  Ersetze "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst" durch "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst (du darfst weiterhin nur eine einhändige Nahkampfwaffe führen und deine andere Hand bzw. Hände sind frei)"
 - **Seite 150: Mehrfachschusshaltung**  
   Ersetze in der Voraussetzung "Dreifachschuss" durch "Doppelschuss".
 - **Seite 150: Verbesserte Zwillingsriposte**  
-  Ergänze nach dem ersten Satz folgenden Text: "Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst."
+  Ergänze nach dem ersten Satz folgenden Text: "Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand)."
 - **Seite 154: Progressionstabelle des Klerikers**  
   Ergänze bei Stufe 1 "Attributsverbesserungen".  
   Ersetze bei Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
@@ -206,6 +214,8 @@
   Ersetze "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der einer entgegengesetzten Tradition angehört oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber." durch "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der eine entgegengesetzte Kategorie aufweist oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber."
 - **Seite 178: Schillernder Zauber**  
   Ersetze "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkel besitzt" durch "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkelheit besitzt".
+- **Seite 182: Dieb**  
+  Ersetze "Wenn du mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse im Nahkampf angreifst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren." durch "Wenn du einen Nahkampfangriff mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse durchführst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren."
 - **Seite 182: Gauner**  
   Ersetze zu Beginn des zweiten Absatzes "bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß betroffen." durch "bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß."
 - **Seite 182: Grobian**  
@@ -214,6 +224,8 @@
   Ersetze "gegen einen einzelnen Gegner mit einem" durch "gegen einen einzelnen Gegner innerhalb 18 m mit einem".
 - **Seite 185: Fallenfinder**  
   Ersetze "Selbst wenn du nicht die Handlung Suchen nutzt" durch "Selbst wenn du nicht die Handlung Absuchen nutzt".
+- **Seite 187: Zusammenschlagen**  
+  Ergänze die Kategorien Furcht, Gefühl und Mental
 - **Seite 188: Hinterhalt erahnen**  
   Ersetze "verstecke Kreaturen" durch "Versteckte Kreaturen".
 - **Seite 183: Unbemerktes spüren**  
@@ -239,6 +251,8 @@
   Entferne "Häufigkeit Einmal pro Runde".
 - **Seite 200: Monsterabwehr**  
   Ersetze den Beschreibungstext durch "Du weißt, wie du dich gegen deine Jagdbeute verteidigen kannst. Wenn du Boni über Monsterjäger verleihst, erhält jede Kreatur, die einen Vorteil erhält, zudem einen Situationsbonus von +2 entweder auf den nächsten Rettungswurf gegen einen von dieser Kreatur ausgehenden Effekt oder auf die RK gegen den nächsten Angriff der Kreatur (je nachdem, was zuerst eintritt)."
+- **Seite 201: Ausgewachsener Tiergefährte**  
+  Ersetze "nutzt dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Laufen oder Angriff" durch "nutzt dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Laufen oder Angriff (oder für Graben, Klettern, Fliegen oder Schwimmen, sollte es die entsprechende Bewegung besitzen)"
 - **Seite 201: Tierempathie**  
   Ersetze "zum Eindruck machen und zum Erbitten" durch "zum Beeindrucken und zum Erbitten".
 - **Seite 201: Verbündete warnen**  
@@ -256,7 +270,8 @@
 - **Seite 203: Zwillingsriposte**  
   Ergänze "**Voraussetzungen** Zwillingsparade"
 - **Seite 204: Verbesserte Zwillingsriposte**  
-  Ersetze "die du nur für eine Zwillingsriposte gegen deine Jagdbeute nutzen kannst" durch "die du nur für eine Zwillingsriposte nutzen kannst".
+  Ersetze den gesamten Beschreibungstext durch:  
+  Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst. Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand).
 - **Seite 206: Zauberwirkende Archetypen**  
   Ersetze im ersten Abschnitt "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
 - **Seite 212: Magier-Zugang**  
