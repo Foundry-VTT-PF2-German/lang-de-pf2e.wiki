@@ -109,6 +109,10 @@
   Ersetze außerdem in der Voraussetzungen "Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte".
 - **Seite 124: Progressionstabelle der Hexe**  
   Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+- **Seite 125-126 (Klarstellung)**  
+  Dein Vertrauter muss nicht anwesend sein, damit du Hexereien wirken kannst. Einige Hexereien sind jedoch nutzlos, wenn dein Vertrauter tot oder nicht anwesend ist, und du benötigst deinen Vertrauten, um als Hexe Fokus erneuern zu nutzen.
+- **Seite 126: Hexerei-Zaubertricks**  
+  Ersetze "Die Begrenzung auf eine Hexerei pro Runde" durch "Die Begrenzung auf eine Hexerei pro Zug"
 - **Seite 126: Zauberexperte**  
   Ersetze den Beschreibungstext durch "Du hast gelernt die Macht, die dir dein Schutzherr zur Verfügung gestellt hat, besser zu kontrollieren. Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Experte."
 - **Seite 127: Ausgeprägte Wahrnehmung**  
@@ -117,6 +121,8 @@
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
 - **Seite 127: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
+- **Seite 128: Die Ewige Abscheu**  
+  Ersetze bei Vertrauter des Anhaltenden Elends "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter eine maximal 4,50 m von ihm entfernte Kreatur verfluchen und so die Wirkungsdauer von auf der Kreatur lastender negativer Zustände um 1 Runde verlängern." durch "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter einen auf einer Kreatur innerhalb 4,50 m lastenden negativen Zustand deiner Wahl um 1 Runde verlängern. Diese Verlängerung kann auf einen einzelnen Zustand nur einmal angewendet werden."
 - **Seite 128: Die Flamme des Glaubens**  
   Ersetze in der Lektion des Eifers "Hexerei-Zaubertrick Macht des Eifers" durch "Hexerei-Zaubertrick Eifer schüren".
 - **Seite 128: Der Glyphenträger**  
@@ -188,6 +194,9 @@
   Klarstellung: Die Tabelle enthält weder den zusätzlichen Zaubertrick noch die zusätzlichen Zauberplätze, die ein Magier durch seine Arkane Schule erhält.
 - **Seite 169: Zauberbuch**  
   Ersetze im zweiten Absatz "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die du vom Grad her wirken könntest; wähle diese Zauber aus den Gewöhnlichen arkanen Zaubern oder jenen, zu denen du ansonsten Zugang hast und die du mittels Zauber erlernen lernen kannst." durch "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die jedem Grad entsprechen können, für den du Zauberplätze besitzt. Wähle diese Zauber aus den Gewöhnlichen Zaubern deiner Tradition oder jenen, zu denen du ansonsten Zugang hast. Du kannst deinem Zauberbuch auch Zauber mittels der Zauber erlernen Aktivität hinzufügen."
+- **Seite 169: Steckenmacher**  
+  Ersetze "Der Zauber des 1. Grades verbraucht 1 Ladung, der Zaubertrick verbraucht keine Ladungen. Du kannst mittels Herstellen deinen improvisierten Stecken zum üblichen Preis zu einer anderen Art von Zauberstecken weiterverarbeiten, welcher sodann die beiden, von dir ursprünglich gewählten Zauber zusätzlich erhält." durch "Der Zauber des 1. Grades verbraucht 1 Ladung, der Zaubertrick verbraucht keine Ladungen. Wird dein Stecken zerstört, dann kannst du innerhalb 1 Stunde einen neuen Stecken herstellen, auch wenn dieser keine Ladungen besitzt. Während deiner täglichen Vorbereitungen kannst du deinen improvisierten Stecken mit einem anderen Stecken in deinem Besitz verschmelzen und damit die beiden gewählten Zauber diesem Stecken hinzufügen. Dieser Stecken erhält Ladungen durch deine Vorbereitungen und durch das Verbrauchen von Zaubern."
+  Du kannst mittels Herstellen deinen improvisierten Stecken zum üblichen Preis zu einer anderen Art von Zauberstecken weiterverarbeiten, welcher sodann die beiden, von dir ursprünglich gewählten Zauber zusätzlich erhält."
 - **Seite 171: Klassenmerkmale allgemein**  
   Es fehlen die Klassenmerkmale Fertigkeitstalente, Magiertalente, Allgemeine Talente, Fertigkeitsverbesserungen, Abstammungstalente und Attributsverbesserungen. Ergänze daher unter dem Eintrag für "Gebundenen Gegenstand auszehren":
   **Fertigkeitstalente 2.**  
@@ -283,6 +292,8 @@
   Ersetze außerdem "dieser Felsangriff verursacht 1W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Ausgewachsenen Gefährten beträgt der Schaden 2W6 Punkte und bei einem Spezialisierten Gefährten 3W6." durch "dieser Felsangriff verursacht 2W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Spezialisierten Gefährten beträgt der Schaden 3W6."
 - **Seite 217: Hai**  
   Ersetze bei Zerfetzen "Das Ziel des Angriffes des Hais erleidet 1W8 Punkte Hiebschaden (bzw. 2W8 Punkte bei einem Ausgewachsenen Gefährten oder 3W8 bei einem Spezialisierten Gefährten)." durch "Das Ziel des Angriffes des Hais erleidet 2W8 Punkte Hiebschaden (bzw. 3W8 bei einem Spezialisierten Gefährten)."
+- **Seite 221: Vertraute**  
+  Ersetze "der Lesnikvertraute eines Druiden z.B. besitzt die Kategorie Fungus oder Pflanze anstelle der Kategorie Tier." durch "der Lesnikvertraute eines Druiden z.B. besitzt die Kategorie Fungus oder Pflanze anstelle der Kategorie Tier. Du kannst einen Vertrauten ersetzen oder einen neuen erhalten, wie im Talent Haustier beschrieben."
 - **Seite 225: Fertigkeiten**  
   Ersetze im ersten Absatz "so ist ein Alchemist von Handwerk abhängig" durch "so ist ein Barde von Darbietung abhängig". Den Alchemisten gibt es in den Kernregeln 1 noch nicht.
 - **Seite 227: Fertigkeiten, Schlüsselattribute und Handlungen**  
@@ -310,7 +321,9 @@
 - **Seite 256: Gutes Gleichgewicht**  
   Entferne den letzten Satz im Beschreibungstext.
 - **Seite 256: Haustier**  
-  Ersetze den Eintrag für Sinne durch: "Dein Haustier besitzt Dämmersicht und kann weitere Sinne durch Haustierfähigkeiten erhalten."
+  Ersetze "Ein Haustier kann nicht Angreifen." durch "Ein Haustier kann keine Aktionen der Kategorie Offensiv nutzen, mit Ausnahme von Entkommen und Gewaltsam öffnen"  
+  Ersetze den Eintrag für Sinne durch: "Dein Haustier besitzt Dämmersicht und kann weitere Sinne durch Haustierfähigkeiten erhalten."  
+  Ersetze bei Speziell "Du kannst ein neues Haustier bekommen, indem du dieses Talent umlernst. Du lässt deine vorherigen Haustiere frei." durch "Du kannst ein neues Haustier bekommen oder das bestehende ersetzen, indem du 1 Woche Auszeit aufwendest und deine vorherigen Haustiere freilässt."
 - **Seite 258: Legendäre Darbietung**  
   Ersetze "Wenn einem NSC ein Fertigkeitswurf für Gesellschaftskunde gegen SG 10 zum Wissen abrufen gelingt, dann hat er von dir schon gehört und hat dir gegenüber normalerweise eine bessere Einstellung als Gleichgültig (einen Schritt besser), abhängig von deinem Ruf und der Stimmung des NSC." durch "Eine Kreatur mit einem aufgeführten Fertigkeitseintrag für Gesellschaftskunde hat bereits von dir gehört und hat in der Regel dir gegenüber eine um einen Schritt bessere Einstellung als üblich."
 - **Seite 259: Legendäres Schleichen**  
@@ -326,12 +339,31 @@
 - **Seite 264: Wolkensprung**  
   Ersetze den Beschreibungstext des Talents durch:  
   "Deine unvergleichliche Fertigkeit in Athletik erlaubt es dir, unmögliche Distanzen im Sprung zu überwinden. Verdreifache die Distanz für einen Weitsprung (so dass du 27 m mit einem Ergebnis von 30 bei deinem Athletikwurf überwinden würdest). Wenn du bei einem Hochsprung erfolgreich bist, verdreifachst du die Distanz nicht, sondern nutzt die gesprungene Distanz und mögliche Maximaldistanz der Regeln für einen Weitsprung. Beim Hochsprung oder Weitsprung kannst du außerdem die Anzahl der Aktionen erhöhen, die du dafür einsetzt (bis zur Anzahl verbliebener Aktionen in deinem Zug), um sogar eine Distanz zu springen, die deine Bewegungsrate übersteigt. Für jede weitere Aktion, die du ausgibst, addierst du deine Bewegungsrate zur möglichen Maximaldistanz deines Sprunges hinzu."
+- **Seite 267 (Klarstellung)**  
+  Ob du einen Gegenstand führst, kann kompliziert werden, wenn du eine Wurfwaffe mit der Rune Zurückkehrend oder einer anderen Fähigkeit verwendest, die eine geworfene Waffe wieder in deine Hand zurückkehren lässt. Normalerweise giltst du nicht mehr als eine Waffe führend, sobald du sie wirfst.  
+  Der Spielleiter kann jedoch zulassen, dass du für bestimmte Zwecke weiterhin als die Waffe führend zählst – etwa um in einer Haltung zu bleiben, die verlangt, dass du eine Waffe führst. Dies liegt jedoch vollständig im Ermessen des Spielleiters.  
+  Bei Gegenständen, die dazu gedacht sind, Runen zu teilen, gilt: Das Wurfwaffenbandelier (Schatzhort S. 105) ist ausdrücklich dafür vorgesehen, Runen auf Wurfwaffen zu duplizieren. Verdopplungsringe sind für Nahkampfwaffen gedacht, und Embleme der Gemeinsamen Kraft sind für eine Nahkampfwaffe und eine einhändige Feuerwaffe, Armbrust oder ähnliche Waffen vorgesehen. Auch hier kann dere Spielleiter Ausnahmen machen, abhängig von den Schätzen, die in deinem Spiel verfügbar sind.
+- **Seite 268 (Klarstellung)**  
+  Hier eine Übersicht darüber, wie viele Aktionen benötigt werden, um einen Schild anzulegen oder abzunehmen.  
+  Anlegen: Das Anlegen eines Schilds erfordert 1 Interagieren-Aktion und verwendet beide Hände.  
+  Abnehmen: Das Abnehmen eines Schilds erfordert 1 Interagieren-Aktion und eine freie Hand. Da du (außer bei einer Tartsche) in der Regel bereits eine Hand am Schild hast, bedeutet das meist, dass beide Hände beschäftigt sind.  
+  Wenn du den Schild abnimmst, hältst du ihn anschließend normalerweise in einer Hand. Von dort aus kannst du ihn wie üblich fallen lassen, die Hand wechseln oder wegstecken.  
+  Deinen Griff zu ändern (eine freie Aktion) reicht nicht aus, um einen Schild abzulegen.  
+  Wenn dein Schild an dir festgeschnallt ist, kann er normalerweise nicht entwaffnet werden.
 - **Seite 281: Fernkampfwaffen**  
   Ergänze in der Tabelle beim Kompositkurzbogen und Kompositlangbogen jeweils (Stufe 1) hinter ihrem Namen.
 - **Seite 282: Befestigt**  
-  Entferne im vierten Satz "aber nur, wenn du den Schild führst"
+  Entferne im vierten Satz "aber nur, wenn du den Schild führst"  
+  Ersetze ganz am Ende "Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden." durch "Üblicherweise kann die Waffe nicht genutzt werden, wenn der an sie angebrachte Gegenstand Beschädigt ist. Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden."
+- **Seite 282: Beidhändig (Klarstellung)**  
+  Wenn du über eine Fähigkeit verfügst, die die Würfelgröße deiner Waffe erhöht, und deine Waffe die Kategorie Beidhändig besitzt, erhöht diese Fähigkeit auch die beidhändige Würfelgröße.  
+  Beispielsweise hätte dein Kampfstab (der normalerweise einen W4 Schadenswürfel und Beidhändig W8 besitzt), wenn du ein Kleriker von Nethys mit dem Talent Gefährliche Einfache Waffe bist, einen W6 Schadenswürfel, wenn du ihn einhändig führst, oder W10, wenn du ihn beidhändig führst.
 - **Seite 282: Ergreifen**  
   Klarstellung: Diese Waffeneigenschaft wird hier zwar aufgeführt, es gibt in den Kernregeln Spieler aber keine Waffen mit dieser Waffeneigenschaft.
+- **Seite 292: Alchemistische Bombem**  
+  Ersetze "Eine Alchemistische Bombe ist eine Fernkampfkriegswaffe mit einer Entfernungseinheit von 6 m. Wie bei Verbrauchsgegenständen üblich können in Bomben keine Runen graviert werden." durch "Eine Alchemistische Bombe ist eine Kriegswurfwaffe mit einer Entfernungseinheit von 6 m. Sie kann nicht von Runen profitieren und sie addiert auch nicht deinen Stärkemodifikator auf Schadenswürfe, obwohl sie eine Wurfwaffe ist."
+- **Seite 301: Gestaltwandel**  
+  Ersetze "Ihre konstanten Fähigkeiten funktionieren weiterhin, aber du kannst keine Gegenstände aktivieren." durch "Ihre konstanten Fähigkeiten funktionieren weiterhin, aber du kannst keine Gegenstände aktivieren. Du verlierst deine Bewegungsraten und erhältst die der Kampfgestalt."
 - **Seite 301: Scherge**  
   Ergänze am Ende des ersten Abschnitts "Du kannst maximal vier Schergen gleichzeitig kontrollieren."  
   Ersetze außerdem im ersten Satz des zweiten Abschnitts "können ihnen jedoch eine Reaktion verleihen, die sie nutzen können" durch "können ihnen jedoch zusätzliche Aktionen oder eine Reaktion verleihen."
