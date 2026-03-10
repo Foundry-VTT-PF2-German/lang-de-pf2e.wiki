@@ -62,7 +62,8 @@
   **Anforderungen** Du trägst deine Rüstungsinnovation oder hältst sie in kompakter Form in beiden Händen (siehe Text).  
   Du hast deine Rüstungsinnovation so modifiziert, dass sie sich in eine kompaktere Form bringen lässt, damit du sie im Handumdrehen an- oder ausziehen kannst. Wenn du deine Innovation trägst, und diese Aktion ausführst, ziehst du sie mit sofortiger Wirkung aus und sie komprimiert sich zu ihrer kompakten Form. Anschließend heftet sie sich an deinen Körper, typischerweise indem sie sich an einem Gürtel, einem Bandelier oder einer anderen geeigneten Halterung als unauffällige Tasche befestigt. Befindet sich deine Rüstung in ihrer kompakten Form an deinem Körper, wenn du diese Aktion ausführst, entfaltet sie sich zurück in ihre Rüstungsform und legt sich um deinen Körper. In kompakter Form ist deine Rüstungsinnovation leichter zu tragen und hat mit 1 Last weniger als die für sie angegebene Last, bis zu einem Minimum von Leichte Last (Rüstungen, die man mit sich führt, haben normalerweise eine um 1 höhere Last als im Eintrag der Rüstung angegeben).
 - **Seite 26: Nachkonstruieren**  
-  Ersetze den gesamten Beschreibungstext durch:
+  Ersetze den gesamten Beschreibungstext durch:  
+  **Voraussetzungen** Geübt in Handwerkskunst  
   Du bist unglaublich geschickt darin, Anleitungen aus Gegenständen zu herzuleiten, oder sie zu zerlegen, um sie zu deaktivieren. Wenn du die Regelvariante für Handwerkskunst mit Kritischen Effekten nutzt und bei deinem Wurf für Herstellen zum herleiten einer Anleitung aus einem Gegenstand einen Kritischen Erfolg erzielst, kannst du den ursprünglichen Gegenstand wieder zusammensetzen und erhältst dabei einen der Boni für kritisches Handwerk (wie von deinem Spielleiter bestimmt).  
   Darüber hinaus kannst du Handwerkskunst statt Diebstahl zum Mechanismus ausschalten oder zum Schloss knacken verwenden.
 - **Seite 27: Zweigestaltige Waffe**  
@@ -89,7 +90,7 @@
 - **Seite 45: Mechanismusforscher**  
   Ersetze "Du erhältst das Fertigkeitstalent Auge für Zahlen (Zusatzregeln, S.203)." durch "Du erhältst das Fertigkeitstalent Handwerkerblick."
 - **Seite 49: Erfinderzugang**  
-  Ersetze die Voraussetzungen durch "Intelligenz +3"  
+  Ersetze die Voraussetzungen durch "Intelligenz +2"  
   Entferne den Absatz ab **Speziell**.
 - **Seite 50: Fahrzeugmechaniker-Zugang**  
   Entferne den Speziell-Eintrag.
