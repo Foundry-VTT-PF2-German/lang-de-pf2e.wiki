@@ -1,3 +1,5 @@
+# Klarstellungen
+# Errata
 - **Seite 13: Ein Spielbeispiel**  
   Ersetze im dritten Infokasten "Da Merisiel die Schurkenkarriere des Diebes gewählt hat, fügt Shay Merisiels +4 Geschicklichkeit zum Schaden hinzu und erhält insgesamt 9." durch "Da Merisiel mit einer Wurfwaffe angreift, fügt Shay Merisiels +1 Stärke zum Schaden hinzu und erhält insgesamt 9."
 - **Seite 35: Cayden Cailean**  
