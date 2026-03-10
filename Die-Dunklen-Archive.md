@@ -4,7 +4,7 @@
 - **Seite 11: Tabelle Progression des Mystikers**  
   Ersetze auf Stufe 9 "Große Zähigkeit" durch "Zähigkeitsexpertise"
 - **Seite 11: Mentale Zaubertricks und Verstärkungen**  
-  Ersetze "Wenn du einen Mentalen Zaubertrick wirkst, kannst du 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen." durch "Wenn du einen Mentalen Zaubertrick wirkst, kannst du als freie Aktion 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen. Ist deine nächste Aktion das Wirken eines mentalen Zaubertricks, fügst du diesem die Verstärkung hinzu."  
+  Ersetze "Wenn du einen Mentalen Zaubertrick wirkst, kannst du 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen." durch "Wenn du einen Mentalen Zaubertrick wirkst, kannst du als freie Aktion 1 Fokuspunkt aufwenden, um den Verstärkungseffekt hinzuzufügen. Ist deine nächste Aktion das Wirken eines mentalen Zaubertricks, fügst du diesem die Verstärkung hinzu. Wenn der Zauber eine Reaktion oder eine ausgelöste Freie Aktion ist, gib stattdessen den Fokuspunkt als Teil dieser Aktion aus, um die Verstärkung hinzuzufügen."  
   Ersetze außerdem "Hast du deine Fokuspunkte seit dem letzten Fokus erneuern nur genutzt, um Mentale Zaubertricks zu verstärken oder übersinnliche Fähigkeiten einzusetzen, so erlangst du 2 Fokuspunkte zurück (bis zu deinem Maximum von 2 Punkten)" durch "Hast du deine Fokuspunkte seit dem letzten Fokus erneuern nur genutzt, um Mentale Zaubertricks zu verstärken oder übersinnliche Fähigkeiten einzusetzen, so erlangst du 2 Fokuspunkte statt 1 zurück."
 - **Seite 12: Psyche entfesseln**  
   Ersetze den Text des zweiten Spiegelstrichs durch "Wirkst du einen Schadenszauber mit Mentalistenzauberei, erlangst du einen Zustandsbonus auf den Schaden in Höhe des doppelten Zaubergrades. Dies gilt nur für den initialen Schaden beim Wirken des Zaubers, und eine Kreatur erleidet den Schaden nur einmal pro Zauber, selbst wenn der Zauber die Kreatur mehrfach schädigen würde."
@@ -12,7 +12,7 @@
   Ersetze "Diese Zahl bestimmt dein Schlüsselattribut, welche besonderen Zauberkomponenten du nutzt und welche Aktion dir im Rahmen von Psyche entfesseln zur Verfügung steht. Die folgenden Optionen findest du in diesem Buch:" durch "Diese Wahl bestimmt dein Schlüsselattribut, welche besonderen Zauberkomponenten du nutzt und welche Aktion dir im Rahmen von Psyche entfesseln zur Verfügung steht. Die folgenden Optionen findest du in diesem Buch:"
 - **Seite 13: Schlüsselbegriff Verstärkung**  
   Ersetze den gesamten Beschreibungstext durch:  
-  Verstärkungen sind spezielle Gedankenformen, welche die Eigenschaften deiner Mentalen Zaubertricks modifizieren. Du kannst einen Verstärker nur auf einen mentalen Zaubertrick anwenden, indem du 1 Fokuspunkt als freie Aktion ausgibst. Wenn deine nächste Aktion das Wirken eines mentalen Zaubertricks ist, erlangst du dessen verstärkte Effekte. Da eine Verstärkung absolute Konzentration erfordert, kannst du einen Mentalen Zaubertrick nur mit insgesamt einer Verstärkung versehen; du kannst auch nicht zugleich eine Verstärkung und eine Zaubermodifizierende Fähigkeit beim selben Zaubertrick anwenden. Sollten eine Verstärkung und der Verstärkte Zaubertrick Schaden derselben Art verursachen, so kombiniere den Schaden, ehe Resistenzen und Schwächen des Zieles angerechnet werden. Talente der Kategorie Verstärkung erhöhen deine Optionen an verfügbaren Verstärkungen. Sollte eine Verstärkung einen eigenen Effekt entfalten, so entspricht dessen Grad dem des Verstärkten Zaubertricks.
+  Verstärkungen sind spezielle Gedankenformen, welche die Eigenschaften deiner Mentalen Zaubertricks modifizieren. Du kannst einen Verstärker nur auf einen mentalen Zaubertrick anwenden, indem du 1 Fokuspunkt als freie Aktion ausgibst. Wenn deine nächste Aktion das Wirken eines mentalen Zaubertricks ist, erlangst du dessen verstärkte Effekte. Wenn der Zauber eine Reaktion oder eine ausgelöste Freie Aktion ist, gib stattdessen den Fokuspunkt als Teil dieser Aktion aus, um die Verstärkung hinzuzufügen. Da eine Verstärkung absolute Konzentration erfordert, kannst du einen Mentalen Zaubertrick nur mit insgesamt einer Verstärkung versehen; du kannst auch nicht zugleich eine Verstärkung und eine Zaubermodifizierende Fähigkeit beim selben Zaubertrick anwenden. Sollten eine Verstärkung und der Verstärkte Zaubertrick Schaden derselben Art verursachen, so kombiniere den Schaden, ehe Resistenzen und Schwächen des Zieles angerechnet werden. Talente der Kategorie Verstärkung erhöhen deine Optionen an verfügbaren Verstärkungen. Sollte eine Verstärkung einen eigenen Effekt entfalten, so entspricht dessen Grad dem des Verstärkten Zaubertricks.
 - **Seite 14: Große Zähigkeit**  
   Ersetze das Klassenmerkmal durch:  
   **Zähigkeitsexpertise 9.**  
@@ -324,7 +324,7 @@
 - **Seite 154: Translokationskompass**  
   Ersetze in der ersten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Verfolgen" und "Interagieren, Konzentration" durch "(Handhaben, Konzentration)"  
   Ersetze in der ersten Aktivierungsfähigkeit außerdem "Dimensionstür" durch "Translokation" und "(z.B. Ebenenwechsel, Teleportation oder interdimensionale Portale)" durch "(z.B. Interplanares Teleportieren, Teleportieren oder interdimensionale Portale)"
-  Ersetze in der zweiten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Triangulieren"
+  Ersetze in der zweiten Aktivierungsfähigkeit "Aktivierung" durch "Aktivierung - Triangulieren" und ergänze die Kategorien "(Handhaben, Konzentration)"
 - **Seite 155: Conrasumünze**  
   Ersetze "Vorstellung" durch "(Konzentration)"  
   Ersetze bei der Variante Schlichter "solltest du eine Rechtschaffene Kreatur beeindrucken wollen" durch "solltest du eine Kreatur der Kategorie Aion beeindrucken wollen"
@@ -380,7 +380,7 @@
 - **Seite 181: Beschwörung eines Iriis**  
   Ersetze bei Glück im Auftritt "(Chaotisch, Erkenntnis, Glück, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
   Ersetze bei Schicksal im Auftritt "(Erkenntnis, Glück, Rechtschaffen, Vorhersage)" durch "(Glück, Vorhersage)" und im Abgang "(Erkenntnis, Unglück, Vorhersage)" durch "(Unglück, Vorhersage)"  
-- **Seite 182: Zeitbeschleunigen**  
+- **Seite 182: Zeit beschleunigen**  
   Ersetze "erhält den Zustand Beschleunigt und kann die zusätzliche Aktion jede Runde für Angreifen oder Laufen nutzen" durch "erhält bis zum Ende ihres Zuges den Zustand Beschleunigt und kann die zusätzliche Aktion nur zum Angreifen oder Laufen nutzen."
 - **Seite 183: Zeitzwilling**  
   Ersetze "Der als Ziel gewählte Verbündete wendet eine Reaktion auf" durch "Sobald du den Zauber wirkst wendet der als Ziel gewählte Verbündete eine Reaktion auf"
@@ -428,12 +428,11 @@
   *Fluchgebunden, Göttlich, Mystiker**  
   Deine Füße bewegen sich schneller, beinahe außerhalb deiner bewussten Kontrolle. Du erhältst für 1 Minute einen Zustandsbonus von 1,50 m auf deine Bewegungsraten.  
   Wenn du während der Wirkungsdauer Fluchgebunden 2 wirst, erhöht sich der Zustandsbonus auf +3 m. Wenn du während der Wirkungsdauer Fluchgebunden 3 wirst, erhöht sich der Zustandsbonus auf +4,50 m. Und wenn du während der Wirkungsdauer Fluchgebunden 4 wirst, erhöht sich der Zustandsbonus auf +6 m.  
-  **Auf Geborgter Zeit Talent 10**  
+  **Mit Geliehener Zeit \[2 Aktionen\] Talent 10**  
   *Fluchgebunden, Göttlich, Mystiker*  
   **Anforderungen** Mysterium der Zeit  
-  Du beschleunigst den persönlichen Zeitstrom eines Feindes, sodass er die Zeit schneller erlebt, was eine schreckliche Belastung für Geist und Körper darstellt. Eine Kreatur, die du als Ziel innerhalb von 9 m wählst, erleidet 3W6 Anhaltenden Mentalen Schaden mit einem einfachen Willenswurf. Am Ende des Zuges des Ziels erleidet es diesen Anhaltenden Schaden nach allen anderen Anhaltenden Schadenseffekten. Bevor das Ziel seinen Einfachen Wurf ablegt, um den Anhaltenden Schaden zu beenden, vergeht für es eine zusätzliche Runde. Dies beeinflusst die Dauer aller positiven Effekte, negativen Effekte, Leiden, Zustände und anderen Anhaltenden Schadensquellen. Das Ziel legt Rettungswürfe, Einfache Würfe und alle anderen Würfe ab und erleidet Schaden, als wäre diese Zeit tatsächlich vergangen. Das Ziel erleidet den Anhaltenden Mentalen Schaden durch Auf Geborgter Zeit nicht mehr als einmal pro Runde.  
-  Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 2 bist, steigt der Anhaltende Schaden auf 4W6.  
-  Wenn du beim Einsatz von Auf Geborgter Zeit Fluchgebunden 3 bist, steigt der Anhaltende Schaden auf 5W6.
+  Du beschleunigst den persönlichen Zeitstrom eines Gegners, wodurch dieser die Zeit schneller erlebt, was seinen Geist und Körper stark belastet. Eine Kreatur, die du innerhalb von 9 m zum Ziel nimmst, erleidet 3W6 Anhaltenden Mentalen Schaden (einfacher WIL). Am Ende des Zuges des Ziels erleidet sie diesen Anhaltenden Schaden nach allen anderen Anhaltenden Schäden. Bevor sie ihren Einfachen Wurf ausführt, um den Anhaltenden Schaden zu beenden, vergeht für sie eine weitere Runde; dies wirkt sich auf die Dauer aller positiven Effekte, negativen Effekte, Leiden, Zustände und anderen Anhaltenden Schäden aus. Der Betroffene führt Rettungswürfe, Einfache Würfe und alle anderen Würfe aus und erleidet Schaden, als wäre diese Zeit vergangen. Er erleidet den Anhaltenden Mentalen Schaden durch Mit Geliehener Zeit nicht mehr als einmal pro Runde.  
+  Wenn du bei der Anwendung von Mit Geliehener Zeit den Zustand Fluchgebunden 2 hast, erhöht sich der Anhaltende Schaden auf 4W6. Wenn du bei der Anwendung von Mit Geliehener Zeit den Zustand Fluchgebunden 3 hast, erhöht sich der Anhaltende Schaden auf 5W6.
 - **Seite 201: Neuzentrieren**  
   Ersetze "Kompetenzgrad Geübt in der Fertigkeit" durch "Kompetenzgrad Geübt in dem Wert"
 - **Seite 203: Geistesduellanten-Zugang**  

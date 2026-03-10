@@ -1,4 +1,40 @@
 # Klarstellungen
+- **Seite 125-126**  
+  Dein Vertrauter muss nicht anwesend sein, damit du Hexereien wirken kannst. Einige Hexereien sind jedoch nutzlos, wenn dein Vertrauter tot oder nicht anwesend ist, und du benötigst deinen Vertrauten, um als Hexe Fokus erneuern zu nutzen.
+- **Seite 169: Magierzauber am Tag**  
+  Die Tabelle enthält weder den zusätzlichen Zaubertrick noch die zusätzlichen Zauberplätze, die ein Magier durch seine Arkane Schule erhält.
+- **Seite 267**  
+  Ob du einen Gegenstand führst, kann kompliziert werden, wenn du eine Wurfwaffe mit der Rune Zurückkehrend oder einer anderen Fähigkeit verwendest, die eine geworfene Waffe wieder in deine Hand zurückkehren lässt. Normalerweise giltst du nicht mehr als eine Waffe führend, sobald du sie wirfst.  
+  Der Spielleiter kann jedoch zulassen, dass du für bestimmte Zwecke weiterhin als die Waffe führend zählst – etwa um in einer Haltung zu bleiben, die verlangt, dass du eine Waffe führst. Dies liegt jedoch vollständig im Ermessen des Spielleiters.  
+  Bei Gegenständen, die dazu gedacht sind, Runen zu teilen, gilt: Das Wurfwaffenbandelier (Schatzhort S. 105) ist ausdrücklich dafür vorgesehen, Runen auf Wurfwaffen zu duplizieren. Verdopplungsringe sind für Nahkampfwaffen gedacht, und Embleme der Gemeinsamen Kraft sind für eine Nahkampfwaffe und eine einhändige Feuerwaffe, Armbrust oder ähnliche Waffen vorgesehen. Auch hier kann dere Spielleiter Ausnahmen machen, abhängig von den Schätzen, die in deinem Spiel verfügbar sind.
+- **Seite 268**  
+  Hier eine Übersicht darüber, wie viele Aktionen benötigt werden, um einen Schild anzulegen oder abzunehmen.  
+  Anlegen: Das Anlegen eines Schilds erfordert 1 Interagieren-Aktion und verwendet beide Hände.  
+  Abnehmen: Das Abnehmen eines Schilds erfordert 1 Interagieren-Aktion und eine freie Hand. Da du (außer bei einer Tartsche) in der Regel bereits eine Hand am Schild hast, bedeutet das meist, dass beide Hände beschäftigt sind.  
+  Wenn du den Schild abnimmst, hältst du ihn anschließend normalerweise in einer Hand. Von dort aus kannst du ihn wie üblich fallen lassen, die Hand wechseln oder wegstecken.  
+  Deinen Griff zu ändern (eine freie Aktion) reicht nicht aus, um einen Schild abzulegen.  
+  Wenn dein Schild an dir festgeschnallt ist, kann er normalerweise nicht entwaffnet werden.
+- **Seite 282: Beidhändig**  
+  Wenn du über eine Fähigkeit verfügst, die die Würfelgröße deiner Waffe erhöht, und deine Waffe die Kategorie Beidhändig besitzt, erhöht diese Fähigkeit auch die beidhändige Würfelgröße.  
+  Beispielsweise hätte dein Kampfstab (der normalerweise einen W4 Schadenswürfel und Beidhändig W8 besitzt), wenn du ein Kleriker von Nethys mit dem Talent Gefährliche Einfache Waffe bist, einen W6 Schadenswürfel, wenn du ihn einhändig führst, oder W10, wenn du ihn beidhändig führst.
+- **Seite 282: Ergreifen**  
+  Diese Waffeneigenschaft wird hier zwar aufgeführt, es gibt in den Kernregeln Spieler aber keine Waffen mit dieser Waffeneigenschaft.
+- **Seite 361: Unsichtbarkeit**  
+  Unsichtbarkeit folgt den Regeln des Zustands Unsichtbar. Der zweite Satz fasst diese Regeln zusammen, deckt jedoch nicht jeden möglichen Fall ab – etwa Situationen, in denen du für Kreaturen, die dich beim Unsichtbarwerden beobachten, zunächst Versteckt bist, anstatt Unentdeckt zu sein.
+- **Seite 401**  
+  Was passiert mit Fähigkeiten, die von deinem Wurf abhängen, wenn du dein Würfelergebnis auf einen bestimmten Wert festlegst, anstatt tatsächlich zu würfeln? In der Regel zählt dies weiterhin als Wurf für Fähigkeiten, die durch deinen Wurf ausgelöst werden.  
+  Beispielsweise: Wenn du Routine verwendest, um automatisch ein Ergebnis von 10 + deinem Kompetenzbonus zu erhalten, und dieses Ergebnis ein Erfolg wäre, würde eine Fähigkeit, die für diese Fertigkeit gilt und besagt: „Wenn du einen Erfolg würfelst, erhältst du stattdessen einen kritischen Erfolg“, dein Ergebnis weiterhin zu einem kritischen Erfolg verbessern.  
+  Auch wenn diese allgemeine Regel in den meisten Fällen gelten sollte, kann der Spielleiter in bestimmten Situationen - abhängig von den jeweiligen Fähigkeiten und ihren Hintergründen - anders entscheiden.
+- **Seite 401**  
+  Wenn du von mehr als einem Effekt betroffen bist, der den Erfolgsgrad eines Wurfs verändert, entscheidet der Spielleiter, in welcher Reihenfolge diese angewendet werden.  
+  In der Regel ist es am sinnvollsten, einen Effekt, der den Erfolgsgrad erhöht, und einen Effekt, der ihn senkt, sich gegenseitig aufheben zu lassen - ähnlich wie bei den Kategorien Glück und Unglück.
+- **Seite 424**  
+  Winzige Kreaturen werden in den Regeln für Deckung durch Kreaturen nicht ausdrücklich hervorgehoben, aber die Regeln für winzige SC in Ruf der Wildnis und anderen Büchern besagen:  
+  „Wie andere winzige Kreaturen erhält der SC nicht automatisch geringe Deckung, nur weil er sich im Feld einer größeren Kreatur befindet, doch die Umstände können es ihm erlauben, Deckung zu nehmen.“  
+  Zur Klarstellung: Winzige Kreaturen können weiterhin Deckung gewähren, wenn sie sich auf der Linie eines Angriffs oder eines anderen Effekts befinden, gegen den Deckung gelten würde! Die Erklärung zu winzigen SC soll lediglich daran erinnern, dass das Teilen eines Feldes nicht automatisch Deckung gewährt, da das Teilen eines Feldes eine Situation ist, mit der winzige SC häufiger konfrontiert sind.
+- **Seite 442-444**  
+  Es ist möglich, dass eine Kreatur gleichzeitig unter mehreren Zuständen steht, die ihre Handlungen beeinflussen – etwa Fliehend, Gesteuert und Verwirrt.  
+  Der Spielleiter sollte anhand der konkreten Situation entscheiden, welcher Zustand Vorrang hat. Wir empfehlen dabei, sich für die unterhaltsamste Lösung zu entscheiden!
 # Errata
 - **Seite 13: Ein Spielbeispiel**  
   Ersetze im dritten Infokasten "Da Merisiel die Schurkenkarriere des Diebes gewählt hat, fügt Shay Merisiels +4 Geschicklichkeit zum Schaden hinzu und erhält insgesamt 9." durch "Da Merisiel mit einer Wurfwaffe angreift, fügt Shay Merisiels +1 Stärke zum Schaden hinzu und erhält insgesamt 9."
@@ -111,8 +147,6 @@
   Ersetze außerdem in der Voraussetzungen "Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte".
 - **Seite 124: Progressionstabelle der Hexe**  
   Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
-- **Seite 125-126 (Klarstellung)**  
-  Dein Vertrauter muss nicht anwesend sein, damit du Hexereien wirken kannst. Einige Hexereien sind jedoch nutzlos, wenn dein Vertrauter tot oder nicht anwesend ist, und du benötigst deinen Vertrauten, um als Hexe Fokus erneuern zu nutzen.
 - **Seite 126: Hexerei-Zaubertricks**  
   Ersetze "Die Begrenzung auf eine Hexerei pro Runde" durch "Die Begrenzung auf eine Hexerei pro Zug"
 - **Seite 126: Zauberexperte**  
@@ -192,8 +226,6 @@
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 168: Progressionstabelle des Magiers**  
   Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
-- **Seite 169: Magierzauber am Tag**  
-  Klarstellung: Die Tabelle enthält weder den zusätzlichen Zaubertrick noch die zusätzlichen Zauberplätze, die ein Magier durch seine Arkane Schule erhält.
 - **Seite 169: Zauberbuch**  
   Ersetze im zweiten Absatz "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die du vom Grad her wirken könntest; wähle diese Zauber aus den Gewöhnlichen arkanen Zaubern oder jenen, zu denen du ansonsten Zugang hast und die du mittels Zauber erlernen lernen kannst." durch "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die jedem Grad entsprechen können, für den du Zauberplätze besitzt. Wähle diese Zauber aus den Gewöhnlichen Zaubern deiner Tradition oder jenen, zu denen du ansonsten Zugang hast. Du kannst deinem Zauberbuch auch Zauber mittels der Zauber erlernen Aktivität hinzufügen."
 - **Seite 169: Steckenmacher**  
@@ -341,27 +373,13 @@
 - **Seite 264: Wolkensprung**  
   Ersetze den Beschreibungstext des Talents durch:  
   "Deine unvergleichliche Fertigkeit in Athletik erlaubt es dir, unmögliche Distanzen im Sprung zu überwinden. Verdreifache die Distanz für einen Weitsprung (so dass du 27 m mit einem Ergebnis von 30 bei deinem Athletikwurf überwinden würdest). Wenn du bei einem Hochsprung erfolgreich bist, verdreifachst du die Distanz nicht, sondern nutzt die gesprungene Distanz und mögliche Maximaldistanz der Regeln für einen Weitsprung. Beim Hochsprung oder Weitsprung kannst du außerdem die Anzahl der Aktionen erhöhen, die du dafür einsetzt (bis zur Anzahl verbliebener Aktionen in deinem Zug), um sogar eine Distanz zu springen, die deine Bewegungsrate übersteigt. Für jede weitere Aktion, die du ausgibst, addierst du deine Bewegungsrate zur möglichen Maximaldistanz deines Sprunges hinzu."
-- **Seite 267 (Klarstellung)**  
-  Ob du einen Gegenstand führst, kann kompliziert werden, wenn du eine Wurfwaffe mit der Rune Zurückkehrend oder einer anderen Fähigkeit verwendest, die eine geworfene Waffe wieder in deine Hand zurückkehren lässt. Normalerweise giltst du nicht mehr als eine Waffe führend, sobald du sie wirfst.  
-  Der Spielleiter kann jedoch zulassen, dass du für bestimmte Zwecke weiterhin als die Waffe führend zählst – etwa um in einer Haltung zu bleiben, die verlangt, dass du eine Waffe führst. Dies liegt jedoch vollständig im Ermessen des Spielleiters.  
-  Bei Gegenständen, die dazu gedacht sind, Runen zu teilen, gilt: Das Wurfwaffenbandelier (Schatzhort S. 105) ist ausdrücklich dafür vorgesehen, Runen auf Wurfwaffen zu duplizieren. Verdopplungsringe sind für Nahkampfwaffen gedacht, und Embleme der Gemeinsamen Kraft sind für eine Nahkampfwaffe und eine einhändige Feuerwaffe, Armbrust oder ähnliche Waffen vorgesehen. Auch hier kann dere Spielleiter Ausnahmen machen, abhängig von den Schätzen, die in deinem Spiel verfügbar sind.
-- **Seite 268 (Klarstellung)**  
-  Hier eine Übersicht darüber, wie viele Aktionen benötigt werden, um einen Schild anzulegen oder abzunehmen.  
-  Anlegen: Das Anlegen eines Schilds erfordert 1 Interagieren-Aktion und verwendet beide Hände.  
-  Abnehmen: Das Abnehmen eines Schilds erfordert 1 Interagieren-Aktion und eine freie Hand. Da du (außer bei einer Tartsche) in der Regel bereits eine Hand am Schild hast, bedeutet das meist, dass beide Hände beschäftigt sind.  
-  Wenn du den Schild abnimmst, hältst du ihn anschließend normalerweise in einer Hand. Von dort aus kannst du ihn wie üblich fallen lassen, die Hand wechseln oder wegstecken.  
-  Deinen Griff zu ändern (eine freie Aktion) reicht nicht aus, um einen Schild abzulegen.  
-  Wenn dein Schild an dir festgeschnallt ist, kann er normalerweise nicht entwaffnet werden.
 - **Seite 281: Fernkampfwaffen**  
   Ergänze in der Tabelle beim Kompositkurzbogen und Kompositlangbogen jeweils (Stufe 1) hinter ihrem Namen.
 - **Seite 282: Befestigt**  
   Entferne im vierten Satz "aber nur, wenn du den Schild führst"  
   Ersetze ganz am Ende "Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden." durch "Üblicherweise kann die Waffe nicht genutzt werden, wenn der an sie angebrachte Gegenstand Beschädigt ist. Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden."
-- **Seite 282: Beidhändig (Klarstellung)**  
-  Wenn du über eine Fähigkeit verfügst, die die Würfelgröße deiner Waffe erhöht, und deine Waffe die Kategorie Beidhändig besitzt, erhöht diese Fähigkeit auch die beidhändige Würfelgröße.  
-  Beispielsweise hätte dein Kampfstab (der normalerweise einen W4 Schadenswürfel und Beidhändig W8 besitzt), wenn du ein Kleriker von Nethys mit dem Talent Gefährliche Einfache Waffe bist, einen W6 Schadenswürfel, wenn du ihn einhändig führst, oder W10, wenn du ihn beidhändig führst.
-- **Seite 282: Ergreifen**  
-  Klarstellung: Diese Waffeneigenschaft wird hier zwar aufgeführt, es gibt in den Kernregeln Spieler aber keine Waffen mit dieser Waffeneigenschaft.
+- **Seite 287: Abenteurerrucksack**  
+  Entferne "zwei Gürteltaschen" in der Aufzählung.
 - **Seite 292: Alchemistische Bombem**  
   Ersetze "Eine Alchemistische Bombe ist eine Fernkampfkriegswaffe mit einer Entfernungseinheit von 6 m. Wie bei Verbrauchsgegenständen üblich können in Bomben keine Runen graviert werden." durch "Eine Alchemistische Bombe ist eine Kriegswurfwaffe mit einer Entfernungseinheit von 6 m. Sie kann nicht von Runen profitieren und sie addiert auch nicht deinen Stärkemodifikator auf Schadenswürfe, obwohl sie eine Wurfwaffe ist."
 - **Seite 301: Gestaltwandel**  
@@ -413,6 +431,8 @@
 - **Seite 334: Gesunder Leib**  
   Ergänze "Erhöhung (6.) Wie bei Grad 4 und füge zusätzlich Versteinert zur Liste der Zustände hinzu."  
   Ersetze den Text bei Erhöhung (8.) durch "Wie bei Grad 4 und füge zusätzlich Betäubt und Versteinert zur Liste der Zustände hinzu."
+- **Seite 334: Glocke der Wahrheit**  
+  Das Wirken des Zaubers kostet 2 Aktionen.
 - **Seite 335: Goblinpocken**  
   Ersetze "Phase 2 Kränkelnd 1 und Verlangsamt (1 Runde)" durch "Phase 2 Kränkelnd 1 und Verlangsamt 1 (1 Runde)"
 - **Seite 335: Göttliche Energielanze**  
@@ -487,6 +507,8 @@
   Ersetze die Kategorien des Zaubers durch "Handhaben, Illusion, Konzentration, Sichtbar".
 - **Seite 364: Verständigung**  
   Ersetze die Kategorien des Zaubers durch "Handhaben, Konzentration, Mental".
+- **Seite 365: Verwischte Spuren**  
+  Ersetze den Text bei Erhöhung (4.) durch "Die Wirkungsdauer erhöht sich auf 8 Stunden. Der Zauber hat eine Reichweite von 6 m und du kannst bis zu 10 Kreaturen als Ziele auswählen."
 - **Seite 365: Wahre Treffsicherheit**  
   Ersetze die Kategorien des Zaubers durch "Glück, Konzentration, Vorhersage".
 - **Seite 365: Vollständiges Verschwinden**  
@@ -502,7 +524,8 @@
   Ersetze den Beschreibungstext durch "Das nächste Mal, wenn du vor dem Ende deines Zuges einen Angriffswurf ausführst, würfle zweimal und verwende das bessere Resultat. Der Angriff ignoriert Situationsmalus auf den Angriffswurf sowie jeden Einfachen Wurf, der nötig wird, weil das Ziel Verborgen oder Versteckt ist. Du bist danach vorübergehen immun gegen _Zielsicherer Angriff_ für 10 Minuten."
 - **Seite 370: Etüde des Lehrmeisters**  
   Der Zauber heißt korrekt "Etüde des Wissenshüters".  
-  Außerdem sind die benötigten Aktionen falsch angegeben, der Zauber kann als Freie Aktion gewirkt werden.
+  Außerdem sind die benötigten Aktionen falsch angegeben, der Zauber kann als Freie Aktion gewirkt werden.  
+  Ergänze außerdem die Kategorie "Komposition"
 - **Seite 371: Mächtige Komposition**  
   Das Aktionssymbol fehlt, der Zauber kann als Freie Aktion gewirkt werden.
 - **Seite 371: Nachwirkende Komposition**  
@@ -512,6 +535,8 @@
   Ersetze außerdem oberhalb der horizontalen Linie "Rettungswurf WIL" durch "Verteidigung WIL"
 - **Seite 372: Elementare Beschwörung**  
   Der Zauber ist eine freie Aktion.
+- **Seite 373: Bösartige Schatten**  
+  Ersetze "Die Angriffe des Schattens sind Zaubernahkampfangriffe, die 1W10 Punkte Schaden zuzüglich deines Zauberattributsmodifikators zufügen" durch "Die Angriffe des Schattens sind Zaubernahkampfangriffe, die 2W10 Punkte Schaden zufügen"
 - **Seite 374: Fluch des Todes**  
   Ersetze in der Beschreibung des Fluchs "(Fluch)" durch "(Fluch, Leere, Tod)".
 - **Seite 375: Mantel des Betrügers**  
@@ -539,7 +564,8 @@
   Ersetze im Wirkungsbereich "4, 50 m-Ausstrahlung von oder 4,50 m-Kegel" durch "4,50 m-Ausstrahlung oder 4,50 m-Kegel"
 - **Seite 378: Beruhigende Worte**  
   Ersetze die Kategorie "Handhaben" durch "Mental".
-- **Seite 380: Bezaubernde Berührung**  
+- **Seite 379: Bezaubernde Berührung**  
+  Ergänze die Kategorie "Subtil"  
   Ersetze im letzten Absatz "Kritischer Erfolg" durch "Kritischer Fehlschlag".
 - **Seite 383: Ein Gesicht in der Menge**  
   Ersetze "+2 auf Würfe für Heimlichkeit Täuschung" durch "+2 auf Würfe für Heimlichkeit und Täuschung".  
@@ -566,8 +592,16 @@
   Ersetze beim Primären Wurf "Arkane Künste (Legende), Naturkunde (Legende), Okkultismus (Legende), Religionskunde (Legende)" durch "Arkane Künste (Legende), Naturkunde (Legende), Okkultismus (Legende) oder Religionskunde (Legende)"
 - **Seite 404: Rettungswürfe**  
   Ersetze im ersten Satz nach der allgemeinen Berechnungsformel für einen Zähigkeitswurf "(z.B. ein Ergreifen, das einen Wurf gegen deinen Reflex-SG erfordert)" durch "(z.B. ein Ergreifen, das einen Wurf gegen deinen Zähigkeits-SG erfordert)"
+- **Seite 409: Blutungsschaden**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Eine weitere besondere Art Körperlicher Schaden ist Blutungsschaden. Dabei handelt es sich um Anhaltenden Schaden, der Blutverlust repräsentiert. Üblicherweise sind nichtlebende Kreaturen bzw. Kreaturen, die zum Überleben nicht auf Blut angewiesen sind, immun gegen Blutungsschaden. Schwächen und Resistenzen gegen Körperlichen Schaden werden angewendet. Blutungsschaden endet automatisch, wenn du auf deine volle TP-Anzahl geheilt wirst.
 - **Seite 416: Angriffsspielwerte**  
   Ersetze "Schadenswürfe auf Seite 404" durch "Schadenswürfe auf Seite 406".
+- **Seite 417: In Deckung gehen**  
+  Ersetze die gesamte Aktion durch:  
+  **In Deckung gehen** \[1 Aktion\]  
+  **Anforderungen** Du profitierst von Normaler Deckung, befindest dich in der Nähe eines Objekts, das dir Deckung gibt, oder hast den Zustand Liegend.  
+  Du drückst dich gegen eine Wand oder duckst dich hinter ein Hindernis, um deine Deckung (Seite 424) besser ausnutzen zu können. Wenn du bereits Normale Deckung besitzt, erhältst du stattdessen Starke Deckung, die dir einen Situationsbonus von +4 auf die RK, auf Rettungswürfe gegen Bereichseffekte und auf Fertigkeitswürfe für Heimlichkeit zum Schleichen, Verstecken oder auf andere Art der Entdeckung zu entgehen gibt. Andernfalls erhältst du die Vorteile von Normaler Deckung (ein entsprechender Situationsbonus von +2). Bist du Liegend, dann erhältst du Starke Deckung gegen Fernkampfangriffe. Der Bonus hält so lange vor, bis du dich aus deinem aktuellen Feld fortbewegst, eine Offensivaktion ausführst, den Zustand Bewusstlos erhältst oder die Wirkung als Freie Aktion beendest.
 - **Seite 437: Kampf im Wasser**  
   Ersetze den dritten Aufzählungspunkt durch "Du erleidest einen Situationsmalus von –2 auf Hieb- oder Wuchtschaden verursachende Angriffswürfe, die durch Wasser gehen."  
   Ersetze außerdem den vierten Aufzählungspunkt durch "Bei Fernkampfangriffen durch oder gegen eine Kreatur, die sich unter Wasser befindet, wird die Entfernungseinheit der Waffe halbiert."
@@ -577,6 +611,9 @@
   Ersetze "Handwerk ist eine gute Möglichkeit" durch "Handwerkskunst ist eine gute Möglichkeit"
 - **Seite 442: Ausgelaugt**  
   Ersetze "Du erleidest einen Zustandsmalus in Höhe deines Zustandswertes für Ausgelaugt auf konstitutionsbasierende Würfe wie z. B. Zähigkeitswürfe." durch "Du erleidest einen Zustandsmalus in Höhe deines Zustandswertes für Ausgelaugt auf konstitutionsbasierende Würfe und SG, wie z. B. Zähigkeitswürfe."
+- **Seite 446: Aktionen erlangen und verlieren**  
+  Ersetze den ersten Absatz durch:  
+  Beschleunigt, Verlangsamt und Betäubt sind die hauptsächlichen Methoden, wie du bei einem Zug Aktionen erlangen oder verlieren kannst. Die Regeln hierfür findest du auf Seite 415. Diese Zustände modifizieren, wie viele Aktionen du zu Beginn deines Zuges erlangst. Wenn du während deines Zuges Beschleunigt oder Verlangsamt wirst, verändert das die Anzahl deiner Aktionen in diesem Zug nicht. Wenn du während deines Zuges Betäubt wirst, beende zunächst die Aktion oder Aktivität, die du gerade ausführst. Hat der Zustand Betäubt einen Wert, verlierst du anschließend verbleibende Aktionen, um diesen Wert zu verringern, anstatt bis zu deinem nächsten Zug zu warten. Solltest du unter widersprüchlichen Zuständen leiden, welche die Anzahl deiner Aktionen beeinflussen, wählst du, welche Aktionen du verlierst. Der Zauber Hast gibt dir z. B. eine Aktion, die du nur für Laufen oder einen Angriff benutzen kannst; solltest du ebenso den Zustand Verlangsamt besitzen, könntest du dich entscheiden, auf die durch Hast gewonnene Aktion zu verzichten und so deine übrigen, flexibleren Aktionen behalten.
 - **Seite 452: Kategorie Alchemistisch**  
   Ersetze den zweiten Satz durch "Sofern nicht anders angegeben sind Alchemistische Gegenstände nicht magisch und strahlen auch keine magische Aura aus."
 - **Seite 453: Kategorie Bauwerk**  
