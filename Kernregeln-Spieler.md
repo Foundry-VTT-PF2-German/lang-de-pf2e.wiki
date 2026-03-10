@@ -408,10 +408,15 @@
   Ersetze "Da der Effekt nichts mit Positiver oder Negativer Energie zu tun hat" durch "Da der Effekt nichts mit Lebens- oder Leerenenergie zu tun hat"
 - **Seite 333: Gesang der Ewigen Trauer**  
   Ersetze den Namen des Zaubers durch "Klagelied des Ewigen Bedauerns"
+- **Seite 334: Gesunder Leib**  
+  Ergänze "Erhöhung (6.) Wie bei Grad 4 und füge zusätzlich Versteinert zur Liste der Zustände hinzu."  
+  Ersetze den Text bei Erhöhung (8.) durch "Wie bei Grad 4 und füge zusätzlich Betäubt und Versteinert zur Liste der Zustände hinzu."
 - **Seite 335: Goblinpocken**  
   Ersetze "Phase 2 Kränkelnd 1 und Verlangsamt (1 Runde)" durch "Phase 2 Kränkelnd 1 und Verlangsamt 1 (1 Runde)"
 - **Seite 335: Göttliche Energielanze**  
   Ersetze "Führe einen Zauberangriffswurf" durch "Führe einen Fernkampf-Zauberangriffswurf".
+- **Seite 336: Göttliches Machtwort**  
+  Entferne den Eintrag für die Rechweite, da es sich um eine Ausstrahlung handelt.
 - **Seite 336 Halluzinationen erzeugen**  
   Ersetze beim Kritischen Fehlschlag "und erhält daher einen Situationsbonus von -4 auf Rettungswürfe zum Anzweifeln." durch "und erhält daher einen Situationsmalus von -4 auf Rettungswürfe zum Anzweifeln."
 - **Seite 336: Heiliges Licht**  
@@ -421,8 +426,13 @@
 - **Seite 338: Insektengestalt**  
   Streiche bei den Erhöhungen jeweils den Satz "Du musst genügend Platz haben, um zu wachsen, sonst geht der Zauber verloren."  
   Ersetze außerdem den Fernkampf-Angriff Netz der Spinne durch: "Netz (Entfernungseinheit 6 m), **Schaden** Das Ziel ist für 1 Runde oder bis es Entkommt Bewegungsunfähig"
+- **Seite 339: Klarer Verstand**  
+  Ersetze den Text bei Erhöhung (6.) durch "Wie bei Grad 4 und füge zusätzlich Todgeweiht zur Liste der Zustände hinzu."  
+  Ersetze den Text bei Erhöhung (8.) durch "Wie bei Grad 4 und füge zusätzlich Betäubt und Todgeweiht zur Liste der Zustände hinzu."
 - **Seite 339: Kleintiergestalt**
   Ersetze "Bewegungsrate von 3 m" durch "Bewegungsrate von 6 m"
+- **Seite 340: Kreatur vergrößern**  
+  Ersetze "Sie erhält einen Zustandsbonus von +2 auf ihren Nahkampfschaden" durch "Sie erhält einen Zustandsbonus von +2 auf Schadenswürfe für Nahkampfangriffe"
 - **Seite 341: Lebensenergie verleihen**  
   Ersetze "Du verstärkst deine Angriffe mit Lebensenergie. Die Anzahl der Ziele entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast." durch "Du verstärkst Angriffe mit Lebensenergie. Die Anzahl der Ziele, deren Angriffe verstärkt sind, entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast."
 - **Seite 342: Macht der Leere**  
@@ -449,6 +459,9 @@
   Ersetze den zweiten Satz im Beschreibungstext durch "Du kannst den Zauber Aufrechterhalten, um das Ziel 3 m nach oben oder unten zu bewegen."
 - **Seite 354: Seele einfangen**  
   Ersetze "nicht einmal durch solch mächtige Magie wie Wunsch" durch "nicht einmal durch solch mächtige Magie wie das Ritual Wunsch".
+- **Seite 354: Sicherer Schritt**  
+  Ersetze den Text bei Erhöhung (6.) durch "Wie bei Grad 4 und füge zusätzlich Versteinert zur Liste der Zustände hinzu."  
+  Ersetze den Text bei Erhöhung (8.) durch "Wie bei Grad 4 und füge zusätzlich Betäubt und Versteinert zur Liste der Zustände hinzu."
 - **Seite 356: Steinwand**  
   Ersetze "bis zu 18 m lange Steinwand" durch "bis zu 36 m lange Steinwand". Ersetze "Sie ist immun gegenüber Kritischen Treffern sowie Kälte- und Präzisionsschaden." durch "Sie ist immun gegenüber Kritischen Treffern und Präzisionsschaden."
 - **Seite 356: Synaptischer Impuls**  
@@ -459,6 +472,8 @@
   Ersetze in der Erhöhung auf Grad 5 "Die Reichweite erhöht sich auf 12 m" durch "Die Reichweite erhöht sich auf 18 m".
 - **Seite 358: Temperaturen trotzen**  
   Ersetze "Wähle zwischen Ernsthafter Hitze oder Großer Kälte" durch "Wähle zwischen Ernsthafter Hitze oder Kälte".
+- **Seite 359: Tiergestalt**  
+  Ersetze "Du erhältst unabhängig von der Art der von dir ausgewählten Kampfgestalt die folgenden Fähigkeiten und Spielwerte:" durch "Du erhältst unabhängig von dem von dir ausgewählten Tier die folgenden Fähigkeiten und Spielwerte:"
 - **Seite 361: Unsichtbarkeit**  
   Ersetze "Der Zauber dauert 1 Minute, aber er endet nicht, wenn das Ziel eine feindliche Handlung ausführt" durch "Der Zauber dauert 1 Minute, aber er endet nicht, wenn das Ziel eine feindselige Handlung ausführt".
 - **Seite 362: Verborgener Verstand**  
@@ -472,6 +487,9 @@
   Ersetze die Kategorien des Zaubers durch "Handhaben, Konzentration, Mental".
 - **Seite 365: Wahre Treffsicherheit**  
   Ersetze die Kategorien des Zaubers durch "Glück, Konzentration, Vorhersage".
+- **Seite 365: Vollständiges Verschwinden**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Du verbirgst eine Kreatur vor den Sinnen anderer. Das Ziel erhält den Zustand Unsichtbar, jedoch nicht nur für Sicht. Die durch Vollständiges Verschwinden verliehene Unsichtbarkeit gilt für alle genauen Sinne, die ein Beobachter besitzen könnte. Es ist jedoch weiterhin möglich, das Ziel zu finden, indem eine Kreatur die Aktion Suchen einsetzt und verschiedene Sinne nutzt – etwa aufgewirbelten Staub bemerkt, Lücken im Klangspektrum hört oder auf andere Weise die Anwesenheit einer ansonsten nicht wahrnehmbaren Kreatur entdeckt.
 - **Seite 367: Windwand**  
   Ersetze "Die Wand ist 1,50 m dick, 3 m hoch und 18 m lang." durch "Die Wand ist 1,50 m dick, 9 m hoch und 18 m lang.
 - **Seite 368: Wundersames Reittier**  
