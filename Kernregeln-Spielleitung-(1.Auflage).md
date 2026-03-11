@@ -1,3 +1,12 @@
+- **Seite 25: Initiative bei versteckten Gegnern**  
+  Ersetze die Überschrift durch "Initiative mit Heimlichkeit"  
+  Ersetze außerdem im zweiten Absatz die ersten beiden Sätze durch:  
+  Wenn du ermitteln möchtest, wer in einer Begegnung von anderen Teilnehmern Unbemerkt oder Unentdeckt bleibt, so vergleichst du weiterhin den SC-Heimlichkeitswurf für die Initiative mit dem Wahrnehmungs-SG ihrer Feinde. Wenn ihr Wurf höher oder gleich dem SG ausfällt, bleiben sie Unbemerkt oder Unentdeckt.
+- **Seite 83: Gegenstände und Schätze anpassen**  
+  Ersetze "Apexgegenstände erhöhen nicht mehr die Attributswerte." durch "Apexgegenstände erhöhen nicht mehr die Attributswerte. Solltest du Verstärkungsrunen entfernen, dann solltest du Schilde automatisch aufwerten."
+- **Seite 84: Lehrlinge**  
+  Ersetze beim Alchemistden Beschreibungstext durch:  
+  Alchemistenlehrlinge erhalten die Fortschrittliche Alchemie aus dem Klassenmerkmal Alchemie. Sie können pro Tag zwei alchemistische Gegenstände herstellen anstatt Intelligenzmodifikator + 4.
 - **Seite 102: Geisterchor**  
   Ersetze bei Profaner Gesang "Der Chor erhebt sich und sein Lied fügt nichtbösen Kreaturen" durch "Der Chor erhebt sich und sein Lied fügt lebenden Kreaturen"
 - **Seite 126: Archon**  
@@ -53,6 +62,8 @@ sofern Keine Sicht auch Visuelle Effekte
   Ersetze die Überschrift durch "Basisrunen"
 - **Seite 225: Besondere Waffen und Rüstungen**  
   Ersetze den Text durch "Anders als mit Runen verbesserte Rüstungen, Schilde und Waffen werden Spezifische Rüstungen, Schilde und Waffen (wie ein Mondlichtkettenhemd, ein Löwenschild oder ein Kukri des Blutvergießens) zu einem bestimmten Zweck geschaffen, und können durchaus anders als andere Gegenstände ihrer Art funktionieren. Spezifische magische Rüstungen, Schilde und Waffen können keine Eigenschaftsrunen tragen, du kannst ihnen allerdings Basisrunen hinzufügen, bzw. diese verbessern."
+- **Seite 225: Runen eingravieren**  
+  Ersetze "Du musst über die Anleitung für die Rune verfügen und imstande sein, magische Gegenstände herzustellen" durch "Du musst imstande sein, magische Gegenstände herzustellen"
 - **Seite 228: Abendholzrüstung**  
   Ersetze "verringert den Stärkewert um 2" durch "verringert den Stärkemodifikator um 1".
 - **Seite 228: Morgensilberrüstung**  
@@ -65,16 +76,20 @@ sofern Keine Sicht auch Visuelle Effekte
   Ersetze "Du musst auch über die Anleitung für die stärkere Rune verfügen; der Preis der Verbesserung ist gleich der Differenz zwischen den Preisen der beiden Runen." durch "Der Preis der Verbesserung ist gleich der Differenz zwischen den Preisen der beiden Runen."
 - **Seite 236: Waffenverbesserung**  
   Ersetze "Du musst auch über die Anleitung für die stärkere Rune verfügen; der Preis der Verbesserung ist gleich der Differenz zwischen den Preisen der beiden Runen." durch "Der Preis der Verbesserung ist gleich der Differenz zwischen den Preisen der beiden Runen."
+- **Seite 239: Verfallend**  
+  Entferne die Kategorie Säure.
 - **Seite 242: Keule des Kaplans**  
   Ersetze "Sie verwandelt sich in die Bevorzugte Waffe seiner Gottheit (als besäße sie die Rune Variabel)." durch "Sie verwandelt sich in die Bevorzugte Waffe seiner Gottheit (als besäße sie die Rune Variabel), außer dass dies auch funktioniert, wenn es sich bei der Bevorzugten Waffe um eine Fernkampfwaffe, eine zweihändige Waffe oder beides handelt."
 - **Seite 243: Sturmblitz - Variante Starker Sturmblitz**   
   Ersetze im ersten Satz "um ein +3 Elektrisches Rapier des Starken Schadens" durch "um ein +3 Stark Elektrisches Rapier des Starken Schadens"
 - **Seite 244: Beschreibungstext zu Alchemie**  
   Ersetze im Überschriftstext "Alchemistische Gegenstände sind nicht magisch – stattdessen nutzen sie die Eigenschaften hochreaktionsfähiger bis explosiver Chemikalien, exotischer Mineralien, pflanzlicher Wirkstoffe und anderer Substanzen." durch "Alchemistische Gegenstände nutzen die Eigenschaften hochreaktionsfähiger bis explosiver Chemikalien, exotischer Mineralien, pflanzlicher Wirkstoffe und anderer Substanzen. Daher strahlen, sie bis auf seltene Ausnahmen, keine magische Aura ab und können nicht durch Magie bannen aufgehoben werden oder davon betroffen sein."  
-  Ersetze den ersten Absatz durch "Alchemistische Gegenstände nutzen die Eigenschaften explosiver Chemikalien, exotischer Mineralien, potenter Pflanzen und anderer Chemikalien; man sprich bei all dem von alchemistischen Reagenzien. Mit seltenen Ausnahmen strahlen alchemistische
-Gegenstände keine magischen Auren ab und können auch nicht von Magie bannen betroffen werden. Alchemisten können Reagenzien mit einem geringen Teil ihrer eigenen Essenz aufladen, wodurch sie kurzlebige alchemistische Gegenstände effizient und ohne finanziellen Aufwand herstellen können. Auch in diesen Fällen strahlen alchemistische Gegenstände keine magischen Auren aus, sondern verwenden die Essenz des Alchemisten als zusätzlichen Katalysator für die alchemistischen Effekte, die die Gegenstände hervorbringen.
+  Ersetze den ersten Absatz durch "Alchemistische Gegenstände nutzen die Eigenschaften explosiver Chemikalien, exotischer Mineralien, potenter Pflanzen und anderer Chemikalien; man sprich bei all dem von alchemistischen Reagenzien. Mit seltenen Ausnahmen strahlen alchemistische Gegenstände keine magischen Auren ab und können auch nicht von Magie bannen betroffen werden. Alchemisten können Reagenzien mit einem geringen Teil ihrer eigenen Essenz aufladen, wodurch sie kurzlebige alchemistische Gegenstände effizient und ohne finanziellen Aufwand herstellen können. Auch in diesen Fällen strahlen alchemistische Gegenstände keine magischen Auren aus, sondern verwenden die Essenz des Alchemisten als zusätzlichen Katalysator für die alchemistischen Effekte, die die Gegenstände hervorbringen.
+- **Seite 244: Alchemistische Bombem**  
+  Ersetze "Alchemistische Bomben besitzen die Kategorie Bombe. Bomben sind Kriegswurfwaffen mit einer Entfernungseinheit von 6 m." durch "Alchemistische Bomben besitzen die Kategorie Bombe und außerdem die Kategorie Wurfwaffe, auch wenn dies nicht mit aufgeführt ist. Bomben sind Kriegswurfwaffen mit einer Entfernungseinheit von 6 m, allerdings fügsen sie im Gegensatz zu anderen Wurfwaffen nicht deinen Stärkemodifikator zum Schaden hinzu."
 - **Seite 244: Alchemistischer Flächenschaden**  
-  Ersetze den ersten Absatz durch "Einige Waffen und Effekte – wie z.B. alchemistische Bomben – besitzen die Kategorie Alchemistischer Flächenschaden (oder aus Platzgründen kurz AlchFläSchaden). Wenn du eine Waffe oder einen Effekt der Kategorie Alchemistischer Flächenschaden einsetzt, wird dein Stärkemodifikator nicht dem Schadenswurf hinzuaddiert. Wenn ein Angriff mit einer Waffe mit Alchemistischem Flächenschaden zu einem normalen Fehlschlag, normalem Erfolg oder Kritischem Erfolg führt, erleiden alle Kreaturen innerhalb von 1,50 m Entfernung zum Ziel den aufgeführten Flächenschaden, das Ziel eingeschlossen. Bei einem kritischen Fehlschlag dagegen verfehlt die Waffe oder der Effekt vollkommen und verursacht gar keinen Schaden. Addiere den Flächenschaden zum Ausgangsschaden beim Ziel, ehe Resistenzen oder Schwächen berücksichtigt werden. Der Alchemistische Flächenschaden wird bei einem Kritischen Treffer nicht multipliziert."  
+  Ersetze den ersten Absatz durch:  
+  Einige Waffen und Effekte – wie z.B. alchemistische Bomben – besitzen die Kategorie Alchemistischer Flächenschaden (oder aus Platzgründen kurz AlchFläSchaden). Bei einer Wurfwaffe mit der Kategorie Alchemistischer Flächenschaden fügst du deinen Stärkemodifikator nicht zum Schaden hinzu (selbst wenn der Gegenstand nicht die Kategorie Bombe besitzt). Wenn du eine Waffe oder einen Effekt der Kategorie Alchemistischer Flächenschaden einsetzt, wird dein Stärkemodifikator nicht dem Schadenswurf hinzuaddiert. Wenn ein Angriff mit einer Waffe mit Alchemistischem Flächenschaden zu einem normalen Fehlschlag, normalem Erfolg oder Kritischem Erfolg führt, erleiden alle Kreaturen innerhalb von 1,50 m Entfernung zum Ziel den aufgeführten Flächenschaden, das Ziel eingeschlossen. Bei einem kritischen Fehlschlag dagegen verfehlt die Waffe oder der Effekt vollkommen und verursacht gar keinen Schaden. Addiere den Flächenschaden zum Ausgangsschaden beim Ziel, ehe Resistenzen oder Schwächen berücksichtigt werden. Der Alchemistische Flächenschaden wird bei einem Kritischen Treffer nicht multipliziert.  
   Ersetze außerdem im zweiten Absatz "Verfehlst du das Ziel, so erleiden das Ziel und alle Kreaturen innerhalb von 1.50 m Entfernung zum Ziel nur 1 Punkt Alchemistischen Flächenschaden." durch "Verfehlst du das Ziel, so erleidet das Ziel nur 1 Punkt Alchemistischen Flächenschaden."
 - **Seite 248: Kontaktarten**  
   Ergänze bei der Kontaktart Verwundung am Ende des Beschreibungstextes "Eine Waffe oder ein Stück Munition kann stets nur mit einem Verwundungsgift bestrichen werden."
@@ -86,9 +101,12 @@ Gegenstände keine magischen Auren ab und können auch nicht von Magie bannen be
   Ändere den Schaden in Phase eins zu 7W8, in Phase 2 zu 8W8 und in Phase 3 zu 10W8
 - **Seite 259: Fluchttrank**  
   Ersetze "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend und einen Zustandsbonus von 12 m auf all deine Bewegungsraten" durch "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend vor allen feindlichen Kreaturen, von denen du weißt, und einen Zustandsbonus von +12 m auf all deine Bewegungsraten,"
+- **Seite 272: Hufseisen der Schnelligkeit**  
+  Ersetze "einen Gegenstandsbonus von +2 auf Fertigkeitswürfe für Athletik" durch "einen Situationsbonus von +2 auf Fertigkeitswürfe für Athletik"
 - **Seite 276: Lichtkristall**  
-  Ersetze den Beschreibungstext durch "Der Lichtkristall gehört zu den geläufigsten Anwendungen permanenter Magie. Dieser Stein oder Edelstein gibt ununterbrochen magisches Licht ab (Helles Licht auf 6 m Radius, Dämmerlicht auf weitere 6 m), braucht dafür auch keinen Sauerstoff, erzeugt keine
-Hitze. Der Kristall kann abgedeckt, nicht aber gelöscht werden."
+  Ersetze den Beschreibungstext durch "Der Lichtkristall gehört zu den geläufigsten Anwendungen permanenter Magie. Dieser Stein oder Edelstein gibt ununterbrochen magisches Licht ab (Helles Licht auf 6 m Radius, Dämmerlicht auf weitere 6 m), braucht dafür auch keinen Sauerstoff, erzeugt keine Hitze. Der Kristall kann abgedeckt, nicht aber gelöscht werden."
+- **Seite 282: Magische Zauberstäbe**  
+  Die Variante für einen Zauber des 5. Grades kostet 1.400 GM.
 - **Seite 295: Umhang des Illusionisten**  
   Entferne in der Aktivierungsfähigkeit den Satz "Während du Unsichtbar bist, erhalten deine Hirngespinste die Kategorie Subtil, so dass die sichtbaren Effekte deines Zauberwirkens verborgen werden."
 - **Seite 286: Aufbewahrungsgürtel**  
@@ -113,5 +131,8 @@ Hitze. Der Kristall kann abgedeckt, nicht aber gelöscht werden."
   **Kategorie** Luft, Elektrizität  
   **Aspekt** Luft  
   Das Relikt gewährt dir eine Bewegungsrate für Fliegen, die deiner Bewegungsrate oder 18 m entspricht, je nachdem, was größer ist. Darüber hinaus erleidet eine Kreatur, die dich mit einem Nahkampfangriff trifft, 5 Elektrizitätsschaden, und du kannst Blitzstrahl auf Grad 5 als Immanenten Zauber wirken.
+- **Seite 319: Runen als Gaben**  
+  Ergänze einen Abschnitt "Bestie" mit den folgenden Vorschlägen:  
+  **Waffe** (Gering) Furchteinflößend, Verwundend; **Waffe** (Mächtig) Schnell, Stark Furchteinflößend
 - **Seite 326: Kategorie Aion**  
   Ersetze den Beschreibungstext durch "Diese Beobachter sind die selbsternannten Verteidiger der Realität. Traditionelle Aionen sind in Form und Wesen dualistisch, verfolgen jeweils thematisch festgelegte Interessen und kommunizieren mittels einer seltsamen telepathischen Melange aus sensorischen Eindrücken, die als Vorstellung bezeichnet wird. Axiomiten und deren Kreationen sind Aionen, teilen aber nicht alle Charakteristiken traditioneller Aionen."

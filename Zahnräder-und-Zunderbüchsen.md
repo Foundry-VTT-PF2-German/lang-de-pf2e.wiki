@@ -2,7 +2,7 @@
   Ersetze bei Stufe 7 "Blitzschnelle Reflexe" durch "Ausgeprägte Reflexe", bei Stufe 11 "Entschlossenheit" durch "Ratternder Verstand", bei Stufe 13 "Wachsamkeit" durch "Wahrnehmungsexpertise" und bei Stufe 17 "Gestählt" durch "Härte des Ambosses".
 - **Seite 16: Schnellgang**  
   Ersetze die Beschreibung des Klassenmerkmals durch "Du besitzt eine Schar kleinerer, von dir selbst erfundener Geräte, von Muskelstimulatoren bis hin zu Schüttelkolben. Wenn es nötig ist, kannst du sie in Schnellgang setzen."  
-  Ersetze außerdem die Beschreibung des Fehlschlags durch "Deine Geräte jaulen besorgniserregend und beginnen zu qualmen. Deine Angriffe verursachen zusätzlich 1 Punkt Feuerschaden."  
+  Ersetze außerdem die Beschreibung des Fehlschlags durch "Deine Geräte jaulen besorgniserregend und beginnen zu qualmen. Deine Angriffe verursachen 1 Minute lang zusätzlich 1 Punkt Feuerschaden."  
   Ersetze außerdem die Beschreibung des Kritischen Fehlschlags durch: "Ups! Irgendetwas explodiert. Du erleidest Feuerschaden in Höhe deiner halben Stufe (aufgerundet) und kannst Schnellgang 1W4 Runden lang nicht verwenden, während deine Geräte sich abkühlen und zurücksetzen."
 - **Seite 17: Infobox Schlüsselbegriffe**  
   Reduziere den SG des Einfachen Wurfs bei Instabil von 17 auf 15.
@@ -25,7 +25,7 @@
   Ersetze bei Verstrickungswaffe den Beschreibungstext durch "Du hast deine Waffe so verändert, dass sie Drähte oder Gurte einschließt, oder dass sie eine flexible Konstruktion aufweist. Deine Innovation erhält die Eigenschaften Entwaffnen, Ergreifen und Zu Fall bringen."
 - **Seite 21: Bahnbrechende Rüstungsmodifikationen**  
   Ersetze bei Antimagische Panzerung "die direkt auf die Rüstung zielen (wie z. B. Metall erhitzen)" durch "die direkt auf die Rüstung zielen"  
-  Ersetze bei Schwere Konstruktion "Rüstungseigenschaften Bollwerk" durch "Rüstungseigenschaften Bollwerk, Verschanzen"
+  Ersetze bei Schwere Konstruktion "Rüstungseigenschaften Bollwerk" durch "Rüstungseigenschaften Bollwerk, Verschanzen Nahkampf und Fernkampf"
 - **Seite 21: Bahnbrechende Waffenmodifikation**  
   Ersetze bei "Integrierter Handschuh" den Text "(nur einhändige Waffe; darf nicht die Eigenschaft zweihändig haben)" durch "(nur einhändige Waffe; darf nicht die Eigenschaften Beidhändig oder Zielgenau haben)"  
   Ersetze außerdem bei Seilwerfer "Deine Waffeninnovation erhält die Eigenschaften Klettern und Zu Fall bringender Fernkampfangriff (siehe Randspalte S. 17)." durch "Deine Waffeninnovation erhält die Eigenschaften Klettern und Zu Fall bringender Fernkampfangriff (siehe Randspalte S. 17), sowie die Eigenschaft Einholbar, sollte es eine Wurfwaffe sein."  
@@ -66,16 +66,24 @@
   **Voraussetzungen** Geübt in Handwerkskunst  
   Du bist unglaublich geschickt darin, Anleitungen aus Gegenständen zu herzuleiten, oder sie zu zerlegen, um sie zu deaktivieren. Wenn du die Regelvariante für Handwerkskunst mit Kritischen Effekten nutzt und bei deinem Wurf für Herstellen zum herleiten einer Anleitung aus einem Gegenstand einen Kritischen Erfolg erzielst, kannst du den ursprünglichen Gegenstand wieder zusammensetzen und erhältst dabei einen der Boni für kritisches Handwerk (wie von deinem Spielleiter bestimmt).  
   Darüber hinaus kannst du Handwerkskunst statt Diebstahl zum Mechanismus ausschalten oder zum Schloss knacken verwenden.
+- **Seite 27: Verbesserter Konstruktgefährte**  
+  Ersetze "auch wenn du keine Aktion nutzt, um ihn anzuweisen," durch "auch wenn du nicht die Aktion Konstrukt anweisen nutzt"
 - **Seite 27: Zweigestaltige Waffe**  
   Ersetze in den Voraussetzungen "Waffeninnovation" durch "Schnellgangexpertise, Waffeninnovation"  
   Ersetze außerdem "Du hast deine Innovation mit austauschbaren, ineinandergreifenden Teilen gebaut, die du nutzen kannst, um deine Waffe in eine völlig andere Art von Waffe zu verwandeln. Wenn du dieses Talent nimmst, wähle eine Einfache Waffe oder eine Kriegswaffe der Stufe 0 oder 1." durch "Deine Innovation besitzt austauschbare, ineinandergreifende Teile, die du nutzen kannst, um sie in eine völlig andere Art von Waffe zu verwandeln. Wenn du dieses Talent nimmst, wähle eine Waffe der Stufe 0."
 - **Seite 31: Damit hast du nicht gerechnet!**  
   Ersetze "z. B., wenn du von einer Schockechse angegriffen wirst" durch "z. B., wenn du vom Blitz-Angriff eines Elementaren Orkans angegriffen wirst"
+- **Seite 32: Konstruktgefährten**  
+  Ersetze den ersten Abschnitt durch:  
+  Ein Konstruktgefährte ist ein loyales, halb-intelligentes Konstrukt, das gehorsam deine Befehle befolgt und etwa so intelligent ist wie ein Tier. Dein Konstruktgefährte hat die Kategorie Scherge und du erhältst die Aktion Konstrukt anweisen.  
+  **Konstrukt anweisen** \[1 Aktion\] (Hörbar, Konzentration)  
+  Du weist dein Konstrukt an entsprechend seiner Programmierung und deinen Befehlen zu handeln. Dein Konstrukt-Begleiter erhält 2 Aktionen während dieses Zuges. Schau dir für mehr Details die Kategorie Scherge an.
 - **Seite 40: Automatenkunde**  
-  Ersetze "Du hast außerdem Kompetenzgrad Geübt in Kenntnis (Automatenkunde)" durch "Du erhältst außerdem das Talent Zusätzliche Kenntnis für Kenntnis (Automaten)"
+  Ersetze "Du hast außerdem Kompetenzgrad Geübt in Kenntnis (Automatenkunde)" durch "Du erhältst außerdem das Talent Zusätzliche Kenntnis für Kenntnis (Automaten)"  
+  Ersetze außerdem "Erhöhe deinen Kompetenzgrad in Arkane Künste oder Handwerkskunst sowie in Kenntnis (Automatenkunde) auf Experte." durch "Erhöhe deinen Kompetenzgrad in Arkane Künste oder Handwerkskunst auf Experte."
 - **Seite 40: Verstärktes Chassis**  
   Ersetze Den gesamten Text durch:  
-  Dein Körper ist so konzipiert, dass er besonders widerstandsfähig ist. Dein Chassis besteht aus verstärkten Platten, die einen Gegenstandsbonus von +3 auf RK verleiht, mit einem GE-Limit von +1. Solltest du Stufe 5 oder höher erreichen, erhöht sich der Gegenstandsbonus auf +4 und ab Stufe 10 auf +5. Du kannst sie nicht abnehmen oder mit anderen Rüstungen kombinieren, Du kannst in ihr schlafen ohne den Zustand Erschöpft zu erhalten. Außerdem kannst du Rüstungsrunen auf deine Chassis wie auf eine Rüstung übertragen.  
+  Dein Körper ist so konzipiert, dass er besonders widerstandsfähig ist. Dein Chassis besteht aus verstärkten Platten, die einen Gegenstandsbonus von +3 auf RK verleiht, mit einem GE-Limit von +1. Solltest du Stufe 5 oder höher erreichen, erhöht sich der Gegenstandsbonus auf +4 und ab Stufe 10 auf +5. Du kannst sie nicht abnehmen oder mit anderen Rüstungen kombinieren, Du kannst in ihr schlafen ohne den Zustand Erschöpft zu erhalten. Außerdem kannst du Rüstungsrunen auf deine Chassis wie auf eine Rüstung übertragen. Dein Chassis gilt in Bezug auf Fähigkeiten und das Gravieren von Runen als Mittelschwere Rüstung in der Gruppe Platte.  
   **Verbesserung** Dein Chassis wird immer widerstandsfähiger. Du erhältst die Abwehrendes Chassis Reaktion.
 - **Seite 42: Astralteleportation**  
   Ersetze "Du kannst Dimensionstür einmal pro Stunde als Immanenten arkanen Zauber des 4. Grad wirken." durch "Du kannst Translokation einmal pro Stunde als Immanenten arkanen Zauber des 4. Grad wirken."  
@@ -93,7 +101,11 @@
   Ersetze die Voraussetzungen durch "Intelligenz +2"  
   Entferne den Absatz ab **Speziell**.
 - **Seite 50: Fahrzeugmechaniker-Zugang**  
+  Ersetze in den Voraussetzungen "Intelligenz 14" durch "Intelligenz +2"
   Entferne den Speziell-Eintrag.
+- **Seite 50: Werkstatt**  
+  Ersetze den Beschreibungstext nach den Voraussetzungen durch:  
+  Du bist geübt in der Arbeit in großen Fahrzeugwerkstätten und kannst an vielen Maschinen gleichzeitig arbeiten. Du erhältst das Fertigkeitstalent Schnelles Reparieren. Wenn du dieses Talent bereits besitzt, erhältst du stattdessen ein anderes Fertigkeitstalent der 1. Stufe, für das du die Voraussetzungen erfüllst. Außerdem stellst du, wenn du ein Fahrzeug erfolgreich reparierst, zusätzlich 10 Trefferpunkte wieder her - bei einem kritischen Erfolg 20 Trefferpunkte.
 - **Seite 52: Fallenbauer-Zugang**  
   Ersetze den Speziell-Eintrag durch:
   **Speziell** Du kannst das Zugangstalent für den Archetyp Fallenbauer wählen, auch wenn du noch keine drei Talente des Archetyps Fallensteller erworben hast.
@@ -262,7 +274,7 @@
   "Du führst deine Munition so mit dir, dass du nachladen kannst, während du zwei Waffen hältst. Solange du zwei einhändige Waffen führst, jede in einer anderen Hand, benötigst du keine freie Hand, um eine einhändig geführte Fernkampfwaffe nachzuladen."
 - **Seite 113: Defensivhaltung**  
   Ersetze den Namen des Talents durch "Erfahrener Munitionshersteller".  
-  Ersetze zudem den Beschreibungstext durch: "Du bist begabt im Fertigen von Munition. Du erhältst die Vorteile der Schnellen Alchemie und 4 Vielseitige Phiolen, kannst aber Schnelle Phiole nur nutzen, um Bomben oder alchemistische Munition herzustellen."
+  Ersetze zudem den Beschreibungstext durch: "Du bist begabt im Fertigen von Munition. Du erhältst die Vorteile der Schnellen Alchemie und 4 Vielseitige Phiolen, kannst aber Schnelle Phiole nur nutzen, um Bomben oder alchemistische Munition herzustellen. Nutzt du Schnelle Alchemie, um eine alchemistische Munition herzustellen, dann zählt dies wie 1 Aktion zum Aktivieren der Munition."
 - **Seite 113: Ersatzwaffe ziehen**  
   Ersetze den gesamten Text durch:
   **Auslöser** Dein Angriff mit einer Feuerwaffe resultiert in einer Fehlzündung.  
