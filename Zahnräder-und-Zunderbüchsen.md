@@ -279,6 +279,9 @@
   Ersetze den gesamten Text durch:
   **Auslöser** Dein Angriff mit einer Feuerwaffe resultiert in einer Fehlzündung.  
   Gleich nach der Fehlzündung ziehst du schnell eine Reserve. Lass die Waffe, bei der es zu einer Fehlzündung gekommen ist, los und Interagieren, um eine andere Waffe zu ziehen, die die gleiche oder eine geringere Anzahl an Händen benötigt.
+- **Seite 113: Feuerwaffenspezialist**  
+  Ersetze den Beschreibungstext durch:  
+  Du hast dein Training darauf ausgerichtet, selbst die komplexesten und ungewöhnlichsten Feuerwaffen und Armbrüste aus aller Welt zu meistern. Du behandelst in Bezug auf deinen Kompetenzgrad alle Spezialfeuerwaffen, als wären sie Kriegsfeuerwaffen und alle Spezialarmbrüste, als wären sie Kriegsarmbrüste.
 - **Seite 114: Zielgenauigkeit des Scharfschützen**  
   Ersetze "Du erlangst einen Situationsbonus von +2 auf diesen Angriffswurf und ignoriert die Verborgenheit des Zieles. Nutzt du eine Waffe mit Rückstoß, erleidest du nicht den normalen Situationsmalus auf diesen Angriff, solltest du für diesen Angriff nicht den erforderlichen Stärkemodifikator besitzen oder ohne einen Stabilisator schießen."
 - **Seite 115: Bumerangschuss**  
@@ -320,7 +323,7 @@
 - **Seite 131: Bestienwaffenschützen-Grundlagenzauberei**  
   Ersetze "Du entschlüsselst die ersten Geheimnisse der Bestienfeuerwaffen und erlangst Zugriff auf ihre synergistische Magie." durch "Du entschlüsselst die ersten Geheimnisse der Bestienfeuerwaffen und erlangst durch die Verstärkende Wirkung ihrer synergistischen Magie Zugriff auf deinen eigenen Vorrat magischer Energie."
 - **Seite 131: Bestienwaffenschützen-Expertenzauberei**  
-  Ersetze in den Voraussetzungen "Bestienwaffenschützen-Grundlagenzauberei" durch "Bestienwaffenschützen-Grundlagenzauberei oder Zauberschützen-Zugang".
+  Ersetze in den Voraussetzungen "Bestienwaffenschützen-Grundlagenzauberei" durch "Bestienwaffenschützen-Grundlagenzauberei oder Magier-Grundlagenzauberei".
 - **Seite 131: Bestienwaffenschützen-Meisterzauberei**  
   Ersetze in den Voraussetzungen "Bestienwaffenschützen-Expertenzauberei" durch "Bestienwaffenschützen-Expertenzauberei oder Magier-Expertenzauberei".
 - **Seite 131: Gelenkte Kugel**  
@@ -330,32 +333,30 @@
 - **Seite 132: Feuerwerker-Zugang**  
   Ersetze den kompletten Beschreibungstext bis zum Beginn der einzelnen Spezialeffekte durch:
   Du kennst das Geheimnis, wie du aus Schwarzpulver, Metallen und Papier Feuer und Klänge herauskitzeln kannst. Wahrscheinlich besitzt du eine formelle Ausbildung durch eine Feuerwerkergesellschaft in Tian Xia oder Vudra - oder vielleicht hast du auch einen Berg Feuerwerkskörper in einem alten Schiffswrack gefunden und ihre Geheimnisse aus eigener Kraft aufgedeckt.  
-  Du erlangst den Kompetenzgrad Geübt in Kenntnis (Feuerwerk), bzw. Experte, solltest du bereits Geübt sein. Du erhältst das Talent Alchemistische Gegenstände herstellen, sowie die Vorteile der Fortschrittlichen Alchemie und der Schnellen Alchemie, wodurch du während deiner täglichen Vorbereitungen bis zu 4 Vielseitige Phiolen herstellen kannst. Du kannst diese Phiolen während einer Erkundung genauso wieder auffüllen wie ein Alchemist. Du kannst deine vielseitigen Phiolen verwenden, um Feuerwerkskörper herzustellen, die Handlung Feuerwerk zünden und andere Talente dieses Archetyps zu nutzen (siehe unten).  
-  Du kannst mit deinen täglichen alchemistischen Verbrauchsgegenständen aus den Vorteilen der Fortschrittlichen Alchemie außerdem einen besonderen Gegenstand namens Feuerwerkspräsentation herstellen. Diese Feuerwerkspräsentationen sind darauf ausgelegt, beeindruckende Effekte zu erzeugen, mit denen du Zuschauer ins Staunen versetzen und sogar im Kampf einen Vorteil erlangen kannst. Du erlangst die Handlung Feuerwerk zünden und erlernst einige einfache Effekte. Im Rahmen anderer Feuerwerkertalente kannst du weitere, komplexere Präsentationen erlernen, die deine täglichen Feuerwerkspräsentationen nutzen. Der SG jeder Präsentation entspricht deinem Klassen- oder Zauber-SG, sofern dieser höher ist.
+  Du erlangst den Kompetenzgrad Geübt in Kenntnis (Feuerwerk), bzw. Experte, solltest du bereits Geübt sein. Du erhältst die Vorteile von Schnelle Alchemie (Kernregeln Spieler 2 S. 174) und stellst während deiner täglichen Vorbereitungen bis zu 4 Vielseitige Phiolen her. Diese Phiolen sind pyrotechnisch, besitzen die Kategorie Feuer und verursachen Feuerschaden statt Säureschaden. Du kannst Vielseitige Phiolen nur verwenden, um sie als Bomben zu werfen, für die Aktion Feuerwerk zünden (siehe unten), oder mit Schnelle Alchemie zur Herstellung von Feuerwerk-Verbrauchsgegenständen, einschließlich Anwendungen oder Ladungen Schwarzpulver, den Gegenstand Wunderkerze (Schatzhort S. 55) und anderen vom Spielleiter festgelegten Gegenständen. Du kannst deine Vielseitigen Phiolen während der Erkundung genauso wieder auffüllen wie ein Alchemist (Kernregeln Spieler 2 S. 59).  
+  Du kannst Feuerwerksvorführungen mit besonderen Effekten erschaffen, mit denen du Zuschauer in Staunen versetzt und sogar im Kampf Vorteile erlangen kannst. Du erhältst die Aktion Feuerwerk zünden und lernst einige grundlegende Effekte. Durch andere Talente des Feuerwerkers kannst du zusätzliche, komplexere Vorführungen lernen. Diese fügen deiner Aktion Feuerwerk zünden jeweils eine neue Feuerwerksvorführung hinzu, wobei jede ihre Anzahl an Aktionen und Effekte angibt. Der SG für Feuerwerk zünden entspricht deinem Klassen-SG oder deinem Zauber-SG, je nachdem, welcher höher ist.  
+  **Speziell** Wenn du Schnelle Alchemie aus einer anderen Quelle besitzt (etwa durch die Klasse Alchemist oder einen Zusatzklassearchetypen), kannst du normale Vielseitige Phiolen verwenden, um Feuerwerk zünden einzusetzen oder Feuerwerk-Verbrauchsgegenstände herzustellen. Jedes Mal, wenn du eine Vielseitige Phiole herstellst, entscheidest du, ob es sich um eine normale Phiole oder eine pyrotechnische Phiole handelt. Beide Arten zählen zu deiner maximalen Anzahl Vielseitiger Phiolen. Während der Erkundung kannst du nur pyrotechnische Phiolen wieder auffüllen, es sei denn, eine andere Fähigkeit erlaubt dir, auch normale Vielseitige Phiolen wieder aufzufüllen (etwa das Klassenmerkmal des Alchemisten). In diesem Fall kannst du jedes Mal entscheiden, welche Art von Phiole du auffüllst.  
   **Feuerwerk zünden** \[Eine Aktion bis drei Aktionen\] (siehe unten); (Handhaben)  
   **Kosten** "1 Vielseitige Phiole"  
-  **Anforderungen** Du hast eine Hand frei  
-  **Effekt** Du zündest eine Feuerwerkspräsentation  
-  Du kannst innerhalb von 6 m Entfernung Feuerwerk zünden, um ein sichtbares oder hörbares Signal zu erzeugen, oder einen der folgenden Spezialeffekte wählen. Eine Präsentation besitzt die aufgeführten Kategorien; sollte sie mehr als 1 Vielseitige Phiole kosten, so ist dies im Kosteneintrag vermerkt.
-  Entferne am Ende des Zugangseintrags den Block "Speziell".
+  **Anforderungen** Du hast Alchemistenwerkzeuge in Händen oder trägst sie am Leib und hast eine freie Hand  
+  **Effekt** Du zündest eine Feuerwerksvorführung. Du kannst innerhalb von 6 m Entfernung Feuerwerk zünden, um ein sichtbares oder hörbares Signal zu erzeugen, oder einen der folgenden Spezialeffekte wählen, wobei Talente weitere Möglichkeiten hinzufügen können. Eine Vorführung kostet zum Zünden die aufgeführten Aktionen und besitzt die aufgeführten Kategorien.  
+
+  Entferne außerdem beim Kanonenschlag ", welcher deiner Präsentation die Kategorie Hörbar hinzufügt"
 - **Seite 133: Feuerwerker-Experte**  
   Ersetze den Beschreibungstext durch:
-  Du bist besonders fähig im Herstellen von Feuerwerkskörpern, sodass du mächtigeres Feuerwerk anfertigen kannst als üblich. Stellst du mit Hilfe deiner Fortschrittlichen Alchemie Feuerwerkspräsentationen her, dann erzeugst du zwei Feuerwerkspräsentationen für jede deiner täglichen Verbrauchsgegenstände, die du ausgibst.
+  Du bist besonders fähig im Herstellen von Feuerwerkskörpern, sodass du mächtigeres Feuerwerk anfertigen kannst als üblich. Stellst du mit Hilfe deiner Fortschrittlichen Alchemie Feuerwerksvorführungen her, dann erzeugst du zwei Feuerwerksvorführungen für jede deiner täglichen Verbrauchsgegenstände, die du ausgibst.
 - **Seite 133: Heulende-Todesfee-Feuerwerk**  
   Ersetze den anfänglichen Beschreibungstext durch: "Du hast gelernt, wie du genau im richtigen Moment in deiner Darbietung einen plötzlichen und störenden Knaller entfesselst – eine Technik, durch die ein Zauberwirker beim Aussprechen seiner Magie ins Stolpern geraten kann. Du kannst das Feuerwerk Heulende Todesfee zünden."  
-  Ersetze in der Beschreibung der Aktion "**Auslöser** Eine Kreatur innerhalb von 9 m wirkt einen Zauber mit verbaler Komponente oder aktiviert einen Gegenstand mittels Befehlswort; **Effekt** Du lässt einen Feuerwerkskörper mit lautem Kreischen nahe der Kreatur explodieren." durch "**Auslöser** Eine Kreatur innerhalb von 9 m wirkt einen Zauber oder aktiviert einen Gegenstand mittels einer Aktivierung der Kategorie Konzentration; **Effekt** Du verbrauchst 1 Feuerwerkspräsentation oder 3 Vielseitige Phiolen und lässt einen Feuerwerkskörper mit lautem Kreischen nahe der Kreatur explodieren."
+  Ersetze in der Beschreibung der Aktion "**Auslöser** Eine Kreatur innerhalb von 9 m wirkt einen Zauber mit verbaler Komponente oder aktiviert einen Gegenstand mittels Befehlswort; **Effekt** Du lässt einen Feuerwerkskörper mit lautem Kreischen nahe der Kreatur explodieren." durch "**Auslöser** Eine Kreatur innerhalb von 9 m wirkt einen Zauber oder aktiviert einen Gegenstand mittels einer Aktivierung der Kategorie Konzentration; **Effekt** Du lässt einen Feuerwerkskörper mit lautem Kreischen nahe der Kreatur explodieren."
 - **Seite 133: Goblinfest-Feuerwerk**  
   Ersetze den Beschreibungstext der Aktion Goblinfest wie folgt (die Beschreibungen zu den Erfolgsgraden bleiben unverändert):
-  **Kosten** 1 Feuerwerkspräsentation  
-  **Effekt** Chaos füllt eine 6 m-Explosion innerhalb von 36 m Entfernung. Alle Kreaturen im Wirkungsbereich erleiden 3W6 Punkte Feuerschaden und 3W6 Punkte Schallschaden und müssen zudem einen Zähigkeitswurf ablegen. Du kannst Vielseitige Phiolen ausgeben, um den Effekt zu verstärken; für jede Vielseitige Phiole, die du als Teil dieser Präsentation ausgibst, erhöht sich der Feuer- und Schallschaden um jeweils 1W6 Punkte.
+  Chaos füllt eine 6 m-Explosion innerhalb von 36 m Entfernung. Alle Kreaturen im Wirkungsbereich erleiden 3W6 Punkte Feuerschaden und 3W6 Punkte Schallschaden und müssen zudem einen Zähigkeitswurf ablegen. Alle 3 Stufen erhöhen sich Feuer- und Schallschaden jeweils um 1W6. Du kannst 2 Vielseitige Phiolen statt 1 ausgeben, um den Feuer- und Schallschaden jeweils um 1W6 zu erhöhen, oder um 2W6 ab Stufe 16.
 - **Seite 133: Hustender-Drache-Feuerwerk**  
   Ersetze den Text der Aktion Hustender Drache durch:
-  **Kosten** 1 Feuerwerkspräsentation  
-  Wähle Hörbar oder Sichtbar; die Präsentation erhält die gewählte Kategorie. Lege einen Wurf zum Entgegenwirken gegen einen oder mehrere Effekte der fraglichen Kategorie innerhalb von 18 m ab. Bei Erfolg wird der Effekt bis zum Beginn deines nächsten Zuges unterdrückt, statt beendet. Nutze deinen Modifikator für Kenntnis (Feuerwerk) als Modifikator beim Entgegenwirkenwurf; dein Entgegenwirkengrad entspricht deiner halben Stufe für Fortschrittliche Alchemie (aufgerundet). Ein Hustender Drache kostet 2 Vielseitige Phiolen statt einer; du kannst aber die Kosten auf 3 Vielseitige Phiolen erhöhen und so der Präsentation die Kategorien Hörbar und Sichtbar verleihen, damit du Effekten beider Kategorien zugleich entgegenwirken kannst.
+  Wähle Hörbar oder Sichtbar; die Vorführung erhält die gewählte Kategorie. Lege einen Wurf zum Entgegenwirken gegen einen oder mehrere Effekte der fraglichen Kategorie innerhalb von 18 m ab. Bei Erfolg wird der Effekt bis zum Beginn deines nächsten Zuges unterdrückt, statt beendet. Nutze deinen Modifikator für Kenntnis (Feuerwerk) als Modifikator beim Entgegenwirkenwurf; dein Entgegenwirkengrad entspricht deiner halben Stufe für Fortschrittliche Alchemie (aufgerundet). Du kannst statt der üblichen Kosten 2 Vielseitige Phiolen und 3 Aktionen ausgeben und so der Vorführung die Kategorien Hörbar und Sichtbar verleihen, damit du Effekten beider Kategorien zugleich entgegenwirken kannst.
 - **Seite 133: Konfettiregen-Feuerwerk**  
   Ersetze den Beschreibungstext der Aktion Konfettiregen durch:
-  **Kosten** 1 Feuerwerkspräsentation  
-  Wähle eine fliegende Kreatur innerhalb von 18 m als Ziel. Bis zum Beginn deines nächsten Zuges muss die Kreatur, wann immer sie Fliegen nutzen will, einen Wurf für Akrobatik zum Im Flug manövrieren gegen den SG deiner Präsentation ablegen; bei Misslingen wird ihre Aktion Fliegen unterbrochen. Sollten alle Versuche der Kreatur zum Fliegen während ihres Zuges unterbrochen werden, so fällt sie am Ende ihres Zuges zu Boden, ohne Schaden zu erleiden. Ein Konfettiregen kostet 2 Vielseitige Phiolen statt einer.
+  Wähle eine fliegende Kreatur innerhalb von 18 m als Ziel. Bis zum Beginn deines nächsten Zuges muss die Kreatur, wann immer sie Fliegen nutzen will, einen Wurf für Akrobatik zum Im Flug manövrieren gegen den SG deiner Vorführung ablegen; bei Misslingen wird ihre Aktion Fliegen unterbrochen. Sollten alle Versuche der Kreatur zum Fliegen während ihres Zuges unterbrochen werden, so fällt sie am Ende ihres Zuges zu Boden, ohne Schaden zu erleiden.
 - **Seite 134: Glücklicher-Scharfschützen-Zugang**  
   Entferne den Speziell-Eintrag.
 - **Seite 136: Entwaffnender Fernkampf**  
@@ -385,7 +386,11 @@
   Ändere die Stufe des Talents von 12 auf 10.  
   Ersetze "Du kannst deine Einfachen Feuerwaffen mit unglaublicher Anmut nachladen" durch "Du kannst deine Feuerwaffen mit unglaublicher Anmut nachladen"
 - **Seite 137: Sprengmeister-Zugang**  
+  Ersetze "wie z.B. Kalkulierter Radius" durch "wie z.B. die Bombenwerfer-Entdeckung"  
   Entferne den Satz "**Speziell** Du kannst kein weiteres Zugangstalent wählen, bis du nicht wenigstens zwei weitere Talente dieses Archetyps erlangt hast."
+- **Seite 137: Kontrollierte Sprengung**  
+  Ersetze in den Voraussetzungen "Kalkulierter Radius" durch "Bombemwerfer-Entdeckung"  
+  Ersetze außerdem im Beschreibungstext "Falls du über Kalkulierter oder Vergrößerter Radius verfügst" durch "Falls du über die Bombenwerfer-Entdeckung oder Vergrößerter Radius verfügst"
 - **Seite 138: Pistolenkunstschützen-Zugang**  
   Ersetze "Dies zählt hinsichtlich weiterer Voraussetzungen als das Talent Pistolenjongleur, aber nicht als weiteres Pistolenkunstschützentalent hinsichtlich des folgenden Speziell-Eintrages." durch "Dies zählt hinsichtlich weiterer Voraussetzungen als das Talent Pistolenjongleur, aber nicht als weiteres Pistolenkunstschützentalent hinsichtlich der Voraussetzungen, um einen weiteren Archetyp wählen zu können."
 - **Seite 140: Schwachstelle nutzen**  
@@ -416,7 +421,7 @@
   Ersetze "Du kombinierst dein Wissen über arkane Theorien mit der Bindung zu deiner gewählten Waffe, sodass du einzigartige Effekte hervorbringen kannst, auch wenn dies nicht genügt, um richtige Zauber zu wirken." durch "Du kombinierst dein Wissen über arkane Theorien mit der Bindung zu deiner gewählten Waffe, sodass du einzigartige Effekte hervorbringen kannst. Dies ermöglicht dir, deine tödlichen Fertigkeiten mit einer Schusswaffe mit unterschiedlichster Zauberei zu kombinieren."
 - **Seite 142: Zauberschützen-Zugang**  
   Ersetze den Beschreibungstext durch:  
-  "Du wirkst Zauber wie ein Magier und erhältst ein Zauberbuch mit 4 gewöhnlichen Arkanen Zaubertricks deiner Wahl. Du erhältst die Aktivität Zauber wirken und kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du bist Geübt in Zauberangriffen und Zauber-SGs. Dein Schlüsselattribut für Zauber ist Intelligenz und deine Zauber sind Arkan. Du bist Geübt in Arkane Künste. Solltest du darin bereits Geübt sein, wirst du stattdessen in einer Fertigkeit deiner Wahl Geübt. Bei der Betrachtung der Vorteile durch die Magier-Grundlagenzauberei wird der Zauberschütze wie der Magier Archetyp behandelt.  
+  "Du wirkst Zauber wie ein Magier und erhältst ein Zauberbuch mit 4 gewöhnlichen Arkanen Zaubertricks deiner Wahl. Du erhältst die Aktivität Zauber wirken und kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du bist Geübt in Zauberangriffen und Zauber-SGs. Dein Schlüsselattribut für Zauber ist Intelligenz und deine Zauber sind Arkan. Du bist Geübt in Arkane Künste. Solltest du darin bereits Geübt sein, wirst du stattdessen in einer Fertigkeit deiner Wahl Geübt. Dieses Talent zählt für die Voraussetzungen der Magier-Grundlagenzauberei als Magier-Zugang.
   **Speziell:** Du kannst, außer dem Bestienwaffenschützen-Zugang, kein weiteres Zugangstalent wählen, bis du nicht zwei Talente des Zauberschützen oder Bestienwaffenschützen gewählt hast."
 - **Seite 143: Äthergeschoss**  
   Ersetze "Deine Geschosse fliegen durch mehr als drei Dimensionen - dies ermöglicht es ihnen, alles auf magische Weise zu umgehen, das nicht Teil deines Zieles ist." durch "Deine Geschosse fliegen durch mehr als drei Dimensionen und umgehen dadurch alle Hindernisse zwischen dir und deinem Ziel."
@@ -446,6 +451,8 @@
 - **Seite 152: Scatter**  
   Ersetze den kompletten Absatz durch:  
   "**Streuend:** Diese Waffe verschießt eine breitgefächerte Wolke von Kügelchen. Die Eigenschaft benennt immer den Wirkungsbereich und den Radius. Bei einem Treffer erleidet das Primärziel des Angriffs den aufgeführten Schaden, dann erleiden das Primärziel und alle anderen Kreaturen im Wirkungsbereich 1 Punkt Flächenschaden pro Waffenschadenswürfel desselben Schadenstyps wie der ursprüngliche Angriff."
+- **Seite 153: Gabelstock**  
+  Ergänze am Ende des Beschreibungstextes "Wie bei einem Dreibein (Seite 178) kannst du im Rahmen dieser Aktion deinen Griff an der Waffe ändern."
 - **Seite 153: Mithralbaum**  
   Ersetze den Namen durch "Morgensilberbaum".  
   Ersetze außerdem im Beschreibungstext "Weder ein Baum noch aus Mithral, erhielt diese Langwaffe ihren Namen durch die Legenden der Elfen von Jinin und sie ist dort auch öfters anzutreffen. Der elegante Mithralbaum ähnelt allerdings schon etwas einem Baum," durch "Weder ein Baum noch aus Morgensilber, erhielt diese Langwaffe ihren Namen durch die Legenden der Elfen von Jinin und sie ist dort auch öfters anzutreffen. Der elegante Morgensilberbaum ähnelt allerdings schon etwas einem Baum,"
@@ -568,13 +575,16 @@
 - **Seite 170: Schwarzpulver**  
   Ersetze in der Aktivierung "Interagieren" durch "(Handhaben)".
 - **Seite 171: Stilles Geschoss**  
-  Ersetze "Vorstellung" durch "(Konzentration)"
+  Ersetze "Vorstellung" durch "(Konzentration)"  
+  Ersetze außerdem "unterliegt den Effekten von Stille (4. Grad, SG 25)" durch "unterliegt den Effekten von Stille (4. Grad), sofern ihr kein Willenswurf gegen SG 25 gelingt"
 - **Seite 171: Traumkugel**  
   Ersetze in der Aktivierung "Befehlswort" durch "(Konzentration)".
 - **Seite 171: Trittsteinkugel**  
   Ersetze in der Aktivierung "Interagieren, Vorstellung" durch "(Handhaben, Konzentration)"
 - **Seite 171: Verlässliches Geschoss**  
   Ersetze in der Aktivierung "Befehlswort" durch "(Konzentration)".
+- **Seite 178: Dreibein**  
+  Ergänze den folgenden Satz nach dem zweiten Satz: "Wenn die Rückstoßwaffe zwei Hände erfordert, kannst du im Rahmen dieser Aktion deinen Griff an der Waffe ändern."
 - **Seite 179: Makellose Holster**  
   Benenne die Aktivierungsfähigkeit als "Reinigen" und ersetze "Vorstellung" durch "(Konzentration)".
 - **Seite 180: Dunkelsichtzielfernrohr**  
@@ -591,6 +601,8 @@
 - **Seite 181: Markierendes Zielfernrohr**  
   Benenne die Aktivierungsfähigkeit als "Hervorheben" und ersetze "Interagieren (Hörbar, Licht, Verwandlung)" durch "(Handhaben, Hörbar, Licht)".
 - **Seite 182: Unbewegliches Dreibein**  
+  Ersetze den Beschreibungstext vor der Aktivierungsfähigkeit durch:  
+  Dieses kupferne Dreibein besitzt einen magischen Kern, der sich nicht bewegen lässt, sobald er magisch an einem Ort verankert wurde - ein perfektes Beispiel für das Zusammenspiel von magischen Gegenständen und dem Einfallsreichtum von Ingenieuren und Erfindern. Diese exzentrische Macht wird für den pragmatischen Einsatz zur Stabilisierung von Waffen genutzt, wo es z.B. keinen festen Boden gibt. Diese Gerätschaften finden in extraplanaren und aquatischen Umgebungen ebenso ihre Anwendung wie in den Händen von fliegenden oder kletternden Heckenschützen, die andernfalls den Rückstoß ihrer Waffen nicht abfangen könnten.  
   Ersetze bei der Aktivierung "Interagieren" durch "(Handhaben)"
 - **Seite 182: Vergrößerungszielfernrohr**  
   Benenne die Aktivierung als "Heranzoomen", ersetze "Interagieren" durch "(Handhaben)" und zudem "Dein Blick zoomt auf deine Ziele" durch "Du zoomst an deine deine Ziele heran"
