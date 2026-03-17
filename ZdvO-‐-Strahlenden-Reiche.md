@@ -6,6 +6,8 @@
   Schrei des Adlers: Der SG mit einer +3 Rune erhöht sich auf 35.
 - **Seite 53: Ausbremsen**  
   Der Zauber vergibt einen Zustandsmalus auf Bewegungsraten
+- **Seite 53: Strahlende Sphäre**  
+  Der Zauber benötigt 3 Aktionen zum wirken
 - **Seite 125: Seelensenke**  
   Seelensenke hat eine Talentstufe von 8
 - **Seite 125: Instrument des Todes**  
