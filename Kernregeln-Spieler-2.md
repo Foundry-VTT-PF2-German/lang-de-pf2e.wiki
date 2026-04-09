@@ -1,3 +1,18 @@
+# Klarstellungen
+- **Seite 59: Schnelle Alchemie**  
+  Schnelle Alchemie erschafft einen Gegenstand, der nur bis zum Beginn deines nächsten Zuges wirksam bleibt (bzw. bis zum Ende deines aktuellen Zuges im Fall einer Vielseitigen Phiole). Außerdem heißt es, dass ein durch einen solchen Gegenstand erzeugter Effekt, der normalerweise länger als 10 Minuten andauern würde, stattdessen nur 10 Minuten anhält.  
+  Der Teil, der besagt, dass der Gegenstand „wirksam bleibt“, bedeutet, dass der Gegenstand nur innerhalb dieses Zeitfensters aktiviert werden kann. Der Effekt ist alles, was nach der Aktivierung des Gegenstands fortbesteht.  
+  Beispiel: Wenn du mit Schneller Alchemie ein Starkes Silberzungen-Mutagen herstellst, musst du es bis zum Beginn deines nächsten Zuges trinken, sonst wird es wirkungslos. Tust du dies rechtzeitig, erhältst du seine Effekte jedoch nur für 10 Minuten statt der üblichen 1 Stunde.  
+  Ähnlich verhält es sich mit einem Lethargiegift: Du musst es vor Beginn deines nächsten Zuges aktivieren, indem du es aufträgst. Danach bleibt die Waffe bis zu 10 Minuten vergiftet. Trifft jemand nach 9 Minuten mit dieser Waffe, kann die daraus resultierende Verseuchung aufgrund der Ausnahme für langsam wirkende Verseuchungen (siehe Seitenleiste auf Seite 61) länger als die 10 Minuten anhalten.
+- **Seite 61: Chirurg**  
+  Mit dem Forschungsvorteil des Chirurgen ist es nicht immer eindeutig, wie Boni und Mali angewendet werden, wenn du einen Wurf für Heilkunde mit deinem Modifikator für Handwerkskunst ablegst. Du kannst jeden Bonus anwenden, der entweder deinen Modifikator für Handwerkskunst oder für Heilkunde beeinflussen würde, solange er für die Aktion relevant ist.  
+  Beispiele:
+  - Der +1 Gegenstandsbonus auf Würfe für Handwerkskunst durch ein Vergrößerungsmonokel des Handwerkers gilt auch für deine Würfe für Heilkunde, ebenso wie der +1 Bonus auf Würfe für Heilkunde durch Heilerhandschuhe. Trägst du beide Gegenstände, wendest du dennoch wie üblich nur einen Gegenstandsbonus an.  
+  - Gilt ein Bonus oder eine Fähigkeit nur für bestimmte Aktionen oder Kategorien, bleibt diese Einschränkung bestehen. Heilerhandschuhe wirken also nicht bei Reparieren, da du dort keinen Wurf für Heilkunde durch Handwerkskunst ersetzt, sondern eine normale Aktion für Handwerkskunst ausführst. Ein erweitertes Alchemistenlabor gewährt keinen Bonus beim Wunden versorgen mit Handwerkskunst, da es nur beim Herstellen alchemistischer Gegenstände hilft, nicht bei allen Würfen für Handwerkskunst.  
+  Dasselbe gilt für Mali: Verleiht dir ein Fluch einen Zustandsmalus auf alle würfe für Handwerkskunst, gilt dieser auch für einen Wurf für Handwerkskunst zum Wunden versorgen. Gibt dir Stufe 2 desselben Fluchs einen Zustandsmalus auf alle Würfe für Heilkunde, gilt dieser ebenfalls beim Wunden versorgen, selbst wenn du dabei Handwerkskunst statt Heilkunde verwendest. Dieser Malus würde jedoch nicht greifen, wenn du etwas Reparierst.  
+  Der Forschungsvorteil ist dazu gedacht, dir zu erlauben, Handwerkskunst umfassend anstelle von Heilkunde zu verwenden, ohne durch zu viele Einschränkungen benachteiligt zu werden. Wie immer kann der Spielleiter in Einzelfällen Ausnahmen festlegen.
+
+# Errata
 - **Seite 18: Parthogenetischer Schlüpfling**  
   Ersetze den Namen durch "Parthenogenetischer Schlüpfling"
 - **Seite 26: Flügelchen**  
@@ -20,6 +35,15 @@
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
   Ersetze "Wenn du im Erkundungsmodus Reagenzien sammelst, kannst du drei Phiolen statt zwei zurückerlangen." durch "Wenn du zwei Gegenstände herstellst, musst du für jeden eine Vielseitige Phiole aufwenden."
+- **Seite 61: Mutagenist**  
+  Ersetze bei den Phiolenoptionen "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens bis zum Beginn deines nächsten Zuges zu unterdrücken." durch "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens für 1 Minute zu unterdrücken."
+- **Seite 62: Toxikologe**  
+  Ersetze den Forschungsvorteil durch:  
+  **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer einzelnen Aktion aktivieren, sofern du es auf eine Waffe anwendest, die du führst, oder auf ein Geschoss, das sich an deiner Person befindet oder in eine von dir geführte Waffe geladen ist. Dabei kann es sich um einen Gegenstand handeln, den du bereits in der Hand hältst, oder du kannst im Rahmen dieser einzelnen Aktion eine Interagieren-Aktion ausführen, um einen geeigneten Gegenstand zu ziehen oder ihn mittels Schneller Alchemie herzustellen. Selbst wenn du durch Schnelle Alchemie mehr als einen Gegenstand herstellen könntest (etwa durch das Klassenmerkmal Doppelte Alchemie), kannst du dennoch nur einen aktivieren. Zusätzlich mischst du säurehaltige und giftige alchemistische Substanzen auf flexible Weise. Deine Aufgeladenen Gegenstände mit der Kategorie Gift können auch Kreaturen betreffen, die gegen Gift immun sind. Eine solche Kreatur erleidet statt Giftschaden Säureschaden, wenn sie entweder immun gegen Gift ist oder dies für sie nachteiliger wäre (nach Ermessen des Spielleiters).
+- **Seite 64: Heilendes Mutagen**  
+  Ergänze die folgenden Voraussetzungen:  
+  **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
+  Ersetze außerdem "Du erlangst 1W6 Trefferpunkte pro 2 Gegenstandsstufen des Mutagens zurück (Minimum 1W6)" durch "Du erlangst 1W6 Trefferpunkte für je zwei deiner Stufen zurück"
 - **Seite 67: Überlegendes Erquickendes Elixier**  
   Ersetze den Namen durch "Überlegenes Erquickendes Elixier"  
   Ersetze außerdem "Deine Kräftigenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Kräftigenden Elixier entgegenwirken kannst:" durch "Deine Erquickenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Erquickenden Elixier entgegenwirken kannst:"
