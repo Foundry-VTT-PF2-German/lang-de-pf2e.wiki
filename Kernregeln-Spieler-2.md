@@ -9,8 +9,9 @@
   Beispiele:
   - Der +1 Gegenstandsbonus auf Würfe für Handwerkskunst durch ein Vergrößerungsmonokel des Handwerkers gilt auch für deine Würfe für Heilkunde, ebenso wie der +1 Bonus auf Würfe für Heilkunde durch Heilerhandschuhe. Trägst du beide Gegenstände, wendest du dennoch wie üblich nur einen Gegenstandsbonus an.  
   - Gilt ein Bonus oder eine Fähigkeit nur für bestimmte Aktionen oder Kategorien, bleibt diese Einschränkung bestehen. Heilerhandschuhe wirken also nicht bei Reparieren, da du dort keinen Wurf für Heilkunde durch Handwerkskunst ersetzt, sondern eine normale Aktion für Handwerkskunst ausführst. Ein erweitertes Alchemistenlabor gewährt keinen Bonus beim Wunden versorgen mit Handwerkskunst, da es nur beim Herstellen alchemistischer Gegenstände hilft, nicht bei allen Würfen für Handwerkskunst.  
+
 Dasselbe gilt für Mali: Verleiht dir ein Fluch einen Zustandsmalus auf alle würfe für Handwerkskunst, gilt dieser auch für einen Wurf für Handwerkskunst zum Wunden versorgen. Gibt dir Stufe 2 desselben Fluchs einen Zustandsmalus auf alle Würfe für Heilkunde, gilt dieser ebenfalls beim Wunden versorgen, selbst wenn du dabei Handwerkskunst statt Heilkunde verwendest. Dieser Malus würde jedoch nicht greifen, wenn du etwas Reparierst.  
-  Der Forschungsvorteil ist dazu gedacht, dir zu erlauben, Handwerkskunst umfassend anstelle von Heilkunde zu verwenden, ohne durch zu viele Einschränkungen benachteiligt zu werden. Wie immer kann der Spielleiter in Einzelfällen Ausnahmen festlegen.
+Der Forschungsvorteil ist dazu gedacht, dir zu erlauben, Handwerkskunst umfassend anstelle von Heilkunde zu verwenden, ohne durch zu viele Einschränkungen benachteiligt zu werden. Wie immer kann der Spielleiter in Einzelfällen Ausnahmen festlegen.
 
 # Errata
 - **Seite 18: Parthogenetischer Schlüpfling**  
