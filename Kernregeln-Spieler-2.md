@@ -75,6 +75,8 @@
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
+- **Seite 103: Präzisionsangriff**  
+  Entferne den 1. Satz und im 2. Satz "Elan hast und"
 - **Seite 103: Große Zähigkeit**  
   Ersetze den Namen durch "Ausgeprägte Zähigkeit"
 - **Seite 105: Du bist der Nächste!**  
