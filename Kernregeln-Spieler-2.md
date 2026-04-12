@@ -29,7 +29,10 @@
 - **Seite 48: Schuppige Haut**  
   Ersetze "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +2 auf deine RK mit einem GE-Limit von +3." durch "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +1 auf deine RK mit einem GE-Limit von +3. Der Gegenstandsbonus erhöht sich auf der 5. Stufe auf +2."
 - **Seite 50: Fahrer**  
-  Ersetze den Text durch "Du lebst praktisch hinter dem Steuer eines Fahrzeugs und kannst alles bewältigen, was die Straße, die Wellen oder der Himmel dir entgegenwerfen. Du erlebst gerne Abenteuer und testest deine Fähigkeiten mit neuen und interessanten Fahrzeugen. Wähle zwei Attributsverbesserungen aus, von denen eine wahlweise dem Attribut Stärke oder Geschicklichkeit zugewiesen werden muss und die andere ein beliebiges Attribut steigern kann. Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken) oder der Kenntnis (Fahren) sowie das Fertigkeitstalent Routine mit gewählten Kenntnisfertigkeit."
+  Ersetze den Text durch:  
+  Du lebst praktisch hinter dem Steuer eines Fahrzeugs und kannst alles bewältigen, was die Straße, die Wellen oder der Himmel dir entgegenwerfen. Du erlebst gerne Abenteuer und testest deine Fähigkeiten mit neuen und interessanten Fahrzeugen.  
+Wähle zwei Attributsverbesserungen aus, von denen eine wahlweise dem Attribut Stärke oder Geschicklichkeit zugewiesen werden muss und die andere ein beliebiges Attribut steigern kann.  
+Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken) oder der Kenntnis (Fahren) sowie das Fertigkeitstalent Routine mit gewählten Kenntnisfertigkeit.
 - **Seite 58: Progressionstabelle des Alchemisten**  
   Ersetze bei Stufe 9 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 60: Ausgeprägte Wahrnehmung**  
