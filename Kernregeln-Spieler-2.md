@@ -32,7 +32,7 @@
   Ersetze den Text durch:  
   Du lebst praktisch hinter dem Steuer eines Fahrzeugs und kannst alles bewältigen, was die Straße, die Wellen oder der Himmel dir entgegenwerfen. Du erlebst gerne Abenteuer und testest deine Fähigkeiten mit neuen und interessanten Fahrzeugen.  
 Wähle zwei Attributsverbesserungen aus, von denen eine wahlweise dem Attribut Stärke oder Geschicklichkeit zugewiesen werden muss und die andere ein beliebiges Attribut steigern kann.  
-Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken) oder der Kenntnis (Fahren) sowie das Fertigkeitstalent Routine mit gewählten Kenntnisfertigkeit.
+Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken), sowie das Fertigkeitstalent Routine (Kenntnis [Fahrzeuglenken]).
 - **Seite 58: Progressionstabelle des Alchemisten**  
   Ersetze bei Stufe 9 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 60: Ausgeprägte Wahrnehmung**  
@@ -43,7 +43,8 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze bei den Phiolenoptionen "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens bis zum Beginn deines nächsten Zuges zu unterdrücken." durch "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens für 1 Minute zu unterdrücken."
 - **Seite 62: Toxikologe**  
   Ersetze den Forschungsvorteil durch:  
-  **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer einzelnen Aktion aktivieren, sofern du es auf eine Waffe anwendest, die du führst, oder auf ein Geschoss, das sich an deiner Person befindet oder in eine von dir geführte Waffe geladen ist. Dabei kann es sich um einen Gegenstand handeln, den du bereits in der Hand hältst, oder du kannst im Rahmen dieser einzelnen Aktion eine Interagieren-Aktion ausführen, um einen geeigneten Gegenstand zu ziehen oder ihn mittels Schneller Alchemie herzustellen. Selbst wenn du durch Schnelle Alchemie mehr als einen Gegenstand herstellen könntest (etwa durch das Klassenmerkmal Doppelte Alchemie), kannst du dennoch nur einen aktivieren. Zusätzlich mischst du säurehaltige und giftige alchemistische Substanzen auf flexible Weise. Deine Aufgeladenen Gegenstände mit der Kategorie Gift können auch Kreaturen betreffen, die gegen Gift immun sind. Eine solche Kreatur erleidet statt Giftschaden Säureschaden, wenn sie entweder immun gegen Gift ist oder dies für sie nachteiliger wäre (nach Ermessen des Spielleiters).
+  **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer einzelnen Aktion aktivieren, sofern du es auf eine Waffe anwendest, die du führst, oder auf ein Geschoss, das sich an deiner Person befindet oder in eine von dir geführte Waffe geladen ist. Dabei kann es sich um einen Gegenstand handeln, den du bereits in der Hand hältst, oder du kannst im Rahmen dieser einzelnen Aktion eine Interagieren-Aktion ausführen, um einen geeigneten Gegenstand zu ziehen oder ihn mittels Schneller Alchemie herzustellen. Selbst wenn du durch Schnelle Alchemie mehr als einen Gegenstand herstellen könntest (etwa durch das Klassenmerkmal Doppelte Alchemie), kannst du dennoch nur einen aktivieren.  
+  Zusätzlich mischst du säurehaltige und giftige alchemistische Substanzen auf flexible Weise. Deine Aufgeladenen Gegenstände mit der Kategorie Gift können auch Kreaturen betreffen, die gegen Gift immun sind. Eine solche Kreatur erleidet statt Giftschaden Säureschaden, wenn sie entweder immun gegen Gift ist oder dies für sie nachteiliger wäre (nach Ermessen des Spielleiters).
 - **Seite 63: Heilendes Mutagen**  
   Ergänze die folgenden Voraussetzungen:  
   **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
@@ -54,7 +55,7 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 65: Elixiere kombinieren**  
   Ersetze "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und das Elixier muss mittels Schneller Alchemie herstellbar sein." durch "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und die Ingredienzien müssen zu einem Elixier der gleichen oder einer niedrigeren Stufe gehören, das du mittels Schneller Alchemie herstellen kannst."
 - **Seite 66: Klebebombe**  
-  Ergänze nach dem zweiten Satz "Verwende den bei der Bombe angegebenen Flächenschaden, selbst wenn du eine Fähigkeit genutzt hast, um den verursachten Flächenschaden zu verändern."
+  Ergänze nach dem zweiten Satz "Verwende den im Spielwerteblock der Bombe angegebenen Flächenschaden, selbst wenn du eine Fähigkeit eingesetzt hast, um den verursachten Flächenschaden zu verändern."
 - **Seite 67: Überlegendes Erquickendes Elixier**  
   Ersetze den Namen durch "Überlegenes Erquickendes Elixier"  
   Ersetze außerdem "Deine Kräftigenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Kräftigenden Elixier entgegenwirken kannst:" durch "Deine Erquickenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Erquickenden Elixier entgegenwirken kannst:"
@@ -63,17 +64,18 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 69: Ewiges Elixier**  
   Ergänze nach dem zweiten Satz "Dies kann das 10-Minuten-Limit eines mit Schneller Alchemie hergestellten Gegenstands überschreiten."
 - **Seite 76: Tabelle Tierhafte Instinkte**  
-  Ersetze den Schadenfür die Zunge beim Frosch durch "1W6 W"
+  Ersetze den Schaden für die Zunge beim Frosch durch "1W6 W"
 - **Seite 78: Durchstoßender Ansturm**  
-  Ersetze den Beschreibungstext durch "Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Du nutzt Laufen und versuchst, die Angriffsflächen deiner Gegner zu durchqueren. Lege einen Fertigkeitswurf für Athletik ab und vergleiche das Ergebnis mit dem ZÄH-SG jeder Kreatur, deren Angriffsfläche du zu durchqueren versuchst; bei Erfolg durchquerst du ihre Angriffsfläche, bei einem Misserfolg endet deine Fortbewegung direkt vor der Angriffsfläche der Kreatur. Du kannst dann einen Angriff ausführen, unabhängig davon, wie dein Laufen geendet hat. Du kannst statt Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du über die passende Bewegungsrate verfügst."
+  Ersetze den Beschreibungstext durch  
+Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Du nutzt Laufen und versuchst, die Angriffsflächen deiner Gegner zu durchqueren. Lege einen Fertigkeitswurf für Athletik ab und vergleiche das Ergebnis mit dem ZÄH-SG jeder Kreatur, deren Angriffsfläche du zu durchqueren versuchst; bei Erfolg durchquerst du ihre Angriffsfläche, bei einem Fehlschlag endet deine Fortbewegung direkt vor der Angriffsfläche der Kreatur. Du kannst dann einen Angriff ausführen, unabhängig davon, wie dein Laufen geendet hat. Du kannst statt Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du über die passende Bewegungsrate verfügst.
 - **Seite 78: Wuterfüllter Athlet**  
   Ersetze den Beschreibungstext des Talents durch:  
-  "Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst du eine Bewegungsrate für Klettern und Schwimmen in Höhe deiner Bewegungsrate am Boden; der SG von Hochsprüngen und Weitsprüngen sinkt jeweils um 10 und deine Sprungdistanz bei einem erfolgreichen Weitsprung erhöht sich um 3 m. Deine Sprungdistanz für vertikale Sprünge steigt auf 1,50 m, während deine Sprungdistanz für horizontale Sprünge auf 4,50 m steigt, sofern du über eine Bewegungsrate von wenigstens 4,50 m verfügst (bzw. auf 6 m bei einer Bewegungsrate von wenigstens 9 m)."
+Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst du eine Bewegungsrate für Klettern und Schwimmen in Höhe deiner Bewegungsrate am Boden; der SG von Hochsprüngen und Weitsprüngen sinkt jeweils um 10 und deine Sprungdistanz bei einem erfolgreichen Weitsprung erhöht sich um 3 m. Deine Sprungdistanz für vertikale Sprünge steigt auf 1,50 m, während deine Sprungdistanz für horizontale Sprünge auf 4,50 m steigt, sofern du über eine Bewegungsrate von wenigstens 4,50 m verfügst (bzw. auf 6 m bei einer Bewegungsrate von wenigstens 9 m).
 - **Seite 80: Zauberjäger**  
   Ersetze "**Auslöser** Du hast gesehen, wie das Ziel einen Zauber wirkt" durch "**Anforderungen** Du hast gesehen, wie das Ziel einen Zauber wirkt".
 - **Seite 81: Plötzlicher Sprung**  
   Ersetze den zweiten Absatz durch:  
-  "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate."
+  Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate.
 - **Seite 93: Unabhängige Strategie**  
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 102: Fechtkunst**  
@@ -114,7 +116,7 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 133: Ahnen**  
   Ersetze bei den Verliehenen Zaubern "Schlechtes Vorzeichen" durch "Schlechtes Omen".
 - **Seite 135: Fluch des Überwältigenden Wissens**  
-  Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst weiterhin Zauber wirken, bist aber Benommen 1."
+  Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst weiterhin Zauber wirken, erhältst aber den Zustand Benommen 1."
 - **Seite 139: Geisterkrieger rufen**  
   Ersetze "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet; dann verschwindet der Geisterkrieger wieder." durch "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet."
 - **Seite 140: Fluch vorbeugen**  
@@ -129,7 +131,7 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 147: Streitermeisterschaft**  
   Ersetze "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, göttliche Zauberangriffswürfe und Zauber-SG steigt auf Meister." durch "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, Zauberangriffswürfe und Zauber-SG steigt auf Meister."
 - **Seite 149: Herrlichkeit (Heilig)**  
-  Ersetze bei der Reaktion Licht der Herrlichkeit "Der Angreifer ist 1 Runde lang von Enthüllendem Licht betroffen." durch "Der Angreifer ist bis zum Ende deines nächsten Zuges von Enthüllendem Licht betroffen."
+  Ersetze bei der Reaktion Licht der Herrlichkeit "Der Angreifer ist 1 Runde lang von Enthüllendem Licht betroffen." durch "Bis zum Ende deines nächsten Zuges ist der Angreifer von Enthüllendem Licht betroffen."
 - **Seite 149: Schändung**  
   Ersetze im Auslöser für die Reaktion Egoistischer Schild "innerhalb von 4,50 m" durch "innerhalb deiner Streiteraura".
 - **Seite 150: Gewicht der Schuld**  
@@ -178,15 +180,13 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 180: Mystiker-Expertenzauberei**  
   Das Talent hat die Stufe 12 und nicht 18.
 - **Seite 181: Streiter-Zugang**  
-  Ersetze im ersten Absatz "Du bist an das Anathema deiner Gottheit gebunden und kannst die Weihe dieser Gottheit erhalten." durch "Du bist an das Anathema deiner Gottheit gebunden erhältst die Streiteraura und Weihe wie in der Streiter-Klasse beschrieben."
+  Ersetze im ersten Absatz "Du bist an das Anathema deiner Gottheit gebunden und kannst die Weihe dieser Gottheit erhalten." durch "Du bist an das Anathema deiner Gottheit gebunden, erhältst die Streiteraura und Weihe wie in der Streiter-Klasse beschrieben."
 - **Seite 181: Streiterreaktion**  
   Ersetze "Du kannst die mit deiner Ausrichtung assoziierte Streiterreaktion nutzen." durch "Du kannst die mit deiner Berufung assoziierte Streiterreaktion nutzen."
 - **Seite 185: Assassinen-Zugang**  
   Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
 - **Seite 223: Zweihändiges Nachladen**  
   Entferne das Aktionssymbol  
-  Ergänze außerdem die folgende Anforderung:  
-  **Anforderung** Du führst zwei Einhandwaffen, von denen eine eine Fernkampfwaffe ist, wobei du jede Waffe in einer anderen Hand führst.  
   Ersetze außerdem "benötigst du keine freie Hand, um eine von dir geführte einhändige Nahkampfwaffe nachzuladen" durch "benötigst du keine freie Hand, um eine von dir geführte einhändige Fernkampfwaffe nachzuladen".
 - **Seite 232: Predigen**  
   Ergänze die Kategorien Hörbar, Mental und Sprache
