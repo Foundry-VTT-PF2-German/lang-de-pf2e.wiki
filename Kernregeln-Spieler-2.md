@@ -62,6 +62,10 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen und erhält nur dann die Kategorie Ausgeprägt, so beide Gifte dieser Kategorie angehören" durch "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen. Sollten die Gifte unterschiedliche Rettungswürfe besitzen (z.B. Zähigkeit und Willen), dann wähle, welchen davon das doppelte Gift verwendet. Es erhält nur dann die Kategorie Ausgeprägt, wenn beide Gifte dieser Kategorie angehören"
 - **Seite 69: Ewiges Elixier**  
   Ergänze nach dem zweiten Satz "Dies kann das 10-Minuten-Limit eines mit Schneller Alchemie hergestellten Gegenstands überschreiten."
+- **Seite 74: "Drakonischer Instinkt**  
+  Ersetze bei Drakonischer Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
+- **Seite 74: "Geisterhafter Instinkt**  
+  Ersetze bei Geisterhafter Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
 - **Seite 76: Tabelle Tierhafte Instinkte**  
   Ersetze den Schadenfür die Zunge beim Frosch durch "1W6 W"
 - **Seite 78: Durchstoßender Ansturm**  
@@ -74,8 +78,15 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 81: Plötzlicher Sprung**  
   Ersetze den zweiten Absatz durch:  
   "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate."
+- **Seite 85: Erbebendes Aufstampfen**  
+  Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst (nutze deinen Klassen-SG)."
+- **Seite 90: Strategie**  
+  Entferne die Kategorie "Glück"  
+  Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
 - **Seite 93: Unabhängige Strategie**  
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
+- **Seite 94: Beispielermittler Leichenbeschauer**  
+  Ersetze bei den Höherstufigen Talenten "Überreichbare Tinktur" durch "Chirurgische Präzision"
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
 - **Seite 103: Präzisionsangriff**  
@@ -99,12 +110,27 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze im Erfolgsgrad Erfolg "Wie beim Erfolg," durch "Wie beim Kritischen Erfolg,"
 - **Seite 111: Andauernder Abschluss**  
   Ersetze die Kategorie "Glück" durch "Anstrengend" und entferne außerdem die Anforderungen.
+- **Seite 117: Qi-Zauber**  
+  Ergänze am Ende des Textes:  
+  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
 - **Seite 119: Kein Vorbeikommen**  
   Es handelt sich hierbei um eine Reaktion.
+- **Seite 119: Fortgeschrittene Qi-Zauber**  
+  Ergänze am Ende des Textes:  
+  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
 - **Seite 122: Intuitive Haltung**  
   Es handelt sich hierbei um eine Freie Aktion und nicht um eine Reaktion.
+- **Seite 124: Meisterhafte Qi-Zauber**  
+  Ergänze am Ende des Textes:  
+  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+- **Seite 125: Großmeister-Qi-Zauber**  
+  Ergänze am Ende des Textes:  
+  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
 - **Seite 128: Mystikerzauberei**  
   Ersetze im zweiten Absatz "Du kannst jeden Tag bis zu zwei Zauber des 1. Grades" durch "Du kannst jeden Tag bis zu drei Zauber des 1. Grades".
+- **Seite 128: Zauberrepertoire**  
+  Ersetze "Auf der 1. Stufe lernst du zwei Zauber des 1. Grades und fünf Zaubertricks deiner Wahl" durch "Auf der 1. Stufe lernst du drei Zauber des 1. Grades und fünf Zaubertricks deiner Wahl"  
+  Ersetze außerdem "mit der 3. Stufe erlangst du zwei Zauber des 2. Grades" durch "mit der 3. Stufe erlangst du drei Zauber des 2. Grades"
 - **Seite 131: Schlüsselbegriffe**  
   Ergänze am Ende des Textes zu Fluchgebunden "Eine Fluchgebundene Fähigkeit, die eine Verteidigung erlaubt, nutzt deinen Zauberangriffsmodifikator oder Zauber-SG, sofern nichts anderes angegeben ist."
 - **Seite 131: Zauberexperte**  
@@ -113,8 +139,14 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze "Du erlangst einen einzelnen Zauberplatz des 10. Grades, mit dem du diese Zauber mittels Göttlicher Zauberei wirken kannst." durch "Du erlangst einen einzelnen Zauberplatz des 10. Grades, mit dem du diese Zauber mittels Mystikerzauberei wirken kannst."
 - **Seite 133: Ahnen**  
   Ersetze bei den Verliehenen Zaubern "Schlechtes Vorzeichen" durch "Schlechtes Omen".
+- **Seite 133: Fluch der Umhüllenden Flammen**  
+  Ersetze "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden" durch "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden, und jegliche Immunität oder Resistenz, die du gegen Feuer besitzt, wird unterdrückt."
+- **Seite 133: Fluch des Lebendigen Todes**  
+  Ersetze den Text bei Fluchgebunden 1 durch "Du erhältst Schwäche 2 gegen Lebens- und Leerenschaden. Du kannst von Lebens- und Leerenschaden betroffen werden und erleidest Schaden, selbst wenn eine dieser Schadensarten normal bei dir keine Wirkung hätte (z.B. wenn du von Heilung betroffen wirst und Schaden erleidest, auch wenn du kein Untoter bist). Solltest du über Immunität oder Resistenz gegen Effekte der Kategorie Leben oder Leere verfügen, so wird diese unterdrückt."
 - **Seite 135: Fluch des Überwältigenden Wissens**  
   Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst weiterhin Zauber wirken, bist aber Benommen 1."
+- **Seite 136: Zünglein an der Waage**  
+  Ersetze "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen durch Heilung der Kategorie Leben geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst du durch Leeren- und andere Effekte geheilt, die untoten Kreaturen Trefferpunkte zurückgeben." durch "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen von Heilungseffekten der Kategorie Leben betroffen und geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst stattdessen von Leeren- und andern Effekten betroffen und geheilt, die untoten Kreaturen Trefferpunkte zurückgeben."
 - **Seite 139: Geisterkrieger rufen**  
   Ersetze "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet; dann verschwindet der Geisterkrieger wieder." durch "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet."
 - **Seite 140: Fluch vorbeugen**  
@@ -154,6 +186,9 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze außerdem bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
 - **Seite 162: Elementarblutlinie**  
   Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Sturm der Vergeltung" durch "4.: Uneingeschränkte Bewegung; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Rasender Sturm"
+- **Seite 163: Spezifische Drachenarten**  
+  Ersetze "Die folgenden Optionen geben diese Werte wieder:" durch "Die Drachenart beeinflusst zudem die Schadensart der Fokuszauber Klauenhagel und Drachenodem. Die folgenden Optionen geben diese Werte wieder:"  
+  Ergänze die Schadensarten für die Fokuszauber wie folgt: Adamantdrache - Wuchtschaden, Intrigendrache - Giftschaden, Höllendrache - Feuerschaden, Himmelsdrache - Seelenschaden, Schatzdrache - Kraftschaden, Horndrache - Giftschaden, Illusionsdrache - Mentaler Schaden, Omendrache - Mentaler Schaden
 - **Seite 163: Elementare Einflüsse**  
   Ersetze bei Wasser "1.: Wasserstoß; 3.: Wasserkugel; 6.: Geheimnis bewahren" durch "1.: Wasserstrahl; 3.: Wasserkugel; 6.: Schillernder Schutz"
 - **Seite 163: Engelsblutlinie**  
@@ -164,6 +199,8 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze "**Blutmagie** Ein Schub von Erinnerungen deiner Vorfahren verleiht dir oder einem Ziel 1 Runde lang einen Zustandsbonus von +1 auf Fertigkeitswürfe." durch "**Blutmagie - Magierverteidigung** Reine Magie strömt aus jeder Zelle deines Körpers und schützt dich. Bis zum Beginn deines nächsten Zuges erhältst du wahlweise einen Zustandsbonus von +1 auf deine RK oder einen Zustandsbonus von +1 auf Rettungswürfe."
 - **Seite 164: Vettelblutlinie**  
   Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Böswillige Verwandlung" durch "2.: Stumpfsinn; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Verfluchte Verwandlung"
+- **Seite 167: Mächtige Körperliche Evolution**  
+  Ersetze "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Arkane oder Naturevolution erlangt hast." durch "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Naturevolution erlangt hast."
 - **Seite 170: Feendrache**  
   Ergänze die Kategorie "Fee".
 - **Seite 171: Imp**  
@@ -175,6 +212,10 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 177: Angriffsstrategie des Ermittlers**  
   Ersetze den Namen des Talents durch "Strategie des Ermittlers".  
   Ersetze außerdem "Du erhältst die Aktion Angriffsstrategie" durch "Du erhältst die Aktion Strategie".
+- **Seite 178: Haudegen-Zugang**  
+  Ersetze "Du erhältst das Klassenmerkmal Elan (Seite 102)." durch "Du erhältst die Klassenmerkmale Elan und Eleganter Kombattant (Seite 102)."
+- **Seite 180: Mysterienzauber**  
+  Ersetze den Beschreibungstext durch "Erhöhe die Anzahl der Zauber in deinem Repertoire sowie die Anzahl der Zauberplätze, welche du durch die Talente des Mystiker-Archetypen erlangt, um 1 pro Zaubergrad mit Ausnahme deiner beiden höchsten Zaubergrade."
 - **Seite 180: Mystiker-Expertenzauberei**  
   Das Talent hat die Stufe 12 und nicht 18.
 - **Seite 181: Streiter-Zugang**  
@@ -183,6 +224,14 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze "Du kannst die mit deiner Ausrichtung assoziierte Streiterreaktion nutzen." durch "Du kannst die mit deiner Berufung assoziierte Streiterreaktion nutzen."
 - **Seite 185: Assassinen-Zugang**  
   Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
+- **Seite 200: Mystischer Bogenschützen-Zugang**
+  Ersetze bei Mystischer Schuss "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen. Kombiniere den Schaden des Angriffs und des Zaubers für die Bestimmung von Resistenzen und Schwächen."
+- **Seite 201: Mystisches Nachladen**  
+  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert; dabei darf es sich nicht um eine Freie Aktion oder Reaktion gehandelt haben."
+- **Seite 206: Bemerkenswertes Reittier**  
+  Ersetze "eine Aktion während deines Zuges für einen Angriff oder zum Laufen nutzen" durch "eine Aktion während deines Zuges für einen Angriff oder zum Laufen (oder Fliegen, Graben, Klettern oder Schwimmen, wenn es diese Bewegungsraten hat) nutzen"
+- **Seite 214: Erwachsener Tiermeistergefährte**  
+  Ersetze "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Laufen oder Angriff zu nutzen, ohne dass du dazu Tier anweisen nutzen musst" durch "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Angriff oder Laufen (oder Fliegen, Klettern oder Schwimmen, wenn er diese Bewegungsraten besitzt) zu nutzen, ohne dass du dazu Tier anweisen nutzen musst"
 - **Seite 223: Zweihändiges Nachladen**  
   Entferne das Aktionssymbol  
   Ergänze außerdem die folgende Anforderung:  
@@ -204,6 +253,10 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Ersetze "Entscheide dich für Aberrationen, Celestische, Drachen, Scheusale, Warane oder Untote" durch "Entscheide dich für Aberrationen, Beobachter, Celestische, Drachen, Scheusale oder Untote".
 - **Seite 247: Imaginärer Behälter**  
   Ändere den Namen des Zaubers auf "Imaginäre Geldkassette".
+- **Seite 258: Entzündende Aura**  
+  Ergänze die Kategorie "Aura".
+- **Seite 260: Waffentrance**
+  Ändere die Wirkungsdauer auf "1 Minute" und entferne den Satz "Du kannst diesen Zauber als freie Aktion Aufrechterhalten, wenn du das erste Mal in jeder Runde mit einer Waffe angreifst."
 - **Seite 262: Tentakelarme**  
   Ersetze "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich um 3 m." durch "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich auf 3 m."
 - **Seite 279: Medusenschild**  
