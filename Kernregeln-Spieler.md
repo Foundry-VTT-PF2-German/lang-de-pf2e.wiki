@@ -79,7 +79,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 68: Orkische Waffenvertrautheit**  
   Ersetze den ersten Absatz durch: "Im Kampf bevorzugst du die brutalen Waffen deiner orkischen Ahnen. Du erlangst Zugang zu allen Ungewöhnlichen Waffen der Kategorie Ork. Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Ork sowie mit dem Krummschwert und der Zweihandaxt. Hinsichtlich des Kompetenzgrades behandelst du dabei die Kriegswaffen als Einfache Waffen und die Spezialwaffen als Kriegswaffen."
 - **Seite 69: Wilde Bestien**  
-  Ersetze in den Voraussetzungen "Bestienausbilder, Haustier oder Gebundenes Tier, Orkische Wildheit" durch "Tiergefährte, Haustier oder Gebundenes Tier".
+  Ersetze in den Voraussetzungen "Bestienausbilder, Haustier oder Gebundenes Tier" durch "Tiergefährte, Haustier oder Gebundenes Tier".
 - **Seite 72: Zwergische Strategien**  
   Ersetze "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, welcher Kategorie die Kreatur angehört." durch "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, ob sie eine der aufgeführten Kategorien besitzt."
 - **Seite 72: Zwergische Waffenvertrautheit**  
