@@ -99,6 +99,8 @@ sofern Keine Sicht auch Visuelle Effekte
   Ändere den Schaden in Phase eins zu 1W4, in Phase 2 zu 1W6 und in Phase 3 zu 2W8
 - **Seite 250: Schwefelschwaden**  
   Ändere den Schaden in Phase eins zu 7W8, in Phase 2 zu 8W8 und in Phase 3 zu 10W8
+- **Seite 256: Zauberschlagmunition**  
+  Ersetze "Falls der Zauber einen Rettungswurf erfordert, legt das Ziel diesen gegen deinen Zauber-SG aus." durch "Falls der Zauber einen Rettungswurf erfordert, legt das Ziel diesen gegen deinen Zauber-SG aus. Kombiniere den Schaden des Angriffs und des Zaubers für die Bestimmung von Resistenzen und Schwächen."
 - **Seite 259: Fluchttrank**  
   Ersetze "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend und einen Zustandsbonus von 12 m auf all deine Bewegungsraten" durch "Wenn du diesen Trank trinkst, erhältst du für 1 Minute den Zustand Fliehend vor allen feindlichen Kreaturen, von denen du weißt, und einen Zustandsbonus von +12 m auf all deine Bewegungsraten,"
 - **Seite 272: Hufseisen der Schnelligkeit**  

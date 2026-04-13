@@ -318,6 +318,7 @@
   Ersetze "Du erlangst den Kompetenzgrad Geübt in Zauberangriffswürfen und Zauber-SG für arkane oder Naturzauber. Dein magisches Schlüsselattribut für diese Zauber ist Charisma" durch "Du erlangst den Kompetenzgrad Geübt in Zauberangriffswürfen und Zauber-SG. Dein magisches Schlüsselattribut für diese Zauber ist Charisma oder Intelligenz (deine Wahl)"  
   Entferne den Text "**Speziell** Du kannst kein weiteres Zugangstalent wählen, bis du nicht wenigstens zwei weitere Talente des Archetyps Bestienwaffenschütze erlangt hast."  
   Ersetze die Anforderungen für den Zauberschuss durch "Du führst deine gebundene Bestienfeuerwaffe oder eine andere magische Feuerwaffe".  
+  Ersetze im Zauberschuss zudem "Dein Zauber fliegt mit der Kugel und nutzt deinen Angriffswurf, um die Effekte des Angriffes und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit der Kugel und nutzt deinen Angriffswurf, um die Effekte des Angriffes und des Zaubers zu bestimmen. Kombiniere den Schaden des Angriffs und des Zaubers für die Bestimmung von Resistenzen und Schwächen."
   Ergänze am Ende der Beschreibung des Zauberschusses zudem:  
   **Speziell** Solltest du zudem die Aktion Zauberverwobener Schuss besitzen, dann kannst du einmal alle 10 Minuten vor einem Zauberschuss-Angriff als Freie Aktion eine magische Munition laden und aktivieren.
 - **Seite 131: Bestienwaffenschützen-Grundlagenzauberei**  
