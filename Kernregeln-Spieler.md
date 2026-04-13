@@ -41,7 +41,7 @@
 - **Seite 35: Cayden Cailean**  
   Ersetze im Anathemata "sei im Rausch nicht gemein oder überheblich sein" durch "sei im Rausch nicht gemein oder überheblich".
 - **Seite 36: Desna**  
-  Ersetze in den Anathemata "Verursache keine Angst oder Verzweiflung" durch "Rufe keine Verzweiflung oder Schrecken bei den Unschuldigen hervor"
+  Ersetze in den Anathemata "Verursache keine Angst oder Verzweiflung" durch "Schüre bei Unschuldigen keine Angst oder Verzweiflung"
 - **Seite 36: Weihe**  
   Ersetze im letzten Satz "Wenn du die Kategorie Heilig oder Unheilig hast und eine berufene Fähigkeit einsetzt, fügst du diese Kategorien hinzu" durch "Wenn du die Kategorie Heilig oder Unheilig hast und eine Geweihte Fähigkeit einsetzt, fügst du die Kategorie Heilig oder Unheilig hinzu"
 - **Seite 37: Nethys**  
@@ -50,19 +50,20 @@
   Ersetze die Göttliche Fertigkeit durch "Heimlichkeit"
 - **Seite 37-38: Pharasma**  
   Ersetze die Domänen durch "Heilung, Schicksal, Tod, Wissen"  
-  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "Nimm nicht in böser Absicht von den Toten"
+  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "nimm den Toten nichts in böser Absicht weg"
 - **Seite 38: Urgathoa**  
   Ersetze in den Anathemata "zerstöre keine Untoten" durch "zerstöre keine Untoten, die keine Bedrohung für dich sind"
 - **Seite 41: Kategorien**  
-  Ersetze "Diese Stichworte besitzen keine spielmechanischen Vorteile" durch "Diese Stichworte besitzen für die Abstammungen in diesem Buch keine spielmechanischen Vorteile"
+  Ersetze "Diese Stichworte besitzen keine spielmechanischen Vorteile" durch "Die Kategorien der Abstammungen in diesem Buch bieten keine spielmechanischen Vorteile"
 - **Seite 44: Elfische Waffenvertrautheit**  
   Ersetze "Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Elf, sowie mit Kompositkurzbögen, Kompositlangbögen, Kurzbögen, Langbögen, Langschwertern und Rapieren" durch "Du erlangst Zugang zu allen Ungewöhnlichen Waffen der Kategorie Elf. Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Elf, sowie mit Kompositkurzbögen, Kompositlangbögen, Kurzbögen, Langbögen und Rapieren".
 - **Seite 44: Zeitlose Geduld**  
-  Ersetze "Du kannst freiwillig die doppelte Zeit für einen Wahrnehmungswurf oder einen Fertigkeitswurf aufwenden" durch "Du kannst freiwillig die doppelte Zeit für einen Wahrnehmungswurf oder einen Fertigkeitswurf aufwenden, der 1 Aktion oder länger dauert"
+  Ersetze "Du kannst freiwillig die doppelte Zeit für einen Wahrnehmungswurf oder einen Fertigkeitswurf aufwenden" durch "Du kannst freiwillig die doppelte Zeit für einen Wahrnehmungswurf oder einen Fertigkeitswurf von 1 Aktion oder länger aufwenden"
 - **Seite 45: Umfassende Erfahrungen**  
   Ersetze in den Voraussetzungen "Anwendbare Expertise" durch "Anwendbare Erfahrungen".
 - **Seite 48: Gnomische Waffenvertrautheit**  
-  Ersetze den ersten Absatz durch "Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klingen mit gebogener und besonderer Form. Du erlangst Zugang zu Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Du erhältst den Kompetenzgrad Geübt im Umgang mit Glefen, Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Hinsichtlich des Kompetenzgrades behandelst du dabei die Kriegswaffen als Einfache Waffen und die Spezialwaffen als Kriegswaffen."
+  Ersetze den ersten Absatz durch:  
+Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klingen mit gebogener und besonderer Form. Du erlangst Zugang zu Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Du erhältst den Kompetenzgrad Geübt im Umgang mit Glefen, Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Hinsichtlich des Kompetenzgrades behandelst du dabei die Kriegswaffen als Einfache Waffen und die Spezialwaffen als Kriegswaffen.
 - **Seite 49: Feensprung**  
   Ersetze "zwischen der Materiellen Ebene" durch "zwischen dem Universum".
 - **Seite 52: Goblinische Waffenvertrautheit**  
