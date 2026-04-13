@@ -12,6 +12,9 @@
 
   Dasselbe gilt für Mali: Verleiht dir ein Fluch einen Zustandsmalus auf alle würfe für Handwerkskunst, gilt dieser auch für einen Wurf für Handwerkskunst zum Wunden versorgen. Gibt dir Stufe 2 desselben Fluchs einen Zustandsmalus auf alle Würfe für Heilkunde, gilt dieser ebenfalls beim Wunden versorgen, selbst wenn du dabei Handwerkskunst statt Heilkunde verwendest. Dieser Malus würde jedoch nicht greifen, wenn du etwas Reparierst.  
   Der Forschungsvorteil ist dazu gedacht, dir zu erlauben, Handwerkskunst umfassend anstelle von Heilkunde zu verwenden, ohne durch zu viele Einschränkungen benachteiligt zu werden. Wie immer kann der Spielleiter in Einzelfällen Ausnahmen festlegen.
+- **Seite 263: Heiligenschein**
+  Heiligenschein gewährt einen "Zustandsbonus auf wiederhergestellte Trefferpunkte" für einen Verbündeten, der von einem Heilzauber betroffen ist, und Zauberermacht besagt, dass du einen "Zustandsbonus" auf die Heilung deiner Zauber erhältst.  
+  Wenn du also Heilung wirkst und ein Verbündeter sich innerhalb deiner Heiligenschein-Aura befindet, würden beide Zustandsboni auf dieselbe Heilung angewendet werden. Daher verwendest du nur den höheren Wert (den Bonus durch Heiligenschein).
 
 # Errata
 - **Seite 18: Parthogenetischer Schlüpfling**  
@@ -257,7 +260,11 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ergänze die Kategorie "Aura".
 - **Seite 260: Waffentrance**
   Ändere die Wirkungsdauer auf "1 Minute" und entferne den Satz "Du kannst diesen Zauber als freie Aktion Aufrechterhalten, wenn du das erste Mal in jeder Runde mit einer Waffe angreifst."
+- **Seite 261: Schreckliches Geheimnis**  
+  Ersetze die Wirkungsdauer durch "bis zum Ende deines nächsten Zuges"
 - **Seite 262: Tentakelarme**  
   Ersetze "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich um 3 m." durch "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich auf 3 m."
 - **Seite 279: Medusenschild**  
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
+- **Seite 308: Stecken des Sturms**
+  Ändere den Preis für die Mächtige Variante auf 4.000 GM
