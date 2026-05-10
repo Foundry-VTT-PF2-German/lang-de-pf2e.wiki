@@ -1,3 +1,0 @@
-- **Seite 48: Gnomische Waffenvertrautheit**  
-  Ersetze den ersten Absatz durch:  
-Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klingen mit gebogener und besonderer Form. Du erlangst Zugang zu Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Du erhältst den Kompetenzgrad Geübt im Umgang mit Glefen, Kukris und allen Ungewöhnlichen Waffen der Kategorie Gnom. Hinsichtlich des Kompetenzgrades behandelst du dabei die Kriegswaffen als Einfache Waffen und die Spezialwaffen als Kriegswaffen.
