@@ -46,12 +46,13 @@
 - **Seite 36: Weihe**  
   Ersetze im letzten Satz "Wenn du die Kategorie Heilig oder Unheilig hast und eine berufene Fähigkeit einsetzt, fügst du diese Kategorien hinzu" durch "Wenn du die Kategorie Heilig oder Unheilig hast und eine Geweihte Fähigkeit einsetzt, fügst du die Kategorie Heilig oder Unheilig hinzu"
 - **Seite 37: Nethys**  
-  Ersetze in den Anathemata "Bevorzuge niemals gewöhnliche Methoden vor der Anwendung von Magie" durch "Bevorzuge nicht wiederholt gewöhnliche Methoden vor der Anwendung von Magie"
+  Ersetze in den Anathemata "Bevorzuge niemals gewöhnliche Methoden vor der Anwendung von Magie" durch "Bevorzuge niemals auf Dauer gewöhnliche Methoden vor der Anwendung von Magie"
 - **Seite 37: Norgorber**  
-  Ersetze die Göttliche Fertigkeit durch "Heimlichkeit"
+  Ersetze die Göttliche Fertigkeit durch "Heimlichkeit"      
+  Ersetze bei den Klerikerzaubern "Tödliches Phantom" mit "Todesvision"
 - **Seite 37-38: Pharasma**  
   Ersetze die Domänen durch "Heilung, Schicksal, Tod, Wissen"  
-  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "nimm den Toten nichts in böser Absicht weg"
+  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "nimm nicht aus Habgier oder Bosheit von den Toten"
 - **Seite 38: Urgathoa**  
   Ersetze in den Anathemata "zerstöre keine Untoten" durch "zerstöre keine Untoten, die keine Bedrohung für dich sind"
 - **Seite 41: Kategorien**  
