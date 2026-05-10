@@ -103,7 +103,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ergänze eine Zeile "Mual: Holzelementarkreaturen" und eine Zeile "Talical: Metallelementarkreaturen"
 - **Seite 94: Druide**  
   Ersetze "Gefährten" durch "Tiergefährten"
-- **Seite 96: Progressionstabelle** (gleiches für Seite 98 und 99)
+- **Seite 96: Progressionstabelle** (gleiches für Seite 98 und 99)      
   Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
 - **Seite 101: Gefühlswallung ausnutzen**  
   Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
