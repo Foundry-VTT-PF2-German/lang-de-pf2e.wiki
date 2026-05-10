@@ -5,3 +5,5 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du bist vertraut im Umgang mit" durch "Du bist Geübt im Umgang mit"
 - **Seite 53: Klette**  
   Ersetze die Anforderung durch "Mit deiner letzten Handlung hast du einen erfolgreichen Angriff ausgeführt und du hast eine Hand frei."
+- **Seite 68: Orkische Waffenvertrautheit**  
+  Ersetze den ersten Absatz durch: "Im Kampf bevorzugst du die brutalen Waffen deiner orkischen Ahnen. Du erlangst Zugang zu allen Ungewöhnlichen Waffen der Kategorie Ork. Du besitzt den Kompetenzgrad Geübt im Umgang mit Waffen der Kategorie Ork sowie mit dem Krummschwert und der Zweihandaxt. Hinsichtlich des Kompetenzgrades behandelst du dabei die Kriegswaffen als Einfache Waffen und die Spezialwaffen als Kriegswaffen."
