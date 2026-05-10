@@ -52,9 +52,10 @@
   Ersetze bei den Klerikerzaubern "Tödliches Phantom" mit "Todesvision"
 - **Seite 37-38: Pharasma**  
   Ersetze die Domänen durch "Heilung, Schicksal, Tod, Wissen"  
-  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "nimm nicht aus Habgier oder Bosheit von den Toten"
+  Ersetze außerdem in den Anathemata "plündere keine Gräber" durch "nimm nicht aus Habgier oder Bosheit von den Toten"       
+  Ersetze bei den Klerikerzaubern "Tödliches Phantom" mit "Todesvision"
 - **Seite 38: Urgathoa**  
-  Ersetze in den Anathemata "zerstöre keine Untoten" durch "zerstöre keine Untoten, die keine Bedrohung für dich sind"
+  Ersetze in den Anathemata "zerstöre keine Untoten" durch "opfere nicht dein Leben, zerstöre keine Untoten, die dir kein Leid zufügen"
 - **Seite 41: Kategorien**  
   Ersetze "Diese Stichworte besitzen keine spielmechanischen Vorteile" durch "Die Kategorien der Abstammungen in diesem Buch bieten keine spielmechanischen Vorteile"
 - **Seite 43: Elfische Herkünfte**             
