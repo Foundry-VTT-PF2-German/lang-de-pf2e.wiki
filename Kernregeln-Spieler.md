@@ -98,9 +98,13 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 83: Verdienter Ruhm**  
   Ersetze "Ferner erhältst du das Talent Beeindruckende Darbietung (Seite 252), sodass du Kritische Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen nur als normale Fehlschläge behandelst." durch "Du erhältst das Talent Beeindruckende Darbietung (Seite 252). Ferner kannst du alle Kritischen Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen nur als normale Fehlschläge behandeln."
 - **Seite 89: Gewöhnliche Sprachen**  
-  Ersetze bei Elfisch "Elfen, Halbelfen" durch "Elfen, Aiuvarini" und bei Orkisch "Halborks, Orks" durch "Dromaari, Orks"
+  Ersetze bei Elfisch "Elfen, Halbelfen" durch "Aiuvarini, Elfen" und bei Orkisch "Halborks, Orks" durch "Dromaari, Orks"
 - **Seite 89: Ungewöhnliche Sprachen**  
   Ergänze eine Zeile "Mual: Holzelementarkreaturen" und eine Zeile "Talical: Metallelementarkreaturen"
+- **Seite 94: Druide**  
+  Ersetze "Gefährten" durch "Tiergefährten"
+- **Seite 96: Progressionstabelle** (gleiches für Seite 98 und 99)
+  Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
 - **Seite 101: Gefühlswallung ausnutzen**  
   Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
 - **Seite 101: Weitreichender Zauber**  
