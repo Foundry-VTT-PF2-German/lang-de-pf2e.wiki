@@ -80,7 +80,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 60: Saatkapseln**  
   Ersetze "erhältst du einen Waffenlosen Fernkampfangriff" durch "erhältst du einen Waffenlosen Fernkampfangriff mit einer Entfernungseinheit von 9 m".
 - **Seite 68: Bestienausbilder**  
-  Ersetze "sowie das Fertigkeitstalent Tier ausbilden" durch "sowie die Wahl zwischen dem Allgemeinen Talent Haustier oder dem Fertigkeitstalent Tier ausbilden".
+  Ersetze "sowie das Fertigkeitstalent Tier ausbilden" durch "sowie das Fertigkeitstalent Tier ausbilden oder das Allgemeine Talent Haustier."
 - **Seite 68: Blutige Schläge**  
   Ersetze "wenn du über das Talent Eisenfäuste" durch "wenn du über das Talent Eiserne Fäuste".
 - **Seite 68: Orkische Waffenvertrautheit**  
@@ -88,11 +88,11 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 69: Wilde Bestien**  
   Ersetze in den Voraussetzungen "Bestienausbilder, Haustier oder Gebundenes Tier" durch "Tiergefährte, Haustier oder Gebundenes Tier".
 - **Seite 72: Zwergische Strategien**  
-  Ersetze "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, welcher Kategorie die Kreatur angehört." durch "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, ob sie eine der aufgeführten Kategorien besitzt."
+  Ersetze "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, welcher Kategorie die Kreatur angehört." durch "Sollte einer Kreatur bei dir ein Kritischer Angriff gelingen und dir Schaden zufügen, so erhältst du deinen Bonus auf Schaden gegen diese Kreatur für 1 Minute unabhängig davon, welcher der aufgeführten Kategorien die Kreatur angehört."
 - **Seite 72: Zwergische Waffenvertrautheit**  
   Ersetze "Du bist vertraut im Umgang" durch "Du bist Geübt im Umgang".
 - **Seite 79: Infernale Magie**  
-  Ersetze die Voraussetzungen durch "Grimmbrut, Höllenbrut, Kluftbrut oder ein anderes Geblütstalent mit Bezug zu Scheusalen"
+  Ersetze die Voraussetzungen durch "Grimmbrut, Höllenbrut, Kluftbrut oder anderes infernales Geblüt"
 - **Seite 82: Abstammungstalente für Aiuvari**  
   Ersetze in der Überschrift "Aiuvari" durch "Aiuvarini".
 - **Seite 83: Verdienter Ruhm**  
