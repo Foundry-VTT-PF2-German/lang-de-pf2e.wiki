@@ -42,7 +42,7 @@
   Ersetze im Anathemata "sei im Rausch nicht gemein oder überheblich sein" durch "sei im Rausch nicht gemein oder überheblich".     
   Ersetze bei den Klerikerzaubern "Hauch des Stumpfsinns" mit "Stumpfsinn"
 - **Seite 36: Desna**  
-  Ersetze in den Anathemata "Verursache keine Angst oder Verzweiflung" durch "Schüre bei Unschuldigen keine Angst oder Verzweiflung"
+  Ersetze in den Anathemata "Verursache keine Angst oder Verzweiflung" durch "Verursache bei Unschuldigen keine Angst oder Verzweiflung"
 - **Seite 36: Weihe**  
   Ersetze im letzten Satz "Wenn du die Kategorie Heilig oder Unheilig hast und eine berufene Fähigkeit einsetzt, fügst du diese Kategorien hinzu" durch "Wenn du die Kategorie Heilig oder Unheilig hast und eine Geweihte Fähigkeit einsetzt, fügst du die Kategorie Heilig oder Unheilig hinzu"
 - **Seite 37: Nethys**  
