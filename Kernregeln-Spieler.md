@@ -40,6 +40,7 @@
   Ersetze im dritten Infokasten "Da Merisiel die Schurkenkarriere des Diebes gewählt hat, fügt Shay Merisiels +4 Geschicklichkeit zum Schaden hinzu und erhält insgesamt 9." durch "Da Merisiel mit einer Wurfwaffe angreift, fügt Shay Merisiels +1 Stärke zum Schaden hinzu und erhält insgesamt 9."
 - **Seite 35: Cayden Cailean**  
   Ersetze im Anathemata "sei im Rausch nicht gemein oder überheblich sein" durch "sei im Rausch nicht gemein oder überheblich".
+  Ersetze bei den Klerikerzaubern "Hauch des Stumpfsinns" mit "Stumpfsinn"
 - **Seite 36: Desna**  
   Ersetze in den Anathemata "Verursache keine Angst oder Verzweiflung" durch "Schüre bei Unschuldigen keine Angst oder Verzweiflung"
 - **Seite 36: Weihe**  
