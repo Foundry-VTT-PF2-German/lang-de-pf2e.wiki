@@ -3,10 +3,10 @@
 
  ### Kern-Regelbücher
    - [Kernregeln Spieler](Kernregeln-Spieler)
-   - [Kernregeln Spieler (2.Auflage)](Kernregeln-Spieler-(2.Auflage))
+   - [Kernregeln Spieler (2. Auflage)](Kernregeln-Spieler-(2.Auflage))
    - [Kernregeln Spieler 2](Kernregeln-Spieler-2)
-   - [Kernregeln Spielleitung (1.Auflage)](Kernregeln-Spielleitung-(1.Auflage))
-   - [Kernregeln Spielleitung (2.Auflage)](Kernregeln-Spielleitung-(2.Auflage))
+   - [Kernregeln Spielleitung (1. Auflage)](Kernregeln-Spielleitung-(1.Auflage))
+   - [Kernregeln Spielleitung (2. Auflage)](Kernregeln-Spielleitung-(2.Auflage))
    - [Kernregeln Monster](Kernregeln-Monster)
 
  ### Regelbücher
