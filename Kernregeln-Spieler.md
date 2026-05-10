@@ -57,7 +57,7 @@
   Ersetze "Diese Stichworte besitzen keine spielmechanischen Vorteile" durch "Die Kategorien der Abstammungen in diesem Buch bieten keine spielmechanischen Vorteile"
 - **Seite 43: Elfische Herkünfte**             
   Ergänze unter den Elfischen Herkünften die Elfische Herkunft "Ehrwürdiger Elf":           
-  In deinem langen Leben hast du dich schon mit vielen Dingen beschäftigt. Ein typischer Ehrwürdiger Elf ist wenigstens 1.000 Jahre alt (der SL könnte aber    
+  In deinem langen Leben hast du dich schon mit vielen Dingen beschäftigt. Ein typischer Ehrwürdiger Elf ist wenigstens 1.000 Jahre alt (der SL könnte aber 
   zulassen, dass du jünger bist). Wähle eine andere Klasse als deine eigene; du erlangst das Zusatzklasse-Zugangstalent für diese Klasse, selbst wenn du
   nicht die Stufenanforderung erfüllen solltest. Du musst aber alle anderen Voraussetzungen erfüllen.
 - **Seite 44: Elfische Waffenvertrautheit**  
