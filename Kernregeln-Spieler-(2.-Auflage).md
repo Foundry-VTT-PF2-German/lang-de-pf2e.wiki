@@ -11,3 +11,10 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du bist vertraut im Umgang" durch "Du bist Geübt im Umgang".
 - **Seite 83: Verdienter Ruhm**  
   Ersetze "Kritische Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen werden als normale Fehlschläge behandelt durch "Ferner kannst du alle Kritischen Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen nur als normale Fehlschläge behandeln."
+- **Seite 101: Gefühlswallung ausnutzen**  
+  Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
+- **Seite 101: Weitreichender Zauber**  
+  Das Talent ist keine Reaktion, sondern eine <1>-Aktion.
+- **Seite 105: Enigmawissen**  
+  Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
+
