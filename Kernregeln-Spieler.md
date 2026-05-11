@@ -105,6 +105,8 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Gefährten" durch "Tiergefährten"
 - **Seite 96: Progressionstabelle** (gleiches für Seite 98 und 99)      
   Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
+- **Seite 100: Kriegerischer Auftritt**  
+  Ersetze im letzten Satz des ersten Abschnitts das "nur" durch "einmalig".
 - **Seite 101: Gefühlswallung ausnutzen**  
   Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
 - **Seite 101: Weitreichender Zauber**  
