@@ -121,16 +121,16 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
 - **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
     Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise".      
-    Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" mit "Reflexexpertise".          
+    Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".          
     Ersetze unter den Einträgen der Stufe 11 "Druidenwaffenexpertise" durch "Waffenexpertise", sowie "Wille Wilenskraft" durch "Wilde Willenskraft".
 - **Seite 110: Anathema**  
   Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
-- **Seite 112: Ausgeprägte Wahrnehmung**  
-  Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 113: Druidenwaffenexpertise**  
   Ersetze den Namen des Talents durch "Waffenexpertise".
 - **Seite 113: Zauberexperte**  
   Ersetze "Naturzauberangriffswürfe und Naturzauber-SG" durch "Zauberangriffswürfe und Zauber-SG".
+- **Seite 114: Tabelle Druidentalente nach Name**  
+  Ersetze "Asugewachsener Gefährte" durch "Ausgewachsener Tiergefährte", "Spezialisierter Gefährte" durch "Spezialisierter Tiergefährte" und Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"
 - **Seite 115: Ausgewachsener Tiergefährte**  
   Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (oder für Graben, Klettern, Fliegen oder Schwimmen, sollte es die entsprechende Bewegung besitzen)"
 - **Seite 116: Gestaltkontrolle**  
