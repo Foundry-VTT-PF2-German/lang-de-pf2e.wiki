@@ -103,7 +103,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ergänze eine Zeile "Mual: Holzelementarkreaturen" und eine Zeile "Talical: Metallelementarkreaturen"
 - **Seite 94: Druide**  
   Ersetze "Gefährten" durch "Tiergefährten"
-- **Seite 96: Progressionstabelle** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)      
+- **Seite 96: Progressionstabelle des Barden** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)      
   Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
 - **Seite 100: Kriegerischer Auftritt**  
   Ersetze im letzten Satz des ersten Abschnitts das "nur" durch "einmalig".
