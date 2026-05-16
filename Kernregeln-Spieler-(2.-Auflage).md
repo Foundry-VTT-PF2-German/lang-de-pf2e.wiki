@@ -20,6 +20,6 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 110: Anathema**  
   Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
 - **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
-    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise".
+    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise".         
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" mit "Reflexexpertise".
 
