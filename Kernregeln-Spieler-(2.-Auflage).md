@@ -17,4 +17,9 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Das Talent ist keine Reaktion, sondern eine <1>-Aktion.
 - **Seite 105: Enigmawissen**  
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
+- **Seite 110: Anathema**  
+  Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
+- **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
+    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise".
+    Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" mit "Reflexexpertise".
 
