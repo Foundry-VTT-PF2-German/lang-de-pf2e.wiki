@@ -103,7 +103,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ergänze eine Zeile "Mual: Holzelementarkreaturen" und eine Zeile "Talical: Metallelementarkreaturen"
 - **Seite 94: Druide**  
   Ersetze "Gefährten" durch "Tiergefährten"
-- **Seite 96: Progressionstabelle** (gleiches für Seite 98 und 99)      
+- **Seite 96: Progressionstabelle** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)      
   Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
 - **Seite 100: Kriegerischer Auftritt**  
   Ersetze im letzten Satz des ersten Abschnitts das "nur" durch "einmalig".
@@ -119,8 +119,8 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Mit aufmunterndem Ruf drängst du einen Verbündeten zum Vorrücken. Sofern du als nächste Handlung den Kompositionszaubertrick _Hymne des Mutes_ wirkst, kann ein Verbündeter deiner Wahl, der durch den Zauber einen Zustandsbonus erlangt hat, augenblicklich seine Reaktion zum Laufen nutzen.
 - **Seite 105: Enigmawissen**  
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
-- **Seite 110: Progressionstabelle des Druiden**  
-  Ersetze bei Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+- **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)
+    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise", sowie Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise" und unter der Stufe 11 "Druidenwaffenexpertise" durch "Waffenexpertise", sowie "Wille Wilenskraft" durch "Wilde Willenskraft".
 - **Seite 110: Anathema**  
   Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
 - **Seite 112: Ausgeprägte Wahrnehmung**  
