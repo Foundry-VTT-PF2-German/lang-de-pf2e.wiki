@@ -121,7 +121,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Mit aufmunterndem Ruf drängst du einen Verbündeten zum Vorrücken. Sofern du als nächste Handlung den Kompositionszaubertrick _Hymne des Mutes_ wirkst, kann ein Verbündeter deiner Wahl, der durch den Zauber einen Zustandsbonus erlangt hat, augenblicklich seine Reaktion zum Laufen nutzen.
 - **Seite 105: Enigmawissen**  
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
-- **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
+- **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113 und deren Vorraussetzungen)      
     Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise", sowie "Ausgeprägte Zähigkeit" durch "Zähigkeitsexpertise"      
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".          
     Ersetze unter den Einträgen der Stufe 11 "Druidenwaffenexpertise" durch "Waffenexpertise", sowie "Wille Wilenskraft" durch "Wilde Willenskraft".
@@ -131,30 +131,30 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze den Namen des Talents durch "Waffenexpertise".
 - **Seite 113: Zauberexperte**  
   Ersetze "Naturzauberangriffswürfe und Naturzauber-SG" durch "Zauberangriffswürfe und Zauber-SG".
-- **Seite 114: Tabelle Druidentalente nach Name**  
+- **Seite 114: Tabelle Druidentalente nach Name** (gleiches Gilt für die Namen der Talente auf den Seiten 115, 118 und 120)
   Ersetze "Asugewachsener Gefährte" durch "Ausgewachsener Tiergefährte", "Spezialisierter Gefährte" durch "Spezialisierter Tiergefährte" und Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"
 - **Seite 115: Ausgewachsener Tiergefährte**  
   Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate
 verfügen, kann er alternativ auch Fliegen, Graben, Klettern oder Schwimmen nutzen)."
 - **Seite 116: Gestaltkontrolle**  
   Entferne in den Voraussetzungen "Stärke 14".
+- **Seite 116: Instinktive Unterstützung**  
+  Ersetze alle Instanzen von "Gefährte" durch "Tiergefährte"
 - **Seite 117: Drohgebärden**  
-  Ersetze den Beschreibungstext durch "Indem du tierische Drohgebärden nachahmst, plusterst du dich auf und wirkst so größer und beeindruckender. Lege einen Fertigkeitswurf für Einschüchtern zum Demoralisieren gegen jeden Gegner innerhalb 9 m ab. Dein Demoralisieren erhält die Kategorie Sichtbar, verliert die Kategorie Hörbar und du erleidest keinen Malus auf den Wurf, sollten die Kreaturen deine Sprache nicht verstehen. Führe nur einen Wurf aus und vergleiche ihn gegen den Willens-SG jedes Ziels. Du erhältst einen Situationsbonus von +2 gegen Kreaturen der Kategorien Fungus, Pflanze oder Tier und erleidest einen Situationsmalus von -2 gegen alle anderen Kreaturen. Jedes Ziel ist danach vorübergehend für 1 Minute immun."
+  Ersetze den Beschreibungstext durch "Indem du tierische Drohgebärden nachahmst, plusterst du dich auf und wirkst so größer und beeindruckender. Lege einen Fertigkeitswurf für Einschüchtern zum Demoralisieren aller Gegner innerhalb von 9 m ab. Diese Aktion hat die Kategorie Sichtbar, verliert die Kategorie Hörbar und unterliegt keinem Malus, sollten die Kreaturen deine Sprache nicht verstehen. Würfle nur einmal und vergleiche das Ergebnis mit
+dem Willens-SG aller Kreaturen. Du erhältst einen Situationsbonus von +2 auf den Wurf bei Kreaturen der Kategorien Fungus, Pflanze oder Tier und einen Situationsmalus von -2 bei allen anderen Kreaturenkategorien. Jedes Ziel ist sodann 1 Minute lang gegen Drohgebärden immun."
 - **Seite 118: Sturmwindflug**  
   Streiche den Satz "Erhöhe das Maximum an Punkten in deinem Fokusvorrat um 1."
 - **Seite 118: Vitalität der Pflanzen**  
   Ersetze "Du musst dich in einen Bereich mit wenigstens 4,50 m Seitenlänge aufhalten, in dem gesundes Pflanzenleben gedeiht" durch "Du musst dich in einen Bereich mit wenigstens 4,50 m x 4,50 m aufhalten, in dem gesundes Pflanzenleben gedeiht".
-- **Seite 118: Unglaublicher Gefährte**  
-  Ersetze den Namen des Talents durch "Unglaublicher Tiergefährte".  
-  Ersetze außerdem in der Voraussetzungen "Ausgewachsener Gefährte" durch "Ausgewachsener Tiergefährte".
 - **Seite 119: Pflanzengestalt**  
   Ersetze "aufgeführten Gestalten der Liste von Wilde Gestalt" durch "aufgeführten Gestalten der Liste von Ungebändigte Gestalt".
+- **Seite 119: Urzeitliches Heulen**  
+  Ersetze in den Voraussetzungen "Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"  
+  Ersetze außerdem in der Aktion "Dein Vertrauter kreischt und heult mit der Kraft der Naturmagie" durch "Dein Tiergefährte kreischt und heult mit der Kraft der Naturmagie".
 - **Seite 119: Drachengestalt**  
   Ersetze "aufgeführten Gestalten der Liste deiner Wilden Gestalt" durch "aufgeführten Gestalten der Liste deiner Ungebändigten Gestalt".  
   Ersetze außerdem "Wenn du mittels Ungebändigte Gestalt eine andere Gestalt annimmst, erlangst du Resistenz 5 gegen Elektrizität, Feuer, Kälte, Säure oder Schall (wähle eine Option)" durch "Wenn du mittels Ungebändigte Gestalt eine andere Gestalt annimmst, erlangst du Resistenz 5 gegen Gift oder Wucht (wähle eine Option)"
-- **Seite 119: Urzeitliches Heulen**  
-  Ersetze in den Voraussetzungen "Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"  
-  Ersetze außerdem in der Aktion "Dein Vertrauter kreischt und heult mit der Kraft der Naturmagie" durch "Dein Gefährte kreischt und heult mit der Kraft der Naturmagie".
 - **Seite 119: Wuchernder Zauber**  
   Ersetze in den Voraussetzungen "Orden der Pflanzen" durch "Orden der Blätter"
 - **Seite 120: Beispieldruide**  
