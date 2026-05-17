@@ -20,12 +20,17 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 105: Enigmawissen**  
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
 - **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
-    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise" und "Ausgeprägte Zähigkeit" durch "Zähigkeitsexpertise".         
+    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise", sowie "Ausgeprägte Zähigkeit" durch "Zähigkeitsexpertise".         
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".
 - **Seite 110: Anathema**  
   Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
 - **Seite 113: Waffenexpertise**  
   Ersetze den Namen des Talents durch "Druidenwaffenexpertise".
-
+- **Seite 118: Sturmwindflug**  
+  Streiche den Satz "Erhöhe das Maximum an Punkten in deinem Fokusvorrat um 1."
+- **Seite 118: Vitalität der Pflanzen**  
+  Ersetze "Du musst dich in einen Bereich mit wenigstens 4,50 m Seitenlänge aufhalten, in dem gesundes Pflanzenleben gedeiht" durch "Du musst dich in einen Bereich mit wenigstens 4,50 m x 4,50 m aufhalten, in dem gesundes Pflanzenleben gedeiht".
+- **Seite 119: Urzeitliches Heulen**  
+  Ersetze in der Aktion "Dein Vertrauter kreischt und heult mit der Kraft der Naturmagie" durch "Dein Tiergefährte kreischt und heult mit der Kraft der Naturmagie".
 
 
