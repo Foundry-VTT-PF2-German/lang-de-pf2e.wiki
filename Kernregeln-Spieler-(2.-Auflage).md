@@ -11,6 +11,8 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du bist vertraut im Umgang" durch "Du bist Geübt im Umgang".
 - **Seite 83: Verdienter Ruhm**  
   Ersetze "Kritische Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen werden als normale Fehlschläge behandelt durch "Ferner kannst du alle Kritischen Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen nur als normale Fehlschläge behandeln."
+- **Seite 96: Progressionstabelle des Barden** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)           
+  Ersetze unter den Einträgen der Stufe 9 "Ausgeprägte Zähigkeit" duruch "Zähigkeitsexpertise".      
 - **Seite 101: Gefühlswallung ausnutzen**  
   Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
 - **Seite 101: Weitreichender Zauber**  
