@@ -11,7 +11,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du bist vertraut im Umgang" durch "Du bist Geübt im Umgang".
 - **Seite 83: Verdienter Ruhm**  
   Ersetze "Kritische Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen werden als normale Fehlschläge behandelt durch "Ferner kannst du alle Kritischen Fehlschläge bei Fertigkeitswürfen für Darbietung zum Beeindrucken eines Elfen nur als normale Fehlschläge behandeln."
-- **Seite 96: Progressionstabelle des Barden** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)           
+- **Seite 96: Progressionstabelle des Barden** (gleiches gilt für den Namen des Klassenmerkmals auf Seite 99)           
   Ersetze unter den Einträgen der Stufe 9 "Ausgeprägte Zähigkeit" duruch "Zähigkeitsexpertise".      
 - **Seite 101: Gefühlswallung ausnutzen**  
   Ersetze "Das Ziel erhält bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß" durch "Das Ziel erhält gegen deinen nächsten Angriff bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß".
@@ -20,9 +20,12 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 105: Enigmawissen**  
   Ersetze "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jedes Talent, bei dem du Wissen abrufen nutzen kannst." durch "Du erlangst die Vorteile des Fertigkeitstalents Automatisches Wissen für jede Fertigkeit, bei dem du Wissen abrufen nutzen kannst."
 - **Seite 110: Progressionstabelle des Druiden**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 112 und 113)      
-    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise".         
+    Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise" und "Ausgeprägte Zähigkeit" durch "Zähigkeitsexpertise".         
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".
 - **Seite 110: Anathema**  
   Ersetze "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Naturzauberei" durch "verlierst du die magischen Fähigkeiten der Druidenklasse, darunter Druidenzauberei"
+- **Seite 113: Waffenexpertise**  
+  Ersetze den Namen des Talents durch "Druidenwaffenexpertise".
+
 
 
