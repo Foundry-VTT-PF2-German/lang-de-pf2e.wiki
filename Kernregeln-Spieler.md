@@ -134,7 +134,8 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 114: Tabelle Druidentalente nach Name**  
   Ersetze "Asugewachsener Gefährte" durch "Ausgewachsener Tiergefährte", "Spezialisierter Gefährte" durch "Spezialisierter Tiergefährte" und Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"
 - **Seite 115: Ausgewachsener Tiergefährte**  
-  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (oder für Graben, Klettern, Fliegen oder Schwimmen, sollte es die entsprechende Bewegung besitzen)"
+  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate
+verfügen, kann er alternativ auch Fliegen, Graben, Klettern oder Schwimmen nutzen)."
 - **Seite 116: Gestaltkontrolle**  
   Entferne in den Voraussetzungen "Stärke 14".
 - **Seite 117: Drohgebärden**  
@@ -313,7 +314,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 200: Monsterabwehr**  
   Ersetze den Beschreibungstext durch "Du weißt, wie du dich gegen deine Jagdbeute verteidigen kannst. Wenn du Boni über Monsterjäger verleihst, erhält jede Kreatur, die einen Vorteil erhält, zudem einen Situationsbonus von +2 entweder auf den nächsten Rettungswurf gegen einen von dieser Kreatur ausgehenden Effekt oder auf die RK gegen den nächsten Angriff der Kreatur (je nachdem, was zuerst eintritt)."
 - **Seite 201: Ausgewachsener Tiergefährte**  
-  Ersetze "nutzt dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Laufen oder Angriff" durch "nutzt dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Laufen oder Angriff (oder für Graben, Klettern, Fliegen oder Schwimmen, sollte es die entsprechende Bewegung besitzen)"
+  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate verfügen, kann er alternativ auch Fliegen, Graben, Klettern oder Schwimmen nutzen)."
 - **Seite 201: Tierempathie**  
   Ersetze "zum Eindruck machen und zum Erbitten" durch "zum Beeindrucken und zum Erbitten".
 - **Seite 201: Verbündete warnen**  
