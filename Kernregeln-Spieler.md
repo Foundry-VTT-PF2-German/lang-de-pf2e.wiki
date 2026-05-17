@@ -104,7 +104,9 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 94: Druide**  
   Ersetze "Gefährten" durch "Tiergefährten"
 - **Seite 96: Progressionstabelle des Barden** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 98 und 99)      
-  Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise" und unter der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
+  Ersetze unter den Einträgen der Stufe 3 "Ausgeprägte Reflexe" mit "Reflexexpertise".      
+  Ersetze unter den Einträgen der Stufe 9 "Ausgeprägte Zähigkeit" mit "Zähigkeitsexpertise".      
+  Ersetze unter den Einträgen der Stufe 11 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft"
 - **Seite 100: Kriegerischer Auftritt**  
   Ersetze im letzten Satz des ersten Abschnitts das "nur" durch "einmalig".
 - **Seite 101: Gefühlswallung ausnutzen**  
