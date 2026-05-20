@@ -32,5 +32,21 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Du musst dich in einen Bereich mit wenigstens 4,50 m Seitenlänge aufhalten, in dem gesundes Pflanzenleben gedeiht" durch "Du musst dich in einen Bereich mit wenigstens 4,50 m x 4,50 m aufhalten, in dem gesundes Pflanzenleben gedeiht".
 - **Seite 119: Urzeitliches Heulen**  
   Ersetze in der Aktion "Dein Vertrauter kreischt und heult mit der Kraft der Naturmagie" durch "Dein Tiergefährte kreischt und heult mit der Kraft der Naturmagie".
+- **Seite 120: Wuchernder Zauber**  
+  Ersetze in den Voraussetzungen "Orden der PflanzenBlätter" durch "Orden der Blätter"
+- **Seite 127: Zaubermeister**  
+  Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
+- **Seite 127: Zauberlegende**  
+  Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
+- **Seite 128: Der Glyphenträger**  
+  Ersetze bei Vertrauter der Wandelnden Schriftzeichen "Bis zum Beginn deines nächsten Zuges kann dein Vertrauter mit dir und deinen Verbündeten Gegner in den Zustand Flankiert versetzen" durch "Bis zum Beginn deines nächsten Zuges kann dein Vertrauter mit dir und deinen Verbündeten Gegner Flankieren,"
+- **Seite 128: Der Sternenlose Schatten**  
+  Ersetze bei Vertrauter des Nächtlichen Pirschers "während dein Vertrauter zu einem Gegner mit dem Zustand Verborgen, Versteckt oder Unentdeckt angrenzend ist, erhält der Gegner den Zustand Verängstigt 1." durch "während dein Vertrauter zu einem Gegner angrenzend ist und diesem gegenüber den Zustand Verborgen, Versteckt oder Unentdeckt hat, erhält der Gegner den Zustand Verängstigt 1."
+- **Seite 140: Einschätzender Angriff**  
+  Ersetze den Namen durch "Gegner einschätzen" [Neuer Name durch Schlachtgetümmel]
+- **Seite 141: Abprallender Wurf**  
+  Ergänze am Ende des Beschreibungstextes den folgenden Satz: "Beide Angriffe zählen gegen deinen Malus für Mehrfachangriffe, allerdings steigt der Malus erst nach dem zweiten Angriff."
+- **Seite 143: Versetzender Angriff**  
+  Ersetze "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen." durch "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen. Führst du eine Stangenwaffe, dann kannst du die Voraussetzung von Versetzen ignorieren, dass du eine freie Hand haben musst."
 
 
