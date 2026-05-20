@@ -161,11 +161,12 @@ dem Willens-SG aller Kreaturen. Du erhältst einen Situationsbonus von +2 auf de
   Ersetze die Talente durch "Pflanzenempathie (1.), Ruf der Wildnis (2.), Waldweg (4.), Pflanzengestalt (10.)"
 - **Seite 120: Reaktiver Gestaltwandel**  
   Ersetze beim zweiten Spiegelstrich "Du erleidest Elektrizitäts-, Feuer-, Gift-, Kälte- oder Säureschaden" durch "Du erleidest Gift- oder Wuchtschaden" und "Wähle eine Drachengestalt" durch "Wähle die Gestalt eines Naturdrachen für Drachengestalt"
-- **Seite 124: Progressionstabelle der Hexe**      
+- **Seite 124: Progressionstabelle der Hexe** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 126 und 127) 
   Ersetze unter den Einträgen der Stufe 9 "Ausgeprägte Reflexe" durch "Reflexexpertise" 
   Ersetze unter den Einträgen der Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
-- **Seite 126: Hexerei-Zaubertricks**  
-  Ersetze "Die Begrenzung auf eine Hexerei pro Runde" durch "Die Begrenzung auf eine Hexerei pro Zug"
+- **Seite 125: Hexereien**  
+  Ersetze "daher kannst du pro Zug nur eine Hexerei nutzen. Jeder Versuch, im selben Zug eine weitere Hexerei zu wirken" durch "daher kannst du
+pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weitere Hexerei zu wirken"
 - **Seite 126: Zauberexperte**  
   Ersetze den Beschreibungstext durch "Du hast gelernt die Macht, die dir dein Schutzherr zur Verfügung gestellt hat, besser zu kontrollieren. Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Experte."
 - **Seite 127: Ausgeprägte Wahrnehmung**  
