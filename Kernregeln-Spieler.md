@@ -131,7 +131,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze den Namen des Talents durch "Waffenexpertise".
 - **Seite 113: Zauberexperte**  
   Ersetze "Naturzauberangriffswürfe und Naturzauber-SG" durch "Zauberangriffswürfe und Zauber-SG".
-- **Seite 114: Tabelle Druidentalente nach Name** (gleiches Gilt für die Namen der Talente auf den Seiten 115, 118 und 120)
+- **Seite 114: Tabelle Druidentalente nach Name** (gleiches gilt für die Namen und Voraussetzungen der Talente auf den Seiten 115, 118 und 120)
   Ersetze "Asugewachsener Gefährte" durch "Ausgewachsener Tiergefährte", "Spezialisierter Gefährte" durch "Spezialisierter Tiergefährte" und Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte"
 - **Seite 115: Ausgewachsener Tiergefährte**  
   Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate
@@ -160,12 +160,10 @@ dem Willens-SG aller Kreaturen. Du erhältst einen Situationsbonus von +2 auf de
 - **Seite 120: Beispieldruide**  
   Ersetze die Talente durch "Pflanzenempathie (1.), Ruf der Wildnis (2.), Waldweg (4.), Pflanzengestalt (10.)"
 - **Seite 120: Reaktiver Gestaltwandel**  
-  Ersetze beim zweiten Spiegelstrich "Du erleidest Elektrizitäts-, Feuer-, Gift-, Kälte- oder Säureschaden" durch "Du erleidest Gift- oder Wuchtschaden".
-- **Seite 120: Spezialisierter Gefährte**  
-  Ersetze den Namen des Talents durch "Spezialisierter Tiergefährte".  
-  Ersetze außerdem in der Voraussetzungen "Unglaublicher Gefährte" durch "Unglaublicher Tiergefährte".
-- **Seite 124: Progressionstabelle der Hexe**  
-  Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+  Ersetze beim zweiten Spiegelstrich "Du erleidest Elektrizitäts-, Feuer-, Gift-, Kälte- oder Säureschaden" durch "Du erleidest Gift- oder Wuchtschaden" und "Wähle eine Drachengestalt" durch "Wähle die Gestalt eines Naturdrachen für Drachengestalt"
+- **Seite 124: Progressionstabelle der Hexe**      
+  Ersetze unter den Einträgen der Stufe 9 "Ausgeprägte Reflexe" durch "Reflexexpertise" 
+  Ersetze unter den Einträgen der Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 126: Hexerei-Zaubertricks**  
   Ersetze "Die Begrenzung auf eine Hexerei pro Runde" durch "Die Begrenzung auf eine Hexerei pro Zug"
 - **Seite 126: Zauberexperte**  
