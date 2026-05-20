@@ -169,14 +169,12 @@ dem Willens-SG aller Kreaturen. Du erhältst einen Situationsbonus von +2 auf de
 pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weitere Hexerei zu wirken"
 - **Seite 126: Zauberexperte**  
   Ersetze den Beschreibungstext durch "Du hast gelernt die Macht, die dir dein Schutzherr zur Verfügung gestellt hat, besser zu kontrollieren. Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Experte."
-- **Seite 127: Ausgeprägte Wahrnehmung**  
-  Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 127: Zaubermeister**  
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Meister" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Meister"
 - **Seite 127: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG für Hexenzauberei steigt auf Legende" durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende"
 - **Seite 128: Die Ewige Abscheu**  
-  Ersetze bei Vertrauter des Anhaltenden Elends "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter eine maximal 4,50 m von ihm entfernte Kreatur verfluchen und so die Wirkungsdauer von auf der Kreatur lastender negativer Zustände um 1 Runde verlängern." durch "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter einen auf einer Kreatur innerhalb 4,50 m lastenden negativen Zustand deiner Wahl um 1 Runde verlängern. Diese Verlängerung kann auf einen einzelnen Zustand nur einmal angewendet werden."
+  Ersetze bei Vertrauter des Anhaltenden Elends "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter eine maximal 4,50 m von ihm entfernte Kreatur verfluchen und so die Wirkungsdauer von auf der Kreatur lastender negativer Zustände um 1 Runde verlängern." durch "Wenn du eine Hexerei wirkst oder Aufrechterhältst, kann dein Vertrauter einen auf einer Kreatur innerhalb 4,50 m lastenden negativen Zustand deiner Wahl um 1 Runde verlängern. Diese Verlängerung ist nur einmal pro Zustand auf der Kreatur möglich."
 - **Seite 128: Die Flamme des Glaubens**  
   Ersetze in der Lektion des Eifers "Hexerei-Zaubertrick Macht des Eifers" durch "Hexerei-Zaubertrick Eifer schüren".
 - **Seite 128: Der Glyphenträger**  
@@ -194,23 +192,25 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze den Namen durch "Gegner einschätzen" [Neuer Name durch Schlachtgetümmel]
 - **Seite 141: Abprallender Wurf**  
   Ergänze am Ende des Beschreibungstextes den folgenden Satz: "Beide Angriffe zählen gegen deinen Malus für Mehrfachangriffe, allerdings steigt der Malus erst nach dem zweiten Angriff."
-- **Seite 143: Durchstoßender Ansturm**  
-  Ersetze den Beschreibungstext durch "Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Du nutzt Laufen und versuchst, die Angriffsflächen deiner Gegner zu durchqueren. Lege einen Fertigkeitswurf für Athletik ab und vergleiche das Ergebnis mit dem ZÄH-SG jeder Kreatur, deren Angriffsfläche du zu durchqueren versuchst; bei Erfolg durchquerst du ihre Angriffsfläche, bei einem Misserfolg endet deine Fortbewegung direkt vor der Angriffsfläche der Kreatur. Du kannst dann einen Angriff ausführen, unabhängig davon, wie dein Laufen geendet hat. Du kannst statt Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du über die passende Bewegungsrate verfügst."
+- **Seite 142: Tabelle Kämpfertalente nach Name**        
+  Ersetze "Durchstoßender Angriff" durch "Durchstoßender Ansturm" und "Einschätzender Angriff durch "Gegner einschätzen"
 - **Seite 143: Versetzender Angriff**  
   Ersetze "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen." durch "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen. Führst du eine Stangenwaffe, dann kannst du die Voraussetzung von Versetzen ignorieren, dass du eine freie Hand haben musst."
+- **Seite 143: Durchstoßender Ansturm**  
+  Ersetze den Beschreibungstext durch "Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Nutze Laufen, versuche, die Angriffsflächen deiner Gegner zu durchqueren. Lege einen Fertigkeitswurf für Athletik ab und vergleiche das Ergebnis mit dem ZÄH-SG jeder Kreatur, deren Angriffsfläche du zu durchqueren versuchst; bei Erfolg durchquerst du ihre Angriffsfläche, bei einem Misserfolg endet deine Fortbewegung direkt vor der Angriffsfläche der Kreatur. Egal wie deine Bewegung endet, du kannst Angreifen nutzen. Du kannst statt Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du über die passende Bewegungsrate verfügst."
 - **Seite 145: Zorniger Fokus**  
   Ersetze in den Voraussetzungen "Heftiger Angriff" durch "Brutaler Angriff".
 - **Seite 146: Plötzlicher Sprung**  
   Ersetze den zweiten Absatz durch:  
-  "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximale Sprungdistanz auf das doppelte deiner Bewegungsrate."
+  "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme den SG anhand der Weitsprungregeln und erhöhe deine maximale Sprungreichweite auf deine doppelte Bewegungsrate."
 - **Seite 148: Verbesserter Beinfeger**  
-  Ersetze "Wenn du Niederschlagen nutzt, kannst du anstelle einer Kombination aus Angriff und Zu Fall bringen nur einen Angriff nutzen; solltest du in diesem Fall treffen, kommen auch die Kritischen Erfolgseffekte von Zu Fall bringen zur Anwendung." durch "Wenn dein Angriff mit Beinfeger trifft kannst du automatisch einen kritischen Erfolg für Zu Fall bringen erhalten, anstatt würfeln zu müssen (sowohl der Angriff wie auch das Zu Fall bringen zählen gegen deinen Mehrangriffsmalus)".
+  Ersetze den Beschreibungstext durch "Du kannst deinen Gegner mit einem Schlag zu Boden werfen. Wenn du Beinfeger zum Angreifen nutzt, kannst du den Wurf zum Zu-Fallbringen als automatischen Kritischen Erfolg behandeln, statt zu würfeln (der Angriff und das Zu-Fall-bringen zählen beide dennoch gegen deinen Malus für Mehrfachangriffe). Solltest du dabei eine zweihändige Nahkampfwaffe benutzen, kannst du dieselben Würfel für den Schaden eines kritischen Zu Fall bringen nutzen wie für den Waffenschaden."
 - **Seite 149: Verbesserte Duellantenriposte**  
-  Ersetze "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst" durch "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst (du darfst weiterhin nur eine einhändige Nahkampfwaffe führen und deine andere Hand bzw. Hände sind frei)"
+  Ersetze "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst" durch "Du kannst Duellantenriposte selbst dann nutzen, wenn du nicht von Duellantenparade profitierst (musst aber immer noch nur eine Einhändige Waffe und sonst nichts führen)."
+- **Seite 150: Verbesserte Zwillingsriposte**  
+  Ergänze den Beschreibungstext durch "Dein Gegner nimmt deine Waffen nur noch verschwommen wahr, während sie nach ihm schlagen und seine Angriffe blockieren. Du kannst diese Fähigkeit nutzen, ohne von Zwillingsriposte profitieren zu müssen, musst aber immer noch in jeder Hand eine Einhändige Nahkampfwaffe führen. Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst."
 - **Seite 150: Mehrfachschusshaltung**  
   Ersetze in der Voraussetzung "Dreifachschuss" durch "Doppelschuss".
-- **Seite 150: Verbesserte Zwillingsriposte**  
-  Ergänze nach dem ersten Satz folgenden Text: "Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand)."
 - **Seite 154: Progressionstabelle des Klerikers**  
   Ergänze bei Stufe 1 "Attributsverbesserungen".  
   Ersetze bei Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
