@@ -306,14 +306,18 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze "Wahrer Blick würde dich nicht enthüllen" durch "Wahre Sicht würde dich nicht enthüllen".
 - **Seite 193: Reaktive Ablenkung**  
   Ersetze "deine Fortbewegung im Rahmen von Schleichen im Zustand Tarnung" durch "deine Fortbewegung im Rahmen von Schleichen im Zustand Verborgen".
+- **Seite 196: Progressionstabelle des Waldläufers**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 197)        
+    Ersetze unter den Einträgen der Stufe 7 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft".
 - **Seite 196: Jägervorteil**  
-  Ersetze jeweils "mit einer agilen Waffe" durch "mit einem agilen Angriff".
+  Ersetze jeweils "mit einer agilen Waffe" durch "mit einer Waffe der Kategorie Agil".
 - **Seite 197: Schlüsselbegriffe - Wildhüterzauber**  
   Ersetze im zweiten Abschnitt "Wenn du deinen ersten Wildhüterzauber erlangst, erhältst du den Kompetenzgrad Geübt in Naturzauberangriffswürfen und -zauber-SG." durch "Wenn du deinen ersten Wildhüterzauber erlangst, erhältst du den Kompetenzgrad Geübt in Zauberangriffswürfen und -zauber-SG."
 - **Seite 199: Monsterjäger**  
   Ersetze "Du und alle Verbündeten, denen du diese mitteilst, erhalten einen Situationsbonus von +1 auf den nächsten Angriffswurf gegen die Jagdbeute" durch "Du erhältst einen Situationsbonus von +1 auf den nächsten Angriffswurf gegen die Jagdbeute und alle Verbündeten, denen du diese Schwäche mitteilst, erhalten den gleichen Vorteil".
 - **Seite 199: Zwillingsangriff**  
   Entferne "Häufigkeit Einmal pro Runde".
+- **Seite 200: Tabelle Waldläufertalente nach Namen**     
+  Ersetze alle Einträge von "Gefährte" durch "Tiergefährte" und "Unbemerktes spüren" durch "Unentedecktes spüren" (gleiches gilt für die jewiligen Talenteinträge und deren Vorraussetzungen" 
 - **Seite 200: Monsterabwehr**  
   Ersetze den Beschreibungstext durch "Du weißt, wie du dich gegen deine Jagdbeute verteidigen kannst. Wenn du Boni über Monsterjäger verleihst, erhält jede Kreatur, die einen Vorteil erhält, zudem einen Situationsbonus von +2 entweder auf den nächsten Rettungswurf gegen einen von dieser Kreatur ausgehenden Effekt oder auf die RK gegen den nächsten Angriff der Kreatur (je nachdem, was zuerst eintritt)."
 - **Seite 201: Ausgewachsener Tiergefährte**  
@@ -322,7 +326,7 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze "zum Eindruck machen und zum Erbitten" durch "zum Beeindrucken und zum Erbitten".
 - **Seite 201: Verbündete warnen**  
   Ersetze die Voraussetzung durch "Du willst einen Wahrnehmungswurf oder einen Fertigkeitswurf für Heimlichkeit oder Überlebenskunde ablegen, um die Initiative auszuwürfeln."  
-  Ersetze außerdem den Beschreibungstext durch "Du warnst deine Verbündeten hör- oder sichtbar vor der Gefahr und verleihst ihnen einen Situationsbonus von +1 auf ihre Initiativewürfe, oder einen Situationsbonus von +2, solltest du die Erkundungsaktivität Spähen nutzen. Diese Handlung erhält die Kategorie Sichtbar, solltest du Gesten nutzen, oder Hörbar, falls du eine Warnung rufst."
+  Ersetze außerdem den Beschreibungstext durch "Du warnst deine Verbündeten hör- oder sichtbar vor der Gefahr und verleihst ihnen einen Situationsbonus von +1 auf ihre Initiativewürfe (bzw. von +2, so du die Erkundungsaktivität Spähen nutzt). Diese Handlung erhält die Kategorie Sichtbar, solltest du Gesten nutzen, oder Hörbar, falls du eine Warnung rufst."
 - **Seite 202: Gefahrenfinder**  
   Ersetze "welche normalerweise Suchen erfordern würden" durch "welche normalerweise Absuchen erfordern würden".
 - **Seite 202: Gefährten vergrößern**  
