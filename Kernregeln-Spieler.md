@@ -343,7 +343,8 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
 - **Seite 212: Magier-Zugang**  
   Ersetze "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Zahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für arkanen Zauberangriffswürfe und Zauber-SG." durch "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Wahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für Zauberangriffswürfe und Zauber-SG."
 - **Seite 215: Tiergefährten und Vertraute**       
-  Ersetze in diesem Kapitel jede Instanz von "Gefährte" zu "Tiergefährte" 
+  Ersetze in diesem Kapitel jede Instanz von "Gefährte" zu "Tiergefährte"      
+  Ergänze im ersten Absatz hinter "aber nicht beides." "Du kannst einen Vertrauten ersetzen oder einen neuen erlangen, wie im Talent Haustier beschrieben."
 - **Seite 216: Baumhirtenspross**  
   Felsen werfen ist keine Reaktion, sondern benötigt eine Aktion.  
   Ersetze außerdem "dieser Felsangriff verursacht 1W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Ausgewachsenen Gefährten beträgt der Schaden 2W6 Punkte und bei einem Spezialisierten Gefährten 3W6." durch "dieser Felsangriff verursacht 2W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Spezialisierten Gefährten beträgt der Schaden 3W6."
