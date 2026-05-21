@@ -320,33 +320,30 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze alle Einträge von "Gefährte" durch "Tiergefährte" und "Unbemerktes spüren" durch "Unentedecktes spüren" (gleiches gilt für die jewiligen Talenteinträge und deren Vorraussetzungen" 
 - **Seite 200: Monsterabwehr**  
   Ersetze den Beschreibungstext durch "Du weißt, wie du dich gegen deine Jagdbeute verteidigen kannst. Wenn du Boni über Monsterjäger verleihst, erhält jede Kreatur, die einen Vorteil erhält, zudem einen Situationsbonus von +2 entweder auf den nächsten Rettungswurf gegen einen von dieser Kreatur ausgehenden Effekt oder auf die RK gegen den nächsten Angriff der Kreatur (je nachdem, was zuerst eintritt)."
-- **Seite 201: Ausgewachsener Tiergefährte**  
-  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate verfügen, kann er alternativ auch Fliegen, Graben, Klettern oder Schwimmen nutzen)."
 - **Seite 201: Tierempathie**  
   Ersetze "zum Eindruck machen und zum Erbitten" durch "zum Beeindrucken und zum Erbitten".
 - **Seite 201: Verbündete warnen**  
   Ersetze die Voraussetzung durch "Du willst einen Wahrnehmungswurf oder einen Fertigkeitswurf für Heimlichkeit oder Überlebenskunde ablegen, um die Initiative auszuwürfeln."  
   Ersetze außerdem den Beschreibungstext durch "Du warnst deine Verbündeten hör- oder sichtbar vor der Gefahr und verleihst ihnen einen Situationsbonus von +1 auf ihre Initiativewürfe (bzw. von +2, so du die Erkundungsaktivität Spähen nutzt). Diese Handlung erhält die Kategorie Sichtbar, solltest du Gesten nutzen, oder Hörbar, falls du eine Warnung rufst."
+- **Seite 201: Ausgewachsener Tiergefährte**  
+  Ersetze "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen" durch "kann dein Tiergefährte immer noch während deines Zuges jede Runde 1 Aktion für Angriff oder Laufen nutzen (sollte er über eine entsprechende Bewegungsrate verfügen, kann er alternativ auch Fliegen, Graben, Klettern oder Schwimmen nutzen)."
+- **Seite 202: Zusätzliches Wissen**  
+  Es handelt sich hierbei um eine Freie Aktion, ergänze das entsprechende Symbol.
 - **Seite 202: Gefahrenfinder**  
   Ersetze "welche normalerweise Suchen erfordern würden" durch "welche normalerweise Absuchen erfordern würden".
 - **Seite 202: Gefährten vergrößern**  
   Dieses Talent gibt es nicht mehr, streiche es komplett.
-- **Seite 202: Zusätzliches Wissen**  
-  Es handelt sich hierbei um eine Freie Aktion, ergänze das entsprechende Symbol.
-- **Seite 203: Unglaublicher Gefährte**  
-  Ändere den Namen auf "Unglaublicher Tiergefährte".  
-  Ersetze außerdem in den Voraussetzungen "Ausgewachsener Gefährte" durch "Ausgewachsener Tiergefährte".
 - **Seite 203: Zwillingsriposte**  
   Ergänze "**Voraussetzungen** Zwillingsparade"
 - **Seite 204: Verbesserte Zwillingsriposte**  
   Ersetze den gesamten Beschreibungstext durch:  
-  Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst. Du kannst Zwillingsriposte auch dann einsetzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand).
+  Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst. Du kannst diese zusätzliche Reaktion sogar nutzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand).
 - **Seite 206: Zauberwirkende Archetypen**  
   Ersetze im ersten Abschnitt "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
 - **Seite 212: Magier-Zugang**  
   Ersetze "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Zahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für arkanen Zauberangriffswürfe und Zauber-SG." durch "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Wahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für Zauberangriffswürfe und Zauber-SG."
-- **Seite 215: Zauberwirkende Archetypen**  
-  Ersetze im ersten Abschnitt "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen" durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen"
+- **Seite 215: Tiergefährten und Vertraute**       
+  Ersetze in diesem Kapitel jede Instanz von "Gefährte" zu "Tiergefährte" 
 - **Seite 216: Baumhirtenspross**  
   Felsen werfen ist keine Reaktion, sondern benötigt eine Aktion.  
   Ersetze außerdem "dieser Felsangriff verursacht 1W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Ausgewachsenen Gefährten beträgt der Schaden 2W6 Punkte und bei einem Spezialisierten Gefährten 3W6." durch "dieser Felsangriff verursacht 2W6 Punkte Wuchtschaden mit Entfernungseinheit 9 m. Bei einem Spezialisierten Gefährten beträgt der Schaden 3W6."
