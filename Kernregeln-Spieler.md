@@ -240,8 +240,9 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 165: Wiederhallendes Fokussieren**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
-- **Seite 168: Progressionstabelle des Magiers**  
-  Ersetze bei Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+- **Seite 168: Progressionstabelle des Magiers**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 171 )        
+    Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".          
+    Ersetze unter den Einträgen der Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 169: Zauberbuch**  
   Ersetze im zweiten Absatz "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die du vom Grad her wirken könntest; wähle diese Zauber aus den Gewöhnlichen arkanen Zaubern oder jenen, zu denen du ansonsten Zugang hast und die du mittels Zauber erlernen lernen kannst." durch "Wenn du eine Stufe aufsteigst, füge zwei weitere arkane Zauber deinem Zauberbuch hinzu, die jedem Grad entsprechen können, für den du Zauberplätze besitzt. Wähle diese Zauber aus den Gewöhnlichen Zaubern deiner Tradition oder jenen, zu denen du ansonsten Zugang hast. Du kannst deinem Zauberbuch auch Zauber mittels der Zauber erlernen Aktivität hinzufügen."
 - **Seite 169: Steckenmacher**  
