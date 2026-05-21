@@ -57,4 +57,14 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 162: Heldenhafte Erholung**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".     
   Ersetze außerdem den letzten Satz durch "Sollte das Ziel den Zustand Liegend haben, kann es umgehend als freie Aktion aufstehen, ohne dabei eine Reaktion auszulösen."
+- **Seite 163: Defensive Erholung**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 164: Verlängertes Waffe weihen**  
+  Ersetze in den Voraussetzungen "Waffengesinnung" durch "Waffe weihen".
+- **Seite 164: Verwobener Quell**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 164: Ausgleich**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 165: Wiederhallendes Fokussieren**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 
