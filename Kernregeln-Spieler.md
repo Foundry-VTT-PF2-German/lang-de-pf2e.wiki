@@ -265,8 +265,8 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   **Attributsverbesserungen 5.**  
   Neben der Verbesserung, die dir deine Klasse mit der 1. Stufe verleiht, erhältst du vier freie Attributsverbesserungen, die du anderen Attributsmodifikatoren zuweist.  
   Mit der 5. Stufe und dann alle jeweils weiteren 5 Stufen erhältst du vier freie Attributsverbesserungen für jeweils unterschiedliche Attributsmodifikatoren. Sollte ein Attributsmodifikator bereits +4 oder höher sein, so sind zwei Verbesserungen nötig, um ihn um 1 zu verbessern; da du immer nur eine Verbesserung einem Modifikator zuweisen kannst, erhältst du in diesem Fall mit der ersten Verbesserung noch keine Erhöhung des Modifikators, sondern erst mit der zweiten Verbesserung mehrere Stufen später.
-- **Seite 171: Waffenexpertise**  
-  Dank deiner Erfahrungen kannst du Waffen effektiver führen. Du erlangst den Kompetenzgrad Experte im Umgang mit Einfachen Waffen und Waffenlosen Angriffen."
+- **Seite 171: Magierwaffenexpertise**     
+  Ändere den Beschreibungstext zu "Dank deiner Erfahrungen kannst du Waffen effektiver führen. Du erlangst den Kompetenzgrad Experte im Umgang mit Einfachen Waffen und Waffenlosen Angriffen."
 - **Seite 172: Schule des Dimensionalen Gewebes**  
   Ersetze im Lehrplan bei den Grad 6 Zaubern "Vampirisches Blutlust" durch "Vampirische Blutlust".
 - **Seite 177: Listiger Gegenzauber**  
