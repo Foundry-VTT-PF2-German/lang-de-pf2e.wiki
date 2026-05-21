@@ -48,5 +48,13 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ergänze am Ende des Beschreibungstextes den folgenden Satz: "Beide Angriffe zählen gegen deinen Malus für Mehrfachangriffe, allerdings steigt der Malus erst nach dem zweiten Angriff."
 - **Seite 143: Versetzender Angriff**  
   Ersetze "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen." durch "Sollte deine genutzte Waffe über die Kategorie Reichweite verfügen, so nutze diesen Angriffsradius beim Versetzen. Führst du eine Stangenwaffe, dann kannst du die Voraussetzung von Versetzen ignorieren, dass du eine freie Hand haben musst."
-
+- **Seite 156: Kriegspriester**  
+  Ersetze bei der dritten Doktrin "nutze deinen göttliche Zauber-SG" durch "nutze deinen Zauber-SG".
+- **Seite 160: Göttliche Aufladung**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 161: Niederwerfen**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 162: Heldenhafte Erholung**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+  Ersetze den letzten Satz durch "Sollte das Ziel den Zustand Liegend haben, kann es umgehend als freie Aktion aufstehen, ohne dabei eine Reaktion auszulösen."
 
