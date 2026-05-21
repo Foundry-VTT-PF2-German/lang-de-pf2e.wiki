@@ -380,7 +380,7 @@ Schlösser und ihre SG auf Seite 290). Schlösser höherer Qualität könnten zu
 - **Seite 254: Fluchbrechen**  
   Das Talent heißt korrekt "Fluch brechen".
 - **Seite 254: Gefährliches Halbwissen**         
-  Ersetze den letzten Satz durch "Du kannst auch eine Ahnung erlangen, dass etwas von Bedueutng ist, weißt aber nicht, ob im Guten oder im Schlechten".  
+  Ersetze den letzten Satz durch "Du kannst auch eine Ahnung erlangen, dass etwas von Bedeutung ist, weißt aber nicht, ob im Guten oder im Schlechten".  
 - **Seite 256: Gutes Gleichgewicht**  
   Entferne den letzten Satz im Beschreibungstext.
 - **Seite 256: Haustier**  
