@@ -107,6 +107,7 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze im ersten Abschnitt "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen.
 - **Seite 212: Magier-Zugang**  
   Ersetze "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Zahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für arkanen Zauberangriffswürfe und Zauber-SG." durch "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Wahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für Zauberangriffswürfe und Zauber-SG."
-
-
+- **Seite 217: Hai**  
+  Beim Untersützungsvorteil wurde versehentlich der Errata für Zerfetzen eingearbeitet. Änderen den letzten Satz wieder zu "Bis zum Beginn deines nächsten Zuges erleidet jede Kreatur innerhalb des Angriffsradius des Hais, der du mit einem Angriff Hieb- oder Stichschaden zufügst, 1W8 Punkte Hiebschaden durch den Hai (bzw. 2W8 Punkte, sollte dein Hai ein Behänder oder Wilder Gefährte sein).        
+  Ersetze bei Zerfetzen "Das Ziel des Angriffes des Hais erleidet 1W8 Punkte Hiebschaden (bzw. 2W8 Punkte bei einem Ausgewachsenen Gefährten oder 3W8 bei einem Spezialisierten Gefährten)." durch "Das Ziel des Angriffes des Hais erleidet 2W8 Punkte Hiebschaden (bzw. 3W8 bei einem Spezialisierten Gefährten)."
 
