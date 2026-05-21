@@ -359,23 +359,28 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
 - **Seite 232: Für Wissen abrufen genutzte Fertigkeiten**  
   Hier fehlt nach der Aufzählung der verschiedenen Fertigkeiten und bevor es in den Absatz "Mögliche Fragen für Wissen abrufen" geht ein Textblock. Ergänze:  
   Wenn du eine passende Kenntnis für einen Wurf zum Wissen abrufen zu einem Thema nutzt - z.B. Kenntnis (Baukunst) anstelle von Handwerk, um strukturelle Schwächen bei einer Brücke zu entdecken, ist der SG meistens niedriger. Deine besonderen Interessen können sich auszahlen! In manchen Fällen kann der SL die Nutzung einer anderen, aber verwandten Fertigkeit gestatten, wobei der SG dann wahrscheinlich höher als normal ausfällt. Der SL kann auch Würfe für andere Fertigkeiten zum Wissen abrufen erlauben, z.B. könntest du die Fähigkeiten eines Akrobaten mittels Akrobatik einschätzen. Solltest du (wie im Beispiel) eine körperliche Fertigkeit nutzen, wird der SL wahrscheinlich anstelle des körperlichen Attributsmodifikators einen mentalen Attributsmodifikator verlangen - in der Regel den Intelligenzmodifikator.
+- **Seite 231: Zauber erlernen (Geübt)**       
+  Ersetze "um Seltene oder Ungewöhnliche Zauber zu erhalten." durch "um Zugang zu Seltenen oder Ungewöhnlichen Zaubern zu erhalten."
 - **Seite 233: Im Flug manövrieren**  
   Entferne bei den Beispielen unter Experte ", in der Luft schweben"
 - **Seite 237: Schloss knacken**  
   Ersetze den Beschreibungstext durch:  
   **Voraussetzungen** Du trägst oder hältst Diebeswerkzeuge.  
-  Ein Schloss zu knacken ähnelt dem Ausschalten eines Mechanismus, allerdings bestimmt sich der SG des Fertigkeitswurfes für Heimlichkeit nach Komplexität und Bauart des zu knackenden Schlosses. Schlösser höherer Qualität könnten zum Knacken mehrere Erfolge erfordern. Sollten dir die richtigen Werkzeuge fehlen, könnte der SL dir möglicherweise abhängig von der Art des Schlosses gestatten, improvisierte Dietriche zu verwenden; diese Werkzeuge hätten dann die Qualität Minderwertig.  
+  Ein Schloss zu knacken ähnelt dem Ausschalten eines Mechanismus, allerdings bestimmt sich der SG des Fertigkeitswurfes für Heimlichkeit nach Komplexität und Bauart des zu knackenden Schlosses (du findest unterschiedliche
+Schlösser und ihre SG auf Seite 290). Schlösser höherer Qualität könnten zum Knacken mehrere Erfolge erfordern. Sollten dir die richtigen Werkzeuge fehlen, könnte der SL dir möglicherweise abhängig von der Art des Schlosses gestatten, improvisierte Dietriche zu verwenden; diese Werkzeuge hätten dann die Qualität Minderwertig.  
   **Kritischer Erfolg** Du öffnest das Schloss oder erzielst zwei Erfolge beim Öffnen eines Schlosses, das mehr als einen Erfolg benötigt. Du hinterlässt keine Spuren.  
   **Erfolg** Du öffnest das Schloss oder erzielst einen Erfolg beim Öffnen eines Schlosses, das mehr als einen Erfolg benötigt. Du hinterlässt Spuren, die bei genauer Betrachtung darauf hindeuten, dass das Schloss geknackt wurde.  
   **Kritischer Fehlschlag** Deine Werkzeuge brechen ab und du hinterlässt offensichtliche Beschädigungen. Du benötigst Ersatzdietriche (diese kosten 3 SM oder 3 GM bei Infiltratoren-Diebeswerkzeug) oder musst die gebrochenen mit einem Fertigkeitswurf für Handwerkskunst zum Reparieren wieder funktionsfähig machen.
 - **Seite 237: Stehlen**  
   Ersetze den zweiten Satz durch "Normalerweise kannst du nur einen Gegenstand mit vernachlässigbarer Last stehlen und scheiterst automatisch, sollte die Kreatur sich im Kampf befinden oder auf der Hut sein." durch "Normalerweise kannst du nur einen Gegenstand mit vernachlässigbarer Last stehlen, du musst eine Hand frei haben und du scheiterst automatisch, sollte die Kreatur sich im Kampf befinden oder auf der Hut sein."
 - **Seite 240: Beispiel für Handwerkskunst**  
-  Ersetze den dritten Satz durch "Vor ihm liegen 2 Wochen an Auszeit, daher entscheidet er sich, eine Rune: Schaden herzustellen, einen Gegenstand der 4. Stufe, indem er dessen Formel nutzt."
+  Ersetze den dritten Satz durch "Vor ihm liegen 2 Wochen an Auszeit, daher entscheidet er sich, eine Rune: Schaden herzustellen, einen Gegenstand der 4. Stufe, für den er eine Anleitung besitzt."
 - **Seite 243: Herumschleichen**  
-  Ersetze "Manche Handlungen können dich wieder in den Zustand Beobachtet versetzen, allerdings liegt dies meistens in deiner Hand – wenn du auffällig mitten im Freien stehst, jemanden angreifst, viel Lärm machst usw." durch "Manche Handlungen können dich wieder in den Zustand Beobachtet versetzen, allerdings liegt dies meistens in deiner Hand – wenn du auffällig mitten im Freien stehst, jemanden angreifst, viel Lärm machst usw. Unauffällige Aktionen, wie z.B. Wissen abrufen oder das Nachladen einer Waffe erlauben es dir Versteckt oder Unentdeckt zu bleiben."
+  Ersetze "Manche Handlungen können dich wieder in den Zustand Beobachtet versetzen, allerdings liegt dies meistens in deiner Hand – wenn du auffällig mitten im Freien stehst, jemanden angreifst, viel Lärm machst usw." durch "Manche Handlungen können dich wieder in den Zustand Beobachtet versetzen, allerdings liegt dies meistens in deiner Hand – wenn du auffällig mitten im Freien stehst, jemanden angreifst, viel Lärm machst usw. Unauffällige Handlungen, wie z.B. Wissen abrufen oder das Nachladen einer Waffe erlauben es dir Versteckt oder Unentdeckt zu bleiben."
 - **Seite 254: Fluchbrechen**  
   Das Talent heißt korrekt "Fluch brechen".
+- **Seite 254: Gefährliches Halbwissen**         
+  Ersetze den letzten Satz durch "Du kannst auch eine Ahnung erlangen, dass etwas von Bedueutng ist, weißt aber nicht, ob im Guten oder im Schlechten".  
 - **Seite 256: Gutes Gleichgewicht**  
   Entferne den letzten Satz im Beschreibungstext.
 - **Seite 256: Haustier**  
@@ -387,7 +392,7 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
 - **Seite 259: Legendäres Schleichen**  
   Ersetze "Du kannst selbst ohne Deckung oder Tarnung Schleichen und dich Verstecken" durch "Du kannst selbst ohne Deckung oder ohne Verborgen zu sein Schleichen und dich Verstecken".
 - **Seite 259: Magischen Gegenstand austricksen**  
-  Ersetze im dritten Abschnitt "Wenn du einen magischen Gegenstand aktivierst, der einen Zauberangriffswurf oder einen Zauber-SG benötigt, du aber nicht die Fähigkeit besitzt, Zauber der passenden Tradition zu wirken, dann verwendest du deine Stufe und den höchsten Attributsmodifikator der Attribute Intelligenz, Weisheit oder Charisma." durch "Wenn du einen magischen Gegenstand aktivierst, der einen Zauberangriffswurf oder einen Zauber-SG benötigt, du aber in dem relevanten Wert nicht Geübt bist, dann verwendest du deine Stufe und den höchsten Attributsmodifikator der Attribute Intelligenz, Weisheit oder Charisma."
+  Ersetze im dritten Abschnitt "Wenn du einen magischen Gegenstand aktivierst, der einen Zauberangriffswurf oder einen Zauber-SG benötigt, du aber nicht die Fähigkeit besitzt, Zauber der passenden Tradition zu wirken, dann verwendest du deine Stufe und den höchsten Attributsmodifikator der Attribute Intelligenz, Weisheit oder Charisma." durch "Wenn du einen magischen Gegenstand aktivierst, der einen Zauberangriffswurf oder einen Zauber-SG benötigt, du aber keinen Kompetenzgrad darin besitzt, dann verwendest du deine Stufe als Kompetenzbonus und den höchsten Attributsmodifikator der Attribute Intelligenz, Weisheit oder Charisma."
 - **Seite 260: Monster verarbeiten**  
   Ersetze "hierbei würfelst du für Überlebenskunde statt Handwerk" durch "hierbei würfelst du für Überlebenskunde statt Handwerkskunst"
 - **Seite 260: Okkulte Kenntnisse**  
