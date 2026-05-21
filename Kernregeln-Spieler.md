@@ -211,9 +211,9 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ergänze den Beschreibungstext durch "Dein Gegner nimmt deine Waffen nur noch verschwommen wahr, während sie nach ihm schlagen und seine Angriffe blockieren. Du kannst diese Fähigkeit nutzen, ohne von Zwillingsriposte profitieren zu müssen, musst aber immer noch in jeder Hand eine Einhändige Nahkampfwaffe führen. Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst."
 - **Seite 150: Mehrfachschusshaltung**  
   Ersetze in der Voraussetzung "Dreifachschuss" durch "Doppelschuss".
-- **Seite 154: Progressionstabelle des Klerikers**  
-  Ergänze bei Stufe 1 "Attributsverbesserungen".  
-  Ersetze bei Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+- **Seite 154: Progressionstabelle des Klerikers** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 157) 
+    Ergänze bei Stufe 1 "Attributsverbesserungen".
+    Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 156: Klosterbruder**  
   Ersetze bei der dritten, fünften und abschließenden Doktrin "für göttliche Zauberangriffswürfe" durch "für Zauberangriffswürfe".  
   Ersetze außerdem bei der vierten Doktrin "nutze deinen göttlichen Zauber-SG" durch "nutze deinen Zauber-SG".
@@ -221,10 +221,8 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze bei der dritten Doktrin "nutze deinen göttliche Zauber-SG" durch "nutze deinen Zauber-SG"  
   Ersetze außerdem bei der vierten Doktrin "für göttliche Zauberangriffswürfe" durch "für Zauberangriffswürfe".  
   Ersetze außerdem bei der abschließenden Doktrin "für göttliche Zauberangriffswürfe und für Zauber-SGs" durch "für Zauberangriffswürfe und für Zauber-SGs".
-- **Seite 157: Ausgeprägte Wahrnehmung**  
-  Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 158: Gemeinsame Heilung**  
-  Ersetze den Beschreibungstext durch "Du kanalisierst Lebenskraft auf außergewöhnliche Weise. Während du sie durch deinen Körper leitest, kannst du einen Teil abzweigen um dich oder eine andere Kreatur zu heilen. Wenn du Heilung nutzt, um eine einzelne Kreatur zu heilen, wähle eine weitere, bereitwillige, Kreatur in Reichweite deiner Heilung und heile sie um Trefferpunkte in Höhe des Zaubergrads deiner Heilung."
+  Ersetze den Beschreibungstext durch "Du kanalisierst Lebenskraft auf außergewöhnliche Weise. Während du sie durch deinen Körper leitest, kannst du etwas Energie abzweigen, um dich oder eine andere Kratur zu heilen. Wenn du Heilung nutzt, um eine einzelne Kreatur zu heilen, so wähle eine bereitwillige lebende Kreatur innerhalb der Reichweite des Zaubers, das Ziel erlangt Trefferpunkte in Höhe des Zaubergrades von Heilung zurück."
 - **Seite 160: Göttliche Aufladung**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 161: Niederwerfen**  
@@ -234,11 +232,11 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ergänze außerdem am Ende der Beschreibung folgenden Text: "Sollte das Ziel den Zustand Liegend haben, kann es umgehend als freie Aktion aufstehen, ohne dabei eine Reaktion auszulösen."
 - **Seite 163: Defensive Erholung**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
-- **Seite 164: Ausgleich**  
-  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 164: Verlängertes Waffe weihen**  
   Ersetze in den Voraussetzungen "Waffengesinnung" durch "Waffe weihen".
 - **Seite 164: Verwobener Quell**  
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
+- **Seite 164: Ausgleich**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 165: Wiederhallendes Fokussieren**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
