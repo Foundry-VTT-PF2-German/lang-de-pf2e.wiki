@@ -250,18 +250,18 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
 "Sollte der Stecken zerstört werden, kannst du 1 Stunde an Arbeit aufwenden, um einen neuen zu fertigen; dieser hat dann keine Ladungen."         
 "Du kannst während deiner täglichen Vorbereitungen deinen selbstgebauten Stecken mit einem anderen Stecken in deinem Besitz verschmelzen und ihm deine beiden gewählten Zauber hinzufügen; dieser verschmolzene Stecken erlangt Ladungen durch Vorbereiten und Zauber aufwenden. Zauberstecken sind in den Kernregeln: Spielleitung beschrieben."
 - **Seite 171: Klassenmerkmale allgemein**  
-  Es fehlen die Klassenmerkmale Fertigkeitstalente, Magiertalente, Allgemeine Talente, Fertigkeitsverbesserungen, Abstammungstalente und Attributsverbesserungen. Ergänze daher unter dem Eintrag für "Gebundenen Gegenstand auszehren":
+  Es fehlen die Klassenmerkmale Fertigkeitstalente, Magiertalente, Allgemeine Talente, Fertigkeitsverbesserungen, Abstammungstalente und Attributsverbesserungen. Ergänze daher unter dem Eintrag für "Gebundenen Gegenstand auszehren":     
   **Fertigkeitstalente 2.**  
-  Mit der 2. Stufe und jeder weiteren geraden Stufe erlangst du ein Fertigkeitstalent. Sie gehören der Kategorie Fertigkeit an. Um ein Fertigkeitstalent wählen zu können, musst du wenigstens den Kompetenzgrad Geübt in der assoziierten Fertigkeit besitzen.
+  Mit der 2. Stufe und jeder weiteren geraden Stufe erlangst du ein Fertigkeitstalent. Sie gehören der Kategorie Fertigkeit an. Um ein Fertigkeitstalent wählen zu können, musst du wenigstens den Kompetenzgrad Geübt in der assoziierten Fertigkeit besitzen.      
   **Magiertalente 2.**  
-  Mit der 2. Stufe und dann jeder weiteren geraden Stufe erhältst du ein Magiertalent.
+  Mit der 2. Stufe und dann jeder weiteren geraden Stufe erhältst du ein Magiertalent.      
   **Allgemeine Talente 3.**  
-  Mit der 3. Stufe und dann alle weiteren 4 Stufen erlangst du ein Allgemeines Talent.
+  Mit der 3. Stufe und dann alle weiteren 4 Stufen erlangst du ein Allgemeines Talent.     
   **Fertigkeitsverbesserungen 3.**  
   Mit der 3. Stufe und jeder weiteren ungraden Stufe erhältst du eine Fertigkeitsverbesserung. Du kannst eine Fertigkeitsverbesserung entweder nutzen, um in einer Fertigkeit den Kompetenzgrad Geübt zu erlangen oder um in einer Fertigkeit den Kompetenzgrad Geübt zu Experte zu verbessern.  
-  Mit der 7. Stufe kannst du eine Fertigkeitsverbesserung alternativ nutzen, um den Kompetenzgrad in einer Fertigkeit von Experte zu Meister zu verbessern. Und mit der 15. Stufe kannst du eine Fertigkeitsverbesserung alternativ nutzen, um den Kompetenzgrad in einer Fertigkeit von Meister zu Legende zu verbessern.
+  Mit der 7. Stufe kannst du eine Fertigkeitsverbesserung alternativ nutzen, um den Kompetenzgrad in einer Fertigkeit von Experte zu Meister zu verbessern. Und mit der 15. Stufe kannst du eine Fertigkeitsverbesserung alternativ nutzen, um den Kompetenzgrad in einer Fertigkeit von Meister zu Legende zu verbessern.      
   **Abstammungstalente 5.**  
-  Neben dem Abstammungstalent, mit dem du das Spiel beginnst, erhältst du mit der 5. Stufe und dann alle weiteren 4 Stufen ein Abstammungstalent.
+  Neben dem Abstammungstalent, mit dem du das Spiel beginnst, erhältst du mit der 5. Stufe und dann alle weiteren 4 Stufen ein Abstammungstalent.     
   **Attributsverbesserungen 5.**  
   Neben der Verbesserung, die dir deine Klasse mit der 1. Stufe verleiht, erhältst du vier freie Attributsverbesserungen, die du anderen Attributsmodifikatoren zuweist.  
   Mit der 5. Stufe und dann alle jeweils weiteren 5 Stufen erhältst du vier freie Attributsverbesserungen für jeweils unterschiedliche Attributsmodifikatoren. Sollte ein Attributsmodifikator bereits +4 oder höher sein, so sind zwei Verbesserungen nötig, um ihn um 1 zu verbessern; da du immer nur eine Verbesserung einem Modifikator zuweisen kannst, erhältst du in diesem Fall mit der ersten Verbesserung noch keine Erhöhung des Modifikators, sondern erst mit der zweiten Verbesserung mehrere Stufen später.
