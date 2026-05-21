@@ -69,7 +69,11 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 171: Klassenmerkmale allgemein**  
   Es fehlt das Klassenmerkmal Attributsverbesserungen. Ergänze daher unter dem Eintrag Abstammungstalente:     
-  **Attributsverbesserungen 5.**  
+  **Attributsverbesserungen 5**  
   Neben der Verbesserung, die dir deine Klasse mit der 1. Stufe verleiht, erhältst du vier freie Attributsverbesserungen, die du anderen Attributsmodifikatoren zuweist.  
   Mit der 5. Stufe und dann alle jeweils weiteren 5 Stufen erhältst du vier freie Attributsverbesserungen für jeweils unterschiedliche Attributsmodifikatoren. Sollte ein Attributsmodifikator bereits +4 oder höher sein, so sind zwei Verbesserungen nötig, um ihn um 1 zu verbessern; da du immer nur eine Verbesserung einem Modifikator zuweisen kannst, erhältst du in diesem Fall mit der ersten Verbesserung noch keine Erhöhung des Modifikators, sondern erst mit der zweiten Verbesserung mehrere Stufen später.
+- **Seite 177/178: Listiger Gegenzauber**  
+  Ersetze "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der einer entgegengesetzten Tradition angehört oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber." durch "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der eine entgegengesetzte Kategorie aufweist oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber."
+- **Seite 178: Schillernder Zauber**  
+  Ersetze "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkel besitzt" durch "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkelheit besitzt".
 
