@@ -211,8 +211,8 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ergänze den Beschreibungstext durch "Dein Gegner nimmt deine Waffen nur noch verschwommen wahr, während sie nach ihm schlagen und seine Angriffe blockieren. Du kannst diese Fähigkeit nutzen, ohne von Zwillingsriposte profitieren zu müssen, musst aber immer noch in jeder Hand eine Einhändige Nahkampfwaffe führen. Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst."
 - **Seite 150: Mehrfachschusshaltung**  
   Ersetze in der Voraussetzung "Dreifachschuss" durch "Doppelschuss".
-- **Seite 154: Progressionstabelle des Klerikers** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 157) 
-    Ergänze bei Stufe 1 "Attributsverbesserungen".
+- **Seite 154: Progressionstabelle des Klerikers** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 157)          
+    Ergänze bei Stufe 1 "Attributsverbesserungen".         
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 156: Klosterbruder**  
   Ersetze bei der dritten, fünften und abschließenden Doktrin "für göttliche Zauberangriffswürfe" durch "für Zauberangriffswürfe".  
