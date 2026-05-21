@@ -55,6 +55,6 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 161: Niederwerfen**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 162: Heldenhafte Erholung**  
-  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
-  Ersetze den letzten Satz durch "Sollte das Ziel den Zustand Liegend haben, kann es umgehend als freie Aktion aufstehen, ohne dabei eine Reaktion auszulösen."
+  Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".     
+  Ersetze außerdem den letzten Satz durch "Sollte das Ziel den Zustand Liegend haben, kann es umgehend als freie Aktion aufstehen, ohne dabei eine Reaktion auszulösen."
 
