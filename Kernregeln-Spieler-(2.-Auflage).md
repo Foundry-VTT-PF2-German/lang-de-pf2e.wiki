@@ -103,6 +103,10 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 204: Verbesserte Zwillingsriposte**  
   Ersetze den gesamten Beschreibungstext durch:  
   Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst. Du kannst diese zusätzliche Reaktion sogar nutzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand).
+- **Seite 206: Zauberwirkende Archetypen**  
+  Ersetze im ersten Abschnitt "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen.
+- **Seite 212: Magier-Zugang**  
+  Ersetze "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Zahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für arkanen Zauberangriffswürfe und Zauber-SG." durch "Du erlangst ein Zauberbuch mit vier Gewöhnlichen arkanen Zaubertricks deiner Wahl. Du kannst jeden Tag zwei Zaubertricks aus deinem Zauberbuch vorbereiten. Du besitzt den Kompetenzgrad Geübt für Zauberangriffswürfe und Zauber-SG."
 
 
 
