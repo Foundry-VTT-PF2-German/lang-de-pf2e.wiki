@@ -240,7 +240,7 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
 - **Seite 165: Wiederhallendes Fokussieren**  
   Ersetze in den Kategorien "Zauberaufladend" durch "Zaubermodifizierend".
-- **Seite 168: Progressionstabelle des Magiers**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 171)        
+- **Seite 168: Progressionstabelle des Magiers** (gleiches gilt für die Namen der Klassenmerkmale auf Seite 171)        
     Ersetze unter den Einträgen der Stufe 5 "Ausgeprägte Reflexe" durch "Reflexexpertise".          
     Ersetze unter den Einträgen der Stufe 11 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 169: Zauberbuch**  
@@ -273,6 +273,8 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
   Ersetze "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der einer entgegengesetzten Tradition angehört oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber." durch "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der eine entgegengesetzte Kategorie aufweist oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber."
 - **Seite 178: Schillernder Zauber**  
   Ersetze "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkel besitzt" durch "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkelheit besitzt".
+- **Seite 182: Progressionstabelle des Schurken**  (gleiches gilt für die Namen der Klassenmerkmale auf Seite 183)        
+    Ersetze unter den Einträgen der Stufe 7 "Meisterhafte Wahrnehmung" durch "Wahrnehmungsmeisterschaft".          
 - **Seite 182: Dieb**  
   Ersetze "Wenn du mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse im Nahkampf angreifst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren." durch "Wenn du einen Nahkampfangriff mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse durchführst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren."
 - **Seite 182: Gauner**  
@@ -280,26 +282,30 @@ pro Runde nur eine Hexerei nutzen. Jeder Versuch, in derselben Runde eine weiter
 - **Seite 182: Grobian**  
   Entferne den letzten Satz des zweiten Absatzes ("Kritische Treffer, welche du mit diesen Waffen bei Gegnern mit dem Zustand Auf dem Falschen Fuß erzielst, erhalten den Vorteil der Kritischen Trefferspezialisierung der Waffe (Seite 283).")
 - **Seite 185: Du bist der Nächste!**  
-  Ersetze "gegen einen einzelnen Gegner mit einem" durch "gegen einen einzelnen Gegner innerhalb 18 m mit einem".
+  Ersetze "gegen einen einzelnen Gegner mit einem" durch "einzelnen, maximal 18 m entfernten Gegner".
 - **Seite 185: Fallenfinder**  
   Ersetze "Selbst wenn du nicht die Handlung Suchen nutzt" durch "Selbst wenn du nicht die Handlung Absuchen nutzt".
+- **Seite 186: Tabelle Schurkentalente nach Name** (gleiches gilt für den Namen auf Seite 192)        
+  Ersetze "Unbemerktes spuren" durch "Unentdecktes spüren"
 - **Seite 187: Zusammenschlagen**  
   Ergänze die Kategorien Furcht, Gefühl und Mental
+- **Seite 187: Verbündete warnen**  
+  Ergänze hinter Initativewurf "(bzw. von +2, solltest du die Erkundungsaktivität Spähen nutzen)"
 - **Seite 188: Hinterhalt erahnen**  
-  Ersetze "verstecke Kreaturen" durch "Versteckte Kreaturen".
-- **Seite 183: Unbemerktes spüren**  
-  Ersetze "spürst du automatisch alle unbemerkten Kreaturen" durch "spürst du automatisch alle Unentdeckten Kreaturen".
+  Ersetze "verstecke Kreaturen" durch "Versteckten Kreaturen".
 - **Seite 189: Ausweichschritt**  
   Ersetze den Effektteil durch "Du weichst einem Angriff aus und leitest ihn um. Du lenkst den auslösenden Angriff auf eine zu dir angrenzende Kreatur deiner Wahl innerhalb des Angriffsradius oder der Maximalreichweite des Angriffes um. Der Angreifer wiederholt den Angriffswurf seines Angriffs gegen das neue Ziel."
+- **Seite 192: Unentdecktes spüren** (Namensänderung von Umberktes spüren)
+  Ersetze "spürst du automatisch alle unbemerkten Kreaturen" durch "spürst du automatisch alle Unentdeckten Kreaturen".
 - **Seite 192: Kognitives Schlupfloch**  
   Entferne in den Anforderungen ", den du als Folge eines Fehlschlages (aber nicht eines Kritischen Fehlschlages) bei einem Rettungswurf erhalten hast."  
   Entferne außerdem im Beschreibungstext "Mental, welcher die Anforderungen erfüllt."
 - **Seite 192: Perfekte Ablenkung**  
   Ersetze "egal ob du während der Wirkungsdauer verborgen bleibst oder nicht" durch "egal ob du während der Wirkungsdauer Versteckt bleibst oder nicht".
-- **Seite 193: Reaktive Ablenkung**  
-  Ersetze "deine Fortbewegung im Rahmen von Schleichen im Zustand Tarnung" durch "deine Fortbewegung im Rahmen von Schleichen im Zustand Verborgen".
 - **Seite 193: Unbeschriebenes Blatt**  
   Ersetze "Wahrer Blick würde dich nicht enthüllen" durch "Wahre Sicht würde dich nicht enthüllen".
+- **Seite 193: Reaktive Ablenkung**  
+  Ersetze "deine Fortbewegung im Rahmen von Schleichen im Zustand Tarnung" durch "deine Fortbewegung im Rahmen von Schleichen im Zustand Verborgen".
 - **Seite 196: Jägervorteil**  
   Ersetze jeweils "mit einer agilen Waffe" durch "mit einem agilen Angriff".
 - **Seite 197: Schlüsselbegriffe - Wildhüterzauber**  
