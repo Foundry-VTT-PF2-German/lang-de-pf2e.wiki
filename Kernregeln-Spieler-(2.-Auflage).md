@@ -110,4 +110,19 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 217: Hai**  
   Beim Untersützungsvorteil wurde versehentlich der Errata für Zerfetzen eingearbeitet. Änderen den letzten Satz wieder zu "Bis zum Beginn deines nächsten Zuges erleidet jede Kreatur innerhalb des Angriffsradius des Hais, der du mit einem Angriff Hieb- oder Stichschaden zufügst, 1W8 Punkte Hiebschaden durch den Hai (bzw. 2W8 Punkte, sollte dein Hai ein Behänder oder Wilder Gefährte sein).        
   Ersetze bei Zerfetzen "Das Ziel des Angriffes des Hais erleidet 1W8 Punkte Hiebschaden (bzw. 2W8 Punkte bei einem Ausgewachsenen Gefährten oder 3W8 bei einem Spezialisierten Gefährten)." durch "Das Ziel des Angriffes des Hais erleidet 2W8 Punkte Hiebschaden (bzw. 3W8 bei einem Spezialisierten Gefährten)."
+- **Seite 221: Vertraute**  
+  Ergänze hinter "anstelle der Kategorie Tier." durch "Du kannst einen Vertrauten ersetzen oder einen neuen erhalten, wie im Talent Haustier beschrieben."
+- **Seite 225: Fertigkeiten**  
+  Ersetze im ersten Absatz "so ist ein Alchemist von Handwerk abhängig" durch "so ist ein Barde von Darbietung abhängig". Den Alchemisten gibt es in den Kernregeln 1 noch nicht.
+- **Seite 227: Fertigkeiten, Schlüsselattribute und Handlungen**  
+  Ersetze in der Fußnote E "Diese Aktivität wird während der Entdeckung genutzt" durch "Diese Aktivität wird während der Erkundung genutzt".
+- **Seite 233: Im Flug manövrieren**  
+  Entferne bei den Beispielen unter Experte ", in der Luft schweben"
+- **Seite 260: Monster verarbeiten**  
+  Ersetze "hierbei würfelst du für Überlebenskunde statt Handwerk" durch "hierbei würfelst du für Überlebenskunde statt Handwerkskunst"
+- **Seite 260: Okkulte Kenntnisse**  
+  Ersetze "(Kategorien Ausspähung, Erkenntnis oder Vorhersage)" durch "(Kategorien Ausspähung, Entdeckung, Offenbarung oder Vorhersage)"
+- **Seite 264: Wolkensprung**  
+  Ersetze den Beschreibungstext des Talents durch:  
+  "Deine unvergleichliche Fertigkeit in Athletik erlaubt es dir, unmögliche Distanzen im Sprung zu überwinden. Verdreifache die Distanz für einen Weitsprung (so dass du 27 m mit einem Ergebnis von 30 bei deinem Athletikwurf überwinden würdest). Wenn du bei einem Hochsprung erfolgreich bist, verdreifachst du die Distanz nicht, sondern nutzt die gesprungene Distanz und mögliche Maximaldistanz der Regeln für einen Weitsprung. Beim Hochsprung oder Weitsprung kannst du außerdem die Anzahl der Aktionen erhöhen, die du dafür einsetzt (bis zur Anzahl verbliebener Aktionen in deinem Zug), um sogar eine Distanz zu springen, die deine Bewegungsrate übersteigt. Für jede weitere Aktion, die du ausgibst, addierst du deine Bewegungsrate zur möglichen Maximaldistanz deines Sprunges hinzu."
 
