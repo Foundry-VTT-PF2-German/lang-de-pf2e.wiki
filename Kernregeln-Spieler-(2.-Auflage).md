@@ -76,4 +76,33 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
   Ersetze "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der einer entgegengesetzten Tradition angehört oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber." durch "Wenn der SL es erlaubt, kannst du alternativ auch einen Zauber wirken, der eine entgegengesetzte Kategorie aufweist oder ein logischer Gegenzauber wäre – z.B. ein Kälte- oder Wasserzauber als Gegenzauber zu einem Feuerball oder Klarer Verstand gegen einen Furchtzauber."
 - **Seite 178: Schillernder Zauber**  
   Ersetze "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkel besitzt" durch "Sofern du als nächste Handlung einen Zauber wirkst, der nicht die Kategorie Dunkelheit besitzt".
+- **Seite 182: Dieb**  
+  Ersetze "Wenn du mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse im Nahkampf angreifst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren." durch "Wenn du einen Nahkampfangriff mit einer Waffe oder einem Waffenlosen Angriff der Kategorie Finesse durchführst, kannst du deinen Geschicklichkeitsmodifikator anstelle deines Stärkemodifikators auf Schadenswürfe addieren."
+- **Seite 182: Gauner**  
+  Ersetze zu Beginn des zweiten Absatzes "bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß betroffen." durch "bis zum Ende deines nächsten Zuges den Zustand Auf dem Falschen Fuß."
+- **Seite 188: Hinterhalt erahnen**  
+  Ersetze "verstecke Kreaturen" durch "Versteckten Kreaturen".
+- **Seite 192: Unentdecktes spüren**  
+  Ändere den Namen von "Unbemerktes spüren" zu "Unendecktes spüren"
+- **Seite 196: Jägervorteil**  
+  Ersetze jeweils "mit einem Angriff der Kategorie Agil" durch "mit einer Waffe der Kategorie Agil".
+- **Seite 197: Schlüsselbegriffe - Wildhüterzauber**  
+  Ersetze im zweiten Abschnitt "Wenn du deinen ersten Wildhüterzauber erlangst, erhältst du den Kompetenzgrad Geübt in Naturzauberangriffswürfen und -zauber-SG." durch "Wenn du deinen ersten Wildhüterzauber erlangst, erhältst du den Kompetenzgrad Geübt in Zauberangriffswürfen und -zauber-SG."
+- **Seite 199: Monsterjäger**  
+  Ersetze "Du und alle Verbündeten, denen du diese mitteilst, erhalten einen Situationsbonus von +1 auf den nächsten Angriffswurf gegen die Jagdbeute" durch "Du erhältst einen Situationsbonus von +1 auf den nächsten Angriffswurf gegen die Jagdbeute und alle Verbündeten, denen du diese Schwäche mitteilst, erhalten den gleichen Vorteil".
+- **Seite 200: Monsterabwehr**  
+  Ersetze den Beschreibungstext durch "Du weißt, wie du dich gegen deine Jagdbeute verteidigen kannst. Wenn du Boni über Monsterjäger verleihst, erhält jede Kreatur, die einen Vorteil erhält, zudem einen Situationsbonus von +2 entweder auf den nächsten Rettungswurf gegen einen von dieser Kreatur ausgehenden Effekt oder auf die RK gegen den nächsten Angriff der Kreatur (je nachdem, was zuerst eintritt)."
+- **Seite 201: Verbündete warnen**  
+  Ersetze die Voraussetzung durch "Du willst einen Wahrnehmungswurf oder einen Fertigkeitswurf für Heimlichkeit oder Überlebenskunde ablegen, um die Initiative auszuwürfeln."
+- **Seite 202: Zusätzliches Wissen**  
+  Es handelt sich hierbei um eine Freie Aktion, ergänze das entsprechende Symbol.
+- **Seite 203: Gefährten vergrößern**  
+  Dieses Talent gibt es nicht mehr, streiche es komplett.
+- **Seite 203: Zwillingsriposte**  
+  Ergänze "**Voraussetzungen** Zwillingsparade"
+- **Seite 204: Verbesserte Zwillingsriposte**  
+  Ersetze den gesamten Beschreibungstext durch:  
+  Zu Beginn jedes deiner Züge erhältst du eine zusätzliche Reaktion, die du nur für eine Zwillingsriposte nutzen kannst. Du kannst diese zusätzliche Reaktion sogar nutzen, wenn du nicht von Zwillingsparade profitierst (du musst weiterhin zwei Einhandwaffen führen, eine in jeder Hand).
+
+
 
