@@ -28,6 +28,23 @@
 - **Seite 401**  
   Wenn du von mehr als einem Effekt betroffen bist, der den Erfolgsgrad eines Wurfs verändert, entscheidet der Spielleiter, in welcher Reihenfolge diese angewendet werden.  
   In der Regel ist es am sinnvollsten, einen Effekt, der den Erfolgsgrad erhöht, und einen Effekt, der ihn senkt, sich gegenseitig aufheben zu lassen - ähnlich wie bei den Kategorien Glück und Unglück.
+- **Seite 408 Änderungen zu Immunität und Resistenz**
+ Hier wurde viel verändert, ersetze die komplette Seite durch folgenden Text:    
+ **Immunität**    
+  Wenn du Immunität gegen eine bestimmte Schadensart hast, dann kannst du allen Schaden dieses Typs vollständig ignorieren. Wenn du Immunität gegen einen bestimmten Zustand oder eine Art von Effekt hast, dann kannst du von dem Zustand bzw. von Effekten dieser Art nicht betroffen werden. Du kannst immer noch das Ziel solcher Effekte sein, sie greifen nur nicht bei dir. Wenn du Immunität gegen Effekte einer bestimmten Kategorie hast (z.B. Todeseffekte, Gifte oder Krankheiten), dann kann dich kein Effekt dieser Kategorie betreffen. Oft hat ein Effekt sowohl eine Kategorie als auch eine Schadensart (besonders
+bei Energieschadensarten). In diesen Fällen betrifft deine Immunität immer den gesamten Effekt, nicht nur den Schaden. Du kannst dennoch das Ziel eines Effektes sein, gegen den du immun bist, der Effekt wirkt dann aber nicht auf dich. Manche Effekte sind jedoch komplex und ein Teil von ihnen kann auf
+dich wirken, auch wenn du immun gegen eine Kategorie des Effektes bist. Solltest du z.B. gegen Todeseffekte immun sein und dich im Wirkungsbereich von Giftige Wolke befinden, so bist du immer noch vom Giftschaden und dem Zustand Verborgen betroffen.    
+ **Immunität gegen Kritische Treffer**    
+  Immunität gegen Kritische Treffer funktioniert ein wenig anders. Wenn eine Kreatur, die immun gegen Kritische Treffer ist, durch einen Angriff oder eine andere, schadenverursachende Offensivaktion Kritisch getroffen wird, nimmt sie anstelle des doppelten Schadens den normalen Schaden des Angriffs. Dies macht sie nicht immun gegen andere Kritische Erfolgseffekte der Aktionen, wie z.B. einen Kritischen Spezialisierungseffekt oder den zusätzlichen Schaden der Kategorie Gefährlich. In manchen Fällen kann die SL jedoch entscheiden, dass die zusätzlichen Effekte nicht gelten.      
+ **Immunität gegen Nichttödlichen Schaden**
+Wenn du immun gegen Nichttödlichen Schaden bist, nimmst du keinen Schaden durch Angriffe der Kategorie Nichttödlich, unabhängig davon, welche sonstige Kategorie der Schaden hat. Ein normales Konstrukt z.B. ist immun gegen Nichttödlichen Schaden. Egal, wie hart du ihn mit deiner Faust schlägst, du wirst
+ihn keinen Schaden zufügen können. Du kannst jedoch einen Malus in Kauf nehmen, um die Kategorie Nichttödlich von deiner Faust zu entfernen (Seite 282), und einige Fähigkeiten geben dir Waffenlose Angriffe ohne die Kategorie Nichttödlich.     
+ **Temporäre Immunität**
+Manche Effekte gewähren dir eine feste Zeit lang Immunität gegen den gleichen Effekt. Wenn dir ein Effekt Temporäre Immunität gewährt, bist du von wiederholtem Auftreten des gleichen Effektes nicht betroffen, solange die Temporäre Immunität anhält. Solange der Effekt nicht erklärt, dass sich die Temporäre Immunität nur auf die Fähigkeiten einer bestimmten Kreatur bezieht, spielt es keine Rolle, aus welcher Quelle der Effekt stammt. Im Zauber Blindheit verursachen beispielsweise heißt es sinngemäß „Das Ziel ist danach 1 Minute lang temporär immun gegen Blindheit verursachen.“ Wenn jemand auf diese Kreatur Blindheit verursachen wirkt, bevor 1 Minute abgelaufen ist, hat der Zauber keinen Effekt. Ein bereits wirkender Effekt aus der gleichen Quelle wie die Temporäre Immunität wird durch diese nicht verhindert oder
+
+
+
+
 - **Seite 424**  
   Winzige Kreaturen werden in den Regeln für Deckung durch Kreaturen nicht ausdrücklich hervorgehoben, aber die Regeln für winzige SC in Ruf der Wildnis und anderen Büchern besagen:  
   „Wie andere winzige Kreaturen erhält der SC nicht automatisch geringe Deckung, nur weil er sich im Feld einer größeren Kreatur befindet, doch die Umstände können es ihm erlauben, Deckung zu nehmen.“  
@@ -648,6 +665,11 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze "je nach Naturkunde deiner Gottheit" durch "je nach Natur deiner Gottheit".
 - **Seite 395: Wunsch**  
   Ersetze beim Primären Wurf "Arkane Künste (Legende), Naturkunde (Legende), Okkultismus (Legende), Religionskunde (Legende)" durch "Arkane Künste (Legende), Naturkunde (Legende), Okkultismus (Legende) oder Religionskunde (Legende)"
+- **Seite 398: Angreifen**   
+  Ersetze "Kategorie Angriff" durch "Kategorie Offensiv"     
+  Ändere "(S. 526) zu "(S.426)"
+- **Seite 403: Zauberangrifswürfe**     
+  Etnferne folgenden Text komplett "verwendest. Wenn du Zauber aus verschiedenen Quellen oder mit unterschiedlichen Traditionen hast, kann es gut sein, dass du für deine Zauberangriffswürfe je nach Quelle einen anderen Attributsmodifikator verwendest. Beispiel: Eine zwergische Klerikerin mit dem  Abstammungstalent Steinläufer benutzt ihren Charismamodifikator, wenn sie den Zauber Eins mit dem Gestein wirkt, den sie von diesem Talent erhält, da es sich um einen Göttlichen Immanenten Zauber handelt. Wenn sie aber Heilung oder andere Zauber kraft ihrer Göttlichen Klerikerzauberei wirkt, benutzt sie ihren Weisheitsmodifikator."
 - **Seite 404: Rettungswürfe**  
   Ersetze im ersten Satz nach der allgemeinen Berechnungsformel für einen Zähigkeitswurf "(z.B. ein Ergreifen, das einen Wurf gegen deinen Reflex-SG erfordert)" durch "(z.B. ein Ergreifen, das einen Wurf gegen deinen Zähigkeits-SG erfordert)"
 - **Seite 409: Blutungsschaden**  
