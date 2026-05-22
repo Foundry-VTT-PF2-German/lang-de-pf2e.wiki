@@ -683,20 +683,30 @@ bestimmten, individuellen Kreatur anzunehmen."
 - **Seite 417: In Deckung gehen**  
   Ersetze die gesamte Aktion durch:  
   **In Deckung gehen** \[1 Aktion\]  
-  **Anforderungen** Du profitierst von Normaler Deckung, befindest dich in der Nähe eines Objekts, das dir Deckung gibt, oder hast den Zustand Liegend.  
+  **Anforderungen** Du profitierst von Gewöhnlicher Deckung, befindest dich in der Nähe eines Objekts, das dir Deckung gibt, oder hast den Zustand Liegend.  
   Du drückst dich gegen eine Wand oder duckst dich hinter ein Hindernis, um deine Deckung (Seite 424) besser ausnutzen zu können. Wenn du bereits Normale Deckung besitzt, erhältst du stattdessen Starke Deckung, die dir einen Situationsbonus von +4 auf die RK, auf Rettungswürfe gegen Bereichseffekte und auf Fertigkeitswürfe für Heimlichkeit zum Schleichen, Verstecken oder auf andere Art der Entdeckung zu entgehen gibt. Andernfalls erhältst du die Vorteile von Normaler Deckung (ein entsprechender Situationsbonus von +2). Bist du Liegend, dann erhältst du Starke Deckung gegen Fernkampfangriffe. Der Bonus hält so lange vor, bis du dich aus deinem aktuellen Feld fortbewegst, eine Offensivaktion ausführst, den Zustand Bewusstlos erhältst oder die Wirkung als Freie Aktion beendest.
-- **Seite 437: Kampf im Wasser**  
-  Ersetze den dritten Aufzählungspunkt durch "Du erleidest einen Situationsmalus von –2 auf Hieb- oder Wuchtschaden verursachende Angriffswürfe, die durch Wasser gehen."  
+- **Seite 424: Art der Deckung**    
+ Ändere "Normale Deckung" zu "Gewöhnlicher Deckung"
+- **Seite 425 Kasten Flankieren**    
+ Ändere jede Instanz von Seoni(s) zu Feiya(s)
+- **Seite 431: Kasten Entgegenwirken**    
+ Ändere "Entgegenwirkungswürfe" zu "Entgegenwirkenwurf"
+- **Seite 437: Kampf im Wasser**   
+ Ersetze den dritten Aufzählungspunkt durch "Du erleidest einen Situationsmalus von –2 auf Hieb- oder Wuchtschaden verursachende Angriffswürfe (und entsprechende Waffenlose Angriffe), die durch Wasser gehen."  
   Ersetze außerdem den vierten Aufzählungspunkt durch "Bei Fernkampfangriffen durch oder gegen eine Kreatur, die sich unter Wasser befindet, wird die Entfernungseinheit der Waffe halbiert."
 - **Seite 438: Effekt aufrechterhalten**  
-  Ersetze "wie z.B. eine Spektralwaffe" durch "wie z.B. eine Bewaffnung des Glaubens"
+  Ersetze "wie z.B. eine Spektralwaffe" durch "wie z.B. eine Bewaffnung des Glaubens, kann dir nach Ermessen der SL den Zustand Erschöpft verleihen"
 - **Seite 441: Herstellen von Gegenständen**  
   Ersetze "Handwerk ist eine gute Möglichkeit" durch "Handwerkskunst ist eine gute Möglichkeit"
 - **Seite 442: Ausgelaugt**  
   Ersetze "Du erleidest einen Zustandsmalus in Höhe deines Zustandswertes für Ausgelaugt auf konstitutionsbasierende Würfe wie z. B. Zähigkeitswürfe." durch "Du erleidest einen Zustandsmalus in Höhe deines Zustandswertes für Ausgelaugt auf konstitutionsbasierende Würfe und SG, wie z. B. Zähigkeitswürfe."
+- **Seite 445: Kasten**    
+  Ergänze folgenden Abschnitt     
+  **Unterstüzte Erholung**   
+  Du kannst Dinge tun, um deine Erholung von Anhaltendem Schaden zu erleichtern, bzw. ein Verbündeter kann dir helfen. Dies ermöglicht dir einen zusätzlichen Einfachen Wurf pro Runde vor dem Ende deines Zuges. In der Regel ist eine Aktivität zu 2 Aktionen nötig, die irgendwie hilfreich sein muss, z.B. Säure abwaschen oder sich am Boden wälzen, um Flammen zu ersticken (der SL hat das letzte Wort, eventuell ist auch ein Fertigkeitswurf nötig). Im Fall besonders effektiver Hilfe sinkt der SG des Einfachen Wurfes auf 10 oder könnte der Anhaltende Schaden sofort enden (z.B. endet Anhaltender Blutungsschaden, wenn du auf dein TP-Maximum geheilt wirst).
 - **Seite 446: Aktionen erlangen und verlieren**  
   Ersetze den ersten Absatz durch:  
-  Beschleunigt, Verlangsamt und Betäubt sind die hauptsächlichen Methoden, wie du bei einem Zug Aktionen erlangen oder verlieren kannst. Die Regeln hierfür findest du auf Seite 415. Diese Zustände modifizieren, wie viele Aktionen du zu Beginn deines Zuges erlangst. Wenn du während deines Zuges Beschleunigt oder Verlangsamt wirst, verändert das die Anzahl deiner Aktionen in diesem Zug nicht. Wenn du während deines Zuges Betäubt wirst, beende zunächst die Aktion oder Aktivität, die du gerade ausführst. Hat der Zustand Betäubt einen Wert, verlierst du anschließend verbleibende Aktionen, um diesen Wert zu verringern, anstatt bis zu deinem nächsten Zug zu warten. Solltest du unter widersprüchlichen Zuständen leiden, welche die Anzahl deiner Aktionen beeinflussen, wählst du, welche Aktionen du verlierst. Der Zauber Hast gibt dir z. B. eine Aktion, die du nur für Laufen oder einen Angriff benutzen kannst; solltest du ebenso den Zustand Verlangsamt besitzen, könntest du dich entscheiden, auf die durch Hast gewonnene Aktion zu verzichten und so deine übrigen, flexibleren Aktionen behalten.
+  Die Zustände Beschleunigt, Verlangsamt und Betäubt sind die hauptsächlichen Methoden, wie du bei einem Zug Aktionen erlangen oder verlieren kannst. Die Regeln hierfür findest du auf Seite 415. Diese Zustände modifizieren, wie viele Aktionen du zu Beginn deines Zuges erlangst – solltest du den Zustand z. B. mitten während deines Zuges erhalten, verändert dies die Anzahl deiner Aktionen während dieses Zuges nicht. Solltest du während deines Zuges den Zustand Betäubt erhalten, so beendet zuerst deine laufende Aktivität. Falls Betäubt einen Zustandswert hat, verlierst du dann entsprechend verbleibende Aktionen und reduzierst den Zustandswert, statt damit bis zu deinem nächsten Zug zu warten.
 - **Seite 452: Kategorie Alchemistisch**  
   Ersetze den zweiten Satz durch "Sofern nicht anders angegeben sind Alchemistische Gegenstände nicht magisch und strahlen auch keine magische Aura aus."
 - **Seite 453: Kategorie Bauwerk**  
@@ -704,4 +714,6 @@ bestimmten, individuellen Kreatur anzunehmen."
 - **Seite 455: Kategorie Erkenntnis**  
   Der korrekte Name dieser Kategorie ist "Entdeckung"
 - **Seite 457: Kategorie Goblin**  
-  Ersetze den ersten Satz durch "Bei Kreaturen mit dieser Kategorie handelt es sich um pelzige, verstohlene Goblinoide."
+  Ersetze den ersten Satz durch "Eine Kreatur dieser Kategorie ist ein kleiner, vor Energie überbordender Goblinoider."
+- **Seite 462: Kategorie Vertrauter**     
+  Ändere "212-214" zu "221-223"
