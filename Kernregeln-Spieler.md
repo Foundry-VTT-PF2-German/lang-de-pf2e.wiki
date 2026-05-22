@@ -406,16 +406,23 @@ Schlösser und ihre SG auf Seite 290). Schlösser höherer Qualität könnten zu
   Ergänze in der Tabelle beim Kompositkurzbogen und Kompositlangbogen jeweils (Stufe 1) hinter ihrem Namen.
 - **Seite 282: Befestigt**  
   Entferne im vierten Satz "aber nur, wenn du den Schild führst"  
-  Ersetze ganz am Ende "Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden." durch "Üblicherweise kann die Waffe nicht genutzt werden, wenn der an sie angebrachte Gegenstand Beschädigt ist. Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden."
+  Ersetze ganz am Ende "Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden." durch "Sollte der Gegenstand den Zustand Beschädigt haben, kann eine an ihm befestigte Waffe meistens nicht benutzt werden. Wenn ein Gegenstand zerstört wird, kann eine an ihm befestigte Waffe für gewöhnlich wiederverwendet werden."
 - **Seite 287: Abenteurerrucksack**  
   Entferne "zwei Gürteltaschen" in der Aufzählung.
 - **Seite 292: Alchemistische Bombem**  
-  Ersetze "Eine Alchemistische Bombe ist eine Fernkampfkriegswaffe mit einer Entfernungseinheit von 6 m. Wie bei Verbrauchsgegenständen üblich können in Bomben keine Runen graviert werden." durch "Eine Alchemistische Bombe ist eine Kriegswurfwaffe mit einer Entfernungseinheit von 6 m. Sie kann nicht von Runen profitieren und sie addiert auch nicht deinen Stärkemodifikator auf Schadenswürfe, obwohl sie eine Wurfwaffe ist."
-- **Seite 301: Gestaltwandel**  
+  Ersetze den ersten Absatz durch "Alchemistische Bomben sind Verbrauchsgegenstände; diese Waffen können jeweils nur einmal genutzt werden. Sie verursachen Schaden oder besondere Effekte, manchmal verursachen sie auch Alchemistischen Flächenschaden. Eine Alchemistische Bombe ist eine Fernkampfkriegswaffe mit einer Entfernungseinheit von 6 m. Wie bei Verbrauchsgegenständen üblich können in Bomben keine Runen graviert werden. Auch wenn sie Wurfwaffen sind, addierst du deinen Stärkemodifikator nicht auf den Schaden."
+- **Seite 301: Gestaltwandel**       
+  Ersetze den letzten Satz des ersten Absatzes durch "Wenn nicht anders angegeben, erlauben es Gestaltwandelzauber ihren Zielen nicht, das Aussehen einer
+bestimmten, individuellen Kreatur anzunehmen."
   Ersetze "Ihre konstanten Fähigkeiten funktionieren weiterhin, aber du kannst keine Gegenstände aktivieren." durch "Ihre konstanten Fähigkeiten funktionieren weiterhin, aber du kannst keine Gegenstände aktivieren. Du verlierst deine Bewegungsraten und erhältst die der Kampfgestalt."
 - **Seite 301: Scherge**  
   Ergänze am Ende des ersten Abschnitts "Du kannst maximal vier Schergen gleichzeitig kontrollieren."  
   Ersetze außerdem im ersten Satz des zweiten Abschnitts "können ihnen jedoch eine Reaktion verleihen, die sie nutzen können" durch "können ihnen jedoch zusätzliche Aktionen oder eine Reaktion verleihen."
+- **Seite 302: Verteidigungen**      
+  Dieser Eintrag fehlt. Ergänze ihn unter "Zauber aufheben"     
+  **Verteidigungen**   
+  Verteidigungen
+  Erlaubt ein Zauber dem Ziel einen Rettungswurf oder erfolgt gegen die RK, so ist die Art der Verteidigung mit allen Details in den Spielwerten aufgeführt, außer des handelt sich um einen einfachen Rettungswurf, der einer Standardregel folgt. Erlaubt ein Zauber eine Verteidigung nur unter bestimmen Umständen, so fehlt der Eintrag Verteidigungen, da der Text es näher erklärt. Wenn ein Zauber einen Rettungswurf erlaubt, erfolgt dieser gegen den Zauber-SG des Zauberwirkers; erfolgt der Zauber gegen die RK des Zieles, erfordert er in der Regel einen Zauberangriffswurf (siehe auch Seite 403).
 - **Seite 305: Arkane Zauber des 3. Grades**  
   Entferne den Eintrag für "Schmieren", dies ist ein Zauber des 1. Grades.
 - **Seite 310: Naturzauber des 3. Grades**  
