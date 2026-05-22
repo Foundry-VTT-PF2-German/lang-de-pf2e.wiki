@@ -424,9 +424,20 @@ bestimmten, individuellen Kreatur anzunehmen."
   Verteidigungen
   Erlaubt ein Zauber dem Ziel einen Rettungswurf oder erfolgt gegen die RK, so ist die Art der Verteidigung mit allen Details in den Spielwerten aufgeführt, außer des handelt sich um einen einfachen Rettungswurf, der einer Standardregel folgt. Erlaubt ein Zauber eine Verteidigung nur unter bestimmen Umständen, so fehlt der Eintrag Verteidigungen, da der Text es näher erklärt. Wenn ein Zauber einen Rettungswurf erlaubt, erfolgt dieser gegen den Zauber-SG des Zauberwirkers; erfolgt der Zauber gegen die RK des Zieles, erfordert er in der Regel einen Zauberangriffswurf (siehe auch Seite 403).
 - **Seite 305: Arkane Zauber des 3. Grades**  
-  Entferne den Eintrag für "Schmieren", dies ist ein Zauber des 1. Grades.
+  Entferne den Eintrag für "Schmieren", dies ist ein Zauber des 1. Grades.     
+  Ändere "Untoten beherrschen" zu "Untote beherrschen"
+- **Seite 305: Arkane Zauber des 4. Grades**     
+  Ändere "Dampfform" zu "Dampfförmige Gestalt"
+- **Seite 308: Göttliche Zauber des 3. Grades**    
+  Ändere "Untoten beherrschen" zu "Untote beherrschen"
 - **Seite 310: Naturzauber des 3. Grades**  
   Entferne den Eintrag für "Schmieren", dies ist ein Zauber des 1. Grades.
+- **Seite 310: Naturauber des 4. Grades**     
+  Ändere "Dampfform" zu "Dampfförmige Gestalt"
+- **Seite 312: Okkulte Zauber des 3. Grades**    
+  Ändere "Untoten beherrschen" zu "Untote beherrschen"
+- **Seite 312: Okkulte Zauber des 4. Grades**     
+  Ändere "Dampfform" zu "Dampfförmige Gestalt
 - **Seite 313: Okkulte Zauber des 8. Grades**  
   Ersetze "Gesang der Ewigen Trauer" durch "Klagelied des Ewigen Bedauerns"
 - **Seite 315: Ausspähung entdecken**  
@@ -456,6 +467,8 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze im Eintrag für Luft "Bewegungsrate für Fliegen 80 m" durch "Bewegungsrate für Fliegen 24 m".
 - **Seite 325: Erdbeben**  
   Ersetze im Eintrag für Einstürze den gesamten Text ab "Ein Einsturz verursacht 11W6 Punkte Wuchtschaden" (inkl. der Erfolgsgrade auf Seite 326) durch: "Ein Einsturz verursacht 11W6 Punkte Wuchtschaden und alle von ihm erfassten Kreaturen müssen einen einfachen Reflexwurf ausführen. Eine Kreatur erleidet den Zustand Liegend, sofern sie keinen Kritischen Erfolg erzielt, bei einem Kritischen Fehlschlag stürzt sie in eine Spalte."
+- **Seite 326: Erfrierung**   
+  Ändere "Zäh" zu "Einfacher Zäh"
 - **Seite 327: Explosive Finsternis**  
   Ersetze "**Kritischer Erfolg** Kreatur ist betroffen." durch "**Kritischer Erfolg** Kreatur ist nicht betroffen."
 - **Seite 329: Feurige Gestalt**  
@@ -481,16 +494,19 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze "Führe einen Zauberangriffswurf" durch "Führe einen Fernkampf-Zauberangriffswurf".  
   Ersetze außerdem "Scheusale und Untote erleiden außerdem doppelten Guten Schaden." durch "Scheusale und Untote erleiden außerdem doppelten Seelenschaden."  
   Ersetze außerdem "der Dunkelheit zu entgegenwirken" durch "der Dunkelheit entgegenzuwirken".
+- **Seite 337: Heulender Schneesturm**    
+  Ersetze bei Verteidigung "Ref" durch "Einfacher REF"
 - **Seite 338: Insektengestalt**  
   Streiche bei den Erhöhungen jeweils den Satz "Du musst genügend Platz haben, um zu wachsen, sonst geht der Zauber verloren."  
-  Ersetze außerdem den Fernkampf-Angriff Netz der Spinne durch: "Netz (Entfernungseinheit 6 m), **Schaden** Das Ziel ist für 1 Runde oder bis es Entkommt Bewegungsunfähig"
+  Ändere außerdem den Nahkampf-Angriff zu "Biss" und ersetze den Fernkampf-Angriff Netz der Spinne durch: "Netz (Entfernungseinheit 6 m), **Schaden** Verleiht dem Ziel 1 Runde lang den Zustand Bewegungsunfähig, so ihm kein Wurf zum Entkommen gelingt"
 - **Seite 339: Klarer Verstand**  
   Ersetze den Text bei Erhöhung (6.) durch "Wie bei Grad 4 und füge zusätzlich Todgeweiht zur Liste der Zustände hinzu."  
   Ersetze den Text bei Erhöhung (8.) durch "Wie bei Grad 4 und füge zusätzlich Betäubt und Todgeweiht zur Liste der Zustände hinzu."
 - **Seite 339: Kleintiergestalt**
   Ersetze "Bewegungsrate von 3 m" durch "Bewegungsrate von 6 m"
 - **Seite 340: Kreatur vergrößern**  
-  Ersetze "Sie erhält einen Zustandsbonus von +2 auf ihren Nahkampfschaden" durch "Sie erhält einen Zustandsbonus von +2 auf Schadenswürfe für Nahkampfangriffe"
+  Ersetze "Sie erhält einen Zustandsbonus von +2 auf ihren Nahkampfschaden" durch "Sie erhält einen Zustandsbonus von +2 auf ihre Nahkampfschadenswürfe"    
+  Ersetze bei der Erhöhung "Statusbonus" durch "Zustandsbonus"
 - **Seite 341: Lebensenergie verleihen**  
   Ersetze "Du verstärkst deine Angriffe mit Lebensenergie. Die Anzahl der Ziele entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast." durch "Du verstärkst Angriffe mit Lebensenergie. Die Anzahl der Ziele, deren Angriffe verstärkt sind, entspricht der Anzahl der Aktionen, mit denen du diesen Zauber gewirkt hast."
 - **Seite 342: Macht der Leere**  
@@ -509,8 +525,10 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze "Eine Infusion Positiver Energie" durch "Eine Infusion von Lebensenergie".
 - **Seite 349: Rekonstruktion**  
   Ersetze "Die Materialkomponente muss außerdem ein Überbleibsel des Objekts sein, unabhängig von dessen Größe oder Wichtigkeit." durch "Größe und Gewicht des Überbleibsels des Gegenstands sind irrelevant."
+- **Seite 350: Säuregriff**    
+  Ersetze "-3m Statusmalus" durch "Zustandsmalus von -3m"
 - **Seite 351: Schattenhafte Schlangen**  
-  Ersetze im Eintrag für den Kritischen Fehlschlag "und wird von einer Schlange gefangen gehalten" durch "und wird von einer Schlange Gebunden".
+  Ersetze im Eintrag für den Kritischen Fehlschlag "und wird von einer Schlange gefangen gehalten" durch "und wird von einer Schlange in den Zustand Gebunden gesetzt".
 - **Seite 352: Schlechtes Omen**  
   Ergänze oberhalb der Wirkungsdauer "**Verteidigung** WIL"
 - **Seite 353: Schweben**  
@@ -549,15 +567,15 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze die Kategorien des Zaubers durch "Glück, Konzentration, Vorhersage".
 - **Seite 365: Vollständiges Verschwinden**  
   Ersetze den gesamten Beschreibungstext durch:  
-  Du verbirgst eine Kreatur vor den Sinnen anderer. Das Ziel erhält den Zustand Unsichtbar, jedoch nicht nur für Sicht. Die durch Vollständiges Verschwinden verliehene Unsichtbarkeit gilt für alle genauen Sinne, die ein Beobachter besitzen könnte. Es ist jedoch weiterhin möglich, das Ziel zu finden, indem eine Kreatur die Aktion Suchen einsetzt und verschiedene Sinne nutzt – etwa aufgewirbelten Staub bemerkt, Lücken im Klangspektrum hört oder auf andere Weise die Anwesenheit einer ansonsten nicht wahrnehmbaren Kreatur entdeckt.
+  Du verbirgst eine Kreatur vor den Sinnen anderer. Das Ziel erhält den Zustand Unsichtbar, jedoch nicht nur für Sicht. Die durch Vollständiges Verschwinden verliehene Unsichtbarkeit gilt für alle genauen Sinne, die ein Beobachter besitzen könnte. Eine Kreatur kann das Ziel immer noch mit der Aktion Suchen finden, indem sie nach aufgewirbeltem Staub Ausschau hält, nach Lücken im Schallspektrum horcht oder ihr eine andere Methode einfällt, eine sonst unauffindbare Kreatur aufzuspüren.
 - **Seite 367: Windwand**  
   Ersetze "Die Wand ist 1,50 m dick, 3 m hoch und 18 m lang." durch "Die Wand ist 1,50 m dick, 9 m hoch und 18 m lang.
 - **Seite 368: Wundersames Reittier**  
-  Ersetze bei Erhöhung (5.) "Es hat außerdem eine Bewegungsrate von 18 m" durch "Es hat außerdem eine Bewegungsrate für Fliegen von 18 m".
+  Ersetze bei Erhöhung (5.) "Es hat außerdem eine Bewegungsrate von 18 m" durch "Es hat außerdem eine Bewegungsrate für Fliegen von 18 m, aber es muss seine Runde auf einer Fläche beenden oder es stürzt ab."
 - **Seite 368: Zeit anhalten**  
   Ersetze im Beschreibungstext das Wort "_Zeitstopp_" durch "_Zeit anhalten_".
 - **Seite 368: Zielsicherer Angriff**  
-  Ersetze den Beschreibungstext durch "Das nächste Mal, wenn du vor dem Ende deines Zuges einen Angriffswurf ausführst, würfle zweimal und verwende das bessere Resultat. Der Angriff ignoriert Situationsmalus auf den Angriffswurf sowie jeden Einfachen Wurf, der nötig wird, weil das Ziel Verborgen oder Versteckt ist. Du bist danach vorübergehen immun gegen _Zielsicherer Angriff_ für 10 Minuten."
+  Ersetze den Beschreibungstext durch "Das nächste Mal, wenn du vor dem Ende deines Zuges einen Angriffswurf ausführst, würfle zweimal und verwende das bessere Resultat. Der Angriff ignoriert Situationsmali auf den Angriffswurf sowie jeden Einfachen Wurf, der nötig wird, weil das Ziel Verborgen oder Versteckt ist. Du bist im Anschluss 10 Minuten lang gegen diesen Zauber immun."
 - **Seite 370: Etüde des Lehrmeisters**  
   Der Zauber heißt korrekt "Etüde des Wissenshüters".  
   Außerdem sind die benötigten Aktionen falsch angegeben, der Zauber kann als Freie Aktion gewirkt werden.  
@@ -573,7 +591,8 @@ bestimmten, individuellen Kreatur anzunehmen."
   Der Zauber ist eine freie Aktion.
 - **Seite 373: Bösartige Schatten**  
   Ersetze "Die Angriffe des Schattens sind Zaubernahkampfangriffe, die 1W10 Punkte Schaden zuzüglich deines Zauberattributsmodifikators zufügen" durch "Die Angriffe des Schattens sind Zaubernahkampfangriffe, die 2W10 Punkte Schaden zufügen"
-- **Seite 374: Fluch des Todes**  
+- **Seite 374: Fluch des Todes**
+  Ändere die die Kategorien des Zaubers zu Fluch, Leere, Tod
   Ersetze in der Beschreibung des Fluchs "(Fluch)" durch "(Fluch, Leere, Tod)".
 - **Seite 375: Mantel des Betrügers**  
   Ersetze die Wirkungsdauer durch "1 Stunde".
@@ -606,6 +625,8 @@ bestimmten, individuellen Kreatur anzunehmen."
 - **Seite 383: Ein Gesicht in der Menge**  
   Ersetze "+2 auf Würfe für Heimlichkeit Täuschung" durch "+2 auf Würfe für Heimlichkeit und Täuschung".  
   Ergänze folgenden Text am Ende der Beschreibung und vor den Erhöhungen: "Dies zählt als eine Verkleidung erstellen, die mit Täuschung genutzt werden kann. Solltest du in Täuschung den Kompetenzgrad Ungeübt besitzen, so addiere dennoch deine Stufe auf den Fertigkeitswurf."
+- **Seite 387: Wilhüterzauber**     
+  Ersetze "Gefährte" durch "Tiergefährte"
 - **Seite 388: Lindernder Nebel**  
   Ersetze "Du rufst einen magischen Nebel aus Positiver Energie" durch "Du rufst einen magischen Nebel".
 - **Seite 391: Buße**  
@@ -614,8 +635,9 @@ bestimmten, individuellen Kreatur anzunehmen."
   Ersetze im letzten Satz des Beschreibungstexts "Die Effekte eines Geas können nur von so mächtiger Magie wie Wunsch von einem Ziel entfernt werden" durch "Die Effekte eines Geas können nur von so mächtiger Magie wie dem Ritual Wunsch von einem Ziel entfernt werden".  
   Ersetze außerdem im Eintrag für den Kritischen Fehlschlag "Fluch brechen" durch "Leiden kurieren".  
   Ersetze außerdem im Eintrag für die Erhöhung auf Grad 5 "Fluch brechen" durch "Leiden kurieren".
-- **Seite 392: Gegenstand beleben**  
-  Ergänze hinter dem Eintrag für einen Fehlschlag folgenden Text: "**Kritischer Fehlschlag** Du erschaffst ein Belebtes Objekt, aber es verfällt in Rage und versucht, dich zu vernichten."
+- **Seite 392: Gegenstand beleben**     
+  Ersetze ale Instanzen von "Objekt" durch "Gegenstand"  
+  Ergänze hinter dem Eintrag für einen Fehlschlag folgenden Text: "**Kritischer Fehlschlag** Du erschaffst ein Belebten Gegenstand, aber es läuft Amok und will dich vernichten."
 - **Seite 393: Ort weihen**  
   Ersetze die Kategorien des Zaubers durch "Ungewöhnlich, Weihe".
 - **Seite 393: Pflanzenwachstum**  
