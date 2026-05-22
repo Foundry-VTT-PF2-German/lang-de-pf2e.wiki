@@ -125,4 +125,10 @@ Du bevorzugst ungewöhnliche, mit deinem Volk assoziierte Waffen wie z.B. Klinge
 - **Seite 264: Wolkensprung**  
   Ersetze den Beschreibungstext des Talents durch:  
   "Deine unvergleichliche Fertigkeit in Athletik erlaubt es dir, unmögliche Distanzen im Sprung zu überwinden. Verdreifache die Distanz für einen Weitsprung (so dass du 27 m mit einem Ergebnis von 30 bei deinem Athletikwurf überwinden würdest). Wenn du bei einem Hochsprung erfolgreich bist, verdreifachst du die Distanz nicht, sondern nutzt die gesprungene Distanz und mögliche Maximaldistanz der Regeln für einen Weitsprung. Beim Hochsprung oder Weitsprung kannst du außerdem die Anzahl der Aktionen erhöhen, die du dafür einsetzt (bis zur Anzahl verbliebener Aktionen in deinem Zug), um sogar eine Distanz zu springen, die deine Bewegungsrate übersteigt. Für jede weitere Aktion, die du ausgibst, addierst du deine Bewegungsrate zur möglichen Maximaldistanz deines Sprunges hinzu."
+- **Seite 282: Befestigt**  
+  Entferne im vierten Satz "aber nur, wenn du den Schild führst"
+- **Seite 287: Abenteurerrucksack**  
+  Entferne "zwei Gürteltaschen" in der Aufzählung.
+- **Seite 301: Gestaltwandel**         
+  Ersetze "Du verlierst deines Bewegungsraten und erhältst die der Kampfgestalt." durch ""Du verlierst deine Bewegungsraten und erhältst die der Kampfgestalt."
 
