@@ -19,7 +19,7 @@
 # Errata
 - **Seite 11: Katzenjammer**  
   Ersetze "Gefährte" durch Tiergefährte"
-- **Seite 14: Stufe 1 Talente Hobgoblin 
+- **Seite 14: Stufe 1 Talente Hobgoblin**         
   Ergänze die Talente:
   Kraftvolle Gesundheit       Talent 1
   Hobgoblin
