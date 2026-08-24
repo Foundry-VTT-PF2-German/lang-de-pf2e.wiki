@@ -1,3 +1,5 @@
+DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
+
 # Klarstellungen
 - **Seite 59: Schnelle Alchemie**  
   Schnelle Alchemie erschafft einen Gegenstand, der nur bis zum Beginn deines nächsten Zuges wirksam bleibt (bzw. bis zum Ende deines aktuellen Zuges im Fall einer Vielseitigen Phiole). Außerdem heißt es, dass ein durch einen solchen Gegenstand erzeugter Effekt, der normalerweise länger als 10 Minuten andauern würde, stattdessen nur 10 Minuten anhält.  
@@ -36,11 +38,20 @@
   Ersetze den Namen durch "Parthenogenetischer Schlüpfling"
 - **Seite 19: Klauen schärfen**  
   Ergänze:       
- ** Voraussetzungen:** Iruxi-Bewaffnung (Klauen)
+  **Voraussetzungen:** Iruxi-Bewaffnung (Klauen)
+- **Seite 22: Blut der linken Seite**  
+  Ergänze:       
+  **Häufigkeit:** Einmal pro Stunde (Klauen)
 - **Seite 26: Flügelchen**  
   Ersetze "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Springer" durch "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Sprung".
 - **Seite 26: Koboldfallensteller**  
   Ersetze "Ferner hast du durch dieses Talent stets Zugang zu sämtlichen ungewöhnlichen Koboldvorrichtungen sowie zum Talent Vorrichtung herstellen." durch "Du erhältst Zugang zu allen ungewöhnlichen Koboldvorrichtungen. Du erhältst das Talent Vorrichtung herstellen."
+- **Seite 26: Inspirierender Verbündeter**  
+  Ergänze hinter dem Namen das Symbol für Reaktion
+- **Seite 27: Kreischende Flucht**  
+  Ändere die Häufigkeit zu: Einmal pro Stunde
+- **Seite 34: Verbessertes Gleiten**  
+ Ändere "und dabei 7,50m nach" zu "und dabei bis zu 7,50m"
 - **Seite 39: Rufe den Schwarm**  
   Ersetze in den Voraussetzungen "Rattensprache" durch "Rattenflüsterer".
 - **Seite 43: Ruf des Beinackers**  
@@ -48,7 +59,7 @@
 - **Seite 45: Fledermausgestalt**  
   Das Talent benötigt eine Aktion.
 - **Seite 48: Schuppige Haut**  
-  Ersetze "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +2 auf deine RK mit einem GE-Limit von +3." durch "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +1 auf deine RK mit einem GE-Limit von +3. Der Gegenstandsbonus erhöht sich auf der 5. Stufe auf +2."
+  Ersetze "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +2 auf deine RK mit einem GE-Limit von +3." durch "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +1 auf deine RK mit einem GE-Limit von +3. Der Gegenstandsbonus auf die RK steigt mit der 5. Stufe auf +2."
 - **Seite 50: Fahrer**  
   Ersetze den Text durch:  
   Du lebst praktisch hinter dem Steuer eines Fahrzeugs und kannst alles bewältigen, was die Straße, die Wellen oder der Himmel dir entgegenwerfen. Du erlebst gerne Abenteuer und testest deine Fähigkeiten mit neuen und interessanten Fahrzeugen.  
@@ -56,6 +67,9 @@ Wähle zwei Attributsverbesserungen aus, von denen eine wahlweise dem Attribut S
 Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken), sowie das Fertigkeitstalent Routine (Kenntnis [Fahrzeuglenken]).
 - **Seite 58: Progressionstabelle des Alchemisten**  
   Ersetze bei Stufe 9 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+- **Seite 60: Alchemistische Expertise**  
+  Ergänze den Text durch "Die ständige Praxis erhöht die Effektivität deiner Mixturen. Der Kompetenzgrad für deinen Klassen-SG steigt auf Experte.
+Wenn du im Erkundungsmodus Reagenzien sammelst, erlangst du drei Phiolen zurück statt nur zwei."
 - **Seite 60: Ausgeprägte Wahrnehmung**  
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
