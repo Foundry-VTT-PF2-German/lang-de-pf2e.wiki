@@ -68,14 +68,17 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
 - **Seite 58: Progressionstabelle des Alchemisten**  
   Ersetze bei Stufe 9 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
 - **Seite 60: Alchemistische Expertise**  
-  Ergänze den Text durch "Die ständige Praxis erhöht die Effektivität deiner Mixturen. Der Kompetenzgrad für deinen Klassen-SG steigt auf Experte.
-Wenn du im Erkundungsmodus Reagenzien sammelst, erlangst du drei Phiolen zurück statt nur zwei."
+  Ergänze den Text durch "Die ständige Praxis erhöht die Effektivität deiner Mixturen. Der Kompetenzgrad für deinen Klassen-SG steigt auf Experte. Wenn du im Erkundungsmodus Reagenzien sammelst, erlangst du drei Phiolen zurück statt nur zwei."
 - **Seite 60: Ausgeprägte Wahrnehmung**  
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
-  Ersetze "Wenn du im Erkundungsmodus Reagenzien sammelst, kannst du drei Phiolen statt zwei zurückerlangen." durch "Wenn du zwei Gegenstände herstellst, musst du für jeden eine Vielseitige Phiole aufwenden."
+  Ersetze "Wenn du im Erkundungsmodus Reagenzien sammelst, kannst du drei Phiolen statt zwei zurückerlangen." durch "Wenn du zwei Gegenstände herstellst, musst du für jeden eine Vielseitige Phiole aufwenden." Entferne den restlichen Text.
 - **Seite 61: Mutagenist**  
   Ersetze bei den Phiolenoptionen "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens bis zum Beginn deines nächsten Zuges zu unterdrücken." durch "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens für 1 Minute zu unterdrücken."
+
+
+----- HIER WEITERMACHEN
+
 - **Seite 62: Toxikologe**  
   Ersetze den Forschungsvorteil durch:  
   **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer einzelnen Aktion aktivieren, sofern du es auf eine Waffe anwendest, die du führst, oder auf ein Geschoss, das sich an deiner Person befindet oder in eine von dir geführte Waffe geladen ist. Dabei kann es sich um einen Gegenstand handeln, den du bereits in der Hand hältst, oder du kannst im Rahmen dieser einzelnen Aktion eine Interagieren-Aktion ausführen, um einen geeigneten Gegenstand zu ziehen oder ihn mittels Schneller Alchemie herzustellen. Selbst wenn du durch Schnelle Alchemie mehr als einen Gegenstand herstellen könntest (etwa durch das Klassenmerkmal Doppelte Alchemie), kannst du dennoch nur einen aktivieren.  
