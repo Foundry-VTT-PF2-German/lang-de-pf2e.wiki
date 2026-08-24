@@ -30,8 +30,13 @@
   Hobgoblin         
   Du beherrschst die Kunst der Gelassenheit selbst im Angesicht der Angst. Du erhältst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte mit der
   Kategorie Furcht und einen Situationsbonus von +2 auf deinen WIL-SG gegen Einschüchterungsfertigkeitshandlungen wie z.B. Demoralisieren.
+- **Seite 15: Bestienreiter**  
+  Ersetze "Gefährte" durch Tiergefährte"
 - **Seite 18: Parthogenetischer Schlüpfling**  
   Ersetze den Namen durch "Parthenogenetischer Schlüpfling"
+- **Seite 19: Klauen schärfen**  
+  Ergänze:       
+ ** Voraussetzungen:** Iruxi-Bewaffnung (Klauen)
 - **Seite 26: Flügelchen**  
   Ersetze "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Springer" durch "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Sprung".
 - **Seite 26: Koboldfallensteller**  
