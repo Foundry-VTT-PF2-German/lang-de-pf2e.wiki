@@ -17,6 +17,19 @@
   Wenn du also Heilung wirkst und ein Verbündeter sich innerhalb deiner Heiligenschein-Aura befindet, würden beide Zustandsboni auf dieselbe Heilung angewendet werden. Daher verwendest du nur den höheren Wert (den Bonus durch Heiligenschein).
 
 # Errata
+- **Seite 11: Katzenjammer**  
+  Ersetze "Gefährte" durch Tiergefährte"
+- **Seite 14: Stufe 1 Talente Hobgoblin 
+  Ergänze die Talente:
+  Kraftvolle Gesundheit       Talent 1
+  Hobgoblin
+  Du kannst einen Blutverlust erstaunlich gut überstehen. Wenn du den Zustand Ausgelaugt erlangen würdest, kannst du einen Einfachen Wurf gegen SG 17
+  ablegen. Bei Erfolg erleidest du nicht den Zustand Ausgelaugt.
+
+  Steinerne Miene             Talent 1
+  Hobgoblin
+  Du beherrschst die Kunst der Gelassenheit selbst im Angesicht der Angst. Du erhältst einen Situationsbonus von +1 auf Rettungswürfe gegen Effekte mit der
+  Kategorie Furcht und einen Situationsbonus von +2 auf deinen WIL-SG gegen Einschüchterungsfertigkeitshandlungen wie z.B. Demoralisieren.
 - **Seite 18: Parthogenetischer Schlüpfling**  
   Ersetze den Namen durch "Parthenogenetischer Schlüpfling"
 - **Seite 26: Flügelchen**  
