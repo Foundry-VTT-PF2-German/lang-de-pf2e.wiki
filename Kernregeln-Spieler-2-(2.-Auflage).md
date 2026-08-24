@@ -25,21 +25,14 @@ DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
   Ersetze "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Springer" durch "Diese erhöhte Reichweite ist nicht kumulativ mit der Sprungreichweite des Talents Mächtiger Sprung".
 - **Seite 26: Koboldfallensteller**  
   Ersetze "Ferner hast du durch dieses Talent stets Zugang zu sämtlichen ungewöhnlichen Koboldvorrichtungen sowie zum Talent Vorrichtung herstellen." durch "Du erhältst Zugang zu allen ungewöhnlichen Koboldvorrichtungen. Du erhältst das Talent Vorrichtung herstellen."
-- **Seite 39: Rufe den Schwarm**  
-  Ersetze in den Voraussetzungen "Rattensprache" durch "Rattenflüsterer".
 - **Seite 43: Ruf des Beinackers**  
   Ersetze "Aufgrund deiner einzigartigen Verbindung zum Beinacker dient dein eigener Leib dabei als Fokus" durch "Aufgrund deiner einzigartigen Verbindung zum Beinacker dient dein eigener Leib dabei als Locus".
 - **Seite 45: Fledermausgestalt**  
   Das Talent benötigt eine Aktion.
-- **Seite 48: Schuppige Haut**  
-  Ersetze "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +2 auf deine RK mit einem GE-Limit von +3." durch "Wenn du keine Rüstung trägst, geben dir die Schuppen einen Gegenstandsbonus von +1 auf deine RK mit einem GE-Limit von +3. Der Gegenstandsbonus erhöht sich auf der 5. Stufe auf +2."
-- **Seite 50: Fahrer**  
-  Ersetze den Text durch:  
-  Du lebst praktisch hinter dem Steuer eines Fahrzeugs und kannst alles bewältigen, was die Straße, die Wellen oder der Himmel dir entgegenwerfen. Du erlebst gerne Abenteuer und testest deine Fähigkeiten mit neuen und interessanten Fahrzeugen.  
-Wähle zwei Attributsverbesserungen aus, von denen eine wahlweise dem Attribut Stärke oder Geschicklichkeit zugewiesen werden muss und die andere ein beliebiges Attribut steigern kann.  
-Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entweder in der Kenntnis (Fahrzeuglenken), sowie das Fertigkeitstalent Routine (Kenntnis [Fahrzeuglenken]).
 - **Seite 58: Progressionstabelle des Alchemisten**  
   Ersetze bei Stufe 9 "Ausgeprägte Wahrnehmung" durch "Wahrnehmungsexpertise"
+
+
 - **Seite 60: Ausgeprägte Wahrnehmung**  
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
