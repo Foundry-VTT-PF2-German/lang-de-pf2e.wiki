@@ -35,30 +35,14 @@ DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
   Ersetze "Wenn du im Erkundungsmodus Reagenzien sammelst, kannst du drei Phiolen statt zwei zurückerlangen." durch "Wenn du zwei Gegenstände herstellst, musst du für jeden eine Vielseitige Phiole aufwenden." Entferne den restlichen Text.
-
------- HIER WEITERMACHEN
-- **Seite 62: Toxikologe**  
-  Ersetze den Forschungsvorteil durch:  
-  **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer einzelnen Aktion aktivieren, sofern du es auf eine Waffe anwendest, die du führst, oder auf ein Geschoss, das sich an deiner Person befindet oder in eine von dir geführte Waffe geladen ist. Dabei kann es sich um einen Gegenstand handeln, den du bereits in der Hand hältst, oder du kannst im Rahmen dieser einzelnen Aktion eine Interagieren-Aktion ausführen, um einen geeigneten Gegenstand zu ziehen oder ihn mittels Schneller Alchemie herzustellen. Selbst wenn du durch Schnelle Alchemie mehr als einen Gegenstand herstellen könntest (etwa durch das Klassenmerkmal Doppelte Alchemie), kannst du dennoch nur einen aktivieren.  
-  Zusätzlich mischst du säurehaltige und giftige alchemistische Substanzen auf flexible Weise. Deine Aufgeladenen Gegenstände mit der Kategorie Gift können auch Kreaturen betreffen, die gegen Gift immun sind. Eine solche Kreatur erleidet statt Giftschaden Säureschaden, wenn sie entweder immun gegen Gift ist oder dies für sie nachteiliger wäre (nach Ermessen des Spielleiters).
-- **Seite 63: Heilendes Mutagen**  
-  Ergänze die folgenden Voraussetzungen:  
-  **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
-  Ersetze außerdem "Du erlangst 1W6 Trefferpunkte pro 2 Gegenstandsstufen des Mutagens zurück (Minimum 1W6)" durch "Du erlangst 1W6 Trefferpunkte für je zwei deiner Stufen zurück"
-- **Seite 64: Heilende Bombe**  
-  Ersetze den gesamten Beschreibungstext durch:  
-  Indem du einen speziellen, schaumigen Katalysator hinzufügst, machst du aus einem Lebenselixier ein Wurfgeschoss. Du kannst das Elixier mit einer Interagieren-Aktion auf eine Kreatur innerhalb von 6 m werfen, um diese Kreatur und nahe Verbündete zu heilen. Das Ziel wird so behandelt, als hätte es das Elixier getrunken, und jede lebende Kreatur, die an das Ziel angrenzt, erhält Trefferpunkte durch die Bombe in Höhe der Anzahl der Schadenswürfel des Elixiers zurück (z. B. 3 TP bei einem Schwachen Lebenselixier).
-- **Seite 65: Elixiere kombinieren**  
-  Ersetze "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und das Elixier muss mittels Schneller Alchemie herstellbar sein." durch "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und die Ingredienzien müssen zu einem Elixier der gleichen oder einer niedrigeren Stufe gehören, das du mittels Schneller Alchemie herstellen kannst."
 - **Seite 66: Klebebombe**  
   Ergänze nach dem zweiten Satz "Verwende den im Spielwerteblock der Bombe angegebenen Flächenschaden, selbst wenn du eine Fähigkeit eingesetzt hast, um den verursachten Flächenschaden zu verändern."
 - **Seite 67: Überlegendes Erquickendes Elixier**  
   Ersetze den Namen durch "Überlegenes Erquickendes Elixier"  
   Ersetze außerdem "Deine Kräftigenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Kräftigenden Elixier entgegenwirken kannst:" durch "Deine Erquickenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Erquickenden Elixier entgegenwirken kannst:"
-- **Seite 68: Doppeltes Waffengift**  
-  Ersetze "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen und erhält nur dann die Kategorie Ausgeprägt, so beide Gifte dieser Kategorie angehören" durch "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen. Sollten die Gifte unterschiedliche Rettungswürfe besitzen (z.B. Zähigkeit und Willen), dann wähle, welchen davon das doppelte Gift verwendet. Es erhält nur dann die Kategorie Ausgeprägt, wenn beide Gifte dieser Kategorie angehören"
-- **Seite 69: Ewiges Elixier**  
-  Ergänze nach dem zweiten Satz "Dies kann das 10-Minuten-Limit eines mit Schneller Alchemie hergestellten Gegenstands überschreiten."
+
+----- HIER WEITERMACHEN
+
 - **Seite 74: "Drakonischer Instinkt**  
   Ersetze bei Drakonischer Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
 - **Seite 74: "Geisterhafter Instinkt**  
