@@ -94,6 +94,8 @@ kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile
   Ergänze die folgenden Voraussetzungen:  
   **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
   Ersetze außerdem "Du erlangst 1W6 Trefferpunkte pro 2 Gegenstandsstufen des Mutagens zurück (Minimum 1W6)" durch "Du erlangst 1W6 Trefferpunkte für je zwei deiner Stufen zurück"
+- **Seite 64: Effiziente Alchemie**  
+  Ergänze **Voraussetzungen** Fortschrittliche Alchemie
 
 - **Seite 64: Heilende Bombe**  
   Ersetze den gesamten Beschreibungstext durch:  
