@@ -95,14 +95,13 @@ kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile
   **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
   Ersetze außerdem "Du erlangst 1W6 Trefferpunkte pro 2 Gegenstandsstufen des Mutagens zurück (Minimum 1W6)" durch "Du erlangst 1W6 Trefferpunkte für je zwei deiner Stufen zurück"
 - **Seite 64: Effiziente Alchemie**  
-  Ergänze die folgenden VOraussetzungen:      
+  Ergänze die folgenden Voraussetzungen:      
   **Voraussetzungen** Fortschrittliche Alchemie
-
 - **Seite 64: Heilende Bombe**  
   Ersetze den gesamten Beschreibungstext durch:  
   Indem du einen speziellen, schaumigen Katalysator hinzufügst, machst du aus einem Lebenselixier ein Wurfgeschoss. Du kannst das Elixier mit einer Interagieren-Aktion auf eine Kreatur innerhalb von 6 m werfen, um diese Kreatur und nahe Verbündete zu heilen. Das Ziel wird so behandelt, als hätte es das Elixier getrunken, und jede lebende Kreatur, die an das Ziel angrenzt, erhält Trefferpunkte durch die Bombe in Höhe der Anzahl der Schadenswürfel des Elixiers zurück (z. B. 3 TP bei einem Schwachen Lebenselixier).
 - **Seite 65: Elixiere kombinieren**  
-  Ersetze "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und das Elixier muss mittels Schneller Alchemie herstellbar sein." durch "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und die Ingredienzien müssen zu einem Elixier der gleichen oder einer niedrigeren Stufe gehören, das du mittels Schneller Alchemie herstellen kannst."
+  Ersetze "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und das Elixier muss mittels Schneller Alchemie herstellbar sein." durch "Du musst eine weitere Vielseitige Phiole für dieses kombinierte Elixier aufwenden und das Elixir muss von der Stufe her für dich mittels Schneller Alchemie herstellbar sein."
 - **Seite 66: Klebebombe**  
   Ergänze nach dem zweiten Satz "Verwende den im Spielwerteblock der Bombe angegebenen Flächenschaden, selbst wenn du eine Fähigkeit eingesetzt hast, um den verursachten Flächenschaden zu verändern."
 - **Seite 67: Überlegendes Erquickendes Elixier**  
@@ -111,7 +110,11 @@ kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile
 - **Seite 68: Doppeltes Waffengift**  
   Ersetze "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen und erhält nur dann die Kategorie Ausgeprägt, so beide Gifte dieser Kategorie angehören" durch "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen. Sollten die Gifte unterschiedliche Rettungswürfe besitzen (z.B. Zähigkeit und Willen), dann wähle, welchen davon das doppelte Gift verwendet. Es erhält nur dann die Kategorie Ausgeprägt, wenn beide Gifte dieser Kategorie angehören"
 - **Seite 69: Ewiges Elixier**  
-  Ergänze nach dem zweiten Satz "Dies kann das 10-Minuten-Limit eines mit Schneller Alchemie hergestellten Gegenstands überschreiten."
+  Ergänze nach dem zweiten Satz "Dies kann das Limit von 10 Minuten bei Gegenständen überschreiten, die mittels Schneller Alchemie hergestellt werden."
+
+
+----- HIER WEITERMACHEN
+
 - **Seite 74: "Drakonischer Instinkt**  
   Ersetze bei Drakonischer Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
 - **Seite 74: "Geisterhafter Instinkt**  
