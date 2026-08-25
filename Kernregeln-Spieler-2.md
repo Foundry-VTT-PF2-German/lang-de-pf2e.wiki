@@ -73,15 +73,22 @@ Ferner erlangst du den Kompetenzgrad Geübt in der Fertigkeit Akrobatik und entw
   Benenne das Klassenmerkmal in "Wahrnehmungsexpertise" um.
 - **Seite 60: Doppelte Alchemie**  
   Ersetze "Wenn du im Erkundungsmodus Reagenzien sammelst, kannst du drei Phiolen statt zwei zurückerlangen." durch "Wenn du zwei Gegenstände herstellst, musst du für jeden eine Vielseitige Phiole aufwenden." Entferne den restlichen Text.
+- **Seite 61: Chirug**  
+  Ergänze bei Forschungsvorteil hinter dem letzten Satz: "Solltest du Boni auf den einen Modifikator erhalten, so gelten sie nach den üblichen Regeln auch für den anderen."
 - **Seite 61: Mutagenist**  
   Ersetze bei den Phiolenoptionen "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens bis zum Beginn deines nächsten Zuges zu unterdrücken." durch "Du kannst eine deiner Vielseitigen Phiolen austrinken, um die gegenwärtig auf dich wirkenden Nachteile eines Mutagens für 1 Minute zu unterdrücken."
-- **Seite 61: Mutagenist** 
+- **Seite 61: Mutagenist**        
   Ergänze vor dem letzten Satz "Solltest du unter der Wirkung zweier Mutagene stehen und unter einen Nichtmutageneffekt der Kategorie Gestaltwandel
 kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile."
+- **Seite 62: Alchemistentalente nach Namen** (sowie die entsprechenden Namen auf den Seiten 64 und 69)       
+   Ändere den Namen von "Langsam wirkende Gifte" zu "Langwirksame Gifte"            
+   Ändere den Namen von "Resistenzsenkende Bombe" zu "Resistensschwächende Bombe"
 - **Seite 62: Toxikologe**  
   Ersetze den Forschungsvorteil durch:  
   **Forschungsvorteil** Du kannst ein Verwundungsgift mit einer Aktion aktivieren und auf eine Waffe, ein Geschoss in deiner Hand oder auf ein Stück Munition auftragen, dass in deine gehaltene Waffe geladen ist, statt dafür eine Aktivität mit 2 Aktionen zu benötigen. Alternativ kannst du mittels Interagieren einen passenden Gegenstand hervorholen oder mittels Schnelle Alchemie als Teil der Aktion einen passenden Gegenstand erschaffen (solltest du mittels Schnelle Alchemie mehr als einen Gegenstand erschaffen können, so kannst du trotzdem nur einen vergiften. Du vermengst zudem giftige und ätzende alchemistische Stoffe. Deine Aufgeladenen Gifte können Kreaturen betreffen, die eigentlich gegen Gift immun sind; diese Kreaturen erleiden dann statt Giftschaden Säureschaden (dasselbe gilt, wenn eine Kreatur höheren Säure- als Giftschaden durch dein Aufgeladenes Gift erhalten würde; der SL hat das letzte Wort). In der Regel greift dieser Vorteil, wenn eine Kreatur Immunität, Resistenz oder Schwäche gegen eine der Schadensarten hat.
-
+- **Seite 63: Vergiftete Blasrohrpfeile**  
+  Ergänze hinter dem letzten Satz:     
+  "Solltest du einen lasrohrangriff ausführen, während du den Zustand Versteckt oder Unentdeckt hast, erhältst du nicht automatisch den Zustand Beobachtet. Lege stattdessen sofort einen Wurf für Heimlichkeit gegen den Wahrnehmungs-SG des Zieles ab. Bei Erfolg wirst du nicht Beobachtet und behältst den Zustand Versteckt (du wirst auch Versteckt, solltest du den Zustand Unbeobachtet haben)."
 
 - **Seite 63: Heilendes Mutagen**  
   Ergänze die folgenden Voraussetzungen:  
