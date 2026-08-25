@@ -89,11 +89,12 @@ kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile
 - **Seite 63: Vergiftete Blasrohrpfeile**  
   Ergänze hinter dem letzten Satz:     
   "Solltest du einen lasrohrangriff ausführen, während du den Zustand Versteckt oder Unentdeckt hast, erhältst du nicht automatisch den Zustand Beobachtet. Lege stattdessen sofort einen Wurf für Heimlichkeit gegen den Wahrnehmungs-SG des Zieles ab. Bei Erfolg wirst du nicht Beobachtet und behältst den Zustand Versteckt (du wirst auch Versteckt, solltest du den Zustand Unbeobachtet haben)."
-
 - **Seite 63: Heilendes Mutagen**  
+  Ergänze die Kategorie "Mixtur"
   Ergänze die folgenden Voraussetzungen:  
   **Voraussetzungen** Du stehst unter der Wirkung eines Mutagens.  
   Ersetze außerdem "Du erlangst 1W6 Trefferpunkte pro 2 Gegenstandsstufen des Mutagens zurück (Minimum 1W6)" durch "Du erlangst 1W6 Trefferpunkte für je zwei deiner Stufen zurück"
+
 - **Seite 64: Heilende Bombe**  
   Ersetze den gesamten Beschreibungstext durch:  
   Indem du einen speziellen, schaumigen Katalysator hinzufügst, machst du aus einem Lebenselixier ein Wurfgeschoss. Du kannst das Elixier mit einer Interagieren-Aktion auf eine Kreatur innerhalb von 6 m werfen, um diese Kreatur und nahe Verbündete zu heilen. Das Ziel wird so behandelt, als hätte es das Elixier getrunken, und jede lebende Kreatur, die an das Ziel angrenzt, erhält Trefferpunkte durch die Bombe in Höhe der Anzahl der Schadenswürfel des Elixiers zurück (z. B. 3 TP bei einem Schwachen Lebenselixier).
