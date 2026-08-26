@@ -134,7 +134,6 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
 - **Seite 80: Zauberjäger**  
   Ersetze "**Auslöser** Du hast gesehen, wie das Ziel einen Zauber wirkt" durch "**Anforderungen** Du hast gesehen, wie das Ziel einen Zauber wirkt".
 - **Seite 81: Plötzlicher Sprung**  
-  Ersetze den zweiten Absatz durch:  
   "Du schlägst im Sprung nach einem Gegner. Wenn du im Rahmen dieses Talents einen Hoch- oder Weitsprung ausführst, so bestimme die Sprungweite nach den Regeln für Weitsprung mit einer Maximalreichweite gleich deiner doppelten Bewegungsrate am Boden und führe an einem beliebigen Punkt deines Sprunges einen Nahkampfangriff aus"
 - **Seite 85: Erbebendes Aufstampfen**  
   Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst; Rettungswürfe erfolgen gegen deinen Klassen-SG."
