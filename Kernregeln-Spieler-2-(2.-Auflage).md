@@ -40,15 +40,6 @@ DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
 - **Seite 67: Überlegendes Erquickendes Elixier**  
   Ersetze den Namen durch "Überlegenes Erquickendes Elixier"  
   Ersetze außerdem "Deine Kräftigenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Kräftigenden Elixier entgegenwirken kannst:" durch "Deine Erquickenden Elixiere werden hinsichtlich Entgegenwirken behandelt, als wäre deine effektive Stufe um 2 höher. Füge die folgenden Zustände der Liste an Zuständen hinzu, denen du mit einem Erquickenden Elixier entgegenwirken kannst:"
-
------ HIER WEITERMACHEN
-
-- **Seite 74: "Drakonischer Instinkt**  
-  Ersetze bei Drakonischer Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
-- **Seite 74: "Geisterhafter Instinkt**  
-  Ersetze bei Geisterhafter Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
-- **Seite 76: Tabelle Tierhafte Instinkte**  
-  Ersetze den Schaden für die Zunge beim Frosch durch "1W6 W"
 - **Seite 78: Durchstoßender Ansturm**  
   Ersetze den Beschreibungstext durch  
 Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Du nutzt Laufen und versuchst, die Angriffsflächen deiner Gegner zu durchqueren. Lege einen Fertigkeitswurf für Athletik ab und vergleiche das Ergebnis mit dem ZÄH-SG jeder Kreatur, deren Angriffsfläche du zu durchqueren versuchst; bei Erfolg durchquerst du ihre Angriffsfläche, bei einem Fehlschlag endet deine Fortbewegung direkt vor der Angriffsfläche der Kreatur. Du kannst dann einen Angriff ausführen, unabhängig davon, wie dein Laufen geendet hat. Du kannst statt Laufen auch Fliegen, Graben, Klettern oder Schwimmen, sofern du über die passende Bewegungsrate verfügst.
@@ -58,10 +49,11 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
 - **Seite 80: Zauberjäger**  
   Ersetze "**Auslöser** Du hast gesehen, wie das Ziel einen Zauber wirkt" durch "**Anforderungen** Du hast gesehen, wie das Ziel einen Zauber wirkt".
 - **Seite 81: Plötzlicher Sprung**  
-  Ersetze den zweiten Absatz durch:  
-  "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate."
-- **Seite 85: Erbebendes Aufstampfen**  
-  Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst (nutze deinen Klassen-SG)."
+  Ersetze "Bewegungsrate am Boden, führe im Sprung einen Nahkampfangriff aus" durch "Bewegungsrate am Boden und führe an einem beliebigen Punkt deines Sprunges einen Nahkampfangriff aus."
+
+
+------ HIER WEITERMACHEN
+
 - **Seite 90: Strategie**  
   Entferne die Kategorie "Glück"  
   Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
