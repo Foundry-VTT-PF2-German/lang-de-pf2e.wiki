@@ -111,14 +111,14 @@ kommen, so verlierst du die Vorteile der Mutagene, behältst aber ihre Nachteile
   Ersetze "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen und erhält nur dann die Kategorie Ausgeprägt, so beide Gifte dieser Kategorie angehören" durch "das Ergebnis nutzt den niedrigeren Rettungswurf-SG und die geringere Anzahl an Phasen. Sollten die Gifte unterschiedliche Rettungswürfe besitzen (z.B. Zähigkeit und Willen), dann wähle, welchen davon das doppelte Gift verwendet. Es erhält nur dann die Kategorie Ausgeprägt, wenn beide Gifte dieser Kategorie angehören"
 - **Seite 69: Ewiges Elixier**  
   Ergänze nach dem zweiten Satz "Dies kann das Limit von 10 Minuten bei Gegenständen überschreiten, die mittels Schneller Alchemie hergestellt werden."
-
-
------ HIER WEITERMACHEN
-
+- **Seite 72: "Kampfrausch**        
+  Ersetze "verlierst du alle noch verbliebenen Temporären Trefferpunkte aus dem Kampfrausch und kannst die Aktion Kampfrausch 1 Minute lang nicht wieder anwenden." durch "verlierst du alle noch verbliebenen Temporären Trefferpunkte aus dem Kampfrausch und kannst 1 Minute lang durch diese Aktion keine neuen Temporären Trefferpunkte erlangen."
 - **Seite 74: "Drakonischer Instinkt**  
   Ersetze bei Drakonischer Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
 - **Seite 74: "Geisterhafter Instinkt**  
   Ersetze bei Geisterhafter Kampfrausch "Im Kampfrausch" durch "Wenn du in Kampfrausch verfällst,"
+- **Seite 75: Tabelle Drakonische Instinkte**  
+  Ersetze "Arkane" durch "Arkan"
 - **Seite 76: Tabelle Tierhafte Instinkte**  
   Ersetze den Schaden für die Zunge beim Frosch durch "1W6 W"
 - **Seite 78: Durchstoßender Ansturm**  
@@ -127,13 +127,22 @@ Du eilst vorwärts und stößt Gegner zur Seite, um dein Ziel zu erreichen. Du n
 - **Seite 78: Wuterfüllter Athlet**  
   Ersetze den Beschreibungstext des Talents durch:  
 Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst du eine Bewegungsrate für Klettern und Schwimmen in Höhe deiner Bewegungsrate am Boden; der SG von Hochsprüngen und Weitsprüngen sinkt jeweils um 10 und deine Sprungdistanz bei einem erfolgreichen Weitsprung erhöht sich um 3 m. Deine Sprungdistanz für vertikale Sprünge steigt auf 1,50 m, während deine Sprungdistanz für horizontale Sprünge auf 4,50 m steigt, sofern du über eine Bewegungsrate von wenigstens 4,50 m verfügst (bzw. auf 6 m bei einer Bewegungsrate von wenigstens 9 m).
+- **Seite 79: Peitschende Wut**  
+  Ersetze "Jede angrenzende Kreatur erleidet Schaden" durch "Jede Kreatur innerhalb von 6 m erleidet Schaden"
+- **Seite 80: Tierhaut**  
+  Ersetze im letzten Satz "Kraftarmreifen" durch "Kraftarmreife"
 - **Seite 80: Zauberjäger**  
   Ersetze "**Auslöser** Du hast gesehen, wie das Ziel einen Zauber wirkt" durch "**Anforderungen** Du hast gesehen, wie das Ziel einen Zauber wirkt".
 - **Seite 81: Plötzlicher Sprung**  
   Ersetze den zweiten Absatz durch:  
-  "Solltest du im Rahmen eines Plötzlichen Sprunges einen Hoch- oder Weitsprung durchführen, so bestimme die Sprungdistanz, indem du die Regeln für Weitsprung verwendest, und ändere die maximal mögliche Sprungdistanz auf das doppelte deiner Bewegungsrate."
+  "Du schlägst im Sprung nach einem Gegner. Wenn du im Rahmen dieses Talents einen Hoch- oder Weitsprung ausführst, so bestimme die Sprungweite nach den Regeln für Weitsprung mit einer Maximalreichweite gleich deiner doppelten Bewegungsrate am Boden und führe an einem beliebigen Punkt deines Sprunges einen Nahkampfangriff aus"
 - **Seite 85: Erbebendes Aufstampfen**  
-  Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst (nutze deinen Klassen-SG)."
+  Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst; Rettungswürfe erfolgen gegen deinen Klassen-SG."
+
+
+-------- HIER WEITERMACHEN
+
+
 - **Seite 90: Strategie**  
   Entferne die Kategorie "Glück"  
   Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
