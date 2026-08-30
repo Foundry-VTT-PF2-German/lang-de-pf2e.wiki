@@ -137,14 +137,13 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   "Du schlägst im Sprung nach einem Gegner. Wenn du im Rahmen dieses Talents einen Hoch- oder Weitsprung ausführst, so bestimme die Sprungweite nach den Regeln für Weitsprung mit einer Maximalreichweite gleich deiner doppelten Bewegungsrate am Boden und führe an einem beliebigen Punkt deines Sprunges einen Nahkampfangriff aus"
 - **Seite 85: Erbebendes Aufstampfen**  
   Ersetze "mit den Effekten des Zaubers Erdbeben auslöst." durch "mit den Effekten des Zaubers Erdbeben auslöst; Rettungswürfe erfolgen gegen deinen Klassen-SG."
-
-
--------- HIER WEITERMACHEN
-
-
 - **Seite 90: Strategie**  
   Entferne die Kategorie "Glück"  
   Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
+- **Seite 92: Faszinierend**      
+ Ersetze "So du willst, kannst du Hinweis nachdegehen zu diesem Detail" durch "Jedoch könnte nun die SL anmerken, das dir die Schreibtischschublade ebenfalls verdächtig vorkommt. Du müsstest dann die Schublade genauer untersuchen um herauszufinden, was genau ungewöhnlich ist. Hierfür kannst du nun
+die Aktion Hinweis nachgehen"
+
 - **Seite 93: Unabhängige Strategie**  
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 94: Beispielermittler Leichenbeschauer**  
