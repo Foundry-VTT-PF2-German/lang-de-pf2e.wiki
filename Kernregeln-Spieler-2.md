@@ -143,11 +143,21 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
 - **Seite 92: Faszinierend**      
  Ersetze "So du willst, kannst du Hinweis nachdegehen zu diesem Detail" durch "Jedoch könnte nun die SL anmerken, das dir die Schreibtischschublade ebenfalls verdächtig vorkommt. Du müsstest dann die Schublade genauer untersuchen um herauszufinden, was genau ungewöhnlich ist. Hierfür kannst du nun
 die Aktion Hinweis nachgehen"
-
 - **Seite 93: Unabhängige Strategie**  
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 94: Beispielermittler Leichenbeschauer**  
   Ersetze bei den Höherstufigen Talenten "Überreichbare Tinktur" durch "Chirurgische Präzision"
+- **Seite 96: Unerwarteter Verdächtiger**        
+  Entferne den Eintrag für Häufigkeit 
+- **Seite 98: Zukunft vorhersagen**        
+  Ersetze im vorletzten Satz "Gefährten" durch "Begleiter"
+- **Seite 98: Didaktischer Schlag**        
+  Ersetze im Eintrag für Vorraussetzungen "Gemeinsame Strategie" durch "Gemeinsame Angriffsstrategie"
+- **Seite 99: Jeder ist ein Verdächtiger**        
+  Ändere den Namen zu "Jeder ist Verdächtig"
+
+------ HIER WEITERMACHEN
+
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
 - **Seite 103: Präzisionsangriff**  
