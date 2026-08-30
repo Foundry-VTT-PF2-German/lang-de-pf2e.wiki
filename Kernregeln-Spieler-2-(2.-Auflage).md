@@ -50,17 +50,17 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze "**Auslöser** Du hast gesehen, wie das Ziel einen Zauber wirkt" durch "**Anforderungen** Du hast gesehen, wie das Ziel einen Zauber wirkt".
 - **Seite 81: Plötzlicher Sprung**  
   Ersetze "Bewegungsrate am Boden, führe im Sprung einen Nahkampfangriff aus" durch "Bewegungsrate am Boden und führe an einem beliebigen Punkt deines Sprunges einen Nahkampfangriff aus."
-
-
------- HIER WEITERMACHEN
-
-- **Seite 90: Strategie**  
-  Entferne die Kategorie "Glück"  
-  Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
+- **Seite 90: Strategie**     
+ Ersetze den Text bei Angriffsstrategie durch "Wenn du die gewählte Kreatur vor Beginn deines nächsten Zuges angreifst, erhält dein Angriff die Kategorie Glück, und du musst das Ergebnis des W20‑Wurfs für den Angriffswurf deines Angriffs verwenden, anstatt zu würfeln. Dies gilt nur für den ersten Angriff gegen diese Kreatur in dieser Runde, nicht für die folgenden. Wenn du diese Substitution ausführst, kannst du deinen Intelligenzmodifikator anstelle deines Stärke- oder Geschicklichkeitsmodifikators auf den Angriffswurf addieren. Wenn du mit einer Nahkampfwaffe, einem waffenlosen Nahkampfangriff oder einer geworfenen Waffe triffst, muss diese die Kategorie Agil oder Finesse besitzen, um von der Substitution zu profitieren."
 - **Seite 93: Unabhängige Strategie**  
   Ersetze "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit einer deiner aktuellen Ermittlungen" durch "Wähle eine Kreatur, die du sehen kannst, aber deines Wissens nach mit keiner deiner aktuellen Ermittlungen"
 - **Seite 94: Beispielermittler Leichenbeschauer**  
   Ersetze bei den Höherstufigen Talenten "Überreichbare Tinktur" durch "Chirurgische Präzision"
+  Ersetze bei den Höherstufigen Talenten "Chirugische Präzision" durch "Strategisches Umgehen"
+
+
+------ HIER WEITERMACHEN
+
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
 - **Seite 103: Präzisionsangriff**  
