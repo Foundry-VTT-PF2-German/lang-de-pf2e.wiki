@@ -61,8 +61,8 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
 
 ------ HIER WEITERMACHEN
 
-- **Seite 102: Fechtkunst**  
-  Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
+- **Seite 103: Schlitzohr**  
+  Ersetze "Du hast" durch "Du erhältst"
 - **Seite 103: Präzisionsangriff**  
   Entferne den 1. Satz und im 2. Satz "Elan hast und"
 - **Seite 103: Große Zähigkeit**  
