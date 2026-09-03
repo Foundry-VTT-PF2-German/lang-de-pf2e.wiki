@@ -57,49 +57,35 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
 - **Seite 94: Beispielermittler Leichenbeschauer**  
   Ersetze bei den Höherstufigen Talenten "Überreichbare Tinktur" durch "Chirurgische Präzision"
   Ersetze bei den Höherstufigen Talenten "Chirugische Präzision" durch "Strategisches Umgehen"
-
-
------- HIER WEITERMACHEN
-
 - **Seite 103: Schlitzohr**  
   Ersetze "Du hast" durch "Du erhältst"
 - **Seite 103: Präzisionsangriff**  
   Entferne den 1. Satz und im 2. Satz "Elan hast und"
 - **Seite 103: Große Zähigkeit**  
   Ersetze den Namen durch "Ausgeprägte Zähigkeit"
-- **Seite 105: Du bist der Nächste!**  
-  Ersetze das Aktionssymbol durch eine Reaktion
-- **Seite 106: Elegantes Abrollen**  
-  Entferne "**Auslöser** Du stürzt."  
-  Ersetze außerdem "Du erlangst das Fertigkeitstalent Katzenfall und die folgende Reaktion:" durch "Du erlangst das Fertigkeitstalent Katzenhafte Landung und die folgende Reaktion:"
+- **Seite 104: Vorbildlicher Abschluss**         
+  Ändere "** Schlitzohr:** Der Gegner erhält einen Situationsmalus von -3 m auf seine Bewegungsrate bis zum Beginn deines nächsten Zuges." zu "** Schlitzohr:** Der Gegner erhält bis zum Beginn deines nächsten Zuges einen Situationsmalus von -3 m auf seine Bewegungsrate.
 - **Seite 108: Durchbohrender Abschluss**  
   Ergänze die Kategorie "Abschluss".
-- **Seite 108: Flinkes Turnen**  
-  Ergänze die Kategorie "Bravour".
 - **Seite 108: Niederträchtiges Nahen**  
   Ersetze die Kategorie "Abschluss" durch "Anstrengend".
+- **Seite 108: Stolzierende Initiative**  
+  Ändere den letzten Satz zu "Sofern du als Erster im Kampf agierst, erlangst du Elan".
+- **Seite 108: Flinkes Turnen**  
+  Ergänze die Kategorie "Bravour".
 - **Seite 109: Ablenkender Wurf**  
   Ersetze die Kategorie "Bewegung" durch "Anstrengend".
 - **Seite 110: Je Größer sie sind**  
   Ersetze im Erfolgsgrad Erfolg "Wie beim Erfolg," durch "Wie beim Kritischen Erfolg,"
-- **Seite 111: Andauernder Abschluss**  
-  Ersetze die Kategorie "Glück" durch "Anstrengend" und entferne außerdem die Anforderungen.
-- **Seite 117: Qi-Zauber**  
-  Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
-- **Seite 119: Kein Vorbeikommen**  
-  Es handelt sich hierbei um eine Reaktion.
-- **Seite 119: Fortgeschrittene Qi-Zauber**  
-  Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
-- **Seite 122: Intuitive Haltung**  
-  Es handelt sich hierbei um eine Freie Aktion und nicht um eine Reaktion.
-- **Seite 124: Meisterhafte Qi-Zauber**  
-  Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
-- **Seite 125: Großmeister-Qi-Zauber**  
-  Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+- **Seite 114: Progressionstabelle des Mönchs**  
+  Ersetze in der Aufzählung für Stufe 13 "Meisterliche Eleganz" durch "Elegante Meisterschaft"
+- **Seite 124: Urwaldschlag**  
+  Ersetze "(auch durch deine Angriffsfläche)" durch "Hierbei kannst du das Ziel durch dein Feld hindurch bewegen."
+
+
+------ HIER WEITERMACHEN
+
+
 - **Seite 128: Mystikerzauberei**  
   Ersetze im zweiten Absatz "Du kannst jeden Tag bis zu zwei Zauber des 1. Grades" durch "Du kannst jeden Tag bis zu drei Zauber des 1. Grades".
 - **Seite 128: Zauberrepertoire**  
