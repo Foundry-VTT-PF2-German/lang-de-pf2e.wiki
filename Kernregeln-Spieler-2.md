@@ -155,11 +155,12 @@ die Aktion Hinweis nachgehen"
   Ersetze im Eintrag für Vorraussetzungen "Gemeinsame Strategie" durch "Gemeinsame Angriffsstrategie"
 - **Seite 99: Jeder ist ein Verdächtiger**        
   Ändere den Namen zu "Jeder ist Verdächtig"
-
------- HIER WEITERMACHEN
-
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
+- **Seite 103: Schlitzohr**
+  Ergänze diese Fasson, sowie folgenden Text:        
+  "Du scheust dich nicht, hinterhältige Taktiken anzuwenden, um dir einen Vorteil gegenüber deinem Gegner zu verschaffen. Du erhälst den Kompetenzgrad Geübt in Diebeskunst und erhältst das Allgemeine Talent Schmutziger Trick. Wenn du Schmutziger Trick nutzt, erhält die Handlung die Kategorie Bravour.
+
 - **Seite 103: Präzisionsangriff**  
   Entferne den 1. Satz und im 2. Satz "Elan hast und"
 - **Seite 103: Große Zähigkeit**  
@@ -334,3 +335,6 @@ die Aktion Hinweis nachgehen"
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
+
+
+------ HIER WEITERMACHEN
