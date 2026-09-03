@@ -157,47 +157,71 @@ die Aktion Hinweis nachgehen"
   Ändere den Namen zu "Jeder ist Verdächtig"
 - **Seite 102: Fechtkunst**  
   Ersetze "Wenn du eine Ablenkung schaffst oder eine Finte führst, erhält die Handlung die Kategorie Bravour." durch "Wenn du Für eine Ablenkung sorgst oder eine Finte ausführst, erhält die Handlung die Kategorie Bravour."
-- **Seite 103: Schlitzohr**
+- **Seite 103: Schlitzohr**         
   Ergänze diese Fasson, sowie folgenden Text:        
   "Du scheust dich nicht, hinterhältige Taktiken anzuwenden, um dir einen Vorteil gegenüber deinem Gegner zu verschaffen. Du erhälst den Kompetenzgrad Geübt in Diebeskunst und erhältst das Allgemeine Talent Schmutziger Trick. Wenn du Schmutziger Trick nutzt, erhält die Handlung die Kategorie Bravour.
-
 - **Seite 103: Präzisionsangriff**  
   Entferne den 1. Satz und im 2. Satz "Elan hast und"
 - **Seite 103: Große Zähigkeit**  
   Ersetze den Namen durch "Ausgeprägte Zähigkeit"
+- **Seite 103: Stilvoller Trick**         
+  Ersetze den Text durch "Mit der 3., 7. und 15. Stufe erhältst du jeweils eine Fertigkeitsverbesserung, die du nur für Akrobatik oder das Talent deiner
+Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzliches Fertigkeitstalent. Dieses Talent muss mit Akrobatik oder der unter deiner Fasson aufgeführten Fertigkeit assoziiert sein."
+- **Seite 104: Vorbildlicher Abschluss**         
+  Ergänze den Eintrag für die Fasson Schlitzohr:       
+ ** Schlitzohr:** Der Gegner erhält einen Situationsmalus von -3 m auf seine Bewegungsrate bis zum Beginn deines nächsten Zuges.
 - **Seite 105: Du bist der Nächste!**  
-  Ersetze das Aktionssymbol durch eine Reaktion
+  Ersetze das Aktionssymbol durch das Reaktionssymbol
 - **Seite 106: Elegantes Abrollen**  
   Entferne "**Auslöser** Du stürzt."  
   Ersetze außerdem "Du erlangst das Fertigkeitstalent Katzenfall und die folgende Reaktion:" durch "Du erlangst das Fertigkeitstalent Katzenhafte Landung und die folgende Reaktion:"
 - **Seite 108: Durchbohrender Abschluss**  
   Ergänze die Kategorie "Abschluss".
-- **Seite 108: Flinkes Turnen**  
-  Ergänze die Kategorie "Bravour".
 - **Seite 108: Niederträchtiges Nahen**  
   Ersetze die Kategorie "Abschluss" durch "Anstrengend".
+- **Seite 108: Stolzierende Initiative**  
+  Ergänze als letzten Satz "Sofern du als Erster im Kampf agierst, erlangst du Elan".
+- **Seite 108: Flinke Manöver**  
+  Ersetze "Bei den Aktionen Ergreifen, Fortstoßen, Versetzen und Zu Fall bringen" durch "Bei den Aktionen Entwaffnen, Ergreifen, Fortstoßen, Versetzen und Zu Fall bringen"
+- **Seite 108: Flinkes Turnen**  
+  Ergänze die Kategorie "Bravour".
 - **Seite 109: Ablenkender Wurf**  
   Ersetze die Kategorie "Bewegung" durch "Anstrengend".
+- **Seite 110: Dem Tod entrinnen**  
+  Ersetze "geschlagen oder getötet zu werden und bleibst auf 1 Trefferpunkt, erhältst" durch "geschlagen oder getötet zu werden und bleibst auf 1 Trefferpunkt und erlangst Elan, erhältst"
 - **Seite 110: Je Größer sie sind**  
   Ersetze im Erfolgsgrad Erfolg "Wie beim Erfolg," durch "Wie beim Kritischen Erfolg,"
 - **Seite 111: Andauernder Abschluss**  
   Ersetze die Kategorie "Glück" durch "Anstrengend" und entferne außerdem die Anforderungen.
+- **Seite 114: Progressionstabelle des Mönchs**  
+  Ersetze in der Aufzählung für Stufe 13 "Meisterliche Eleganz" durch "Elegante Meisterschaft" (sowie den entpsrechenden Namen auf Seite 115)
 - **Seite 117: Qi-Zauber**  
   Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+  **Speziell** Du kannst dieses Talent mehrmals nehmen, musst ihm aber jedes Mal einen anderen Zauber zuweisen.
 - **Seite 119: Kein Vorbeikommen**  
-  Es handelt sich hierbei um eine Reaktion.
+  Ergänze das Symbol für Reaktion
 - **Seite 119: Fortgeschrittene Qi-Zauber**  
   Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+  **Speziell** Du kannst dieses Talent mehrmals wählen, musst ihm aber jedes Mal einen anderen Zauber zuweisen."
 - **Seite 122: Intuitive Haltung**  
-  Es handelt sich hierbei um eine Freie Aktion und nicht um eine Reaktion.
+  Ändere das Symbol für Freie Aktion zum Symbol für Reaktion.
+- **Seite 124: Schattennetz**  
+  Ändere in den Vorraussetzungen "Qi-Zauber" zu "Schüler der Klammernden Schatten"
+- **Seite 124: Urwaldschlag**  
+  Ergänze nach dem letzten Satz "Hierbei kannst du das Ziel durch dein Feld hindurch bewegen."
 - **Seite 124: Meisterhafte Qi-Zauber**  
   Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+  **Speziell** Du kannst dieses Talent mehrmals wählen, musst ihm aber jedes Mal einen anderen Zauber zuweisen.
 - **Seite 125: Großmeister-Qi-Zauber**  
   Ergänze am Ende des Textes:  
-  **Speziell** Du kannst dieses Talent mehrmals nehmen und erlangst jedes Mal einen anderen Zauber.
+  **Speziell** Du kannst dieses Talent mehrmals wählen, musst ihm aber jedes Mal einen anderen Zauber zuweisen.
+- **Seite 125: Unmögliche Technik**  
+  Ergänze das Symbol für Reaktion
+
+
+------ HIER WEITERMACHEN
+
+
 - **Seite 128: Mystikerzauberei**  
   Ersetze im zweiten Absatz "Du kannst jeden Tag bis zu zwei Zauber des 1. Grades" durch "Du kannst jeden Tag bis zu drei Zauber des 1. Grades".
 - **Seite 128: Zauberrepertoire**  
@@ -336,5 +360,3 @@ die Aktion Hinweis nachgehen"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
 
-
------- HIER WEITERMACHEN
