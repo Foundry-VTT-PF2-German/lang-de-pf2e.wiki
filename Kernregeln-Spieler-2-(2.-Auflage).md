@@ -81,38 +81,24 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze in der Aufzählung für Stufe 13 "Meisterliche Eleganz" durch "Elegante Meisterschaft"
 - **Seite 124: Urwaldschlag**  
   Ersetze "(auch durch deine Angriffsfläche)" durch "Hierbei kannst du das Ziel durch dein Feld hindurch bewegen."
-
-
------- HIER WEITERMACHEN
-
-
-- **Seite 128: Mystikerzauberei**  
-  Ersetze im zweiten Absatz "Du kannst jeden Tag bis zu zwei Zauber des 1. Grades" durch "Du kannst jeden Tag bis zu drei Zauber des 1. Grades".
-- **Seite 128: Zauberrepertoire**  
-  Ersetze "Auf der 1. Stufe lernst du zwei Zauber des 1. Grades und fünf Zaubertricks deiner Wahl" durch "Auf der 1. Stufe lernst du drei Zauber des 1. Grades und fünf Zaubertricks deiner Wahl"  
-  Ersetze außerdem "mit der 3. Stufe erlangst du zwei Zauber des 2. Grades" durch "mit der 3. Stufe erlangst du drei Zauber des 2. Grades"
-- **Seite 131: Schlüsselbegriffe**  
-  Ergänze am Ende des Textes zu Fluchgebunden "Eine Fluchgebundene Fähigkeit, die eine Verteidigung erlaubt, nutzt deinen Zauberangriffsmodifikator oder Zauber-SG, sofern nichts anderes angegeben ist."
 - **Seite 131: Zauberexperte**  
   Ersetze "Dein Kompetenzgrad für göttliche Zauberangriffswürfe und Zauber-SG steigt auf Experte." durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Experte."
 - **Seite 132: Klarheit des Mystikers**  
   Ersetze "Du erlangst einen einzelnen Zauberplatz des 10. Grades, mit dem du diese Zauber mittels Göttlicher Zauberei wirken kannst." durch "Du erlangst einen einzelnen Zauberplatz des 10. Grades, mit dem du diese Zauber mittels Mystikerzauberei wirken kannst."
 - **Seite 133: Ahnen**  
   Ersetze bei den Verliehenen Zaubern "Schlechtes Vorzeichen" durch "Schlechtes Omen".
-- **Seite 133: Fluch der Umhüllenden Flammen**  
-  Ersetze "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden" durch "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden, und jegliche Immunität oder Resistenz, die du gegen Feuer besitzt, wird unterdrückt."
 - **Seite 133: Fluch des Lebendigen Todes**  
   Ersetze den Text bei Fluchgebunden 1 durch "Du erhältst Schwäche 2 gegen Lebens- und Leerenschaden. Du kannst von Lebens- und Leerenschaden betroffen werden und erleidest Schaden, selbst wenn eine dieser Schadensarten normal bei dir keine Wirkung hätte (z.B. wenn du von Heilung betroffen wirst und Schaden erleidest, auch wenn du kein Untoter bist). Solltest du über Immunität oder Resistenz gegen Effekte der Kategorie Leben oder Leere verfügen, so wird diese unterdrückt."
-- **Seite 135: Fluch des Überwältigenden Wissens**  
-  Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst weiterhin Zauber wirken, bist aber Benommen 1."
 - **Seite 136: Zünglein an der Waage**  
   Ersetze "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen durch Heilung der Kategorie Leben geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst du durch Leeren- und andere Effekte geheilt, die untoten Kreaturen Trefferpunkte zurückgeben." durch "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen von Heilungseffekten der Kategorie Leben betroffen und geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst stattdessen von Leeren- und andern Effekten betroffen und geheilt, die untoten Kreaturen Trefferpunkte zurückgeben."
-- **Seite 139: Geisterkrieger rufen**  
-  Ersetze "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet; dann verschwindet der Geisterkrieger wieder." durch "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet."
 - **Seite 140: Fluch vorbeugen**  
   Es handelt sich hierbei um eine Freie Aktion.
 - **Seite 140: Mysteriöses Repertoire**  
   Ersetze "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Talenten wie Göttlicher Zugang hinzugefügt hast." durch "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Fähigkeiten wie Göttlicher Zugang hinzugefügt hast."
+
+------ HIER WEITERMACHEN
+
+
 - **Seite 146: Gesegnete Bewaffnung**  
   Ergänze am Ende der Beschreibung den folgenden Text:  
   "Die Rune, die durch die Gesegnete Bewaffnung gewährt wird, zählt nicht zur maximalen Anzahl an Eigenschaftsrunen. Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
@@ -223,3 +209,5 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
+
+
