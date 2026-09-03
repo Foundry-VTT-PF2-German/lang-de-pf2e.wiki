@@ -152,7 +152,7 @@ die Aktion Hinweis nachgehen"
 - **Seite 98: Zukunft vorhersagen**        
   Ersetze im vorletzten Satz "Gefährten" durch "Begleiter"
 - **Seite 98: Didaktischer Schlag**        
-  Ersetze im Eintrag für Vorraussetzungen "Gemeinsame Strategie" durch "Gemeinsame Angriffsstrategie"
+  Ersetze im Eintrag für Voraussetzungen "Gemeinsame Strategie" durch "Gemeinsame Angriffsstrategie"
 - **Seite 99: Jeder ist ein Verdächtiger**        
   Ändere den Namen zu "Jeder ist Verdächtig"
 - **Seite 102: Fechtkunst**  
@@ -206,7 +206,7 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
 - **Seite 122: Intuitive Haltung**  
   Ändere das Symbol für Freie Aktion zum Symbol für Reaktion.
 - **Seite 124: Schattennetz**  
-  Ändere in den Vorraussetzungen "Qi-Zauber" zu "Schüler der Klammernden Schatten"
+  Ändere in den Voraussetzungen "Qi-Zauber" zu "Schüler der Klammernden Schatten"
 - **Seite 124: Urwaldschlag**  
   Ergänze nach dem letzten Satz "Hierbei kannst du das Ziel durch dein Feld hindurch bewegen."
 - **Seite 124: Meisterhafte Qi-Zauber**  
@@ -217,11 +217,6 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   **Speziell** Du kannst dieses Talent mehrmals wählen, musst ihm aber jedes Mal einen anderen Zauber zuweisen.
 - **Seite 125: Unmögliche Technik**  
   Ergänze das Symbol für Reaktion
-
-
------- HIER WEITERMACHEN
-
-
 - **Seite 128: Mystikerzauberei**  
   Ersetze im zweiten Absatz "Du kannst jeden Tag bis zu zwei Zauber des 1. Grades" durch "Du kannst jeden Tag bis zu drei Zauber des 1. Grades".
 - **Seite 128: Zauberrepertoire**  
@@ -239,16 +234,25 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   Ersetze "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden" durch "Hast du den Zustand Fluchgebunden, so fängst du Feuer und erleidest Anhaltenden Feuerschaden in Höhe des Zustandswertes für Fluchgebunden, und jegliche Immunität oder Resistenz, die du gegen Feuer besitzt, wird unterdrückt."
 - **Seite 133: Fluch des Lebendigen Todes**  
   Ersetze den Text bei Fluchgebunden 1 durch "Du erhältst Schwäche 2 gegen Lebens- und Leerenschaden. Du kannst von Lebens- und Leerenschaden betroffen werden und erleidest Schaden, selbst wenn eine dieser Schadensarten normal bei dir keine Wirkung hätte (z.B. wenn du von Heilung betroffen wirst und Schaden erleidest, auch wenn du kein Untoter bist). Solltest du über Immunität oder Resistenz gegen Effekte der Kategorie Leben oder Leere verfügen, so wird diese unterdrückt."
+- **Seite 133: Sturm**  
+  Ersetze bei den Verliehenen Zaubern "1.: Donnerschlag" durch "1.: Donnernder Schlag"
 - **Seite 135: Fluch des Überwältigenden Wissens**  
-  Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst weiterhin Zauber wirken, bist aber Benommen 1."
+  Ersetze "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; zudem erhältst du den Zustand Benommen 1." durch "Bei Fluchgebunden 4 bist du nicht mehr in der Lage zu sprechen, Effekte der Kategorie Sprache zu nutzen oder anderweitig mit deinen Verbündeten zu kommunizieren; du kannst immernoch Zauber wirken, erhältst aber den Zustand Benommen 1."
 - **Seite 136: Zünglein an der Waage**  
   Ersetze "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen durch Heilung der Kategorie Leben geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst du durch Leeren- und andere Effekte geheilt, die untoten Kreaturen Trefferpunkte zurückgeben." durch "Sofern du dich auf die Seite des Lebens stellst, wirst du wie die meisten lebenden Kreaturen von Heilungseffekten der Kategorie Leben betroffen und geheilt. Stellst du dich auf die Seite des Todes, so erlangst du Heilung durch Leerenenergie und wirst stattdessen von Leeren- und andern Effekten betroffen und geheilt, die untoten Kreaturen Trefferpunkte zurückgeben."
 - **Seite 139: Geisterkrieger rufen**  
   Ersetze "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet; dann verschwindet der Geisterkrieger wieder." durch "Jeder führt einen Angriff gegen einen zu ihm angrenzenden Gegner, bei dem er deinen Zauberangriffsmodifikator verwendet."
+- **Seite 140: Domänenmeisterschaft**  
+  Ersetze in den Voraussetzungen "Gundlagendömanenzauber" durch "Domänenverständnis"
 - **Seite 140: Fluch vorbeugen**  
   Es handelt sich hierbei um eine Freie Aktion.
 - **Seite 140: Mysteriöses Repertoire**  
   Ersetze "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Talenten wie Göttlicher Zugang hinzugefügt hast." durch "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Fähigkeiten wie Göttlicher Zugang hinzugefügt hast."
+- **Seite 144: Progressionstabelle des Streiters**  
+  Ergänze in der Aufzählung für Stufe 9 "Reflexexpertise"
+
+------ HIER WEITERMACHEN
+
 - **Seite 146: Gesegnete Bewaffnung**  
   Ergänze am Ende der Beschreibung den folgenden Text:  
   "Die Rune, die durch die Gesegnete Bewaffnung gewährt wird, zählt nicht zur maximalen Anzahl an Eigenschaftsrunen. Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
@@ -359,4 +363,5 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
+
 
