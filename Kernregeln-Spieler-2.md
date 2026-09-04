@@ -250,18 +250,19 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   Ersetze "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Talenten wie Göttlicher Zugang hinzugefügt hast." durch "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Fähigkeiten wie Göttlicher Zugang hinzugefügt hast."
 - **Seite 144: Progressionstabelle des Streiters**  
   Ergänze in der Aufzählung für Stufe 9 "Reflexexpertise"
-
------- HIER WEITERMACHEN
-
+- **Seite 145: Berufung**  
+  Ändere die angegebenen Seitenzahlen von "91-93" zu "147-149"
 - **Seite 146: Gesegnete Bewaffnung**  
   Ergänze am Ende der Beschreibung den folgenden Text:  
-  "Die Rune, die durch die Gesegnete Bewaffnung gewährt wird, zählt nicht zur maximalen Anzahl an Eigenschaftsrunen. Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
+  "Diese Rune zählt nicht gegen das Maximum an Eigenschaftsrunen auf dem Gegenstand. Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
+- **Seite 146: Waffenexpertise**  
+  Ändere den Text zu "Du widmest dich den Feinheiten deiner Waffen. Dein Kompetenzgrad im Umgang mit Einfachen, Kriegswaffen und für Waffenlose Angriffe steigt auf Experte."
 - **Seite 146: Streiterexpertise**  
   Ersetze "Dein Kompetenzgrad für deinen Streiter-SG, göttliche Zauberangriffswürfe und Zauber-SG steigt auf Experte." durch "Dein Kompetenzgrad für deinen Streiter-SG, Zauberangriffswürfe und Zauber-SG steigt auf Experte."
 - **Seite 147: Streitermeisterschaft**  
   Ersetze "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, göttliche Zauberangriffswürfe und Zauber-SG steigt auf Meister." durch "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, Zauberangriffswürfe und Zauber-SG steigt auf Meister."
 - **Seite 149: Herrlichkeit (Heilig)**  
-  Ersetze bei der Reaktion Licht der Herrlichkeit "Der Angreifer ist 1 Runde lang von Enthüllendem Licht betroffen." durch "Bis zum Ende deines nächsten Zuges ist der Angreifer von Enthüllendem Licht betroffen."
+  Ersetze bei der Reaktion Licht der Herrlichkeit "Der Angreifer ist 1 Runde lang von Enthüllendem Licht betroffen." durch "Der Angreifer ist bis zum Ende deines nächsten Zuges von Enthüllendem Licht betroffen."
 - **Seite 149: Schändung**  
   Ersetze im Auslöser für die Reaktion Egoistischer Schild "innerhalb von 4,50 m" durch "innerhalb deiner Streiteraura".
 - **Seite 150: Gewicht der Schuld**  
@@ -274,21 +275,65 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   Ersetze "Solltest du als nächste Handlung Handauflegen nutzen," durch "Wenn du Handauflegen wirkst,".
 - **Seite 151: Grausamkeit**  
   Ersetze "Solltest du als nächste Aktion Hand der Leere auf eine lebende Kreatur wirken," durch "Wenn du Hand der Leere auf eine lebende Kreatur wirkst,".
+- **Seite 152: Treues Streitross**  
+  Ersetze "Gefährte" durch "Tiergefährte".
+- **Seite 152: Entzetzlicher Angriff**  
+  Ändere "Ungleichheit" zu "Ungerechtigkeit"
 - **Seite 154: Verheißungsvolles Reittier**  
   Ersetze "Das Reittier, welches du über das Klassenmerkmal Treues Reittier erhalten hast," durch "Das Reittier, welches du durch Treues Reittier erhalten hast,"
-- **Seite 161: Aberrationenblutlinie**  
-  Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Vampirgriff" durch "2.: Stumpfsinn; 3.: Vampirschmaus"
+- **Seite 155: Waffenparagon**  
+  Ersetze "Eigenschaftsrunen hinzu: Belebt, Entsetzlich, Scharf, Stark Furchtbar, Stark Untote zerstörend" durch "Eigenschaftsrunen hinzu: Animiert,
+Entsetzlich, Scharf, Stark Furchteinflößend, Stark Untote zerstörend."
+- **Seite 160: Waffenexpertise**  
+  Ändere den Text zu "Übung und Magie verbessern dein Können mit der Waffe. Dein Kompetenzgrad im Umgang mit Einfachen Waffen und für Waffenlose Angriffe steigt auf Experte."
 - **Seite 161: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG der Tradition deiner Blutlinie steigt auf Legende." durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende."
+- **Seite 161: Aberrationenblutlinie**  
+  Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Vampirgriff" durch "2.: Stumpfsinn; 3.: Vampirschmaus"
 - **Seite 162: Drachenblutlinie**  
   Ersetze bei den verschiedenen Drachenarten "Verliehene Zaubers" durch "Verliehene Zauber"  
   Ersetze außerdem beim Blutlinienzauber den Anfangszauber durch "Klauenhagel".  
   Ersetze außerdem bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
 - **Seite 162: Elementarblutlinie**  
   Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Sturm der Vergeltung" durch "4.: Uneingeschränkte Bewegung; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Rasender Sturm"
+
+
 - **Seite 163: Spezifische Drachenarten**  
   Ersetze "Die folgenden Optionen geben diese Werte wieder:" durch "Die Drachenart beeinflusst zudem die Schadensart der Fokuszauber Klauenhagel und Drachenodem. Die folgenden Optionen geben diese Werte wieder:"  
+
+   Ersetze die aufgeführten Drachen mit folgendem:     
+ Adamantdrache – Tradition Natur; Blutlinienfertigkeit Naturkunde;
+Verliehene Zaubers 2.: Zerbersten; 5.: Pfählen; 8.: Erdbeben;
+Schadensart Wucht
+• Himmelsdrache – Tradition Göttlich; Blutlinienfertigkeit Religionskunde;
+Verliehene Zaubers 2.: Leben teilen; 5.: Lebensatem;
+8.: Göttliche Inspiration; Schadensart Seele
+• Höllendrache – Tradition Göttlich; Blutlinienfertigkeit Religionskunde;
+Verliehene Zaubers 2.: Blutige Rache; 5.: Göttliche Flammen;
+8.: Klagelied des Ewigen Bedauerns; Schadensart Feuer
+• Horndrache – Tradition Natur; Blutlinienfertigkeit Naturkunde;
+Verliehene Zaubers 2.: Eins mit den Pflanzen; 5.: Giftige Wolke; 8.:
+Austrocknen; Schadensart Gift
+• Illusionsdrache – Tradition Arkan; Blutlinienfertigkeit Arkane
+Künste; Verliehene Zaubers 2.: Unsichtbares wahrnehmen; 5.: Halluzination
+erzeugen; 8.: Vollständiges Verschwinden; Schadensart
+Mental
+• Intrigendrache – Tradition Okkult; Blutlinienfertigkeit Okkultismus;
+Verliehene Zaubers 2.: Paranoia; 5.: Synaptischer Impuls; 8.:
+Durchdringende Observierung; Schadensart Gift
+• Omendrache – Tradition Okkult; Blutlinienfertigkeit Okkultismus;
+Verliehene Zaubers 2.: Zustand; 5.: Welle der Verzweiflung; 8.:
+Zwickmühle; Schadensart Mental
+• Schatzdrache – Tradition Arkan; Blutlinienfertigkeit Arkane
+Künste; Verliehene Zaubers 2.: Unsichtbarkeit; 5.: Heulender
+Schneesturm; 8.: Unkontrollierbarer Tanz; Schadensart Kraft
+
+
+
   Ergänze die Schadensarten für die Fokuszauber wie folgt: Adamantdrache - Wuchtschaden, Intrigendrache - Giftschaden, Höllendrache - Feuerschaden, Himmelsdrache - Seelenschaden, Schatzdrache - Kraftschaden, Horndrache - Giftschaden, Illusionsdrache - Mentaler Schaden, Omendrache - Mentaler Schaden
+
+
+
 - **Seite 163: Elementare Einflüsse**  
   Ersetze bei Wasser "1.: Wasserstoß; 3.: Wasserkugel; 6.: Geheimnis bewahren" durch "1.: Wasserstrahl; 3.: Wasserkugel; 6.: Schillernder Schutz"
 - **Seite 163: Engelsblutlinie**  
@@ -365,3 +410,5 @@ Fasson nutzen kannst. Du erhältst mit diesen Stufen ferner jeweils ein zusätzl
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
 
 
+
+------ HIER WEITERMACHEN
