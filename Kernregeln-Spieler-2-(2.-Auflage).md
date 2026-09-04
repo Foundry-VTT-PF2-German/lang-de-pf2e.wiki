@@ -95,64 +95,45 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Es handelt sich hierbei um eine Freie Aktion.
 - **Seite 140: Mysteriöses Repertoire**  
   Ersetze "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Talenten wie Göttlicher Zugang hinzugefügt hast." durch "zusätzlich zu den Zaubern, die du deiner Zauberliste mit Fähigkeiten wie Göttlicher Zugang hinzugefügt hast."
-
------- HIER WEITERMACHEN
-
-
 - **Seite 146: Gesegnete Bewaffnung**  
   Ergänze am Ende der Beschreibung den folgenden Text:  
-  "Die Rune, die durch die Gesegnete Bewaffnung gewährt wird, zählt nicht zur maximalen Anzahl an Eigenschaftsrunen. Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
+  "Im Gegensatz zu ähnlichen Fähigkeiten kann sie auch dann genutzt werden, wenn die Waffe bereits die maximale Anzahl an Eigenschaftsrunen hat."
+- **Seite 146: Waffenexpertise**  
+  Ändere den Text zu "Du widmest dich den Feinheiten deiner Waffen. Dein Kompetenzgrad im Umgang mit Einfachen, Kriegswaffen und für Waffenlose Angriffe steigt auf Experte."
 - **Seite 146: Streiterexpertise**  
   Ersetze "Dein Kompetenzgrad für deinen Streiter-SG, göttliche Zauberangriffswürfe und Zauber-SG steigt auf Experte." durch "Dein Kompetenzgrad für deinen Streiter-SG, Zauberangriffswürfe und Zauber-SG steigt auf Experte."
 - **Seite 147: Streitermeisterschaft**  
   Ersetze "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, göttliche Zauberangriffswürfe und Zauber-SG steigt auf Meister." durch "Du hast dein Arsenal an Streitertechniken und göttlichen Zaubern gemeistert. Dein Kompetenzgrad für deinen Streiter-SG, Zauberangriffswürfe und Zauber-SG steigt auf Meister."
-- **Seite 149: Herrlichkeit (Heilig)**  
-  Ersetze bei der Reaktion Licht der Herrlichkeit "Der Angreifer ist 1 Runde lang von Enthüllendem Licht betroffen." durch "Bis zum Ende deines nächsten Zuges ist der Angreifer von Enthüllendem Licht betroffen."
 - **Seite 149: Schändung**  
   Ersetze im Auslöser für die Reaktion Egoistischer Schild "innerhalb von 4,50 m" durch "innerhalb deiner Streiteraura".
 - **Seite 150: Gewicht der Schuld**  
   Ersetze in den Voraussetzungen "Berufung Läuterer" durch "Berufung Läuterung".
-- **Seite 150: Gnadenlose Rache**  
-  Ersetze in den Voraussetzungen "Berufung Ungleichheit" durch "Berufung Ungerechtigkeit".
-- **Seite 150: Göttliche Gesundheit**  
-  Entferne die Voraussetzungen.
 - **Seite 151: Gnade**  
   Ersetze "Solltest du als nächste Handlung Handauflegen nutzen," durch "Wenn du Handauflegen wirkst,".
 - **Seite 151: Grausamkeit**  
   Ersetze "Solltest du als nächste Aktion Hand der Leere auf eine lebende Kreatur wirken," durch "Wenn du Hand der Leere auf eine lebende Kreatur wirkst,".
 - **Seite 154: Verheißungsvolles Reittier**  
   Ersetze "Das Reittier, welches du über das Klassenmerkmal Treues Reittier erhalten hast," durch "Das Reittier, welches du durch Treues Reittier erhalten hast,"
-- **Seite 161: Aberrationenblutlinie**  
-  Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Vampirgriff" durch "2.: Stumpfsinn; 3.: Vampirschmaus"
 - **Seite 161: Zauberlegende**  
   Ersetze "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG der Tradition deiner Blutlinie steigt auf Legende." durch "Dein Kompetenzgrad für Zauberangriffswürfe und Zauber-SG steigt auf Legende."
 - **Seite 162: Drachenblutlinie**  
-  Ersetze bei den verschiedenen Drachenarten "Verliehene Zaubers" durch "Verliehene Zauber"  
-  Ersetze außerdem beim Blutlinienzauber den Anfangszauber durch "Klauenhagel".  
-  Ersetze außerdem bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
+  Ersetze bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
 - **Seite 162: Elementarblutlinie**  
-  Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Sturm der Vergeltung" durch "4.: Uneingeschränkte Bewegung; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Rasender Sturm"
+  Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit" durch "4.: Uneingeschränkte Bewegung; 
 - **Seite 163: Spezifische Drachenarten**  
-  Ersetze "Die folgenden Optionen geben diese Werte wieder:" durch "Die Drachenart beeinflusst zudem die Schadensart der Fokuszauber Klauenhagel und Drachenodem. Die folgenden Optionen geben diese Werte wieder:"  
-  Ergänze die Schadensarten für die Fokuszauber wie folgt: Adamantdrache - Wuchtschaden, Intrigendrache - Giftschaden, Höllendrache - Feuerschaden, Himmelsdrache - Seelenschaden, Schatzdrache - Kraftschaden, Horndrache - Giftschaden, Illusionsdrache - Mentaler Schaden, Omendrache - Mentaler Schaden
-- **Seite 163: Elementare Einflüsse**  
-  Ersetze bei Wasser "1.: Wasserstoß; 3.: Wasserkugel; 6.: Geheimnis bewahren" durch "1.: Wasserstrahl; 3.: Wasserkugel; 6.: Schillernder Schutz"
-- **Seite 163: Engelsblutlinie**  
-  Ersetze "**Blutmagie** Du strahlst eine wärmende Aura ab" durch "**Blutmagie - Göttliche Aura** Du strahlst eine wärmende Aura ab"
-- **Seite 163: Feenblutlinie**  
-  Ersetze in den Verliehenen Zaubern "2.: Fürchterlicher Lachanfall" durch "2.: Lachkrampf"
-- **Seite 163: Magierblutlinie**  
-  Ersetze "**Blutmagie** Ein Schub von Erinnerungen deiner Vorfahren verleiht dir oder einem Ziel 1 Runde lang einen Zustandsbonus von +1 auf Fertigkeitswürfe." durch "**Blutmagie - Magierverteidigung** Reine Magie strömt aus jeder Zelle deines Körpers und schützt dich. Bis zum Beginn deines nächsten Zuges erhältst du wahlweise einen Zustandsbonus von +1 auf deine RK oder einen Zustandsbonus von +1 auf Rettungswürfe."
+  Ersetze bei den verschiedenen Drachenarten "Verliehene Zaubers" durch "Verliehene Zauber"  
 - **Seite 164: Vettelblutlinie**  
-  Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Böswillige Verwandlung" durch "2.: Stumpfsinn; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Verfluchte Verwandlung"
-- **Seite 167: Mächtige Körperliche Evolution**  
-  Ersetze "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Arkane oder Naturevolution erlangt hast." durch "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Naturevolution erlangt hast."
-- **Seite 170: Feendrache**  
-  Ergänze die Kategorie "Fee".
+  Ersetze in den Verliehenen Zaubern "2.: Stumpfsinns" durch  "2.: Stumpfsinn" und "6.: Böswillige Verwandlung" durch "6.: Verfluchte Verwandlung"
 - **Seite 171: Imp**  
   Ersetze "Die Kreatur kann nur mittels Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden" durch "Die Kreatur kann nur mit Hilfe des Rituals Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden".
 - **Seite 171: Pfeifenfuchs**  
   Ersetze "Dank seiner immanenten Affinität für Erkenntnismagie" durch "Dank seiner immanenten Gelehrsamkeit".
+
+
+
+------ HIER WEITERMACHEN
+
+
 - **Seite 173: Zauberwirkende Archetypen**  
   Ersetze im ersten Absatz "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
 - **Seite 177: Angriffsstrategie des Ermittlers**  
@@ -209,5 +190,4 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
-
 
