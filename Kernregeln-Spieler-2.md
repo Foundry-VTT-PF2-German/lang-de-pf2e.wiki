@@ -296,18 +296,12 @@ Entsetzlich, Scharf, Stark Furchteinflößend, Stark Untote zerstörend."
   Ersetze außerdem bei der Okkulten Tradition "Blutige Rache" durch "Blutige Vendetta".
 - **Seite 162: Elementarblutlinie**  
   Ersetze in den Verliehenen Zaubern "4.: Bewegungsfreiheit; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Sturm der Vergeltung" durch "4.: Uneingeschränkte Bewegung; 5.: Elementargestalt (nur passend zum elementaren Einfluss); 6.: siehe unten; 7.: Schild gegen Energie; 8.: Erdbeben; 9.: Rasender Sturm"
-
-
 - **Seite 163: Spezifische Drachenarten**  
-  Ersetze "Die folgenden Optionen geben diese Werte wieder:" durch "Die Drachenart beeinflusst zudem die Schadensart der Fokuszauber Klauenhagel und Drachenodem. Die folgenden Optionen geben diese Werte wieder:"  
+  Ersetze "Die folgenden Optionen geben diese Werte wieder:" durch "Ferner kann sich die Schadensart der Zauber Klauenhagel und Drachenodem ändern. Die folgenden Optionen geben diese Werte wieder:"  
 
-   Ersetze die aufgeführten Drachen mit folgendem:     
- Adamantdrache – Tradition Natur; Blutlinienfertigkeit Naturkunde;
-Verliehene Zaubers 2.: Zerbersten; 5.: Pfählen; 8.: Erdbeben;
-Schadensart Wucht
-• Himmelsdrache – Tradition Göttlich; Blutlinienfertigkeit Religionskunde;
-Verliehene Zaubers 2.: Leben teilen; 5.: Lebensatem;
-8.: Göttliche Inspiration; Schadensart Seele
+   Ersetze die aufgeführten Drachen mit folgendem:        
+ **Adamantdrache** – **Tradition** Natur; **Blutlinienfertigkeit** Naturkunde; **Verliehene Zauber** 2.: Zerbersten; 5.: Pfählen; 8.: Erdbeben; **Schadensart** Wucht      
+ **Himmelsdrache** – **Tradition** Göttlich; **Blutlinienfertigkeit** Religionskunde; **Verliehene Zauber** 2.: Leben teilen; 5.: Lebensatem; 8.: Göttliche Inspiration; **Schadensart** Seele       
 • Höllendrache – Tradition Göttlich; Blutlinienfertigkeit Religionskunde;
 Verliehene Zaubers 2.: Blutige Rache; 5.: Göttliche Flammen;
 8.: Klagelied des Ewigen Bedauerns; Schadensart Feuer
