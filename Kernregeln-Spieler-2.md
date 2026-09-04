@@ -312,12 +312,6 @@ Durchdringende Observierung; **Schadensart** Gift
   **Omendrache** – **Tradition** Okkult; **Blutlinienfertigkeit** Okkultismus; **Verliehene Zauber** 2.: Zustand; 5.: Welle der Verzweiflung; 8.:
 Zwickmühle; **Schadensart** Mental       
   **Schatzdrache** – **Tradition** Arkan; **Blutlinienfertigkeit** Arkane Künste; **Verliehene Zauber** 2.: Unsichtbarkeit; 5.: Heulender Schneesturm; 8.: Unkontrollierbarer Tanz; **Schadensart** Kraft      
-
-
-
-
-
-
 - **Seite 163: Elementare Einflüsse**  
   Ersetze bei Wasser "1.: Wasserstoß; 3.: Wasserkugel; 6.: Geheimnis bewahren" durch "1.: Wasserstrahl; 3.: Wasserkugel; 6.: Schillernder Schutz"
 - **Seite 163: Engelsblutlinie**  
@@ -328,6 +322,8 @@ Zwickmühle; **Schadensart** Mental
   Ersetze "**Blutmagie** Ein Schub von Erinnerungen deiner Vorfahren verleiht dir oder einem Ziel 1 Runde lang einen Zustandsbonus von +1 auf Fertigkeitswürfe." durch "**Blutmagie - Magierverteidigung** Reine Magie strömt aus jeder Zelle deines Körpers und schützt dich. Bis zum Beginn deines nächsten Zuges erhältst du wahlweise einen Zustandsbonus von +1 auf deine RK oder einen Zustandsbonus von +1 auf Rettungswürfe."
 - **Seite 164: Vettelblutlinie**  
   Ersetze in den Verliehenen Zaubern "2.: Hauch des Stumpfsinns; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Böswillige Verwandlung" durch "2.: Stumpfsinn; 3.: Blindheit verursachen; 4.: Fluch des Ausgestoßenen; 5.: Seefahrers Fluch; 6.: Verfluchte Verwandlung"
+- **Seite 165: Aufgeteilter Zauber**  
+  Ersetze "Der Zauber fügt jedem Ziel nur die" durch "Der Zauber fügt dem zweiten Ziel nur"
 - **Seite 167: Mächtige Körperliche Evolution**  
   Ersetze "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Arkane oder Naturevolution erlangt hast." durch "Du kannst zum Wirken des Zaubers alternativ auch den zusätzlichen Zauberplatz nutzen, den du durch Naturevolution erlangt hast."
 - **Seite 170: Feendrache**  
@@ -336,6 +332,9 @@ Zwickmühle; **Schadensart** Mental
   Ersetze "Die Kreatur kann nur mittels Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden" durch "Die Kreatur kann nur mit Hilfe des Rituals Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden".
 - **Seite 171: Pfeifenfuchs**  
   Ersetze "Dank seiner immanenten Affinität für Erkenntnismagie" durch "Dank seiner immanenten Gelehrsamkeit".
+
+------ HIER WEITERMACHEN
+
 - **Seite 173: Zauberwirkende Archetypen**  
   Ersetze im ersten Absatz "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
 - **Seite 177: Angriffsstrategie des Ermittlers**  
@@ -395,4 +394,3 @@ Zwickmühle; **Schadensart** Mental
 
 
 
------- HIER WEITERMACHEN
