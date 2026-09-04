@@ -301,7 +301,7 @@ Entsetzlich, Scharf, Stark Furchteinflößend, Stark Untote zerstörend."
 
    Ersetze die aufgeführten Drachen mit folgendem:        
  **Adamantdrache** – **Tradition** Natur; **Blutlinienfertigkeit** Naturkunde; **Verliehene Zauber** 2.: Zerbersten; 5.: Pfählen; 8.: Erdbeben; **Schadensart** Wucht      
- **Himmelsdrache** – **Tradition** Göttlich; **Blutlinienfertigkeit** Religionskunde; **Verliehene Zauber** 2.: Leben teilen; 5.: Lebensatem; 8.: Göttliche Inspiration; **Schadensart** Seele       
+ **Himmelsdrache** – **Tradition** Göttlich; **Blutlinienfertigkeit** Religionskunde; **Verliehene Zauber** 2.: Leben teilen; 5.: Lebensatem;            8.: Göttliche Inspiration; **Schadensart** Seele       
 • Höllendrache – Tradition Göttlich; Blutlinienfertigkeit Religionskunde;
 Verliehene Zaubers 2.: Blutige Rache; 5.: Göttliche Flammen;
 8.: Klagelied des Ewigen Bedauerns; Schadensart Feuer
@@ -324,7 +324,6 @@ Schneesturm; 8.: Unkontrollierbarer Tanz; Schadensart Kraft
 
 
 
-  Ergänze die Schadensarten für die Fokuszauber wie folgt: Adamantdrache - Wuchtschaden, Intrigendrache - Giftschaden, Höllendrache - Feuerschaden, Himmelsdrache - Seelenschaden, Schatzdrache - Kraftschaden, Horndrache - Giftschaden, Illusionsdrache - Mentaler Schaden, Omendrache - Mentaler Schaden
 
 
 
