@@ -332,37 +332,71 @@ Zwickmühle; **Schadensart** Mental
   Ersetze "Die Kreatur kann nur mittels Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden" durch "Die Kreatur kann nur mit Hilfe des Rituals Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden".
 - **Seite 171: Pfeifenfuchs**  
   Ersetze "Dank seiner immanenten Affinität für Erkenntnismagie" durch "Dank seiner immanenten Gelehrsamkeit".
-
------- HIER WEITERMACHEN
-
 - **Seite 173: Zauberwirkende Archetypen**  
-  Ersetze im ersten Absatz "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
+  Ersetze im ersten Absatz "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, zauberwirkende Aktivierungen von Gegenständen wie z.B. Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen."
 - **Seite 177: Angriffsstrategie des Ermittlers**  
   Ersetze den Namen des Talents durch "Strategie des Ermittlers".  
   Ersetze außerdem "Du erhältst die Aktion Angriffsstrategie" durch "Du erhältst die Aktion Strategie".
 - **Seite 178: Haudegen-Zugang**  
   Ersetze "Du erhältst das Klassenmerkmal Elan (Seite 102)." durch "Du erhältst die Klassenmerkmale Elan und Eleganter Kombattant (Seite 102)."
+- **Seite 178: Expertenanmut**  
+  Ersetze in den Voraussetzungen "Haudegen-Zugang" durch "Grundlagenanmut"
 - **Seite 180: Mysterienzauber**  
-  Ersetze den Beschreibungstext durch "Erhöhe die Anzahl der Zauber in deinem Repertoire sowie die Anzahl der Zauberplätze, welche du durch die Talente des Mystiker-Archetypen erlangt, um 1 pro Zaubergrad mit Ausnahme deiner beiden höchsten Zaubergrade."
+  Ersetze den Beschreibungstext durch "Erhöhe die Anzahl der Zauber in deinem Repertoire sowie die Anzahl der Zauberplätze, welche du durch die Talente des Mystiker-Archetypen erlangst, um 1 pro Zaubergrad mit Ausnahme deiner beiden höchsten Zaubergrade."
 - **Seite 180: Mystiker-Expertenzauberei**  
   Das Talent hat die Stufe 12 und nicht 18.
 - **Seite 181: Streiter-Zugang**  
-  Ersetze im ersten Absatz "Du bist an das Anathema deiner Gottheit gebunden und kannst die Weihe dieser Gottheit erhalten." durch "Du bist an das Anathema deiner Gottheit gebunden, erhältst die Streiteraura und Weihe wie in der Streiter-Klasse beschrieben."
+  Ersetze im ersten Absatz "Du erhältst die entsprechenden Gebote und Anathemata, aber keine anderen Fähigkeiten." durch "Du erhältst die entsprechenden Gebote und Anathemata, sowie die Klassenmerkmale Streiteraura und Weihe, aber keine anderen Fähigkeiten."
 - **Seite 181: Streiterreaktion**  
   Ersetze "Du kannst die mit deiner Ausrichtung assoziierte Streiterreaktion nutzen." durch "Du kannst die mit deiner Berufung assoziierte Streiterreaktion nutzen."
 - **Seite 185: Assassinen-Zugang**  
   Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
+- **Seite 191: Gesegnete Versagung**  
+  Ändere im Eintrag für Auslöser "6m" zu "9m"
+- **Seite 192: Giftmischer**  
+  Ändere den Eintrag für die Zusätzlichen Talente zu "**Zusätzliche Talente:** **4.** Giftresistenz, Vergiftete Blasrohrpfeile (Seite 63); 6. Langwirksame Gifte (Seite 64), Waffe vergiften; **8.** Langhaftende Gifte (Seite 65); **10.** Überraschende Gifte (Seite 64), Verbessertes Waffe vergiften.
+- **Seite 193: Gladiatoren-Zugang**  
+  Ersetze im zweiten Satz "Du erlangst das Talent Zusätzliche" durch "Du erlangst das Allgemeine Talent Zusätzliche"
 - **Seite 200: Mystischer Bogenschützen-Zugang**
-  Ersetze bei Mystischer Schuss "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen. Kombiniere den Schaden des Angriffs und des Zaubers für die Bestimmung von Resistenzen und Schwächen."
+  Ersetze bei Mystischer Schuss "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen. Addiere 
+ Angriffs- und Zauberschaden vor Anwendung von Resistenzen und Schwächen"
 - **Seite 201: Mystisches Nachladen**  
   Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert; dabei darf es sich nicht um eine Freie Aktion oder Reaktion gehandelt haben."
+- **Seite 203: Tüchtiger Ritualist**  
+  Ersetze "Teure und auswendige" durch "Teure und aufwendige"
+- **Seite 204: Suplex**  
+  Ersetze "Bei einem Erfolg landet die" durch "Bei einem Kritischen Erfolg landet die"
+- **Seite 206: Ritter**  
+  Ersetze "Gefährte" durch "Tiergefährte"
 - **Seite 206: Bemerkenswertes Reittier**  
-  Ersetze "eine Aktion während deines Zuges für einen Angriff oder zum Laufen nutzen" durch "eine Aktion während deines Zuges für einen Angriff oder zum Laufen (oder Fliegen, Graben, Klettern oder Schwimmen, wenn es diese Bewegungsraten hat) nutzen"
+  Ersetze "eine Aktion während deines Zuges für einen Angriff oder zum Laufen nutzen" durch "eine Aktion während deines Zuges für einen Angriff oder zum Laufen nutzen (sollte es über eines Bewegungsrate zum Fliegen, Graben, Klettern oder Schwimmen verfügen, kannst es alternativ statt Laufen diese nutzen)."
+- **Seite 207: Unglaubliches Reittier**    
+  Ersetze "Gefährte" durch "Tiergefährte"
+- **Seite 208: Schildbastion**    
+  Ersetze "Gefährten" durch "Freunde"
+- **Seite 210: Späher**    
+  Ersetze "Gefährten" durch "Begleitern"
+- **Seite 214/215: Tiermeister**    
+  Ersetze alle Instanzen von "Gefährten" durch "Tiergefährten"
 - **Seite 214: Erwachsener Tiermeistergefährte**  
-  Ersetze "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Laufen oder Angriff zu nutzen, ohne dass du dazu Tier anweisen nutzen musst" durch "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Angriff oder Laufen (oder Fliegen, Klettern oder Schwimmen, wenn er diese Bewegungsraten besitzt) zu nutzen, ohne dass du dazu Tier anweisen nutzen musst"
+  Ersetze "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Laufen oder Angriff zu nutzen, ohne dass du dazu Tier anweisen nutzen musst" durch "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Angriff oder Laufen zu nutzen, ohne dass du dazu Tier anweisen nutzen musst (sollte es über eine Bewegungsrate zum Fliegen, Graben, Klettern oder Schwimmen verfügen, kann es statt Laufen alternativ diese nutzen);"
+- **Seite 214: Zusätzlicher Gefährte**  
+  Ändere den Namen zu "Zusätzlicher Tiergefährte"
+- **Seite 218: Vigilanten-Zugang**  
+  Ändere in den Voraussetzungen "Heimlichkeit" zu "Täuschung"
+- **Seite 221: Zerberstender Angriff**  
+  Ändere in den Voraussetzungen "Waffenimprovisierer-Zugang" zu "Improvisiertes Prügeln"
+- **Seite 222: Wikingerwaffenvertrautheit**  
+  Ändere "Gefährten" zu "Tiergefährten"
+- **Seite 223: Zusätzliche Talente**  
+  Ergänze unter den Talenten für Stufe 16 "Rascher Angriff mit zwei Waffen"
 - **Seite 223: Zweihändiges Nachladen**  
   Entferne das Aktionssymbol  
   Ersetze außerdem "benötigst du keine freie Hand, um eine von dir geführte einhändige Nahkampfwaffe nachzuladen" durch "benötigst du keine freie Hand, um eine von dir geführte einhändige Fernkampfwaffe nachzuladen".
+
+
+------ HIER WEITERMACHEN
+
 - **Seite 232: Predigen**  
   Ergänze die Kategorien Hörbar, Mental und Sprache
 - **Seite 234: Verbindungen nutzen**  
@@ -391,6 +425,5 @@ Zwickmühle; **Schadensart** Mental
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
-
 
 
