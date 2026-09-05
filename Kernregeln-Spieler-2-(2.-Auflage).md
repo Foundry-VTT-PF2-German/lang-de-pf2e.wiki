@@ -139,9 +139,6 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
 - **Seite 192: Giftmischer**  
   Ändere im Eintrag für die Zusätzlichen Talente "6. Langwirksame Gift" zu "6. Langwirksame Gifte"
-- **Seite 201: Mystisches Nachladen**  
-  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert (aber nicht als Freie Aktion oder Reaktion)."
-
 
 ------ HIER WEITERMACHEN
 
