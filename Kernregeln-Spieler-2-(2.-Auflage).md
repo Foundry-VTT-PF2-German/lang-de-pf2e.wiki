@@ -128,40 +128,24 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze "Die Kreatur kann nur mittels Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden" durch "Die Kreatur kann nur mit Hilfe des Rituals Wunsch oder ähnlich machtvoller Magie ins Leben zurückgeholt werden".
 - **Seite 171: Pfeifenfuchs**  
   Ersetze "Dank seiner immanenten Affinität für Erkenntnismagie" durch "Dank seiner immanenten Gelehrsamkeit".
-
+- **Seite 177: Angriffsstrategie des Ermittlers**  
+  Ersetze den Namen des Talents durch "Strategie des Ermittlers".  
+  Ersetze außerdem "Du erhältst die Aktion Angriffsstrategie" durch "Du erhältst die Aktion Strategie".
+- **Seite 180: Mystiker-Expertenzauberei**  
+  Das Talent hat die Stufe 12 und nicht 18.
+- **Seite 181: Streiterreaktion**  
+  Ersetze "Du kannst die mit deiner Ausrichtung assoziierte Streiterreaktion nutzen." durch "Du kannst die mit deiner Berufung assoziierte Streiterreaktion nutzen."
+- **Seite 185: Assassinen-Zugang**  
+  Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
+- **Seite 192: Giftmischer**  
+  Ändere im Eintrag für die Zusätzlichen Talente "6. Langwirksame Gift" zu "6. Langwirksame Gifte"
+- **Seite 201: Mystisches Nachladen**  
+  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert (aber nicht als Freie Aktion oder Reaktion)."
 
 
 ------ HIER WEITERMACHEN
 
 
-- **Seite 173: Zauberwirkende Archetypen**  
-  Ersetze im ersten Absatz "Ein zauberwirkender Archetyp ermöglicht es dir, Schriftrollen, Stecken und Zauberstäbe wie ein Angehöriger einer zauberkundigen Klasse zu nutzen." durch "Ein zauberwirkender Archetyp ermöglicht es dir, die Aktivität Zauber wirken von Gegenständen (wie Schriftrollen, Stecken und Zauberstäbe) zu nutzen."
-- **Seite 177: Angriffsstrategie des Ermittlers**  
-  Ersetze den Namen des Talents durch "Strategie des Ermittlers".  
-  Ersetze außerdem "Du erhältst die Aktion Angriffsstrategie" durch "Du erhältst die Aktion Strategie".
-- **Seite 178: Haudegen-Zugang**  
-  Ersetze "Du erhältst das Klassenmerkmal Elan (Seite 102)." durch "Du erhältst die Klassenmerkmale Elan und Eleganter Kombattant (Seite 102)."
-- **Seite 180: Mysterienzauber**  
-  Ersetze den Beschreibungstext durch "Erhöhe die Anzahl der Zauber in deinem Repertoire sowie die Anzahl der Zauberplätze, welche du durch die Talente des Mystiker-Archetypen erlangt, um 1 pro Zaubergrad mit Ausnahme deiner beiden höchsten Zaubergrade."
-- **Seite 180: Mystiker-Expertenzauberei**  
-  Das Talent hat die Stufe 12 und nicht 18.
-- **Seite 181: Streiter-Zugang**  
-  Ersetze im ersten Absatz "Du bist an das Anathema deiner Gottheit gebunden und kannst die Weihe dieser Gottheit erhalten." durch "Du bist an das Anathema deiner Gottheit gebunden, erhältst die Streiteraura und Weihe wie in der Streiter-Klasse beschrieben."
-- **Seite 181: Streiterreaktion**  
-  Ersetze "Du kannst die mit deiner Ausrichtung assoziierte Streiterreaktion nutzen." durch "Du kannst die mit deiner Berufung assoziierte Streiterreaktion nutzen."
-- **Seite 185: Assassinen-Zugang**  
-  Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
-- **Seite 200: Mystischer Bogenschützen-Zugang**
-  Ersetze bei Mystischer Schuss "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen. Kombiniere den Schaden des Angriffs und des Zaubers für die Bestimmung von Resistenzen und Schwächen."
-- **Seite 201: Mystisches Nachladen**  
-  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert; dabei darf es sich nicht um eine Freie Aktion oder Reaktion gehandelt haben."
-- **Seite 206: Bemerkenswertes Reittier**  
-  Ersetze "eine Aktion während deines Zuges für einen Angriff oder zum Laufen nutzen" durch "eine Aktion während deines Zuges für einen Angriff oder zum Laufen (oder Fliegen, Graben, Klettern oder Schwimmen, wenn es diese Bewegungsraten hat) nutzen"
-- **Seite 214: Erwachsener Tiermeistergefährte**  
-  Ersetze "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Laufen oder Angriff zu nutzen, ohne dass du dazu Tier anweisen nutzen musst" durch "Während einer Begegnung kann dein Tiergefährte 1 Aktion in deinem Zug nutzen, um Angriff oder Laufen (oder Fliegen, Klettern oder Schwimmen, wenn er diese Bewegungsraten besitzt) zu nutzen, ohne dass du dazu Tier anweisen nutzen musst"
-- **Seite 223: Zweihändiges Nachladen**  
-  Entferne das Aktionssymbol  
-  Ersetze außerdem "benötigst du keine freie Hand, um eine von dir geführte einhändige Nahkampfwaffe nachzuladen" durch "benötigst du keine freie Hand, um eine von dir geführte einhändige Fernkampfwaffe nachzuladen".
 - **Seite 232: Predigen**  
   Ergänze die Kategorien Hörbar, Mental und Sprache
 - **Seite 234: Verbindungen nutzen**  
@@ -190,4 +174,3 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
 - **Seite 308: Stecken des Sturms**
   Ändere den Preis für die Mächtige Variante auf 4.000 GM
-
