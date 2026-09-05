@@ -361,7 +361,7 @@ Zwickmühle; **Schadensart** Mental
   Ersetze bei Mystischer Schuss "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen." durch "Dein Zauber fliegt mit dem Geschoss und nutzt deinen Angriffswurf, um die Effekte des Angriffs und des Zaubers zu bestimmen. Addiere 
  Angriffs- und Zauberschaden vor Anwendung von Resistenzen und Schwächen"
 - **Seite 201: Mystisches Nachladen**  
-  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert; dabei darf es sich nicht um eine Freie Aktion oder Reaktion gehandelt haben."
+  Ersetze "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen gewirkt Zauberplatz oder ein Stück magische Munition aktiviert." durch "Als letzte Handlung in diesem Zug hast du einen Mystischen Schuss durchgeführt, einen Zauber über einen Zauberplatz gewirkt oder ein Stück magische Munition aktiviert (aber nicht als Freie Aktion oder Reaktion)."
 - **Seite 203: Tüchtiger Ritualist**  
   Ersetze "Teure und auswendige" durch "Teure und aufwendige"
 - **Seite 204: Suplex**  
