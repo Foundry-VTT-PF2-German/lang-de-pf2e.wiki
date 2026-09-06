@@ -1,5 +1,3 @@
-DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
-
 # Klarstellungen
 - **Seite 59: Schnelle Alchemie**  
   Schnelle Alchemie erschafft einen Gegenstand, der nur bis zum Beginn deines nächsten Zuges wirksam bleibt (bzw. bis zum Ende deines aktuellen Zuges im Fall einer Vielseitigen Phiole). Außerdem heißt es, dass ein durch einen solchen Gegenstand erzeugter Effekt, der normalerweise länger als 10 Minuten andauern würde, stattdessen nur 10 Minuten anhält.  
@@ -139,35 +137,17 @@ Physikalische Hindernisse halten deinen Zorn nicht auf. Im Kampfrausch erhältst
   Ersetze im letzten Satz von Todeskandidat "Solltest du bereits über das Klassenmerkmal Hinterhältiger Schaden verfügen, fügst du stattdessen bei Hinterhältigem Angriffen" durch "Solltest du bereits über das Klassenmerkmal Hinterhältiger Angriff verfügen, fügst du stattdessen bei Hinterhältigen Angriffen".
 - **Seite 192: Giftmischer**  
   Ändere im Eintrag für die Zusätzlichen Talente "6. Langwirksame Gift" zu "6. Langwirksame Gifte"
-
------- HIER WEITERMACHEN
-
-
-- **Seite 232: Predigen**  
-  Ergänze die Kategorien Hörbar, Mental und Sprache
+- **Seite 227: Ablenkende Darbietung**  
+  Ersetze den "erbündeten" durch "Verbündeten"   
 - **Seite 234: Verbindungen nutzen**  
   Ersetze "(wenn du über höfische Gnade verfügst)" durch "(wenn du über höfische Etikette verfügst)".
 - **Seite 235: Wahre Wahrnehmung**  
   Ersetze "Du befindest dich konstant unter dem Effekt des Zaubers des 6. Grades Wahrer Blick" durch "Du befindest dich konstant unter dem Effekt des Zaubers des 6. Grades Wahre Sicht".
 - **Seite 241: Beschwörung eines Niederen Dieners**  
-  Ersetze "Du beschwörst einen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören." durch "Du beschwörst einen Gewöhnlichen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein Gewöhnliches magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören."
-- **Seite 243: Elektrischer Draht**  
-  Ersetze "**Erhöhung (+1)**" durch "**Erhöhung (+2)**"
-- **Seite 244: Farbe aussaugen**  
-  Ersetze "wobei jedoch Magie wie Genesung diese Zustände reduzieren und entfernen kann" durch "wobei jedoch Magie wie Gesunder Leib diese Zustände reduzieren und entfernen kann".
+  Ersetze Alternativ kannst du ein magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören." durch "Alternativ kannst du ein Gewöhnliches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören."
 - **Seite 246: Gesalbter Boden**  
   Ersetze "Entscheide dich für Aberrationen, Celestische, Drachen, Scheusale, Warane oder Untote" durch "Entscheide dich für Aberrationen, Beobachter, Celestische, Drachen, Scheusale oder Untote".
 - **Seite 247: Imaginärer Behälter**  
   Ändere den Namen des Zaubers auf "Imaginäre Geldkassette".
-- **Seite 258: Entzündende Aura**  
-  Ergänze die Kategorie "Aura".
-- **Seite 260: Waffentrance**
-  Ändere die Wirkungsdauer auf "1 Minute" und entferne den Satz "Du kannst diesen Zauber als freie Aktion Aufrechterhalten, wenn du das erste Mal in jeder Runde mit einer Waffe angreifst."
-- **Seite 261: Schreckliches Geheimnis**  
-  Ersetze die Wirkungsdauer durch "bis zum Ende deines nächsten Zuges"
 - **Seite 262: Tentakelarme**  
   Ersetze "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich um 3 m." durch "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich auf 3 m."
-- **Seite 279: Medusenschild**  
-  Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
-- **Seite 308: Stecken des Sturms**
-  Ändere den Preis für die Mächtige Variante auf 4.000 GM
