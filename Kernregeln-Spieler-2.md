@@ -1,5 +1,3 @@
-DIESE SEITE BEFINDET SICH GERADE IN BEARBEITUNG
-
 # Klarstellungen
 - **Seite 59: Schnelle Alchemie**  
   Schnelle Alchemie erschafft einen Gegenstand, der nur bis zum Beginn deines nächsten Zuges wirksam bleibt (bzw. bis zum Ende deines aktuellen Zuges im Fall einer Vielseitigen Phiole). Außerdem heißt es, dass ein durch einen solchen Gegenstand erzeugter Effekt, der normalerweise länger als 10 Minuten andauern würde, stattdessen nur 10 Minuten anhält.  
@@ -393,22 +391,27 @@ Zwickmühle; **Schadensart** Mental
 - **Seite 223: Zweihändiges Nachladen**  
   Entferne das Aktionssymbol  
   Ersetze außerdem "benötigst du keine freie Hand, um eine von dir geführte einhändige Nahkampfwaffe nachzuladen" durch "benötigst du keine freie Hand, um eine von dir geführte einhändige Fernkampfwaffe nachzuladen".
-
-
------- HIER WEITERMACHEN
-
+- **Seite 225: Tabelle Allgemeine Talente**  
+  Ersetze alle Instanzen von "Motivierende Audauer" durch "Beeilung"
+- **Seite 227: Ablenkende Darbietung**  
+  Ersetze den Text durch     
+  "Deine Darbietungen sind besonders ablenkend und ermöglichen es deinen Verbündeten, mit Leichtigkeit davonzuschleichen. Lege einen Wurf für Darbietung zum Erschaffen einer Ablenkung ab (statt für Täuschung); das Ergebnis kommt einem Verbündeten deiner Wahl zugute. Die Auswirkungen eines Erfolgs halten bis zum Ende des Zuges des Verbündeten an und können je nach dessen Aktionen auch früher enden. Du musst deinen Verbündeten nicht beobachten oder wissen, wo er sich aufhält, musst aber wissen, dass er anwesend ist, um ihn auswählen zu können."
 - **Seite 232: Predigen**  
   Ergänze die Kategorien Hörbar, Mental und Sprache
+- **Seite 232: Sorgfältiges Absuchen**  
+  Entferne den Satz "Dabei erhältst du einen Situationsbonus von +2 auf deinen Fertigkeitswurf auf Wahrnehmung für Absuchen."
 - **Seite 234: Verbindungen nutzen**  
   Ersetze "(wenn du über höfische Gnade verfügst)" durch "(wenn du über höfische Etikette verfügst)".
 - **Seite 235: Wahre Wahrnehmung**  
   Ersetze "Du befindest dich konstant unter dem Effekt des Zaubers des 6. Grades Wahrer Blick" durch "Du befindest dich konstant unter dem Effekt des Zaubers des 6. Grades Wahre Sicht".
+- **Seite 238: Göttliche Zauber 4. Grades**  
+  Ergänze den Eintrag "**Flüstern der Leere** Entziehe mittels Leerenenergie Kreaturen Lebenskraft."
 - **Seite 241: Beschwörung eines Niederen Dieners**  
-  Ersetze "Du beschwörst einen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören." durch "Du beschwörst einen Gewöhnlichen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein Gewöhnliches magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören."
+  Ersetze "Du beschwörst einen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein magisches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören." durch "Du beschwörst einen Gewöhnlichen Celestischen, Beobachter oder Scheusal, dessen Stufe –1 ist, um für dich zu kämpfen. Alternativ kannst du ein Gewöhnliches Tier als deinen niederen Diener aus der Äußeren Sphäre beschwören."
 - **Seite 243: Elektrischer Draht**  
   Ersetze "**Erhöhung (+1)**" durch "**Erhöhung (+2)**"
 - **Seite 244: Farbe aussaugen**  
-  Ersetze "wobei jedoch Magie wie Genesung diese Zustände reduzieren und entfernen kann" durch "wobei jedoch Magie wie Gesunder Leib diese Zustände reduzieren und entfernen kann".
+  Ersetze "wobei jedoch Magie wie Genesung diese Zustände reduzieren und entfernen kann" durch "wobei jedoch Magie wie z.B. Gesunder Leib diese Zustände reduzieren und entfernen kann".
 - **Seite 246: Gesalbter Boden**  
   Ersetze "Entscheide dich für Aberrationen, Celestische, Drachen, Scheusale, Warane oder Untote" durch "Entscheide dich für Aberrationen, Beobachter, Celestische, Drachen, Scheusale oder Untote".
 - **Seite 247: Imaginärer Behälter**  
@@ -418,12 +421,29 @@ Zwickmühle; **Schadensart** Mental
 - **Seite 260: Waffentrance**
   Ändere die Wirkungsdauer auf "1 Minute" und entferne den Satz "Du kannst diesen Zauber als freie Aktion Aufrechterhalten, wenn du das erste Mal in jeder Runde mit einer Waffe angreifst."
 - **Seite 261: Schreckliches Geheimnis**  
-  Ersetze die Wirkungsdauer durch "bis zum Ende deines nächsten Zuges"
+  Ersetze die Wirkungsdauer durch "Bis zum Ende deines nächsten Zuges"
 - **Seite 262: Tentakelarme**  
   Ersetze "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich um 3 m." durch "Dein Angriffsradius zum Anbringen von Berührungszaubern und Waffenlosen Angriffen mit deinen Armen (wie mit Fäusten oder Klauen) erweitert sich auf 3 m."
+- **Seite 271: Wiedergeburt**  
+  Ersetze im letzten Satz beim Eintrag für den Kritischen Fehlschlag "ihrer" durch "seiner" 
+- **Seite 274: Daikyu**  
+  Ersetze den letzten Satz durch "Er wird meistens beim Reiten verwendet"
+- **Seite 279: Explodierender Schild**  
+  Ersetze "in Umkreis von 4,50 m" durch "in einem 4,50 m-Kegel"
 - **Seite 279: Medusenschild**  
   Ersetze "Aus diesem Stahlschild (Härte 5, TP 20, BW 10)" durch "Aus diesem Stahlschild (Härte 13, TP 52, BW 26)"
+- **Seite 296: Zündholz**  
+  Der Text ab "Um das Quecksilber zu verwenden" gehört zum Eintrag des Steind er Weisen und nicht zum Zündholz
+- **Seite 297: Ausweidevorrichtung**  
+  Ersetze "die 24W8 Punkte Stichschaden (einfacher REF, SG 45) verursachen." durch "die 18W8 Punkte Stichschaden (einfacher REF, SG 42) verursachen."
 - **Seite 308: Stecken des Sturms**
-  Ändere den Preis für die Mächtige Variante auf 4.000 GM
-
-
+  Ändere den Preis für die Mächtige Variante auf 4.000 GM und ersetze bei den Zaubern 6. Grades "Sturmflut" durch "Sturzflut"
+- **Seite 310: Alchemistenbrille**
+  Entferne den Teilsatz "und einen Gegenstandsbonus von +1 auf Angriffswürfe mit alchemistischen Bomben."
+- **Seite 310: Helm des Eifers**
+  Ergänze:    
+  **Herstellungsvoraussetzungen Du bist ein Streiter der durch den Helm repräsentierten Gottheit**
+- **Seite 312 (und folgende): Schatztabelle**
+  Ändere alle Instanzen von "Verdrillte Schnur" zu "Stolperschnur"    
+  Ändere alle Instanzen von "Blutiger Anhänger" zu "Blutgefüllter Schmuckstein"    
+  Ändere alle Isntanzen von "Schärpe des Könnens" zu "Schärpe der Sportlichkeit"
