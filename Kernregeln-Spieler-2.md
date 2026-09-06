@@ -440,10 +440,10 @@ Zwickmühle; **Schadensart** Mental
   Ändere den Preis für die Mächtige Variante auf 4.000 GM und ersetze bei den Zaubern 6. Grades "Sturmflut" durch "Sturzflut"
 - **Seite 310: Alchemistenbrille**
   Entferne den Teilsatz "und einen Gegenstandsbonus von +1 auf Angriffswürfe mit alchemistischen Bomben."
-- **Seite 310: Helm des Eifers**
-  Ergänze:    
+- **Seite 310: Helm des Eifers**     
+  Ergänze:     
   **Herstellungsvoraussetzungen Du bist ein Streiter der durch den Helm repräsentierten Gottheit**
-- **Seite 312 (und folgende): Schatztabelle**
+- **Seite 312 (und folgende): Schatztabelle**     
   Ändere alle Instanzen von "Verdrillte Schnur" zu "Stolperschnur"    
   Ändere alle Instanzen von "Blutiger Anhänger" zu "Blutgefüllter Schmuckstein"    
   Ändere alle Isntanzen von "Schärpe des Könnens" zu "Schärpe der Sportlichkeit"
