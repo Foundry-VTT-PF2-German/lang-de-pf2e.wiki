@@ -6,6 +6,9 @@
   Ersetze außerdem in der Erhöhung "Kreaturen mit Blindheit durch Licht können weiterhin durch das Feld Geblendet werden" durch "Kreaturen mit Blindheit durch Licht können weiterhin durch das Feld Blind werden".
 - **Seite 268: Übles Miasma**  
   Ersetze beim Fehlschlag die 1,50 m-Ausstrahlung mit 4,50 m-Ausstrahlung
+- **Seite 274: Der Unsichtbare Vermittler**  
+  Ersetze im Eintrag für Vertrauter der verführerischen Verhandlung "Wenn du einen Fluch wirkst oder aufrechterhältst" durch "Wenn du eine Hexerei wirkst
+oder aufrechterhältst"
 - **Seite 283: Starke Bewaffnung**  
   Ersetze bei den Voraussetzungen Kriegsboten-Zugang durch Waffe des Vorboten
 - **Seite 298: Eid des Jägers**  
