@@ -17,6 +17,8 @@
   Ersetze "Statusboni" durch "Zustandsboni"
 - **Seite 146: Wilder Tanz**  
   Ergänze das Symbol für 1-Aktion  
+- **Seite 147: Wildes Heulen**  
+  Ergänze das Symbol für 1-Aktion  
 - **Seite 170: Inspiriende Erinnerung**  
   Der angesprochene Bonus ist ein Zustandsbonus
 - **Seite 172: Ulfengardisten**  
