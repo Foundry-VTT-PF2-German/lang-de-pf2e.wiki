@@ -11,7 +11,8 @@
 - **Seite 123: Geisterhaftes Urteil**  
   Ergänze das Symbol für 2-Aktionen
 - **Seite 125: Seelensenke**  
-  Seelensenke hat eine Talentstufe von 8
+  Ergänze das Symbol für 2-Aktionen    
+  Seelensenke hat eine Talentstufe von 8   
 - **Seite 125: Instrument des Todes**  
   Ersetze "Statusboni" durch "Zustandsboni"
 - **Seite 170: Inspiriende Erinnerung**  
