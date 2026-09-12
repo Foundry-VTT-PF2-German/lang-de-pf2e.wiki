@@ -8,6 +8,8 @@
   Der Zauber vergibt einen Zustandsmalus auf Bewegungsraten und benötigt 2 Aktionen zum wirken.
 - **Seite 53: Strahlende Sphäre**  
   Der Zauber benötigt 3 Aktionen zum wirken.
+- **Seite 123: Geisterhaftes Urteil**  
+  Ergänze das Symbol für 2-Aktionen
 - **Seite 125: Seelensenke**  
   Seelensenke hat eine Talentstufe von 8
 - **Seite 125: Instrument des Todes**  
