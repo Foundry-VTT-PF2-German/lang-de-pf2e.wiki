@@ -32,7 +32,7 @@
   - [ZdvO - Tian Xia Kompendium](ZdvO-‐-Tian-Xia-Kompendium)
   - [ZdvO - Göttliche Geheimnisse](ZdvO-‐-Göttliche-Geheimnisse)
   - [ZdvO - Die Strahlenden Reiche](ZdvO-‐-Strahlenden-Reiche)
-  - [ZdvO - Codex Draconis(ZdvO-‐-Codex-Draconis)
+  - [ZdvO - Codex Draconis](ZdvO-‐-Codex-Draconis)
 
  ### Abenteuerpfade
   - [Die Klippenwacht](Die-Klippenwacht)
