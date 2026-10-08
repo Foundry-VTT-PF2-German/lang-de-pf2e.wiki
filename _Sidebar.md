@@ -20,6 +20,7 @@
   - [Ruf der Wildnis](Ruf-der-Wildnis)
   - [Krieg der Unsterblichen](Krieg-der-Unsterblichen)
   - [Schlachtgetümmel](Schlachtgetümmel)
+  - [Buch der Toten](Buch-der-Toten)
 
  ### Zeitalter der verlorenen Omen
   - [ZdvO - Legenden](ZdvO-‐-Legenden)
