@@ -46,8 +46,17 @@
   "Einer von euch" benötigt nur 1 Aktion.
 - **Seite 153: Wappenrock des Knappen**  
   Der Wappenrock des Knappen kostet nur 25 GM.
+- **Seite 178: Fleischgeformtes Amalgam**  
+  Brutale Vergeltung verursacht entweder Hieb- oder Wuchtschaden.
+  Säure versprühen verursacht Anhaltenden Schaden.
+- **Seite 190: Sündenschwarm - Sündiger Biss**  
+  Die Effekte des Kritischen Fehlschlag für Zorn sind: "Ausgelaugt 1 und für 1 Minute Kraftlos 1"
+- **Seite 192: Wikingerwache - Aufopferung**  
+  Der korrekte Auslöser ist: Der Schützling der Wikingerwache würde Schaden erleiden
+- **Seite 193: Winzlings-Ungezieferkavallerie**  
+  Die Winzlinge sind mit ihrem "Zaubertrick" auf Zubereiten, Heben oder Säubern limitiert.
 - **Seite 195: Anpassungen für den Zwergischen Weitschusstrupp mit Feuerwaffen fehlen**  
-  Füge folgenden Abschnitt hinzu:  
+  Füge folgenden Abschnitt hinzu:
   Die Zwerge aus der Dongunfeste oder ähnlichen Orten haben Zugang zu Feuerwaffen und daher mag es naheliegen, das ihre Weitschusstrupps ebenfalls mit Feuerwaffen ausgestattet sind. Um dies zu realisieren, erhält der Trupp die Kategorie "Ungewöhnlich" und alle Erwähnungen von "Armbrüsten" werden durch "Feuerwaffen" sowie "Bolzen" mit "Kugeln" ersetzt. Zusätzlich erhält die Aktion "Überraschende Bolzen" die Kategorie Erschütternd, was bedeutet das sie entweder Stich- oder Wuchtschaden verursacht, je nachdem welche Schadensart dem Ziel mehr zusetzt. Die Aktion kann auch mit "Überraschende Kugeln" benannt werden. Abschließend wird die "Behindernde Salve" durch folgende Aktion ersetzt:  
   **Kugelnebel** (2 Aktionen)  
   Der zwergische Weitschusstrupp feuert seine Waffen in schneller Abfolge ab um so eine Wolke aus Rauch innerhalb von 36 m zu erzeugen. Diese Wolke hat einen Durchmesser von 20 Fuß/6 m und hält für 1 Minute, oder bis sie von einem starken Wind aufgelöst wird, an. Alle Kreaturen innerhalb der Wolke sind Verborgen und Kreaturen außerhalb der Wolke gelten für Kreaturen innerhalb der Wolke ebenfalls als verborgen.
