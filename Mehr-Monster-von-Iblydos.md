@@ -1,0 +1,2 @@
+- **Seite 3: Lavaspucker - Heiß!**  
+  Ersetze den Satz durch "Trifft eine Kreatur mit einem Waffenlosen Angriff einen Lavaspucker oder versetzt sie in den Zustand Gegriffen, so erleidet sie 3W6 Punkte Feuerschaden (einfacher REF, SG 20).
