@@ -49,6 +49,7 @@
   - [Mehr Monster aus Tian Xia](Mehr-Monster-aus-Tian-Xia)
   - [Noch Mehr Monster aus Tian Xia](Noch-Mehr-Monster-aus-Tian-Xia)
   - [Monster von Iblydos](Monster-von-Iblydos)
+  - [Mehr Monster von Iblydos](Mehr-Monster-von-Iblydos)
     
 # [Style Guide](Style-Guide)
   - [Objekttemplates](Objekttemplates)
