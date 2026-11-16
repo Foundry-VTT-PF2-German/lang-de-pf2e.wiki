@@ -50,6 +50,7 @@
   - [Noch Mehr Monster aus Tian Xia](Noch-Mehr-Monster-aus-Tian-Xia)
   - [Monster von Iblydos](Monster-von-Iblydos)
   - [Mehr Monster von Iblydos](Mehr-Monster-von-Iblydos)
+  - [Lebende Legenden](Lebende-Legenden)
     
 # [Style Guide](Style-Guide)
   - [Objekttemplates](Objekttemplates)
