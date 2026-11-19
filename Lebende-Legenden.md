@@ -1,4 +1,4 @@
-- **Seite 2: Schlangenspreche**  
+- **Seite 2: Schlangensprecher**  
   Ersetze "Kenntnis (Glücksspiel)" durch "Kenntnis (Wahrsagen)"
 - **Seite 3: Plünderer des Bienenstocks**  
   Ersetze den den zweiten Absatz durch "Wenn du Transzendenz entfachen nutzt, füllen summende Insekten die Luft um dich herum und verleihen dir bis zum Ende deines nächsten Zuges den Zustand Verborgen (du kannst diese Tarnung nicht zum Schleichen oder Verstecken nutzen, da deine Position immer noch offensichtlich ist)."
