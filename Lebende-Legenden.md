@@ -6,3 +6,5 @@
   Ersetze "Nur Fliegen mit bis zum Doppelten deiner Bewegungsrate am Boden ist dir möglich;" durch "Du fliegst mit bis zum Doppelten deiner Bewegungsrate am Boden;"
 - **Seite 5: Grabesflammen**  
   Ersetze den Eintrag unter Ziele mit "Eine Keule, ein Knüppel oder ein Kampfstab den du trägst"
+- **Seite 7: Feuerpfauumhang**  
+  Ersetze "Aktivierung - Fallen abwehren" durch "Aktivierung - Flammen abwehren"
