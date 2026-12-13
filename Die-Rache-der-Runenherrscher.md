@@ -1,5 +1,6 @@
 - **Seite 37 / Pyroklastischer Mukradi:**  
-  Ersetze **Energie ausatmen** durch **Energieodem**  
+  * Ersetze **Energie ausatmen** durch **Energieodem**  
+  * Ersetze **Zerreißen** durch **Zerfetzen**  
 - **Seite 240-241 / Hohlrobe:**  
   Ersetze **Anforderungen** auf S. 241 durch **Herstellungsvoraussetzungen**  
 - **Seite 245 / Die Kardisianischen Fragmente:**  
