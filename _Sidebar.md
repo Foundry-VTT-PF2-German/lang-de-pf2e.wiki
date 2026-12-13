@@ -44,6 +44,7 @@
   - [Der Bund von Belkzen](Der-Bund-von-Belkzen)
   - [Klauen des Tyrannen](Klauen-des-Tyrannen)
   - [Sporenkrieg](Sporenkrieg)
+  - [Die Rache der Runenherrscher](Die-Rache-der-Runenherrscher)
 
   ### Mini-Pdfs
   - [Mehr Monster aus Tian Xia](Mehr-Monster-aus-Tian-Xia)
