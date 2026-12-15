@@ -5,6 +5,8 @@
   * Ersetze bei Mythenkraft **Aufwand** durch **Kosten**  
 - **Seite 173 / Mythenkraft:**  
   * Ersetze **Aufwand** durch **Kosten**  
+- **Seite 217 / Mythenkraft:**  
+  * Ersetze **Aufwand** durch **Kosten**  
 - **Seite 240-241 / Hohlrobe:**  
   Ersetze **Anforderungen** auf S. 241 durch **Herstellungsvoraussetzungen**  
 - **Seite 245 / Die Kardisianischen Fragmente:**  
