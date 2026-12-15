@@ -5,13 +5,14 @@
   * Ersetze bei Mythenkraft **Aufwand** durch **Kosten**  
 - **Seite 173 / Mythenkraft:**  
   * Ersetze **Aufwand** durch **Kosten**  
-- **Seite 181 / Aschenmann**  
-  * Ersetze "Übernatürlicher Diener der Entropie" durch "Uralter-Variante"  
+- **Seite 210,211 / Der Aschenmann**  
+  * Ersetze **Vereinheitlichte Zeitlinie** durch **Vereinheitlichte Zeitachse**  
+  * Ersetze bei Mythenkraft **Aufwand** durch **Kosten**  
 - **Seite 217 / Mythenkraft:**  
   * Ersetze **Aufwand** durch **Kosten**  
 - **Seite 240-241 / Hohlrobe:**  
   Ersetze **Anforderungen** auf S. 241 durch **Herstellungsvoraussetzungen**  
-- **Seite 245 / Die Kardisianischen Fragmente:**  
+- **Seite 245 / Die Kardosianischen Fragmente:**  
   Ersetze Kardosianisch in Kardosisch (auch im Rest des Buches).  
 - **Seite 272 / Erweckter Runenherrscher / Mythenkraft:**  
   Ersetze **Aufwand** durch **Kosten**  
