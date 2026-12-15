@@ -8,7 +8,7 @@
 - **Seite 210,211 / Der Aschenmann**  
   * Ersetze **Vereinheitlichte Zeitlinie** durch **Vereinheitlichte Zeitachse**  
   * Ersetze bei Mythenkraft **Aufwand** durch **Kosten**  
-  * Ersetze bei **Fluch des Schicksals** "bei einem Fehlschlag erhält es den Zustand Ausgelaugt." durch "bei einem Fehlschlag erhält es den Zustand Ausgelaugt 2."
+  * Ersetze bei **Fluch des Schicksals** "bei einem Fehlschlag erhält es den Zustand Ausgelaugt." durch "bei einem Fehlschlag erhält es den Zustand Ausgelaugt 2."  
 - **Seite 217 / Mythenkraft:**  
   * Ersetze **Aufwand** durch **Kosten**  
 - **Seite 240-241 / Hohlrobe:**  
