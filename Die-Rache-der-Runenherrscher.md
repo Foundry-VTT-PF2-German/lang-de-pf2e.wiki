@@ -3,6 +3,8 @@
   * Ersetze **Schlagen** durch **Dreschen**
   * Ersetze **Zerreißen** durch **Zerfetzen**  
   * Ersetze bei Mythenkraft **Aufwand** durch **Kosten**  
+- **Seite 113 / VOGOROND**  
+  * Ersetze "Seite 283" durch "Seite 281"
 - **Seite 173 / Mythenkraft:**  
   * Ersetze **Aufwand** durch **Kosten**  
 - **Seite 210,211 / Der Aschenmann**  
